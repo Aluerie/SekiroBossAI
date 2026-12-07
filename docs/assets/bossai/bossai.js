@@ -1,0 +1,200 @@
+/* Boss AI flowcharts.
+   A page places <div class="bossai" data-boss="c5080" data-chart="choice"></div>; this script loads
+   assets/bossai/c5080.json and draws that chart. Notes written under the page's "My notes" heading,
+   one ### heading per move whose text contains the move id (A37, K36, a3046), are moved into the
+   matching cards. */
+(() => {
+  const BASE = new URL(".", document.currentScript.src).href;
+  const cache = {};
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  const TAG = {
+    peril: '<span class="ba-tag ba-t-peril">Perilous</span>',
+    p2: '<span class="ba-tag ba-t-p2">2nd bar</span>',
+    k: '<span class="ba-tag ba-t-k">Kengeki</span>',
+    rc: '<span class="ba-rc" title="Recoils when deflected">↻</span>',
+  };
+  // A37, K36, a3046; a boss whose later phases run another script numbers those SA1, SK1, a100_3012.
+  const NOTE_ID = /\b(S?[AK]\d+|a\d{3}_\d{4,5}|a\d{4,5})\b/;
+  // Move clips live in the SekiroClips repo's site. Previewing locally, serve that repo's folder on port 8001.
+  const LOCAL = ["127.0.0.1", "localhost"].includes(location.hostname);
+  const CLIP_HOST = LOCAL ? "http://127.0.0.1:8001/" : "https://aluerie.github.io/SekiroClips/";
+
+  function clipButton(data, key) {
+    const clip = data.media && data.media.clips[key];
+    if (!clip) return "";
+    const url = f => esc(CLIP_HOST + data.media.base + f);
+    return `<button class="ba-play" type="button" data-v="${url(clip.v)}" data-p="${url(clip.p)}">▶ clip</button>`;
+  }
+
+  // Clicking "▶ clip" opens the move's clip in its card, looping and muted; clicking again closes it.
+  function toggleClip(button) {
+    const card = button.closest(".ba-card");
+    const open = card.querySelector("video.ba-video");
+    if (open) {
+      open.remove();
+      button.textContent = "▶ clip";
+      return;
+    }
+    const video = document.createElement("video");
+    video.className = "ba-video";
+    Object.assign(video, {muted: true, loop: true, autoplay: true, playsInline: true, controls: true});
+    video.poster = button.dataset.p;
+    video.src = button.dataset.v;
+    button.closest(".ba-top").after(video);
+    button.textContent = "✕ clip";
+  }
+
+  function card(data, item, max) {
+    const o = Object.assign({}, data.acts[item.a], item);
+    const t = o.t || [];
+    const cls = ["ba-card", t.includes("peril") ? "ba-peril" : "", o.mv ? "ba-mv" : "", t.includes("k") ? "ba-kk" : ""].join(" ");
+    const id = /^S?[AK]\d/.test(item.a) ? `<span class="ba-id">${esc(item.a)}</span>` : "";
+    // "only if" is a condition for the move to be in the roll; "also" is any other remark (another weight, say).
+    const extra = (item.only ? `<span>only if ${esc(item.only)}</span>` : "") + (item.also ? `<span>${esc(item.also)}</span>` : "");
+    let meta = "";
+    if (item.w) {
+      meta = `<div class="ba-meta"><span class="ba-w"><i style="width:${Math.max(4, item.w / max * 100)}%"></i></span>`
+        + `<b>weight ${item.w}</b>${extra}</div>`;
+    } else if (extra) {
+      meta = `<div class="ba-meta">${extra}</div>`;
+    }
+    return `<div class="${cls}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => TAG[x]).join("")}</div>`
+      + `<div class="ba-top"><span class="ba-an">${esc(o.m)}</span>${o.cd ? `<span class="ba-an">cooldown ${esc(o.cd)}</span>` : ""}${clipButton(data, item.a)}</div>`
+      + `<p class="ba-d">${esc(o.d)}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
+  }
+
+  function build(data) {
+    let n = 0;
+    const edges = [];
+    const uid = () => "ba" + Math.random().toString(36).slice(2, 7) + n++;
+    function node(x) {
+      const id = uid();
+      if (x.if !== undefined) return {id, html: `<div class="ba-dec${x.ken ? " ba-ken" : ""}" id="${id}">${esc(x.if)}</div>`};
+      if (x.start !== undefined) return {id, html: `<div class="ba-start" id="${id}">${esc(x.start)}</div>`};
+      if (x.note !== undefined) return {id, html: `<span class="ba-note" id="${id}">${x.note}</span>`};
+      const max = Math.max(0, ...x.pick.map(i => i.w || 0));
+      const cards = x.pick.map(i => card(data, i, max)).join("");
+      if (x.pick.length === 1) return {id, html: `<div id="${id}">${cards}</div>`};
+      return {id, html: `<div class="ba-grp" id="${id}"><div class="ba-gh">One of these, by weight</div><div class="ba-cards">${cards}</div></div>`};
+    }
+    function tree(x) {
+      const me = node(x);
+      if (!x.kids) return me;
+      const kids = x.kids.map(([label, child]) => {
+        const r = tree(child);
+        edges.push([me.id, r.id, label, "h"]);
+        return `<div class="ba-kid">${label ? `<div class="ba-el">${esc(label)}</div>` : ""}${r.html}</div>`;
+      }).join("");
+      return {id: me.id, html: `<div class="ba-br"><div class="ba-pn">${me.html}</div><div class="ba-kids">${kids}</div></div>`};
+    }
+    function ladder(start, items) {
+      const s = node({start});
+      let prev = s.id;
+      let html = `<div class="ba-rung"><div class="ba-br"><div class="ba-pn">${s.html}</div></div></div>`;
+      items.forEach((t, i) => {
+        const r = tree(t);
+        edges.push([prev, r.id, i ? "no" : "", "v"]);
+        html += `${i ? '<div class="ba-no">no ↓</div>' : ""}<div class="ba-rung">${r.html}</div>`;
+        prev = r.id;
+      });
+      return html;
+    }
+    return {edges, ladder, tree};
+  }
+
+  function draw(el) {
+    const svg = el.querySelector(":scope > .ba-inner > svg");
+    if (!svg || getComputedStyle(svg).display === "none") return;
+    const inner = svg.parentElement;
+    const R = inner.getBoundingClientRect();
+    svg.setAttribute("width", inner.scrollWidth);
+    svg.setAttribute("height", inner.scrollHeight);
+    let s = "";
+    for (const [f, t, l, kind] of el._edges) {
+      const fa = document.getElementById(f), tb = document.getElementById(t);
+      if (!fa || !tb) continue;
+      const a = fa.getBoundingClientRect(), b = tb.getBoundingClientRect();
+      if (kind === "v") {
+        const x = a.left + a.width / 2 - R.left, y1 = a.bottom - R.top, y2 = b.top - R.top - 2;
+        s += `<path d="M${x} ${y1}V${y2}" marker-end="url(#${el._mid})"/>`;
+        if (l) s += `<text x="${x + 8}" y="${(y1 + y2) / 2 + 4}">${esc(l)}</text>`;
+      } else {
+        const x1 = a.right - R.left, y1 = a.top + a.height / 2 - R.top, x2 = b.left - R.left - 2;
+        const y2 = b.top + Math.min(b.height / 2, 40) - R.top, mx = x1 + 18;
+        s += `<path d="M${x1} ${y1}H${mx}V${y2}H${x2}" marker-end="url(#${el._mid})"/>`;
+      }
+    }
+    svg.querySelector("g").innerHTML = s;
+  }
+
+  // Take the "My notes" section out of the page: {move id: [nodes]}.
+  function collectNotes(article) {
+    const notes = {};
+    const h2 = [...article.querySelectorAll("h2")].find(h => /my notes/i.test(h.textContent));
+    if (!h2) return notes;
+    let key = null, node = h2.nextElementSibling;
+    const remove = [h2];
+    while (node && node.tagName !== "H2") {
+      const next = node.nextElementSibling;
+      if (node.tagName === "H3") {
+        const m = node.textContent.match(NOTE_ID);
+        key = m ? m[1] : null;
+      } else if (key) {
+        (notes[key] = notes[key] || []).push(node);
+      }
+      remove.push(node);
+      node = next;
+    }
+    remove.forEach(x => x.remove());
+    return notes;
+  }
+
+  function fillNotes(root, notes) {
+    root.querySelectorAll(".ba-notes").forEach(box => {
+      const nodes = notes[box.dataset.k];
+      if (!nodes || !nodes.length) return;
+      box.innerHTML = '<div class="ba-nh">My notes</div>';
+      nodes.forEach(x => box.appendChild(x.cloneNode(true)));
+    });
+  }
+
+  async function render() {
+    const charts = [...document.querySelectorAll(".bossai[data-boss][data-chart]")];
+    if (!charts.length) return;
+    const article = charts[0].closest("article") || document.body;
+    const notes = collectNotes(article);
+    for (const el of charts) {
+      const boss = el.dataset.boss;
+      // The chart, plus its clips when the boss has any (cXXXX.clips.json, written by `python -m clips publish`).
+      cache[boss] = cache[boss] || Promise.all([
+        fetch(BASE + boss + ".json").then(r => r.json()),
+        fetch(BASE + boss + ".clips.json").then(r => (r.ok ? r.json() : null)).catch(() => null),
+      ]).then(([data, media]) => Object.assign(data, {media}));
+      let data;
+      try {
+        data = await cache[boss];
+      } catch (e) {
+        el.textContent = "Could not load the chart data.";
+        continue;
+      }
+      const spec = data.charts[el.dataset.chart];
+      const b = build(data);
+      const html = spec.ladder ? b.ladder(spec.start, spec.ladder) : b.tree(spec).html;
+      el._edges = b.edges;
+      el._mid = "bam" + el.dataset.chart;
+      el.innerHTML = `<div class="ba-inner"><svg class="ba-edges" aria-hidden="true"><defs><marker id="${el._mid}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z"/></marker></defs><g></g></svg>${html}</div>`;
+      fillNotes(el, notes);
+      el.addEventListener("click", e => {
+        const button = e.target.closest(".ba-play");
+        if (button) toggleClip(button);
+      });
+      new ResizeObserver(() => draw(el)).observe(el.firstElementChild);
+      draw(el);
+    }
+    if (document.fonts) document.fonts.ready.then(() => charts.forEach(draw));
+  }
+
+  // Material's instant navigation swaps pages without reloading scripts: document$ fires on every page.
+  if (window.document$) window.document$.subscribe(render);
+  else document.addEventListener("DOMContentLoaded", render);
+})();

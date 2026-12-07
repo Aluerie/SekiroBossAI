@@ -1,0 +1,83 @@
+key,meaning
+speffect:105100,Your Grappling Hook pulled him
+speffect:109031,You are knocked down
+speffect:109900,You are dashing
+speffect:109970,Your attack is a thrust
+speffect:109980,Your attack can't be blocked
+speffect:110010,You are dead and can resurrect
+speffect:110015,You just resurrected
+speffect:110060,You are dead
+speffect:110111,"You jumped, in front of him"
+speffect:110112,"You jumped, behind him"
+speffect:110113,"You jumped, on his left"
+speffect:110114,"You jumped, on his right"
+speffect:110450,You are using One Mind
+speffect:110600,"You hit him with High Monk (likely)"
+speffect:110610,"You hit him with Leaping Kicks (likely)"
+speffect:110620,You are in an iai stance
+speffect:110621,You are doing an iai slash
+speffect:200002,"AI state: alerted"
+speffect:200004,"AI state: in combat"
+speffect:200050,"Behaviour pattern 0, from his NpcParam row (the Sword Saint)"
+speffect:200051,"Behaviour pattern 1, from his NpcParam row (Isshin Ashina)"
+speffect:200200,"Kengeki: you deflected him, strong, he recoils to his right"
+speffect:200201,"Kengeki: you deflected him, strong, he recoils to his left"
+speffect:200205,"Kengeki: you deflected him, weak, right"
+speffect:200206,"Kengeki: you deflected him, weak, left"
+speffect:200210,"Kengeki: he deflected you, strong, right"
+speffect:200211,"Kengeki: he deflected you, strong, left"
+speffect:200215,"Kengeki: he deflected you, weak, right"
+speffect:200216,"Kengeki: he deflected you, weak, left"
+speffect:200225,"Kengeki: weak special, right"
+speffect:200226,"Kengeki: weak special, left"
+speffect:200227,"Kengeki: you deflected him, strong special, right"
+speffect:200228,"Kengeki: you deflected him, strong special, left"
+speffect:200229,"Kengeki: he deflected a 小太刀 (short sword) attack"
+speffect:220010,He is blinded (smoke)
+speffect:3508000,Gyoubu is galloping
+speffect:3508080,Gyoubu was stopped by a firecracker
+speffect:3508090,"Gyoubu is in a pinch (a big move was deflected, a firecracker)"
+speffect:3508100,Gyoubu starts galloping
+speffect:3508510,Gyoubu passed you
+speffect:3508530,Gyoubu is stuck on a tree
+speffect:508000_battle:5026,"Drift-turn ends: 12 m or more away Act17/Act18, else a lunge (a3097)"
+speffect:508000_battle:5031,"On his 2nd bar, follow with a3090"
+speffect:508000_battle:5032,"Follow with the spear spin (a3046), 6–13 m away"
+speffect:508000_battle:5034,"Follow with a3018 when you are 6 m or more away"
+speffect:508000_battle:5039,Helmet window: a wire pull now staggers him
+speffect:3540020,Isshin is walking
+speffect:3540050,Isshin's slam window: knocking you down now lets him follow up
+speffect:3540080,Isshin's spear pull
+speffect:3540081,Isshin's spear pull hit you
+speffect:540000_battle:5025,He just deflected you: counter now
+speffect:543000_battle:5025,He just deflected you (a3103): counter now
+speffect:543000_battle:5027,The grab connected: throw follow-up
+number:508000_battle:0,Set when Act05's step succeeds; read into a local by Kengeki_Activate
+number:508000_battle:5,"Number of the last act he started (never read)"
+number:508000_battle:6,"Number of the last Kengeki he started (never read)"
+number:508000_battle:7,"Act34 (the event move) progress: 0 go to the event point, 1 there, 2 done"
+number:508000_battle:8,"Reset to 0 on every pick; the 5026 interrupt needs 0, so it is always open"
+timer:508000_battle:3,"25 s after a wire stop or a firecracker; blocks Act36 while running"
+timer:508000_battle:4,10 s between drift-turn lunges
+timer:508000_battle:7,Act34: 4 s to reach the event point
+timer:508000_battle:8,"15 s after the event move; blocks Act30/Act31 and the 5032 spear spin"
+timer:508000_battle:10,"75 s after he gallops past you; blocks Act25 (the charging passes)"
+number:540000_battle:0,"Kengeki exchanges in a row; 2 or more changes his answer, 5 with 200229"
+number:540000_battle:1,"Set by Act22/Kengeki08: next pick is Act23 (weight 100000)"
+number:540000_battle:11,"Set by Act24/Kengeki08: next pick is Act15 if you are over 4 m and timer 11 has run out; cleared every pick"
+timer:540000_battle:4,"Blocks Act22: 8 s after Act22, 30 s after Act30"
+timer:540000_battle:11,30 s between forced Act15s
+number:540010_battle:0,"Set by the 5028 interrupt: Act14 gets weight once timer 6 has run out (but the next line zeroes it)"
+number:540010_battle:3,"Kengeki weak-special exchanges in a row; 2 or more changes his answer"
+number:540010_battle:4,"Next pick is Act23 (weight 100000)"
+number:540010_battle:5,"Light-wave follow-up armed: next pick is Act45 on his last bar if you are over 5 m in front"
+number:540010_battle:6,"First lightning done; until then his last bar starts with a forced lightning move"
+timer:540010_battle:5,"7 s after the 5027 interrupt; blocks Act10"
+timer:540010_battle:6,"Act14 lock: 60 s after Act14, 30 s after Kengeki08/11"
+timer:540010_battle:7,"20 s after a3018 moves; blocks Act17 and some Kengeki answers"
+timer:540010_battle:11,8 s between lightning moves
+number:543000_battle:1,"Set by Act22/Kengeki08: next pick is Act23 (weight 100000)"
+number:543000_battle:11,"Flame unlocked: set by A42, A44, A46 to A49"
+number:543000_battle:12,"Kengeki exchanges in a row; 2 or more changes his answer, 5 with 200229"
+timer:543000_battle:6,1 s after he answers your One Mind in Parry; his Kengeki answers change while it runs
+timer:543000_battle:7,"2 s after you start One Mind; within 5 m he circles with his guard up (Act31)"

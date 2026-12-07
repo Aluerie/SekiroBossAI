@@ -1,0 +1,47 @@
+[project]
+name = "SekiroNotes"
+version = "0.1.0"
+description = "Sekiro notes: the website build and the scripts that read the game files"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "mkdocs>=1.6,<2",
+    "mkdocs-material>=9.6",
+    "mkdocs-callouts>=1.14",
+    "mkdocs-awesome-nav>=3.3",
+]
+
+[dependency-groups]
+clips = [
+    "obsws-python>=1.8.1",
+]
+dev = ["ruff", "ty"]
+# website/import_gdoc/import_gdoc.py; also needs ffmpeg on PATH.
+gdoc = ["pypandoc_binary"]
+
+[tool.uv]
+# Not a package to install: scripts and a website.
+package = false
+
+[tool.ruff]
+line-length = 120
+extend-exclude = ["bossai/out", "docs", ".site"]
+
+[tool.ruff.lint]
+select = [
+    "E", "W", "F",  # pycodestyle, Pyflakes
+    "I",            # import order
+    "UP",           # pyupgrade
+    "B",            # bugbear
+    "SIM",          # simplify
+    "C4",           # comprehensions
+    "PTH",          # pathlib over os.path
+    "RUF",
+]
+ignore = [
+    "RUF001",  # en dashes and › in strings are meant
+    "PTH123",  # open(..., newline="") is fine
+]
+
+[tool.ty.src]
+exclude = ["bossai/out", "docs", ".site"]

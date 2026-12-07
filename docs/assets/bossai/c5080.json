@@ -1,0 +1,965 @@
+{
+ "boss": "Gyoubu Oniwa",
+ "chr": "c5080",
+ "acts": {
+  "A1": {
+   "n": "Two sweeps",
+   "m": "a3000",
+   "cd": "5 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Two wide spear sweeps, hits at 0.80 s and 2.07 s."
+  },
+  "A2": {
+   "n": "Knock-away",
+   "m": "a3070",
+   "cd": "5 s",
+   "d": "A launching blow, 112 damage, sends you flying."
+  },
+  "A3": {
+   "n": "Run-through sweep → combo 1",
+   "m": "a3024 → a3082 → a3083 → a3084",
+   "cd": "5 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Rides to 8 m and sweeps as he passes; if you are close after, follows with the 3-hit combo."
+  },
+  "A4": {
+   "n": "Left backhand swing",
+   "m": "a3003",
+   "cd": "none",
+   "d": "Swing to his left side, hit at 0.80 s."
+  },
+  "A8": {
+   "n": "Hind-leg kick",
+   "m": "a3007",
+   "cd": "10 s",
+   "d": "The horse kicks backwards, hit at 0.63 s."
+  },
+  "A9": {
+   "n": "Two sweeps, slow wind-up",
+   "m": "a3008",
+   "cd": "5 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Same two sweeps from mid range, hits at 1.27 s and 2.30 s."
+  },
+  "A10": {
+   "n": "Perilous thrust",
+   "m": "a3009",
+   "cd": "60 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Warning at 0.50 s, hit at 1.53 s, 160 damage. Can’t be blocked: deflect or Mikiri. His helmet is grapple-able right after."
+  },
+  "A11": {
+   "n": "Spear sweep + spin",
+   "m": "a3010",
+   "cd": "60 s",
+   "d": "A sweep, then three spinning hits with super armor. His helmet is grapple-able from 0.9 s to 4.7 s."
+  },
+  "A12": {
+   "n": "Swinging Assault",
+   "m": "a3011 → a3012 → a3013",
+   "cd": "20 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Gallops past whirling the spear, with a horse-body ram that hits posture only."
+  },
+  "A13": {
+   "n": "Two-hit combo",
+   "m": "a3089",
+   "cd": "20 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Hits at 0.77 s and 2.63 s; the second is 144 damage."
+  },
+  "A16": {
+   "n": "Downward slash",
+   "m": "a3001",
+   "cd": "5 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Overhead chop, hit at 1.33 s."
+  },
+  "A22": {
+   "n": "Gallop free",
+   "m": "a3030",
+   "cd": "none",
+   "mv": 1,
+   "d": "Rides off to a fixed point in the arena."
+  },
+  "A25": {
+   "n": "Charging passes",
+   "m": "drift → a3015 → (a3016 ↔ a3021)×4 → a3017",
+   "cd": "45 s, and 75 s after a pass-grab",
+   "t": [
+    "p2"
+   ],
+   "d": "Backs off to 15 m and charges through you back and forth. If a pass touches you, he goes into the grab."
+  },
+  "A28": {
+   "n": "Circle",
+   "m": "walk",
+   "cd": "none",
+   "mv": 1,
+   "d": "Circles you at 8 to 10 m."
+  },
+  "A30": {
+   "n": "Gallop, circle, drift-turn",
+   "m": "a3030 → a3032 / a3033",
+   "cd": "5 s",
+   "mv": 1,
+   "d": "Starts galloping, circles, then drift-turns to face you."
+  },
+  "A31": {
+   "n": "Gallop and drift-turn",
+   "m": "a3030 → a3032 / a3033",
+   "cd": "15 s",
+   "mv": 1,
+   "d": "Starts galloping and drift-turns towards you."
+  },
+  "A32": {
+   "n": "Stop galloping",
+   "m": "a3031",
+   "cd": "none",
+   "mv": 1,
+   "d": "Pulls up the horse."
+  },
+  "A33": {
+   "n": "Ride right, drift-turn",
+   "m": "a3030 → a3032 / a3033",
+   "cd": "none",
+   "mv": 1,
+   "d": "Gallops 5 m to his right, then drift-turns to face you."
+  },
+  "A34": {
+   "n": "Intro",
+   "m": "a3040",
+   "cd": "once",
+   "mv": 1,
+   "d": "Rides to a set point, circles, then the entrance charge."
+  },
+  "A35": {
+   "n": "Brush attack → stab",
+   "m": "a3029 → a3066",
+   "cd": "8 s",
+   "d": "A low brushing swing (hit 0.87 s) into a stab (1.50 s)."
+  },
+  "A37": {
+   "n": "Combo 1",
+   "m": "a3082 → a3083 → a3084",
+   "cd": "8–20 s (random)",
+   "t": [
+    "rc"
+   ],
+   "d": "Three hits; the finisher is a heavy 128-damage blow."
+  },
+  "A42": {
+   "n": "Thrust → slam → rising slash",
+   "m": "a3039 → a3043",
+   "cd": "5 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Hits at 1.07 s and 1.80 s, then a 144-damage rising slash at 0.83 s into a3043. Only the first hit recoils."
+  },
+  "A46": {
+   "n": "Jumping combo → sweep",
+   "m": "a3085 → a3045",
+   "cd": "45 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Two hits while airborne, then a sweep. If you are 6 m or more away when it ends, he goes into the grab."
+  },
+  "K3": {
+   "n": "Knock-away",
+   "m": "a3070",
+   "cd": "none (its cooldown points at a missing animation)",
+   "t": [
+    "k"
+   ],
+   "d": "The launching blow, straight out of the recoil."
+  },
+  "K36": {
+   "n": "Jump slash → full chain",
+   "m": "a3044 → a3039 → a3043",
+   "cd": "10 s",
+   "t": [
+    "k"
+   ],
+   "d": "Jumping rising slash, then thrust, slam and rising slash."
+  },
+  "K35": {
+   "n": "Thrust → slam → rising slash",
+   "m": "a3039 → a3043",
+   "cd": "10 s",
+   "t": [
+    "k"
+   ],
+   "d": "The A42 chain without the jump."
+  },
+  "K10": {
+   "n": "Right-turn sweeping charge",
+   "m": "a3064",
+   "cd": "40 s",
+   "t": [
+    "k"
+   ],
+   "d": "Wheels right and sweeps as he breaks away."
+  },
+  "K30": {
+   "n": "Gallop away",
+   "m": "a3030",
+   "cd": "none",
+   "t": [
+    "k"
+   ],
+   "mv": 1,
+   "d": "Simply starts galloping."
+  },
+  "a3005": {
+   "n": "Gallop in, short-rush sweep",
+   "m": "a3030 → a3005",
+   "d": "Gallops to 16 m, then sweeps as he passes."
+  },
+  "a3024": {
+   "n": "Run-through sweep",
+   "m": "a3024",
+   "t": [
+    "rc"
+   ],
+   "d": "Rides to 9 m, then sweeps as he passes."
+  },
+  "a3097": {
+   "n": "Big travelling attack",
+   "m": "a3097",
+   "cd": "10 s",
+   "d": "Rides to 8 m, then a 128-damage lunge."
+  },
+  "a3019": {
+   "n": "Extended grab → drift",
+   "m": "a3019 → a3042",
+   "t": [
+    "peril"
+   ],
+   "d": "He keeps reaching for you, then drift-turns."
+  },
+  "a3046": {
+   "n": "Spear spin",
+   "m": "a3046",
+   "d": "Four spinning hits; his helmet is grapple-able from 0.4 s to 3.8 s."
+  },
+  "a3018": {
+   "n": "Grab",
+   "m": "a3018",
+   "t": [
+    "peril"
+   ],
+   "d": "Warning at 0.40 s, grab from 1.40 s to 3.23 s. Can’t be blocked or deflected. Drags you, then throws you for 112 damage."
+  },
+  "a20000": {
+   "n": "Wire stagger",
+   "m": "a20000",
+   "d": "Pulled off balance for a long stagger."
+  },
+  "a20001": {
+   "n": "Stopped by the wire",
+   "m": "a20001 / a20002",
+   "d": "His drift-turn is cut short."
+  },
+  "a3090": {
+   "n": "Slam",
+   "m": "a3090",
+   "d": "Cancels what he is doing and slams the spear down."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect recoil active?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#kengeki\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Intro not played yet?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A34"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Stuck on a tree, you 4 m+ away?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A22"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead, or faking death?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Is he galloping?",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "A32"
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "pick": [
+            {
+             "a": "A28"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You just resurrected?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A30"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Pinch state? (big move deflected, firecracker)",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A30",
+          "w": 100
+         },
+         {
+          "a": "A33",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Is he galloping?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A25",
+          "w": 120,
+          "only": "second bar"
+         },
+         {
+          "a": "A12",
+          "w": 60
+         },
+         {
+          "a": "A3",
+          "w": 60
+         },
+         {
+          "a": "A31",
+          "w": 60,
+          "only": "you are more than 10 m away"
+         },
+         {
+          "a": "A30",
+          "w": 40,
+          "only": "you are 10 m or closer"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Where is the player?",
+     "kids": [
+      [
+       "front / right",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "10 m+",
+          {
+           "pick": [
+            {
+             "a": "A3",
+             "w": 5
+            }
+           ]
+          }
+         ],
+         [
+          "7–10 m",
+          {
+           "pick": [
+            {
+             "a": "A10",
+             "w": 50
+            },
+            {
+             "a": "A11",
+             "w": 50
+            },
+            {
+             "a": "A42",
+             "w": 50
+            },
+            {
+             "a": "A9",
+             "w": 50,
+             "only": "9 m or closer"
+            },
+            {
+             "a": "A33",
+             "w": 5
+            },
+            {
+             "a": "A30",
+             "w": 1
+            }
+           ]
+          }
+         ],
+         [
+          "4–7 m",
+          {
+           "pick": [
+            {
+             "a": "A9",
+             "w": 50
+            },
+            {
+             "a": "A10",
+             "w": 50
+            },
+            {
+             "a": "A11",
+             "w": 50
+            },
+            {
+             "a": "A42",
+             "w": 50
+            },
+            {
+             "a": "A33",
+             "w": 5
+            },
+            {
+             "a": "A30",
+             "w": 1
+            }
+           ]
+          }
+         ],
+         [
+          "< 4 m",
+          {
+           "pick": [
+            {
+             "a": "A37",
+             "w": 150
+            },
+            {
+             "a": "A46",
+             "w": 120,
+             "only": "second bar, 2 m or closer"
+            },
+            {
+             "a": "A2",
+             "w": 100
+            },
+            {
+             "a": "A1",
+             "w": 50
+            },
+            {
+             "a": "A35",
+             "w": 50
+            },
+            {
+             "a": "A42",
+             "w": 50,
+             "only": "not within 1.2 m"
+            },
+            {
+             "a": "A13",
+             "w": 50,
+             "only": "you are on his right"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "left",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "3 m+",
+          {
+           "pick": [
+            {
+             "a": "A30",
+             "w": 50
+            },
+            {
+             "a": "A33",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "< 3 m",
+          {
+           "pick": [
+            {
+             "a": "A4",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "behind",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "5 m+",
+          {
+           "pick": [
+            {
+             "a": "A30",
+             "w": 50
+            },
+            {
+             "a": "A33",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "< 5 m",
+          {
+           "if": "Which side?",
+           "kids": [
+            [
+             "right",
+             {
+              "pick": [
+               {
+                "a": "A8",
+                "w": 100
+               },
+               {
+                "a": "A13",
+                "w": 100
+               },
+               {
+                "a": "A16",
+                "w": 100
+               }
+              ]
+             }
+            ],
+            [
+             "left",
+             {
+              "pick": [
+               {
+                "a": "A4",
+                "w": 100
+               },
+               {
+                "a": "A8",
+                "w": 100
+               }
+              ]
+             }
+            ]
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "anything else",
+       {
+        "pick": [
+         {
+          "a": "A33",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "kengeki": {
+   "start": "You perfectly deflect a ↻ move",
+   "ladder": [
+    {
+     "if": "His posture at 0?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "No Kengeki"
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "Normal recoil? (a8600 / a8601)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "< 3 m",
+          {
+           "pick": [
+            {
+             "a": "K3",
+             "w": 100
+            },
+            {
+             "a": "K36",
+             "w": 100
+            },
+            {
+             "a": "K35",
+             "w": 30,
+             "only": "2 to 3 m and in front of him"
+            }
+           ]
+          }
+         ],
+         [
+          "3 m+",
+          {
+           "note": "No Kengeki: back to the normal choice"
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "Strong special recoil (a8602 / a8603)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance and side?",
+        "kids": [
+         [
+          "3 m+",
+          {
+           "note": "No Kengeki: back to the normal choice"
+          }
+         ],
+         [
+          "≤ 1.5 m, his right",
+          {
+           "pick": [
+            {
+             "a": "K10",
+             "w": 200
+            }
+           ]
+          }
+         ],
+         [
+          "otherwise",
+          {
+           "pick": [
+            {
+             "a": "K30",
+             "w": 50
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "Right drift-turn (a3032) ends, you front / right?",
+      "kids": [
+       [
+        "12 m+, gallop not just started",
+        {
+         "pick": [
+          {
+           "a": "a3005"
+          }
+         ]
+        }
+       ],
+       [
+        "12 m+, gallop just started",
+        {
+         "pick": [
+          {
+           "a": "a3024"
+          }
+         ]
+        }
+       ],
+       [
+        "< 12 m",
+        {
+         "pick": [
+          {
+           "a": "a3097"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Grab wind-up (a3018, 1.17 s), you within 5 m?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3019"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Swinging Assault ends (a3013, 1.40 s), you 6–13 m?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3046"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Jump combo’s sweep ends (a3045, 1.77 s), you 6 m+?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3018"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A charging pass (a3016) touches you?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3018",
+           "cd": "Charging passes off for 75 s",
+           "d": "Straight into the grab."
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Your grapple hits his helmet in an open window?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a20000"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You grapple to him mid-drift?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a20001"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Firecracker stagger (a20110)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3090",
+           "t": [
+            "p2"
+           ],
+           "d": "On the second bar he slams on the way out of the stagger."
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "He takes damage with you within 5 m?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3090"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

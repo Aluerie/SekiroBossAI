@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block content %}
+  {% if page.meta and page.meta.banner_url %}
+    <div class="page-banner" aria-hidden="true">
+      <img src="{{ page.meta.banner_url }}" alt="" style="object-position: {{ page.meta.banner_position }}">
+    </div>
+  {% endif %}
+  {{ super() }}
+{% endblock %}

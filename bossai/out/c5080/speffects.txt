@@ -1,0 +1,99 @@
+id	japanese	english
+2000	装備重量アップ	Equipment weight increase
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3021	リジェネ_効果：HPリジェネ（小）	Pellet - Effect
+3040	エリクサー_発動 + 「治（大）」 + 効果：HP/体幹回復	Divine Grass - Heal
+3041	エリクサー_効果：状態異常回復	Divine Grass - All Status Cure
+3042	エリクサー_効果：病毒耐性回復	Divine Grass - Remove Poison Buildup
+3043	エリクサー_効果：病毒スリップダメージ消去	Divine Grass
+3044	エリクサー_効果：炎上耐性回復	Divine Grass - Remove Burn Buildup
+3045	エリクサー_効果：発狂耐性回復	Divine Grass - Remove Terror Buildup
+3046	エリクサー_「癒（大）」	Divine Grass - VFX
+3050	変若水血栓_発動 + 「赤目」	Red Lump - VFX
+3060	おはぎ_発動 + 「続治」（大）	Sweet Rice Ball - VFX
+3061	おはぎ_効果：HPリジェネ（大）	Sweet Rice Ball - Heal
+3062	おはぎ_効果：体幹リジェネ（大）	Sweet Rice Ball - Posture Recovery
+3063	おはぎ_「続幹」（大）	Sweet Rice Ball
+3065	おはぎ（惜別）_発動 + 「続治」（大）	Sweet Rice Ball 2 - VFX
+3070	柿_発動 + 「続幹」（中）	Persimmon - VFX
+3071	柿_効果：体幹リジェネ（大）	Persimmon - Effect
+3080	稚児米_発動 + 「続治（中）」	Rice - VFX
+3081	稚児米_効果：HPリジェネ（中）	Rice - Effect
+3085	稚児米_細雪_発動 + 「続治（中）」	Fine Snow - VFX
+5010	ロジック判定用 初回行動用	For logic judgment For initial action
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5027	ロジック判定用 汎用効果8	General Purpose for Logic
+5028	ロジック判定用 汎用効果9	General Purpose for Logic
+5029	ロジック判定用 汎用効果10	General Purpose for Logic
+5030	ロジック判定用 汎用効果11	General Purpose for Logic
+5031	ロジック判定用 汎用効果12	General Purpose for Logic
+5032	ロジック判定用 汎用効果13	General Purpose for Logic
+5033	ロジック判定用 汎用効果14	General Purpose for Logic
+5034	ロジック判定用 汎用効果15	General Purpose for Logic
+5039	ロジック判定用 汎用効果20	General Purpose for Logic
+5201	戦闘バランス調整テスト_HP75%～50%で体幹性能DOWN	Combat balance adjustment test_HP 75% -50% core performance DOWN
+5211	戦闘バランス調整テスト_ボス_HP全快	Battle balance adjustment test_Boss_HP complete recovery
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5900	【Behavior】空中ダメージ/崩れ/死亡アニメを再生する	[Behavior] Play aerial damage / collapse / death animation
+5910	【Behavior】着地モーションを出さない	[Behavior] No landing motion
+8001	リフレッシュ_体幹全快	Refreshing _ full core
+8300	目眩ましリアクション中	During dizziness reaction
+30000	【会話】アニメ状態判定用00	[Conversation] 00 for animation status judgment
+30001	【会話】アニメ状態判定用01	[Conversation] 01 for animation status judgment
+30002	【会話】アニメ状態判定用02	[Conversation] For animation status judgment 02
+30003	【会話】アニメ状態判定用03	[Conversation] For animation status judgment 03
+30004	【会話】アニメ状態判定用04	[Conversation] For animation status judgment 04
+30100	【会話】EzStateで死亡として扱う判定用	[Conversation] For judgment to be treated as dead in EzState
+100401	PCダメージアニメ変化【全て→極小】	PC damage animation change [All → Minimal]
+104020	クリティカル記号SFX_リアクション系_爆竹	Critical VFX - Firecracker
+105100	ワイヤー攻撃ヒット	Wire attack hit
+107710	義手忍具_敵回し_敵回されリアクション	Divine Abduction - AI Sound
+110010	復活の術_死んだふり効果	Resurrection Technique_Pretending Dead Effect
+110015	復活の術_HP半分回復	Resurrection Technique_HP Half Recovery
+110060	死亡判定	Death judgment
+200002	AI状態_戦闘警戒	AI status_combat alert
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200200	AI割り込み判定_右に弾かれた_強	AI interrupt judgment_played to the right_strong
+200201	AI割り込み判定_左に弾かれた_強	AI interrupt judgment_played to the left_strong
+200205	AI割り込み判定_右に弾かれた_弱	AI interrupt judgment_played to the right_weak
+200206	AI割り込み判定_左に弾かれた_弱	AI interrupt judgment_played to the left_weak
+200225	AI割り込み判定_右に弾いた_弱_特殊	AI interrupt judgment_played to the right_weak_special
+200227	AI割り込み判定_右に弾いた_強_特殊	AI interrupt judgment_played to the right_strong_special
+200228	AI割り込み判定_左に弾いた_強_特殊	AI interrupt judgment_played to the left_strong_special
+201000	イベント制御_ボスBGM停止	Event control_Boss BGM stop
+205026	ロジック判定用 汎用効果7　周期発動	General-purpose effect for logic judgment 7 cycles activated
+220010	敵リアクション再生_めくらまし（血煙）	Enemy reaction playback _ blinding (blood smoke)
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+255080	【NTC】騎馬武者_爆竹リアクションクールタイム	[NTC] Cavalry Warrior_Firecracker Reaction Cool Time
+275080	【NTC】HP・体幹総量変化_騎馬武者	[NTC] HP / Total amount of trunk change_Cavalry warrior
+300341	SAダメージ倍率0（瞬間）	SA damage multiplier 0 (instantaneous)
+300610	HPリセット	HP Reset
+385000	チュートリアル発生検出_トドメ忍殺	Tutorial Occurrence Detection_Todome Shinobi Killing
+400240	クリティカル_飛び跳ねているとき軽射/対空が有効	Critical_Light fire / anti-aircraft is effective when jumping
+400300	移動開始時のクイックターン禁止	Prohibition of quick turn at the start of movement
+401000	敵HP完全回復	Enemy HP full recovery
+510010	【NTC】ワイヤーがヒット_8910に遷移	[NTC] Wire transitions to hit _8910
+510011	【NTC】ワイヤーがヒット_8911に遷移	[NTC] Wire transitions to hit _8911
+3508000	【NTC】騎馬武者_走行系中判定	[NTC] Cavalry warrior _ Judgment during running system
+3508001	【NTC】騎馬武者_走行中判定	[NTC] Horse-riding warrior_Running judgment
+3508010	【NTC】騎馬武者_カメラ切り替え_飛びかかり攻撃中	[NTC] Cavalry warrior _ camera switching _ jumping and attacking
+3508011	【NTC】騎馬武者_カメラ切り替え_初回登場演出	[NTC] Horse-riding warrior_Camera switching_First appearance production
+3508020	【NTC】騎馬武者_兜にワイヤー可能1	[NTC] Cavalry warrior_helmet can be wired 1
+3508021	【NTC】騎馬武者_兜にワイヤー可能2	[NTC] Cavalry warrior_helmet can be wired 2
+3508022	【NTC】騎馬武者_兜にワイヤー可能3	[NTC] Cavalry warrior_helmet can be wired 3
+3508030	【NTC】騎馬武者_SAダメージ倍率0	[NTC] Horseman Warrior_SA Damage multiplier 0
+3508040	【NTC】騎馬武者_ふっとばし攻撃がヒットした	[NTC] Horse-riding warrior_Futtobashi attack hit
+3508050	【NTC】騎馬武者_おじさんにダメージが入った	[NTC] Horse-riding warrior_Uncle has been damaged
+3508060	【NTC】騎馬武者_ドリフト中：3032	[NTC] Cavalry Warrior_Drifting: 3032
+3508061	【NTC】騎馬武者_ドリフト中：3033	[NTC] Cavalry Warrior_Drifting: 3033
+3508070	【NTC】騎馬武者_ドリフト中のワイヤーで止まってOK特殊効果：3032	[NTC] Cavalry Warrior_Stop at the drifting wire OK Special effect: 3032
+3508071	【NTC】騎馬武者_ドリフト中のワイヤーで止まってOK特殊効果：3033	[NTC] Cavalry Warrior_Stop at the drifting wire OK Special effect: 3033
+3508080	【NTC】騎馬武者_ワイヤー、爆竹で止められた	[NTC] Cavalry warrior_wire, stopped by firecrackers
+3508090	【NTC】騎馬武者_ピンチ状態（大技を弾かれた、爆竹食らったなど）	[NTC] Cavalry warrior_Pinch state (played a big skill, eaten a firecracker, etc.)
+3508100	【NTC】騎馬武者_走行スタート	[NTC] Horse-riding warrior_start running
+3508110	【NTC】騎馬武者_爆竹アニメ中は爆竹で体幹削れない	[NTC] Horse-riding warrior_Firecracker You can&#39;t cut your trunk with firecrackers during the animation
+3508120	【NTC】騎馬武者_SAダメージをアップ 小ダメージ時	[NTC] Cavalry Warrior_SA Increases damage When small damage occurs
+3508510	【NTC】騎馬武者_PCを通り過ぎた	[NTC] Cavalry warrior _ passed the PC
+3508520	【NTC】騎馬武者_走行中_衝突判定用	[NTC] Horse-riding warrior_Running_For collision detection
+3508530	【NTC】騎馬武者_木にはまっている	[NTC] Horse-riding warrior_I&#39;m addicted to trees

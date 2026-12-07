@@ -1,0 +1,81 @@
+site_name: Sekiro Notes
+site_description: Boss guides, mechanics, and challenge-run knowledge for Sekiro.
+site_url: https://aluerie.github.io/SekiroNotes/
+
+docs_dir: docs
+site_dir: .site  # build output, recreated by every build
+
+# Never published: Obsidian config, templates.
+exclude_docs: |
+  .*
+  _templates/
+
+# Visible with `mkdocs serve`, left out of the published site.
+draft_docs: |
+  _drafts/
+
+hooks:
+  - website/hooks/obsidian.py
+
+extra_css:
+  - assets/sekiro.css
+
+extra_javascript:
+  - assets/bossai/bossai.js
+  - assets/page-toc.js
+
+theme:
+  name: material
+  custom_dir: website/overrides  # page banners
+  language: en
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom  # lavender, defined in sekiro.css
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom  # lavender, defined in sekiro.css
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  features:
+    - navigation.instant
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - toc.follow
+    - content.code.copy
+
+plugins:
+  - search
+  - tags
+  - awesome-nav  # page order from .nav.yml files
+  - callouts  # Obsidian "> [!tip]" callouts -> Material admonitions
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.mark       # ==highlight==
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg

@@ -1,0 +1,78 @@
+judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflectable,on_deflect,grab,hits,speffects,note
+0,250800000,attack,Cavalry Warrior_2,騎馬武者_2連薙ぎ払い1,96,24,2,Slash,yes,yes,recoil right,,player,,
+1,250800001,attack,Cavalry Warrior_2,騎馬武者_2連薙ぎ払い2,96,24,2,Slash,yes,yes,recoil right,,player,,
+10,250800010,attack,Cavalry warrior_Slash down,騎馬武者_斬り下ろし,96,24,3,Slash,yes,yes,recoil right,,player,,
+20,250800020,attack,horse warrior_stab,騎馬武者_突き刺し,,,,,,,,,,,missing AtkParam row: never hits
+30,250800030,attack,Cavalry warrior_Left swing,騎馬武者_左振り払い,96,24,3,Slash,yes,yes,flinch only,,player,,
+40,250800040,attack,Cavalry Warrior_Running down,騎馬武者_走り振り下ろし,80,18,3,Slash,yes,yes,recoil right,,player,,
+50,250800050,attack,Cavalry Warrior_Short Rush,騎馬武者_ショート突進薙ぎ払い,80,18,3,Slash,yes,yes,flinch only,,player,,
+60,250800060,attack,horse warrior_ trampling,騎馬武者_踏み付け,,,,,,,,,,,missing AtkParam row: never hits
+70,250800070,attack,Cavalry Warrior_Hindfoot Kick,騎馬武者_後足蹴り,80,18,4,Slash,yes,yes,flinch only,,player,,
+80,250800080,attack,Cavalry warrior_Knock down,騎馬武者_叩き落とし,,,,,,,,,,,missing AtkParam row: never hits
+90,250800090,attack,horse warrior_spear throwing,騎馬武者_槍投擲,160,42,10,Thrust,no,yes,flinch only,,player,104000,
+100,250800100,attack,Cavalry Warrior_Spear Nagibuki Throwing,騎馬武者_槍薙ぎ払い投擲,64,18,3,Slash,yes,yes,flinch only,,player,,
+101,250800101,attack,Cavalry Warrior_Spear Nagibuki Throwing _ Bumping,騎馬武者_槍薙ぎ払い投擲_ぶん回し,80,18,3,Slash,yes,yes,flinch only,,player,,
+110,250800110,attack,Cavalry Warrior_Swinging Assault_Start,騎馬武者_振り回し突撃_開始,64,18,3,Slash,yes,yes,recoil left,,player,,
+120,250800120,attack,Cavalry Warrior_Swinging Assault_Loop 1,騎馬武者_振り回し突撃_ループ1,64,18,3,Slash,yes,yes,recoil left,,player,,
+121,250800121,attack,Cavalry Warrior_Swinging Assault_Loop 2,騎馬武者_振り回し突撃_ループ2,64,18,3,Slash,yes,yes,recoil left,,player,,
+130,250800130,attack,Cavalry Warrior_Swinging Assault_End,騎馬武者_振り回し突撃_終了,64,18,3,Slash,yes,yes,recoil left,,player,,
+140,250800140,attack,horse warrior_jump,騎馬武者_飛びかかり,64,18,10,Slash,yes,yes,flinch only,,player,,
+150,250800150,attack,Cavalry Warrior_Charge_Start,騎馬武者_チャージ_開始,48,12,3,Slash,yes,yes,flinch only,,player,,
+160,250800160,attack,Cavalry Warrior_Charge_Loop 1,騎馬武者_チャージ_ループ1,48,12,3,Slash,yes,yes,flinch only,,player,,
+161,250800161,attack,Cavalry Warrior_Charge_Loop 2,騎馬武者_チャージ_ループ2,48,12,3,Slash,yes,yes,flinch only,,player,,
+170,250800170,attack,Cavalry Warrior_Charge_End,騎馬武者_チャージ_終了,64,18,3,Slash,yes,yes,flinch only,,player,,
+180,250800180,attack,Cavalry Warrior_Hang on Assault,騎馬武者_ハングオン突撃,16,6,3,Slash,no,no,flinch only,grab start,player,,
+181,250800181,attack,Cavalry Warrior_Drag Throw_Multi-stage Hit,騎馬武者_引きずり放り投げ_多段ヒット,16,6,0,Slash,yes,yes,,grab hit,player,,
+182,250800182,attack,Cavalry Warrior_Drag Throw_Tightening,騎馬武者_引きずり放り投げ_締め,112,6,0,Slash,yes,yes,,grab hit,player,,
+220,250800220,attack,Cavalry Warrior_Short Rush Slash from Nagibuki,騎馬武者_ショート突進薙ぎ払いからの斬り下ろし,80,18,3,Slash,yes,yes,recoil left,,player,,
+230,250800230,attack,Cavalry warrior_Weak slash,騎馬武者_弱斬り下ろし,,,,,,,,,,,missing AtkParam row: never hits
+240,250800240,attack,Cavalry Warrior_Short Rush,騎馬武者_ショート突進薙ぎ払い走り抜け,96,24,3,Slash,yes,yes,recoil left,,player,,
+250,250800250,attack,Cavalry Warrior_Advance Nagibashi,騎馬武者_前進薙ぎ払い,,,,,,,,,,,missing AtkParam row: never hits
+260,250800260,attack,horse warrior_ trampling,騎馬武者_嘶き踏み付け,80,18,6,Slash,yes,yes,flinch only,,player,,
+270,250800270,attack,Cavalry Warrior_Swirl,騎馬武者_旋回薙ぎ払い,96,24,3,Slash,yes,yes,flinch only,,player,,
+280,250800280,attack,horse warrior_payment attack,騎馬武者_払い攻撃,96,24,2,Slash,yes,yes,flinch only,,player,,
+290,250800290,attack,Cavalry warrior_8 character 2 consecutive slashes 1,騎馬武者_8の字2連斬り1,,,,,,,,,,,missing AtkParam row: never hits
+291,250800291,attack,Cavalry warrior_8 character 2 consecutive slashes 2,騎馬武者_8の字2連斬り2,,,,,,,,,,,missing AtkParam row: never hits
+300,250800300,attack,Cavalry Warrior_Push → Slamming → Slashing 1,騎馬武者_突き→叩き付け→斬り上げ1,96,24,2,Slash,yes,yes,recoil left,,player,,
+301,250800301,attack,horse warrior_ thrust → slamming → slashing 2,騎馬武者_突き→叩き付け→斬り上げ2,80,18,2,Slash,yes,yes,flinch only,,player,,
+302,250800302,attack,Cavalry Warrior_Push → Slamming → Slashing 3,騎馬武者_突き→叩き付け→斬り上げ3,144,42,9,Slash,yes,yes,flinch only,,player,,
+310,250800310,attack,Cavalry Warrior_Large Movement Attack,騎馬武者_大移動攻撃,128,36,9,Slash,yes,yes,flinch only,,player,,
+320,250800320,attack,Cavalry Warrior_4 Consecutive Attack 1,騎馬武者_4連撃1,,,,,,,,,,,missing AtkParam row: never hits
+321,250800321,attack,Cavalry Warrior_4 Consecutive Attack 2,騎馬武者_4連撃2,,,,,,,,,,,missing AtkParam row: never hits
+322,250800322,attack,Cavalry Warrior_4 Consecutive Attack 3,騎馬武者_4連撃3,,,,,,,,,,,missing AtkParam row: never hits
+323,250800323,attack,Cavalry Warrior_4 Consecutive Attack 4,騎馬武者_4連撃4,,,,,,,,,,,missing AtkParam row: never hits
+330,250800330,attack,Cavalry Warrior_Jump Slash Up,騎馬武者_ジャンプ斬り上げ,96,24,2,Slash,yes,yes,flinch only,,player,,
+340,250800340,attack,Cavalry Warrior_Push (single shot),騎馬武者_突き(単発),80,18,2,Slash,yes,yes,flinch only,,player,,
+350,250800350,attack,Cavalry Warrior_Test Combo 1-1,騎馬武者_テストコンボ1-1,80,18,2,Slash,yes,yes,flinch only,,player,,
+351,250800351,attack,Cavalry Warrior_Test Combo 1-2,騎馬武者_テストコンボ1-2,80,18,2,Slash,yes,yes,flinch only,,player,,
+352,250800352,attack,Cavalry Warrior_Test Combo 1-3,騎馬武者_テストコンボ1-3,128,36,6,Slash,yes,yes,recoil left,,player,,
+360,250800360,attack,Cavalry Warrior_Test Combo 2-1,騎馬武者_テストコンボ2-1,80,18,3,Slash,yes,yes,flinch only,,player,,
+361,250800361,attack,Cavalry Warrior_Test Combo 2-2,騎馬武者_テストコンボ2-2,96,24,3,Slash,yes,yes,flinch only,,player,,
+362,250800362,attack,Cavalry Warrior_Test Combo 2-3,騎馬武者_テストコンボ2-3,80,18,3,Slash,yes,yes,flinch only,,player,,
+363,250800363,attack,Cavalry Warrior_Test Combo 2-4,騎馬武者_テストコンボ2-4,80,18,3,Slash,yes,yes,recoil left,,player,,
+370,250800370,attack,Cavalry Warrior_Test Combo 3-1,騎馬武者_テストコンボ3-1,96,24,3,Slash,yes,yes,flinch only,,player,,
+371,250800371,attack,Cavalry Warrior_Test Combo 3-2,騎馬武者_テストコンボ3-2,144,42,3,Slash,yes,yes,flinch only,,player,,
+372,250800372,attack,Cavalry Warrior_Test Combo 3-3,騎馬武者_テストコンボ3-3,96,24,3,Slash,yes,yes,flinch only,,player,,
+373,250800373,attack,Cavalry Warrior_Test Combo 3-4,騎馬武者_テストコンボ3-4,144,42,3,Slash,yes,yes,recoil right,,player,,
+500,250800500,attack,Cavalry warrior_Stab and slash from right-handed 1,騎馬武者_右流されからの突き刺し斬り上げ1,,,,,,,,,,,missing AtkParam row: never hits
+501,250800501,attack,Cavalry warrior_Stab and slash from right-handed 2,騎馬武者_右流されからの突き刺し斬り上げ2,,,,,,,,,,,missing AtkParam row: never hits
+600,250800600,attack,Cavalry warrior_Weak slash from right-handed,騎馬武者_右流されからの弱斬り下ろし,,,,,,,,,,,missing AtkParam row: never hits
+610,250800610,attack,Cavalry Warrior_Advance from being swept right,騎馬武者_右流されからの前進薙ぎ払い,,,,,,,,,,,missing AtkParam row: never hits
+620,250800620,attack,Cavalry Warrior_Blow away from being swept right,騎馬武者_右流されからの吹き飛ばし,112,30,4,Slash,yes,yes,flinch only,,player,3508040,
+630,250800630,attack,horse warrior_ trampling from being swept right,騎馬武者_右流されからの嘶き踏み付け,80,18,3,Slash,yes,yes,flinch only,,player,,
+640,250800640,attack,Cavalry Warrior_Right turn from right-handed rush 1,騎馬武者_右流されからの右旋回薙ぎ払い突進1,64,18,3,Slash,yes,yes,flinch only,,player,,
+641,250800641,attack,Cavalry Warrior_Right turn from right-handed rushing 2,騎馬武者_右流されからの右旋回薙ぎ払い突進2,,,,,,,,,,,missing AtkParam row: never hits
+650,250800650,attack,Cavalry warrior_Running down from the left,騎馬武者_左流されからの走り振り下ろし,,,,,,,,,,,missing AtkParam row: never hits
+660,250800660,attack,Cavalry warrior_Stab from left-handed,騎馬武者_左流されからの突き刺し,80,18,3,Slash,yes,yes,flinch only,,player,,
+670,250800670,attack,Cavalry warrior_Weak slash from left-handed,騎馬武者_左流されからの弱斬り下ろし,,,,,,,,,,,missing AtkParam row: never hits
+680,250800680,attack,Cavalry Warrior_ Trampling off from the left,騎馬武者_左流されからの踏み付け薙ぎ払い,80,18,10,Slash,yes,yes,flinch only,,player,,
+681,250800681,attack,Cavalry Warrior_Treading off from left-handed (horse),騎馬武者_左流されからの踏み付け薙ぎ払い（馬）,80,18,3,Slash,yes,yes,flinch only,,player,,
+690,250800690,attack,Cavalry warrior_Striking from the left,騎馬武者_左流されからの柄殴り,,,,,,,,,,,missing AtkParam row: never hits
+900,250800900,attack,horse warrior_playing,騎馬武者_弾き,0,0,0,Slash,yes,yes,flinch only,,player,,
+910,250800910,attack,Cavalry Warrior_Slamming from damage,騎馬武者_ダメージからの叩き付け,96,24,3,Slash,yes,yes,flinch only,,player,,
+920,250800920,attack,Cavalry Warrior_Special effect attack for judgment that passed,騎馬武者_通り過ぎた判定用特殊効果攻撃,0,0,0,Slash,yes,yes,flinch only,,player,3508510,
+930,250800930,bullet,Fire cow_Dummy bullet_For collision detection_Small,火牛_ダミー弾丸_衝突判定用_小,0,0,0,Neutral,no,no,,,nobody,,
+980,250800980,bullet,Cavalry Warrior_Dummy Bullet_Dangerous Attack Prediction_Near,騎馬武者_ダミー弾丸_危険な攻撃予兆_近,0,0,0,Neutral,no,no,,,player,,perilous warning
+981,250800981,bullet,Cavalry Warrior_Dummy Bullet_Dangerous Attack Prediction_Far,騎馬武者_ダミー弾丸_危険な攻撃予兆_遠,0,0,0,Neutral,no,no,,,player,,perilous warning
+990,250800990,attack,horse warrior_common attack_horse assault,騎馬武者_共通攻撃_馬突撃,1,30,3,Slash,yes,yes,flinch only,,player,,
+991,250800991,attack,Cavalry Warrior_Common Attack_Horse Assault (for destroying objects),騎馬武者_共通攻撃_馬突撃（オブジェ破壊用）,96,24,3,Slash,yes,yes,flinch only,,allies/objects only,,

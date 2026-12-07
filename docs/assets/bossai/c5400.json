@@ -1,0 +1,2545 @@
+{
+ "boss": "Isshin, the Sword Saint",
+ "chr": "c5400",
+ "acts": {
+  "A1": {
+   "n": "Three-hit combo",
+   "m": "a3000 → a3001 → a3002",
+   "d": "Three slashes (a3000, a3001, a3002); every hit makes him recoil when deflected.",
+   "cd": "15 s",
+   "t": [
+    "rc"
+   ]
+  },
+  "A2": {
+   "n": "Tsubame-gaeshi",
+   "m": "a3006",
+   "d": "Walks to 8 m, then: A long iai stance, then two cuts at 3.13 s and 3.43 s (Tsubame-gaeshi, 燕返し); the second recoils.",
+   "cd": "15 s",
+   "t": [
+    "rc"
+   ]
+  },
+  "A4": {
+   "n": "Flowing slash → Dragon Flash",
+   "m": "a3083 → a3041",
+   "d": "A left flowing slash (0.67 s), then a hair's-breadth dodge to the left into Dragon Flash (龍巻閃), hit at 0.53 s, 128 damage.",
+   "cd": "15 s",
+   "t": [
+    "rc"
+   ]
+  },
+  "A6": {
+   "n": "Two cuts → low sweep",
+   "m": "a3004 → a3005",
+   "d": "Two quick cuts (0.83 s, 1.53 s), then a perilous low sweep at 1.13 s into a3005: jump it.",
+   "cd": "none (its cooldown is set on a3019, which this script never plays)",
+   "t": [
+    "peril",
+    "rc"
+   ]
+  },
+  "A10": {
+   "n": "Right sweep → perilous thrust",
+   "m": "a3013 → a3003",
+   "d": "A right sweep (0.70 s), then A light cut (0.30 s), then a perilous thrust at 1.43 s: Mikiri it.",
+   "cd": "15 s",
+   "t": [
+    "peril",
+    "rc"
+   ]
+  },
+  "A11": {
+   "n": "180° turn slash",
+   "m": "a3076",
+   "d": "Spins round to hit you behind him (0.57 s).",
+   "cd": "none",
+   "t": [
+    "rc"
+   ]
+  },
+  "A16": {
+   "n": "Left 90° turn slash",
+   "m": "a3025",
+   "d": "Turns to his left and cuts (0.67 s).",
+   "cd": "15 s (shared with A1)",
+   "t": [
+    "rc"
+   ]
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "d": "Turns to face you.",
+   "cd": "none",
+   "mv": 1
+  },
+  "A22": {
+   "n": "Side-step back",
+   "m": "a5202 / a5203",
+   "d": "Steps back diagonally, away from the side you are on. His next action is A23.",
+   "mv": 1
+  },
+  "A23": {
+   "n": "Circle",
+   "m": "walk",
+   "d": "Circles you for up to 4 s.",
+   "cd": "15 s",
+   "mv": 1
+  },
+  "A28": {
+   "n": "Walk up or circle",
+   "m": "walk",
+   "d": "Circles you if you are within 3 m, otherwise walks up to you.",
+   "cd": "none",
+   "mv": 1
+  },
+  "A29": {
+   "n": "Walk to 8 m",
+   "m": "walk",
+   "d": "Walks towards you until you are 8 m away.",
+   "cd": "none",
+   "mv": 1
+  },
+  "K1": {
+   "n": "Right sweep",
+   "m": "a3070",
+   "d": "A sweep straight out of his weak deflect (0.43 s).",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "rc"
+   ]
+  },
+  "K2": {
+   "n": "Slash → combo end",
+   "m": "a3060 → a3001 → a3002",
+   "d": "A slash out of the recoil (0.93 s), then the end of the three-hit combo.",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "rc"
+   ]
+  },
+  "K7": {
+   "n": "Step → perilous turning thrust",
+   "m": "a3018 → a3026",
+   "d": "Steps, then turns right into a perilous thrust at 0.73 s: Mikiri it.",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "peril"
+   ]
+  },
+  "K8": {
+   "n": "Backstep",
+   "m": "a5201",
+   "d": "Jumps back. His next action is A15 if you are over 4 m away, otherwise A23.",
+   "cd": "15 s",
+   "t": [
+    "k"
+   ],
+   "mv": 1
+  },
+  "K9": {
+   "n": "Body slash → combo end",
+   "m": "a3071 → a3001 → a3002",
+   "d": "A body slash (0.47 s, 112 damage), then the end of the three-hit combo.",
+   "cd": "15 s",
+   "t": [
+    "k",
+    "rc"
+   ]
+  },
+  "K11": {
+   "n": "Perilous thrust",
+   "m": "a3003",
+   "d": "A light cut (0.30 s), then a perilous thrust at 1.43 s: Mikiri it.",
+   "cd": "15 s",
+   "t": [
+    "k",
+    "peril"
+   ]
+  },
+  "back": {
+   "n": "Backstep",
+   "m": "a5201",
+   "d": "Jumps back once.",
+   "mv": 1
+  },
+  "circle": {
+   "n": "Circle",
+   "m": "walk",
+   "d": "Circles you until it ends.",
+   "mv": 1
+  },
+  "a3041": {
+   "n": "Dodge → Dragon Flash",
+   "m": "a3041",
+   "d": "A hair's-breadth dodge to the left, then Dragon Flash at 0.53 s, 128 damage.",
+   "t": [
+    "rc"
+   ]
+  },
+  "a3023": {
+   "n": "Spinning cut",
+   "m": "a3023",
+   "d": "Spins to cut you behind him (0.53 s).",
+   "t": [
+    "rc"
+   ]
+  },
+  "a3046": {
+   "n": "Step after you",
+   "m": "a3046 / a3049 / a3048",
+   "d": "Moves to where you will land (back, left or right version). Its timeline has no hit."
+  },
+  "guard": {
+   "n": "Guards",
+   "m": "a3100",
+   "d": "Blocks."
+  },
+  "defl": {
+   "n": "Deflects",
+   "m": "a3101",
+   "d": "Deflects your attack."
+  },
+  "A7": {
+   "n": "Dash slash",
+   "m": "a3024 → a3016 or a3001 → a3002",
+   "d": "Closes in from 10.5 m with a dash slash (1.10 s). Then half the time a left slash (which always leads into Dragon Flash), otherwise the end of the three-hit combo.",
+   "cd": "15 s",
+   "t": [
+    "rc"
+   ]
+  },
+  "A8": {
+   "n": "Side dash → slashes",
+   "m": "a3027 → a3028",
+   "d": "Side-steps left, then dashes in: one cut at 1.10 s, then two more (0.30 s, 0.73 s).",
+   "cd": "8 s",
+   "t": [
+    "rc"
+   ]
+  },
+  "A9": {
+   "n": "Body slash",
+   "m": "a3009 (→ a3044)",
+   "d": "A drawing body slash (1.00 s, 112 damage) with follow-ups (see interrupts). If he has lost a third of his posture, a strong horizontal iai follows (a3044, 2.27 s).",
+   "cd": "15 s, set on a3004 (A6)"
+  },
+  "A15": {
+   "n": "Strong vertical iai with a wave",
+   "m": "a3045",
+   "d": "A vertical iai at 2.10 s that sends a wave along the ground.",
+   "cd": "120 s"
+  },
+  "A40": {
+   "n": "Phase change",
+   "m": "a3015",
+   "d": "A burst of spirit (1.07 s, can’t be blocked or deflected), he takes out his spear and sweeps (3.37 s). At 2.27 s he switches to his spear moves, and the event switches his AI.",
+   "t": [
+    "peril"
+   ]
+  },
+  "K3": {
+   "n": "Slash → combo end",
+   "m": "a3075 → a3001 → a3002",
+   "d": "A slash out of his weak deflect (0.43 s), then the end of the three-hit combo.",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "rc"
+   ]
+  },
+  "K4": {
+   "n": "Tsubame-gaeshi",
+   "m": "a3072",
+   "d": "A long iai stance, then two cuts at 3.13 s and 3.43 s (Tsubame-gaeshi, 燕返し); the second recoils.",
+   "cd": "12 s",
+   "t": [
+    "k",
+    "rc"
+   ]
+  },
+  "K5": {
+   "n": "Body slash → strong iai",
+   "m": "a3009 → a3044",
+   "d": "The body slash, then a strong horizontal iai (2.27 s).",
+   "cd": "12 s, and off for 30 s after A2",
+   "t": [
+    "k"
+   ]
+  },
+  "K6": {
+   "n": "Helmet splitter",
+   "m": "a3011",
+   "d": "A heavy overhead (1.50 s, 112 damage) with follow-ups (see interrupts).",
+   "cd": "12 s, and off for 30 s after A2",
+   "t": [
+    "k",
+    "rc"
+   ]
+  },
+  "K30": {
+   "n": "Strong vertical iai with a wave",
+   "m": "a3045",
+   "d": "As A15.",
+   "t": [
+    "k"
+   ]
+  },
+  "K40": {
+   "n": "Phase change",
+   "m": "a3015",
+   "d": "As A40.",
+   "t": [
+    "k",
+    "peril"
+   ]
+  },
+  "a3012": {
+   "n": "Follow-up overhead",
+   "m": "a3012",
+   "d": "A second overhead at 0.40 s, 112 damage.",
+   "t": [
+    "rc"
+   ]
+  },
+  "a3024": {
+   "n": "Dash slash",
+   "m": "a3024",
+   "d": "Dashes at you, hit at 1.10 s.",
+   "t": [
+    "rc"
+   ]
+  },
+  "SA1": {
+   "n": "Combo → spear finisher",
+   "m": "a3000 → a3001 → a3002 or a3003",
+   "d": "Two slashes (0.77 s, 0.57 s), then a slash (35%) or a spear blow (65%, 1.17 s, 128 damage).",
+   "cd": "20 s",
+   "t": [
+    "rc"
+   ]
+  },
+  "SA2": {
+   "n": "Spear slam",
+   "m": "a3004 → a3005 or a3026",
+   "d": "Runs to 8 m; a spear slam (1.03 s, 144 damage), then a second slam or a spear sweep into two cuts.",
+   "cd": "20 s",
+   "t": [
+    "rc"
+   ]
+  },
+  "SA4": {
+   "n": "Jumping spear strike",
+   "m": "a3007 (→ a3018 → a3007)",
+   "d": "Runs to 13 m and jumps in with the spear (1.20 s, 160 damage). From over 10 m: pistol volley and a second jump.",
+   "cd": "20 s",
+   "t": [
+    "rc"
+   ]
+  },
+  "SA6": {
+   "n": "Jumping spear strike, lightning on the last bar",
+   "m": "a3009, or on his last bar the lightning version a3056 (→ a3026)",
+   "d": "Runs to 7.5 m and jumps in (1.20 s). On his last bar it is lightning: perilous warning at 0.60 s, the bolt at 1.60 s; Lightning Reversal it. 70%: a spear sweep into two cuts follows.",
+   "cd": "20 s",
+   "t": [
+    "peril",
+    "rc"
+   ]
+  },
+  "SA8": {
+   "n": "Five-hit rush",
+   "m": "a3020 → a3021 or a3032",
+   "d": "Five hits from 0.97 s to 3.27 s. Then either more spear hits and a perilous spear thrust (3.13 s, Mikiri it), or a big iai (2.37 s).",
+   "cd": "30 s",
+   "t": [
+    "peril",
+    "rc"
+   ]
+  },
+  "SA9": {
+   "n": "Jumping spear stab",
+   "m": "a3012",
+   "d": "Leaps and drives the spear down at 1.20 s, 192 damage.",
+   "cd": "20 s"
+  },
+  "SA10": {
+   "n": "Sword and spear",
+   "m": "a3013 → a3009 or a3021",
+   "d": "A cut (0.77 s) and a spear blow (1.43 s), then the jumping spear strike (65%) or the spear rush with the perilous thrust (35%).",
+   "cd": "20 s",
+   "t": [
+    "rc"
+   ]
+  },
+  "SA12": {
+   "n": "Turning cuts → perilous spear thrust",
+   "m": "a3024 → a3016",
+   "d": "Two turning hits (0.80 s, 1.77 s), then a perilous spear thrust at 0.97 s: Mikiri it.",
+   "cd": "20 s",
+   "t": [
+    "peril",
+    "rc"
+   ]
+  },
+  "SA13": {
+   "n": "Backstep sweep → pistol → spear",
+   "m": "a3022 or lightning a3055 → a3018 → a3016 or a3014",
+   "d": "A backstepping spear sweep (0.83 s); on his last bar it is lightning (warning 0.63 s, bolt 1.63 s). If the pistol is ready, a four-shot volley follows, then a perilous spear thrust (80%) or a perilous low spear sweep (20%, jump it).",
+   "cd": "20 s",
+   "t": [
+    "peril"
+   ]
+  },
+  "SA16": {
+   "n": "Combo → rush",
+   "m": "a3000 → a3027",
+   "d": "A slash, then a dashing cut (1.57 s, 128 damage) that may continue (see interrupts).",
+   "cd": "20 s (shared with SA1)",
+   "t": [
+    "rc"
+   ]
+  },
+  "SA17": {
+   "n": "Pistol volley",
+   "m": "a3023",
+   "d": "Runs to 13.5 m and fires four shots (0.83–1.53 s).",
+   "cd": "20 s after any pistol volley"
+  },
+  "SA21": {
+   "n": "Turn",
+   "m": "turn",
+   "d": "Turns to face you.",
+   "mv": 1
+  },
+  "SA22": {
+   "n": "Side-step",
+   "m": "a5202 / a5203",
+   "d": "Steps to the side, away from you.",
+   "mv": 1
+  },
+  "SA23": {
+   "n": "Circle",
+   "m": "walk",
+   "d": "Circles you for up to 3 s.",
+   "mv": 1
+  },
+  "SA28": {
+   "n": "Walk up or circle",
+   "m": "walk",
+   "d": "Circles you within 3 m, otherwise walks up.",
+   "mv": 1
+  },
+  "SA40": {
+   "n": "Perilous spear thrust",
+   "m": "a3016",
+   "d": "Runs to 8 m; a perilous spear thrust at 0.97 s: Mikiri it.",
+   "cd": "20 s, set on a3004",
+   "t": [
+    "peril",
+    "rc"
+   ]
+  },
+  "SA45": {
+   "n": "Double light wave",
+   "m": "a3090",
+   "d": "Two sword slashes (1.47 s, 2.27 s), each sending a wave of light.",
+   "cd": "30 s",
+   "t": [
+    "rc"
+   ]
+  },
+  "SK1": {
+   "n": "Sword and spear",
+   "m": "a3013 (→ a3021)",
+   "d": "A cut and a spear blow; 30%: the spear rush with the perilous thrust.",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "rc"
+   ]
+  },
+  "SK2": {
+   "n": "Slash → rush",
+   "m": "a3002 → a3010",
+   "d": "Walks to 4.5 m; a slash, then two quick hits.",
+   "cd": "15 s",
+   "t": [
+    "k",
+    "rc"
+   ]
+  },
+  "SK3": {
+   "n": "Slash → spear blow",
+   "m": "a3001 → a3003",
+   "d": "A slash, then a spear blow (128 damage).",
+   "cd": "15 s",
+   "t": [
+    "k",
+    "rc"
+   ]
+  },
+  "SK4": {
+   "n": "Backstep sweep → pistol → spear",
+   "m": "as SA13",
+   "d": "SA13, lightning on his last bar.",
+   "cd": "15 s",
+   "t": [
+    "k",
+    "peril"
+   ]
+  },
+  "SK5": {
+   "n": "Body slash",
+   "m": "a3011",
+   "d": "A drawing body slash at 0.93 s.",
+   "cd": "15 s",
+   "t": [
+    "k"
+   ]
+  },
+  "SK6": {
+   "n": "Pistol shot (→ low spear sweep)",
+   "m": "a3019 (→ a3006)",
+   "d": "One pistol shot at 0.83 s; half the time a perilous low spear sweep follows (1.13 s): jump it.",
+   "cd": "15 s",
+   "t": [
+    "k",
+    "peril"
+   ]
+  },
+  "SK8": {
+   "n": "Iai",
+   "m": "a3031",
+   "d": "A big iai cut at 2.37 s.",
+   "cd": "30 s",
+   "t": [
+    "k"
+   ]
+  },
+  "SK9": {
+   "n": "Spear blow",
+   "m": "a3003",
+   "d": "A spear blow at 1.17 s, 128 damage.",
+   "t": [
+    "k",
+    "rc"
+   ]
+  },
+  "SK11": {
+   "n": "Iai",
+   "m": "a3032",
+   "d": "A big iai cut at 2.37 s.",
+   "cd": "30 s",
+   "t": [
+    "k"
+   ]
+  },
+  "SK20": {
+   "n": "Backstep",
+   "m": "a5201",
+   "d": "Jumps back. His next action is SA45 (if over 5 m, last bar) or SA23.",
+   "cd": "15 s",
+   "t": [
+    "k"
+   ],
+   "mv": 1
+  },
+  "SK31": {
+   "n": "Perilous spear thrust, long knockback",
+   "m": "a3017",
+   "d": "A perilous spear thrust at 0.97 s: Mikiri it.",
+   "cd": "15 s",
+   "t": [
+    "k",
+    "peril",
+    "rc"
+   ]
+  },
+  "SK32": {
+   "n": "Pistol volley",
+   "m": "a3018",
+   "d": "Four pistol shots (0.83–1.53 s).",
+   "cd": "15 s",
+   "t": [
+    "k"
+   ]
+  },
+  "SK35": {
+   "n": "Spear blow",
+   "m": "a3060",
+   "d": "A spear blow at 0.77 s.",
+   "cd": "15 s",
+   "t": [
+    "k",
+    "rc"
+   ]
+  },
+  "SK36": {
+   "n": "Spear sweep → spear blow",
+   "m": "a3065 → a3060",
+   "d": "A spear sweep to his left (0.70 s), then a spear blow.",
+   "cd": "15 s",
+   "t": [
+    "k",
+    "rc"
+   ]
+  },
+  "SK38": {
+   "n": "Spear blow → pistol shot",
+   "m": "a3066 → a3019",
+   "d": "A spear blow (1.17 s), then a pistol shot.",
+   "cd": "10 s",
+   "t": [
+    "k",
+    "rc"
+   ]
+  },
+  "none": {
+   "n": "No Kengeki",
+   "m": "",
+   "d": "He carries on with his normal choice."
+  },
+  "a100_3012": {
+   "n": "Jumping spear stab",
+   "m": "a3012",
+   "d": "Leaps on you at 1.20 s, 192 damage."
+  },
+  "a100_3007": {
+   "n": "Jumping spear strike",
+   "m": "a3007",
+   "d": "Jumps in, hit at 1.20 s.",
+   "t": [
+    "rc"
+   ]
+  },
+  "a100_3015": {
+   "n": "Spear pull",
+   "m": "a3015",
+   "d": "Hooks you with the spear and pulls you in (0.37 s)."
+  },
+  "a100_3013": {
+   "n": "Sword and spear",
+   "m": "a3013",
+   "d": "A cut and a spear blow."
+  },
+  "a100_3028": {
+   "n": "Rush, second cut",
+   "m": "a3028",
+   "d": "A second dashing cut at 0.43 s, 128 damage.",
+   "t": [
+    "rc"
+   ]
+  },
+  "a100_3026": {
+   "n": "Spear sweep → two cuts",
+   "m": "a3026 / a3005",
+   "d": "60%: a spear sweep into two cuts (a3026); 40%: a spear slam (a3005).",
+   "t": [
+    "rc"
+   ]
+  }
+ },
+ "charts": {
+  "choice1": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect or recoil active?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#first-bar-kengeki\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead, or faking death?",
+     "kids": [
+      [
+       "in front of him",
+       {
+        "pick": [
+         {
+          "a": "A28",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "anywhere else",
+       {
+        "pick": [
+         {
+          "a": "A21"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You just resurrected, or mid-deathblow?",
+     "kids": [
+      [
+       "resurrected",
+       {
+        "pick": [
+         {
+          "a": "back",
+          "d": "Jumps back once, then waits for you."
+         }
+        ]
+       }
+      ],
+      [
+       "deathblow or revival grace",
+       {
+        "pick": [
+         {
+          "a": "circle"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "He has lost a deathblow?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A40"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Just backstepped (K8), you 4 m+ away?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A15",
+          "only": "he hasn't done it in the last 120 s"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him?",
+     "kids": [
+      [
+       "≤ 3.2 m",
+       {
+        "pick": [
+         {
+          "a": "A11",
+          "w": 100
+         },
+         {
+          "a": "A22",
+          "w": 50
+         },
+         {
+          "a": "A21",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "further",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         },
+         {
+          "a": "A22",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You on his left?",
+     "kids": [
+      [
+       "1.5–4 m",
+       {
+        "pick": [
+         {
+          "a": "A16",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 50
+         },
+         {
+          "a": "A22",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         },
+         {
+          "a": "A22",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You on his right?",
+     "kids": [
+      [
+       "1.5–4.5 m",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 50
+         },
+         {
+          "a": "A22",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         },
+         {
+          "a": "A22",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "In front of him: distance?",
+     "kids": [
+      [
+       "20 m+",
+       {
+        "pick": [
+         {
+          "a": "A29"
+         }
+        ]
+       }
+      ],
+      [
+       "8–20 m",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 100,
+          "only": "you are not dashing"
+         },
+         {
+          "a": "A7",
+          "w": 100,
+          "also": "300 while you are dashing"
+         },
+         {
+          "a": "A8",
+          "w": 100
+         },
+         {
+          "a": "A1",
+          "w": 1
+         },
+         {
+          "a": "A4",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "5–8 m",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 100,
+          "only": "you are not dashing"
+         },
+         {
+          "a": "A7",
+          "w": 100,
+          "also": "300 while you are dashing"
+         },
+         {
+          "a": "A8",
+          "w": 100
+         },
+         {
+          "a": "A23",
+          "w": 10
+         },
+         {
+          "a": "A1",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "3–5 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A4",
+          "w": 100
+         },
+         {
+          "a": "A6",
+          "w": 100,
+          "also": "400 while you slash from an iai stance"
+         },
+         {
+          "a": "A10",
+          "w": 100,
+          "only": "he has lost a fifth of his posture"
+         },
+         {
+          "a": "A23",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "< 3 m",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 200,
+          "only": "he has lost a fifth of his posture"
+         },
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A9",
+          "w": 100
+         },
+         {
+          "a": "A6",
+          "w": 60,
+          "also": "400 while you slash from an iai stance"
+         },
+         {
+          "a": "A4",
+          "w": 50
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "kengeki1": {
+   "start": "A deflect lands, either way",
+   "ladder": [
+    {
+     "if": "His posture at 0?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "No Kengeki"
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He has lost a deathblow?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K40"
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "You deflected him: he recoils right?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Second Kengeki in a row or later?",
+        "kids": [
+         [
+          "no",
+          {
+           "pick": [
+            {
+             "a": "K2"
+            }
+           ]
+          }
+         ],
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "K5",
+             "w": 500,
+             "only": "he has lost a third of his posture"
+            },
+            {
+             "a": "K2",
+             "w": 100
+            },
+            {
+             "a": "K6",
+             "w": 100
+            },
+            {
+             "a": "K7",
+             "w": 100
+            },
+            {
+             "a": "K8",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He recoils left?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Second Kengeki in a row or later?",
+        "kids": [
+         [
+          "no",
+          {
+           "note": "No Kengeki"
+          }
+         ],
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "K5",
+             "w": 500,
+             "only": "he has lost a third of his posture"
+            },
+            {
+             "a": "K6",
+             "w": 100
+            },
+            {
+             "a": "K7",
+             "w": 100
+            },
+            {
+             "a": "K8",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected you (weak, right)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "3 m+",
+          {
+           "note": "No Kengeki"
+          }
+         ],
+         [
+          "< 3 m",
+          {
+           "pick": [
+            {
+             "a": "K5",
+             "w": 500,
+             "only": "second or later, he has lost a third of his posture"
+            },
+            {
+             "a": "K1",
+             "w": 100
+            },
+            {
+             "a": "K4",
+             "w": 100,
+             "only": "second or later"
+            },
+            {
+             "a": "K6",
+             "w": 100,
+             "only": "second or later"
+            },
+            {
+             "a": "K8",
+             "w": 100,
+             "only": "second or later"
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected you (weak, left)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "3 m+",
+          {
+           "note": "No Kengeki"
+          }
+         ],
+         [
+          "< 3 m",
+          {
+           "pick": [
+            {
+             "a": "K5",
+             "w": 500,
+             "only": "second or later, he has lost a third of his posture"
+            },
+            {
+             "a": "K3",
+             "w": 100
+            },
+            {
+             "a": "K6",
+             "w": 100,
+             "only": "second or later"
+            },
+            {
+             "a": "K7",
+             "w": 100,
+             "only": "second or later"
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected you (strong, right)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K8",
+          "w": 500,
+          "only": "after your High Monk or Leaping Kicks"
+         },
+         {
+          "a": "K4",
+          "w": 100,
+          "also": "500 after your High Monk or Leaping Kicks"
+         },
+         {
+          "a": "K9",
+          "w": 100
+         },
+         {
+          "a": "K11",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected you (weak, left, special)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K30"
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected a short-blade (小太刀) attack, 5th Kengeki in a row?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K8",
+          "w": 500
+         },
+         {
+          "a": "K4",
+          "w": 500
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "Anything else",
+     "kids": [
+      [
+       "",
+       {
+        "note": "No Kengeki"
+       }
+      ]
+     ],
+     "ken": true
+    }
+   ]
+  },
+  "interrupts1": {
+   "start": "While he is doing something",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You attack him from the front, within reach, while he can parry?",
+      "kids": [
+       [
+        "a rushing combat art",
+        {
+         "pick": [
+          {
+           "a": "guard",
+           "m": "a3102",
+           "d": "Guards against the rush."
+          }
+         ]
+        }
+       ],
+       [
+        "a thrust",
+        {
+         "pick": [
+          {
+           "a": "defl",
+           "m": "a3101"
+          }
+         ]
+        }
+       ],
+       [
+        "unblockable attack",
+        {
+         "pick": [
+          {
+           "a": "back",
+           "m": "a5201",
+           "d": "Jumps back."
+          }
+         ]
+        }
+       ],
+       [
+        "anything else",
+        {
+         "pick": [
+          {
+           "a": "defl",
+           "only": "chance = number of your hits he blocked in a row × 100%",
+           "m": "a3101"
+          },
+          {
+           "a": "guard",
+           "only": "otherwise"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After his body slash or helmet splitter (a3009, a3011: 1.8–2.6 s)? 60%",
+      "kids": [
+       [
+        "≤ 4.2 m in front",
+        {
+         "pick": [
+          {
+           "a": "a3012"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 4 m behind",
+        {
+         "pick": [
+          {
+           "a": "a3023"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Left slash (a3016, 0.63 s)?",
+      "kids": [
+       [
+        "always",
+        {
+         "pick": [
+          {
+           "a": "a3041"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You jump while he recovers from an attack?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3046"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You use an item in front of him?",
+      "kids": [
+       [
+        "< 10 m",
+        {
+         "pick": [
+          {
+           "a": "a3024"
+          }
+         ]
+        }
+       ],
+       [
+        "further",
+        {
+         "note": "He picks a new action"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You take an iai stance?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He picks a new action at once"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You throw a shuriken or fire at him?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "guard"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "choice2": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect or recoil active?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#spear-kengeki\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead, or faking death?",
+     "kids": [
+      [
+       "in front of him",
+       {
+        "pick": [
+         {
+          "a": "SA28",
+          "w": 100
+         },
+         {
+          "a": "SA21",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "anywhere else",
+       {
+        "pick": [
+         {
+          "a": "SA21"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You just resurrected, or mid-deathblow?",
+     "kids": [
+      [
+       "resurrected",
+       {
+        "pick": [
+         {
+          "a": "back",
+          "d": "Jumps back once, then waits for you."
+         }
+        ]
+       }
+      ],
+      [
+       "deathblow or revival grace",
+       {
+        "pick": [
+         {
+          "a": "circle"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You knocked down?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "SA4"
+         }
+        ]
+       }
+      ],
+      [
+       "6–10 m",
+       {
+        "pick": [
+         {
+          "a": "SA6",
+          "w": 100
+         },
+         {
+          "a": "SA9",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "< 6 m",
+       {
+        "pick": [
+         {
+          "a": "SA9"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "SA21",
+          "w": 100
+         },
+         {
+          "a": "SA22",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Last bar, no lightning yet?",
+     "kids": [
+      [
+       "5 m+",
+       {
+        "pick": [
+         {
+          "a": "SA6"
+         }
+        ]
+       }
+      ],
+      [
+       "< 5 m",
+       {
+        "pick": [
+         {
+          "a": "SA13"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "SA4",
+          "w": 200
+         },
+         {
+          "a": "SA17",
+          "w": 100,
+          "only": "pistol ready"
+         }
+        ]
+       }
+      ],
+      [
+       "7–10 m",
+       {
+        "pick": [
+         {
+          "a": "SA4",
+          "w": 200
+         },
+         {
+          "a": "SA12",
+          "w": 100
+         },
+         {
+          "a": "SA2",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "5–7 m",
+       {
+        "pick": [
+         {
+          "a": "SA8",
+          "w": 25
+         },
+         {
+          "a": "SA6",
+          "w": 20
+         },
+         {
+          "a": "SA40",
+          "w": 15,
+          "only": "within 30 s of his iai (SK8, SK11)"
+         },
+         {
+          "a": "SA2",
+          "w": 10
+         },
+         {
+          "a": "SA10",
+          "w": 10,
+          "only": "his spear pull didn't hit you in the last 7 s"
+         }
+        ]
+       }
+      ],
+      [
+       "3–5 m",
+       {
+        "pick": [
+         {
+          "a": "SA16",
+          "w": 50
+         },
+         {
+          "a": "SA8",
+          "w": 25
+         },
+         {
+          "a": "SA2",
+          "w": 10
+         },
+         {
+          "a": "SA10",
+          "w": 10,
+          "only": "no spear-pull hit in the last 7 s"
+         },
+         {
+          "a": "SA1",
+          "w": 10,
+          "only": "under 4.5 m"
+         }
+        ]
+       }
+      ],
+      [
+       "1–3 m",
+       {
+        "pick": [
+         {
+          "a": "SA8",
+          "w": 25
+         },
+         {
+          "a": "SA1",
+          "w": 10
+         },
+         {
+          "a": "SA10",
+          "w": 10,
+          "only": "no spear-pull hit in the last 7 s"
+         },
+         {
+          "a": "SA13",
+          "w": 10
+         },
+         {
+          "a": "SA16",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "< 1 m",
+       {
+        "pick": [
+         {
+          "a": "SA1",
+          "w": 10
+         },
+         {
+          "a": "SA10",
+          "w": 10,
+          "only": "no spear-pull hit in the last 7 s"
+         },
+         {
+          "a": "SA13",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Overrides the roll: what did he just do?",
+     "kids": [
+      [
+       "last bar: SA6 without its follow-up, SA8 ending in the iai, SK5, SK6, SK8, SK11 or SK20; you 5 m+ away in front",
+       {
+        "pick": [
+         {
+          "a": "SA45"
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise SK20, or SA13/SK4 when the pistol wasn't ready (half the time)",
+       {
+        "pick": [
+         {
+          "a": "SA23"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "kengeki2": {
+   "start": "A deflect lands, either way",
+   "ladder": [
+    {
+     "if": "His posture at 0?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "No Kengeki"
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "Last bar, no lightning yet?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "SK4 gets weight 100 on top of the roll below"
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "You deflected him: he recoils right?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "5 m+",
+          {
+           "pick": [
+            {
+             "a": "SK9",
+             "w": 100
+            },
+            {
+             "a": "SK11",
+             "w": 50,
+             "only": "not within 30 s of his last iai"
+            }
+           ]
+          }
+         ],
+         [
+          "< 5 m",
+          {
+           "pick": [
+            {
+             "a": "SK5",
+             "w": 30
+            },
+            {
+             "a": "SK4",
+             "w": 20
+            },
+            {
+             "a": "SK20",
+             "w": 20
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He recoils left?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "5 m+",
+          {
+           "pick": [
+            {
+             "a": "SK9",
+             "w": 100
+            },
+            {
+             "a": "SK8",
+             "w": 50,
+             "only": "not within 30 s of his last iai"
+            }
+           ]
+          }
+         ],
+         [
+          "< 5 m",
+          {
+           "pick": [
+            {
+             "a": "SK1",
+             "w": 40
+            },
+            {
+             "a": "SK4",
+             "w": 20
+            },
+            {
+             "a": "SK20",
+             "w": 20
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected you (weak, right)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "5 m+",
+          {
+           "note": "No Kengeki"
+          }
+         ],
+         [
+          "≤ 1.5 m or so",
+          {
+           "pick": [
+            {
+             "a": "SK4",
+             "w": 100
+            },
+            {
+             "a": "SK3",
+             "w": 40
+            },
+            {
+             "a": "SK20",
+             "w": 35
+            },
+            {
+             "a": "SK5",
+             "w": 30
+            }
+           ]
+          }
+         ],
+         [
+          "< 5 m",
+          {
+           "pick": [
+            {
+             "a": "SK3",
+             "w": 40
+            },
+            {
+             "a": "SK5",
+             "w": 30
+            },
+            {
+             "a": "SK4",
+             "w": 20
+            },
+            {
+             "a": "SK20",
+             "w": 20
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected you (weak, left)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "5 m+",
+          {
+           "note": "No Kengeki"
+          }
+         ],
+         [
+          "< 5 m",
+          {
+           "pick": [
+            {
+             "a": "SK1",
+             "w": 40
+            },
+            {
+             "a": "SK2",
+             "w": 40
+            },
+            {
+             "a": "SK20",
+             "w": 35
+            },
+            {
+             "a": "SK4",
+             "w": 20
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected you (strong, right)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "5 m+",
+          {
+           "pick": [
+            {
+             "a": "SK11",
+             "w": 50,
+             "only": "not within 30 s of his last iai"
+            },
+            {
+             "a": "none",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "≤ 1.5 m or so",
+          {
+           "pick": [
+            {
+             "a": "SK11",
+             "w": 100,
+             "only": "not within 30 s of his last iai"
+            },
+            {
+             "a": "SK4",
+             "w": 100
+            },
+            {
+             "a": "SK3",
+             "w": 40
+            },
+            {
+             "a": "SK5",
+             "w": 30
+            },
+            {
+             "a": "SK20",
+             "w": 30
+            }
+           ]
+          }
+         ],
+         [
+          "< 5 m",
+          {
+           "pick": [
+            {
+             "a": "SK11",
+             "w": 100,
+             "only": "not within 30 s of his last iai"
+            },
+            {
+             "a": "SK3",
+             "w": 40
+            },
+            {
+             "a": "SK20",
+             "w": 35
+            },
+            {
+             "a": "SK5",
+             "w": 30
+            },
+            {
+             "a": "SK4",
+             "w": 20
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected you (strong, left)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "5 m+",
+          {
+           "pick": [
+            {
+             "a": "SK8",
+             "w": 50,
+             "only": "not within 30 s of his last iai"
+            },
+            {
+             "a": "none",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "< 5 m",
+          {
+           "pick": [
+            {
+             "a": "SK8",
+             "w": 100,
+             "only": "not within 30 s of his last iai"
+            },
+            {
+             "a": "SK1",
+             "w": 40
+            },
+            {
+             "a": "SK2",
+             "w": 40
+            },
+            {
+             "a": "SK20",
+             "w": 35
+            },
+            {
+             "a": "SK4",
+             "w": 20
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected you (weak, special)?",
+     "kids": [
+      [
+       "right side",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "≤ 2.5 m",
+          {
+           "pick": [
+            {
+             "a": "SK6",
+             "w": 100
+            },
+            {
+             "a": "SK20",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "further",
+          {
+           "pick": [
+            {
+             "a": "SK36",
+             "w": 100
+            },
+            {
+             "a": "SK38",
+             "w": 100
+            },
+            {
+             "a": "SK31",
+             "w": 100,
+             "only": "second special deflect or later"
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ],
+      [
+       "left side",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "≤ 2.5 m",
+          {
+           "pick": [
+            {
+             "a": "SK1",
+             "w": 100
+            },
+            {
+             "a": "SK2",
+             "w": 100
+            },
+            {
+             "a": "SK20",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "further",
+          {
+           "pick": [
+            {
+             "a": "SK35",
+             "w": 100
+            },
+            {
+             "a": "SK31",
+             "w": 100,
+             "only": "second special deflect or later"
+            },
+            {
+             "a": "SK32",
+             "w": 100,
+             "only": "second special deflect or later"
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected a short-blade (小太刀) attack?",
+     "kids": [
+      [
+       "< 5 m",
+       {
+        "pick": [
+         {
+          "a": "SK3"
+         }
+        ]
+       }
+      ],
+      [
+       "5 m+",
+       {
+        "note": "No Kengeki"
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "Anything else",
+     "kids": [
+      [
+       "",
+       {
+        "pick": [
+         {
+          "a": "SK4"
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    }
+   ]
+  },
+  "interrupts2": {
+   "start": "While he is doing something",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You attack him from the front, within reach, while he can parry?",
+      "kids": [
+       [
+        "a rushing combat art",
+        {
+         "pick": [
+          {
+           "a": "guard",
+           "m": "a3102",
+           "d": "Guards against the rush."
+          }
+         ]
+        }
+       ],
+       [
+        "a thrust",
+        {
+         "pick": [
+          {
+           "a": "defl"
+          }
+         ]
+        }
+       ],
+       [
+        "unblockable attack",
+        {
+         "pick": [
+          {
+           "a": "back",
+           "m": "a5201",
+           "d": "Jumps back."
+          }
+         ]
+        }
+       ],
+       [
+        "anything else",
+        {
+         "pick": [
+          {
+           "a": "defl",
+           "only": "chance = number of your hits he blocked in a row × 100%"
+          },
+          {
+           "a": "guard",
+           "only": "otherwise"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You are knocked down during a slam or jump (a3004, a3007, a3009, a3028)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a100_3012"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a perilous spear thrust (a3016, a3017: 1.40 s; a3021: 3.37 s)? 50%",
+      "kids": [
+       [
+        "≤ 5 m",
+        {
+         "pick": [
+          {
+           "a": "a100_3015"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "His spear pull (a3015) hit you?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a100_3013"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Rush (a3027, 1.70–2.27 s), you within 5 m in front?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a100_3028"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a jumping spear strike (a3007, a3009: 1.67 s; a3056: 2.87 s)?",
+      "kids": [
+       [
+        "4 m+",
+        {
+         "pick": [
+          {
+           "a": "a100_3026"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You use an item in front of him?",
+      "kids": [
+       [
+        "< 5.5 m",
+        {
+         "pick": [
+          {
+           "a": "a100_3012"
+          }
+         ]
+        }
+       ],
+       [
+        "< 13 m",
+        {
+         "pick": [
+          {
+           "a": "a100_3007"
+          }
+         ]
+        }
+       ],
+       [
+        "further",
+        {
+         "note": "He picks a new action"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A shuriken or firecracker hits him?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "guard"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,18 @@
+# Python / build
+.venv/
+.ruff_cache/
+__pycache__/
+.site/
+
+# Obsidian per-device state
+docs/.obsidian/workspace*.json
+docs/.obsidian/cache
+docs/.trash/
+
+# Google Docs export (large; the vault is the source of truth now)
+*.docx
+
+# Personal files: the Google Docs export, Windows folder icon
+private/
+desktop.ini
+
