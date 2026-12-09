@@ -113,12 +113,15 @@ On the cards, `cd` reads like `15 s; also after K9; hard 10 s after K30 or K31`:
 
 The attack goals' arguments are `(goal, life, animation, target, successDist, ...)`. The arguments after `successDist` differ by goal: the `Tunable`/`Spin` ones take turn time and turn angle next, and all of them end with up/down angles. Each goal also checks a fixed angle: `ComboRepeat`, `ComboAttackTunableSpin` and `GuardBreakAttack` need you in front of him, and the others check no angle. Sekiro's own goal scripts, in `aicommon.luabnd.dcx`, show these arguments and angles. They all hand the move to `CommonAttack`, which runs inside the game's exe.
 
-What `CommonAttack` does with them comes from [ERAiAPI](https://eladidu.github.io/readable-ds-lua/), a reconstruction of Elden Ring's AI, so it is not yet checked in Sekiro:
+What `CommonAttack` does with them comes from [ERAiAPI](https://eladidu.github.io/readable-ds-lua/), a reconstruction of Elden Ring's AI. A Sekiro animation log of the Sword Saint's forced Act01 (`a3000 (≤2.3 m) → a3001 (≤3.3 m) → a3002`, about 35 takes) confirms the range check and shows when it happens:
 
-- As the attack ends, if you are farther than `successDist` or outside its angle, the goal fails. A failed subgoal fails the whole act, he picks again, and the rest of the combo never plays. `9999` means no range check. Scripts usually write `3.8 - ai:GetMapHitRadius(TARGET_SELF)`, his collision radius subtracted.
-- An attack that connects counts as a success, so a hit may carry the combo on even when you are out of range. It is not certain which of the two checks wins.
-- `ComboRepeat`/`ComboFinal` cut the previous attack short at its combo-cancel window (a TAE event), so "as the attack ends" is that moment, not the end of the animation.
+- **In range:** the next attack starts at the combo window, TAE JumpTable 23: a3001 1.10 s into a3000, a3002 0.90 s into a3001. That timing was the same in every take.
+- **Out of range** (or outside the angle): no combo cancel. The attack plays on to its move-cancel window (JumpTable 86, 1.30 s into a3000, 0.97 s into a3001), the goal fails there, the act ends, and he picks again. In the log, the next pick started 1.34 s into a3000 (a walk, `a405000`) and 1.00 s into a3001 (a3000 again), every time. The rest of the combo never plays.
+- `9999` means no range check. Scripts usually write `3.8 - ai:GetMapHitRadius(TARGET_SELF)`, his collision radius subtracted.
+- **An attack that connects** plays a9700 (after a3000) or a9999 (after a3001), and the next hit comes sooner, 0.37 to 0.47 s after that. Every take where a hit landed went on, but you were probably still in range in those, so whether a hit beats the range check is still open.
 - `:SetFailedEndOption(AI_GOAL_FAILED_END_OPT__PARENT_NEXT_SUB_GOAL)` on a subgoal turns a failure into "go on to the next one".
+
+SekiroTool's log writes a row only when the animation changes. When a failed a3000 is picked again it plays a3000 straight away, so the log shows `a3000 → a3001` 2.44 s apart (1.34 + 1.10) instead of two a3000 rows.
 
 The reference's act table writes these checks after the animation: `a3001 (≤3.3 m, in front)`. It shows them only where a later subgoal can still play. The distance has his collision radius already subtracted: `ai:GetMapHitRadius(TARGET_SELF)` reads NpcParam `hitRadius` (対マップあたりの半径), taken from the rows of the enemies that run the script.
 
