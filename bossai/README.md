@@ -118,6 +118,7 @@ What `CommonAttack` does with them comes from [ERAiAPI](https://eladidu.github.i
 
 - **In range:** the next attack starts at the combo window, TAE JumpTable 23: a3001 1.10 s into a3000, a3002 0.90 s into a3001. That timing was the same in every take.
 - **Out of range** (or outside the angle): no combo cancel. The attack plays on to its move-cancel window (JumpTable 86, 1.30 s into a3000, 0.97 s into a3001), the goal fails there, the act ends, and he picks again. In the log, the next pick started 1.34 s into a3000 (a walk, `a405000`) and 1.00 s into a3001 (a3000 again), every time. The rest of the combo never plays.
+- **Behind him** (tested by warping behind him with the Mist Raven during a3000): the act ends too, but 2.63 s into a3000, not at the move-cancel window. Nothing in a3000's TAE starts there, so the reason is unknown. He then plays a405400/a405402 instead of the a405000 walk, probably turning to face you.
 - `9999` means no range check. Scripts usually write `3.8 - ai:GetMapHitRadius(TARGET_SELF)`, his collision radius subtracted.
 - **An attack that connects** plays a9700 (after a3000) or a9999 (after a3001), and the next hit comes sooner, 0.37 to 0.47 s after that. Every take where a hit landed went on, but you were probably still in range in those, so whether a hit beats the range check is still open.
 - `:SetFailedEndOption(AI_GOAL_FAILED_END_OPT__PARENT_NEXT_SUB_GOAL)` on a subgoal turns a failure into "go on to the next one".
