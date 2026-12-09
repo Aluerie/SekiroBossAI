@@ -536,3 +536,8 @@ a[href*="fandom.com"] {
 }
 .bossai .ba-play:hover { background: color-mix(in srgb, var(--md-accent-fg-color) 26%, transparent); }
 .bossai .ba-video { display: block; width: 100%; aspect-ratio: 16 / 9; margin-top: 6px; border-radius: 6px; background: #000; }
+/* A card in a group is narrow, so while its clip is open it takes two columns, where two fit. */
+.bossai .ba-cards { container: ba-cards / inline-size; }
+@container ba-cards (min-width: 468px) {
+  .bossai .ba-card:has(> .ba-video) { grid-column: span 2; max-width: none; }
+}
