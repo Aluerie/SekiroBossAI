@@ -15,42 +15,64 @@ listed in picks.json there. A card keeps its take until you delete that take's .
 name the card in `pick`, so a new recording only fills cards that had none.
 """
 
-import argparse
+import click
 
 from clips import cut, publish, record
 
 
+def boss_id(boss):
+    """Return the character id of a boss given as c5080 or as a folder name such as c5080-Gyoubu-Oniwa."""
+    return boss.split("-")[0].lower() if boss else None
+
+
+@click.group(help="\b\n" + (__doc__ or "").replace("\n\n", "\n\n\b\n"))  # \b: keep the lines as written
 def main():
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    sub = parser.add_subparsers(dest="command", required=True)
-    sub.add_parser("record", help="record with OBS until Enter is pressed")
-    p = sub.add_parser("cut", help="cut logged animations out of the recordings")
-    p.add_argument("boss", nargs="?", help="only this character, e.g. c5080")
-    p.add_argument("--redo", action="store_true", help="cut clips again, deleted ones too")
-    p = sub.add_parser("pick", help="give cards their best take again")
-    p.add_argument("boss", nargs="?", help="e.g. c5080; every boss without one")
-    p.add_argument("cards", nargs="*", help="cards or animations to pick again, e.g. A37 K36 a3082")
-    p.add_argument("--all", action="store_true", help="pick again for every card")
-    p = sub.add_parser("publish", help="encode picked act clips for the website")
-    p.add_argument("boss", nargs="?", help="e.g. c5080; every boss without one")
-    sub.add_parser("push", help="upload the SekiroClips repo")
-    args = parser.parse_args()
-    if getattr(args, "boss", None):
-        args.boss = args.boss.split("-")[0].lower()  # c5080, or a folder name: c5080-Gyoubu-Oniwa
-    if args.command == "record":
-        record.record()
-    elif args.command == "pick":
-        if args.cards and not args.boss:
-            parser.error("name the boss of the cards, e.g. pick c5080 A37")
-        for boss in [args.boss] if args.boss else cut.bosses("takes.json"):
-            cut.pick(boss, args.cards, args.all)
-    elif args.command == "publish":
-        for boss in [args.boss] if args.boss else cut.bosses("picks.json"):
-            publish.publish(boss)
-    elif args.command == "push":
-        publish.push()
-    else:
-        cut.cut(args.boss, args.redo)
+    """Boss animation clips."""
+
+
+@main.command("record")
+def record_command():
+    """Record with OBS until Enter is pressed."""
+    record.record()
+
+
+@main.command("cut")
+@click.argument("boss", required=False)
+@click.option("--redo", is_flag=True, help="Cut clips again, deleted ones too.")
+def cut_command(boss, redo):
+    """Cut logged animations out of the recordings. BOSS: only this character, e.g. c5080."""
+    cut.cut(boss_id(boss), redo)
+
+
+@main.command("pick")
+@click.argument("boss", required=False)
+@click.argument("cards", nargs=-1)
+@click.option("--all", "every", is_flag=True, help="Pick again for every card.")
+def pick_command(boss, cards, every):
+    """Give cards their best take again.
+
+    BOSS is e.g. c5080, every boss without one. CARDS are cards or animations to pick again, e.g. A37 K36 a3082.
+    """
+    boss = boss_id(boss)
+    if cards and not boss:
+        raise click.UsageError("Name the boss of the cards, e.g. pick c5080 A37.")
+    for one in [boss] if boss else cut.bosses("takes.json"):
+        cut.pick(one, list(cards), every)
+
+
+@main.command("publish")
+@click.argument("boss", required=False)
+def publish_command(boss):
+    """Encode picked act clips for the website. BOSS: e.g. c5080, every boss without one."""
+    boss = boss_id(boss)
+    for one in [boss] if boss else cut.bosses("picks.json"):
+        publish.publish(one)
+
+
+@main.command("push")
+def push_command():
+    """Upload the SekiroClips repo."""
+    publish.push()
 
 
 if __name__ == "__main__":

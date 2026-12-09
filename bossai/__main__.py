@@ -6,7 +6,6 @@ model's animations (Isshin Ashina, c5430, plays the Sword Saint's c5400 ones): t
 model their BehaviorParam rows belong to, or from --anim. Paths to the game and tools are in gamedata/paths.py.
 """
 
-import argparse
 import csv
 import json
 import re
@@ -14,6 +13,8 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+
+import click
 
 from bossai import reference
 from gamedata.archives import open_bnd
@@ -416,12 +417,12 @@ def animation_source(chr_id, npcs, override):
     sys.exit(f"No {chr_id}.anibnd.dcx; give the model whose animations it uses with --anim.")
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("chr", help="character id, e.g. c5080")
-    parser.add_argument("--anim", help="character id whose animations to read, when it differs, e.g. c5400")
-    args = parser.parse_args()
-    chr_id = args.chr.lower() if args.chr.lower().startswith("c") else f"c{args.chr}"
+@click.command(help="\b\n" + (__doc__ or "").replace("\n\n", "\n\n\b\n"))  # \b: keep the lines as written
+@click.argument("character")
+@click.option("--anim", help="Character id whose animations to read, when it differs, e.g. c5400.")
+def main(character, anim):
+    """Extract one character, given as its id such as c5080 or 5080."""
+    chr_id = character.lower() if character.lower().startswith("c") else f"c{character}"
     chr_num = int(chr_id[1:])
     # Which think row each placed enemy runs is set in the maps, not in NpcParam; scripts can branch on it.
     placed = placements(chr_num)
@@ -439,7 +440,7 @@ def main():
     print("AI scripts:", ", ".join(map(str, goals)))
     scripts_text = "\n".join(p.read_text(encoding="utf-8", errors="replace") for p in out.glob("*.lua"))
 
-    anim_id = animation_source(chr_id, npcs, args.anim)
+    anim_id = animation_source(chr_id, npcs, anim)
     if anim_id != chr_id:
         print(f"Animations from {anim_id}.anibnd.dcx")
     anims = read_tae(open_bnd(CHR / f"{anim_id}.anibnd.dcx")[f"{anim_id}.tae"])

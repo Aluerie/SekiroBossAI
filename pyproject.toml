@@ -9,6 +9,7 @@ dependencies = [
     "mkdocs-material>=9.6",
     "mkdocs-callouts>=1.14",
     "mkdocs-awesome-nav>=3.3",
+    "click>=8.5.1",
 ]
 
 [dependency-groups]

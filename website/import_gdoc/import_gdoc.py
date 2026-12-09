@@ -15,7 +15,6 @@ Generated pages and images are overwritten on every run.
 
 from __future__ import annotations
 
-import argparse
 import re
 import shutil
 import subprocess
@@ -25,6 +24,7 @@ import zipfile
 from dataclasses import dataclass, field
 from pathlib import Path
 
+import click
 import pypandoc
 
 W_NS = "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
@@ -577,19 +577,18 @@ def convert_images(images: dict[str, str], media: Path, docs: Path) -> None:
         )
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("docx", type=Path)
-    parser.add_argument("--docs", type=Path, default=Path("docs"))
-    parser.add_argument("--work", type=Path, default=None, help="keep intermediate files here")
-    args = parser.parse_args()
-
-    work = args.work or Path(tempfile.mkdtemp(prefix="sekiro-import-"))
+@click.command(help="\b\n" + (__doc__ or "").replace("\n\n", "\n\n\b\n"))  # \b: keep the lines as written
+@click.argument("docx", type=click.Path(exists=True, dir_okay=False, path_type=Path))
+@click.option("--docs", type=click.Path(file_okay=False, path_type=Path), default=Path("docs"), show_default=True)
+@click.option("--work", type=click.Path(file_okay=False, path_type=Path), help="Keep intermediate files here.")
+def main(docx: Path, docs: Path, work: Path | None) -> None:
+    """Import the .docx export into the vault."""
+    work = work or Path(tempfile.mkdtemp(prefix="sekiro-import-"))
     work.mkdir(parents=True, exist_ok=True)
     print("1/4 preparing docx")
     prepared = work / "prepared.docx"
-    read_image_crops(args.docx)
-    prepare_docx(args.docx, prepared)
+    read_image_crops(docx)
+    prepare_docx(docx, prepared)
     print("2/4 running pandoc")
     md = run_pandoc(prepared, work)
     print("3/4 splitting into pages")
@@ -598,11 +597,11 @@ def main() -> None:
     for page in pages:
         fix_images(page, images)
     spread_banners(pages)
-    write_pages(pages, args.docs)
-    write_nav(pages, args.docs)
+    write_pages(pages, docs)
+    write_nav(pages, docs)
     print(f"    {len(pages)} pages")
     print(f"4/4 converting {len(images)} images")
-    convert_images(images, work / "media", args.docs)
+    convert_images(images, work / "media", docs)
     print("done")
 
 
