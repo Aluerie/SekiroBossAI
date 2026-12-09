@@ -1,0 +1,501 @@
+{
+ "boss": "Armored Warrior",
+ "chr": "c1130",
+ "acts": {
+  "A1": {
+   "n": "High swing → swings or Mikiri thrust",
+   "m": "a3000 → a3001 → a3002, or a3000 → a3003",
+   "cd": "20 s",
+   "t": [
+    "rc",
+    "peril"
+   ],
+   "d": "Walks to 5.6 m. A high swing from your left (his right; 0.97 s, 96, recoils), then half the time a step-in swing-down (a3001, 0.93 s, 128, recoils) and a second one (a3002, 1.13 s, 160); otherwise a perilous thrust (a3003: warning at once, hit at 1.00 s, 176)."
+  },
+  "A2": {
+   "n": "Hilt hit → swing → Mikiri thrust",
+   "m": "a3004 → a3005 → a3003",
+   "cd": "20 s",
+   "t": [
+    "rc",
+    "peril"
+   ],
+   "d": "Walks to 6.2 m. Shows you the hilt, then turns the sword around into a swing (a3004, 1.07 s, 96, recoils), a swing from your left (a3005, 1.37 s, 80, recoils), then a perilous thrust (a3003: warning at once, hit at 1.00 s, 176)."
+  },
+  "A3": {
+   "n": "The \"Throw\"",
+   "m": "a3007",
+   "cd": "20 s",
+   "d": "Readies the sword behind him and runs up to 7.6 m, then a huge swing as if throwing it, at 1.53 s (176, stagger 10). Only from over 5 m."
+  },
+  "A4": {
+   "n": "Overhead slam",
+   "m": "a3008",
+   "cd": "20 s",
+   "d": "At 1.23 s, 144. No walk-up, only within 5 m. Deflecting it gives no Kengeki."
+  },
+  "A5": {
+   "n": "Running overhead",
+   "m": "a3009 (→ a3010)",
+   "cd": "20 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Readies the sword up behind his back and walks to about 15 m, then a slow, delayed overhead at 4.17 s (144, recoils). Only from over 5 m. If you come within 7 m first, he cuts it short with a swing from your right (a3010, 1.53 s, 144, recoils)."
+  },
+  "A6": {
+   "n": "Shove → overhead",
+   "m": "a3011 → a3013",
+   "cd": "20 s",
+   "t": [
+    "rc"
+   ],
+   "d": "A shove (0.73 s, 32), then the overhead (0.90 s, 144, recoils). No time for an attack between them. Only within 5 m. Not again for 5 s; picking it starts the 5 s even when he never does it (see the Kengeki chart)."
+  },
+  "A7": {
+   "n": "Berserk: rage → four-hit rush",
+   "m": "a3094 → a3092 or a3093 (→ a3095)",
+   "t": [
+    "rc"
+   ],
+   "d": "He sits down and screams (a3094); at 2.10 s the rush starts: within 5 m four hits at 0.97, 1.80, 2.40 and 3.77 s (96, 96, 96, 160; the last recoils), from further a slower start (a3093, hits from 1.80 s). The rush can't be staggered; the scream most likely can, which may be why he sometimes cancels it (untested): staggered before 2.10 s (5 hits), the rush never comes and the stagger adds 3 to his count. If you are 4.5 m+ away after the third hit, the last one becomes a lunge (a3095, 1.20 s, 160)."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A27": {
+   "n": "Find a way to you",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks towards you, or sideways when blocked."
+  },
+  "A40": {
+   "n": "Walk up → random combo",
+   "m": "A1, A2 or A3",
+   "t": [
+    "peril"
+   ],
+   "d": "Walks right up to you, then one of four at random: A1 with the swing-downs, A1 with the Mikiri thrust, A2, or A3."
+  },
+  "K3": {
+   "n": "Hilt hit (left) → Mikiri thrust",
+   "m": "a3060 → a3003",
+   "cd": "15 s",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Like K4 but from the other side: shows the hilt, then turns it into a swing (a3060, 1.13 s, 160), then a perilous thrust (a3003: warning at once, hit at 1.00 s, 176)."
+  },
+  "K4": {
+   "n": "Hilt hit (right) → swing → Mikiri thrust",
+   "m": "a3065 → a3005 → a3003",
+   "cd": "20 s",
+   "t": [
+    "k",
+    "rc",
+    "peril"
+   ],
+   "d": "As A2: shows the hilt and turns it into a swing (a3065, 1.03 s, 96, recoils), a swing from your left (a3005, 1.37 s, 80, recoils), then a perilous thrust (a3003: warning at once, hit at 1.00 s, 176)."
+  },
+  "K5": {
+   "n": "Shove → overhead",
+   "m": "a3006 → a3013",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "As A6: a shove (0.73 s, 32), then the overhead (0.90 s, 144). Not within 5 s of A6 being picked."
+  },
+  "none": {
+   "n": "No Kengeki",
+   "m": "",
+   "d": "No counter: his normal choice runs as always after a Kengeki, and at count 4 it is the rage (A7), which starts with the scream. Players call this pause \"Brush Off\" (K50)."
+  },
+  "a20000": {
+   "n": "Goes over the edge",
+   "m": "a20000",
+   "d": "Fall-prevention off at 0.37 s, map collision off at 2.00 s: he falls, and the map event kills him once he's down."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect recoil active?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#kengeki\">Kengeki chart</a>, then carry on down this ladder anyway: his script forgets to stop here, so the move picked below is queued after his Kengeki answer (and dropped if you deflect again). Picking A6 this way starts its 5 s even though the shove never comes."
+       }
+      ]
+     ]
+    },
+    {
+     "if": "No path to you?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A27"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Kengeki count 4 or more?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A7"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "The straight line to you crosses a gap, but there is a path?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A40"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A21"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Your posture broken?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A3"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "11 m+",
+       {
+        "pick": [
+         {
+          "a": "A3",
+          "w": 100
+         },
+         {
+          "a": "A5",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "9–11 m",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 200
+         },
+         {
+          "a": "A3",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "7–9 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A2",
+          "w": 100
+         },
+         {
+          "a": "A3",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "5–7 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A2",
+          "w": 100
+         },
+         {
+          "a": "A3",
+          "w": 100
+         },
+         {
+          "a": "A5",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "3–5 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A2",
+          "w": 100
+         },
+         {
+          "a": "A4",
+          "w": 100
+         },
+         {
+          "a": "A6",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "< 3 m",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 200
+         },
+         {
+          "a": "A4",
+          "w": 100
+         },
+         {
+          "a": "A1",
+          "w": 50
+         },
+         {
+          "a": "A2",
+          "w": 50
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "kengeki": {
+   "start": "You deflect a ↻ move hard enough that he recoils (+1 to his count)",
+   "ladder": [
+    {
+     "if": "Which way does he recoil?",
+     "ken": true,
+     "kids": [
+      [
+       "right (a8600)",
+       {
+        "if": "Kengeki count, this one included?",
+        "kids": [
+         [
+          "1",
+          {
+           "pick": [
+            {
+             "a": "K3"
+            }
+           ]
+          }
+         ],
+         [
+          "2–3",
+          {
+           "pick": [
+            {
+             "a": "K3",
+             "w": 100
+            },
+            {
+             "a": "K5",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "4+",
+          {
+           "pick": [
+            {
+             "a": "none"
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ],
+      [
+       "left (a8601)",
+       {
+        "if": "Kengeki count, this one included?",
+        "kids": [
+         [
+          "1",
+          {
+           "pick": [
+            {
+             "a": "K4"
+            }
+           ]
+          }
+         ],
+         [
+          "2–3",
+          {
+           "pick": [
+            {
+             "a": "K4",
+             "w": 100
+            },
+            {
+             "a": "K5",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "4+",
+          {
+           "pick": [
+            {
+             "a": "none"
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You come within 7 m while he walks up for A5?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "A5",
+           "d": "Cuts to the left torso cut (a3010, 1.53 s, 144)."
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Third hit of the rush (2.90 s, or 4.10 s from further), you 4.5 m+ away?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "A7",
+           "d": "The last hit becomes the lunge a3095 (1.20 s, 160)."
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Knocked into the edge of the arena?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a20000"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

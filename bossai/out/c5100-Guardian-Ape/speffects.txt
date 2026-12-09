@@ -1,0 +1,127 @@
+id	japanese	english
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3020	リジェネ_発動 + 「続治（小）」	Pellet - VFX
+3021	リジェネ_効果：HPリジェネ（小）	Pellet - Effect
+3050	変若水血栓_発動 + 「赤目」	Red Lump - VFX
+3060	おはぎ_発動 + 「続治」（大）	Sweet Rice Ball - VFX
+3061	おはぎ_効果：HPリジェネ（大）	Sweet Rice Ball - Heal
+3062	おはぎ_効果：体幹リジェネ（大）	Sweet Rice Ball - Posture Recovery
+3063	おはぎ_「続幹」（大）	Sweet Rice Ball
+3065	おはぎ（惜別）_発動 + 「続治」（大）	Sweet Rice Ball 2 - VFX
+3070	柿_発動 + 「続幹」（中）	Persimmon - VFX
+3075	柿（下男）_発動 + 「続幹」（大）	Taro Persimmon - VFX
+3085	稚児米_細雪_発動 + 「続治（中）」	Fine Snow - VFX
+5020	ロジック判定用 汎用効果1	General Purpose for Logic
+5021	ロジック判定用 汎用効果2	General Purpose for Logic
+5025	ロジック判定用 汎用効果6	General Purpose for Logic
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5027	ロジック判定用 汎用効果8	General Purpose for Logic
+5028	ロジック判定用 汎用効果9	General Purpose for Logic
+5029	ロジック判定用 汎用効果10	General Purpose for Logic
+5030	ロジック判定用 汎用効果11	General Purpose for Logic
+5031	ロジック判定用 汎用効果12	General Purpose for Logic
+5032	ロジック判定用 汎用効果13	General Purpose for Logic
+5033	ロジック判定用 汎用効果14	General Purpose for Logic
+5034	ロジック判定用 汎用効果15	General Purpose for Logic
+5035	ロジック判定用 汎用効果16	General Purpose for Logic
+5039	ロジック判定用 汎用効果20	General Purpose for Logic
+5201	戦闘バランス調整テスト_HP75%～50%で体幹性能DOWN	Combat balance adjustment test_HP 75% -50% core performance DOWN
+5202	戦闘バランス調整テスト_HP50%～25%で体幹性能DOWN	Combat balance adjustment test_HP 50% -25% core performance DOWN
+5203	戦闘バランス調整テスト_HP25%～0%で体幹性能DOWN	Combat balance adjustment test _HP 25% to 0%, core performance DOWN
+5210	戦闘バランス調整テスト_ボス_不死解除	Combat balance adjustment test_boss_immortality release
+5211	戦闘バランス調整テスト_ボス_HP全快	Battle balance adjustment test_Boss_HP complete recovery
+5305	常駐ダメージアニメ変化【汎用/中のみ】	Resident damage animation change [general purpose / medium only]
+5306	常駐ダメージアニメ変化【汎用/小のみ】	Resident damage animation change [general purpose / small only]
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5360	SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】	Damage animation change at SA [No animation (additional animation playback)]
+5900	【Behavior】空中ダメージ/崩れ/死亡アニメを再生する	[Behavior] Play aerial damage / collapse / death animation
+5910	【Behavior】着地モーションを出さない	[Behavior] No landing motion
+6010	【Behavior】炎上リアクション再生しない_瞬間	[Behavior] Burning reaction does not play _ moment
+6011	【Behavior】炎上リアクション再生しない_永続	[Behavior] Burning reaction does not play _ permanent
+6070	【Behavior】爆竹リアクションへ遷移させない_瞬間	[Behavior] _ Moment that does not transition to firecracker reaction
+6071	【Behavior】爆竹リアクションへ遷移させない_永続	[Behavior] Do not transition to firecracker reaction_permanent
+8002	リフレッシュ_状態異常回復全て	Refresh_Abnormal state recovery All
+8300	目眩ましリアクション中	During dizziness reaction
+90111	毒無効	Poison invalid
+100000	移動中（歩行）	On the move (walking)
+104020	クリティカル記号SFX_リアクション系_爆竹	Critical VFX - Firecracker
+104022	クリティカル記号SFX_リアクション系_女毒	Critical VFX - O'Rin Poison
+104023	クリティカル記号SFX_リアクション系_槍	Critical VFX - Spear
+107710	義手忍具_敵回し_敵回されリアクション	Divine Abduction - AI Sound
+109012	しゃがみ中	Crouching
+109031	プレイヤーダウン中/追討ち受付	Player Down / Revenge Reception
+109970	敵AI参照_突き	Enemy AI reference_Push
+110010	復活の術_死んだふり効果	Resurrection Technique_Pretending Dead Effect
+110015	復活の術_HP半分回復	Resurrection Technique_HP Half Recovery
+110030	敵AI参照_忍殺中	Enemy AI reference_Shinobi
+110060	死亡判定	Death judgment
+110125	PC崩れ中判定	Judgment during PC collapse
+200002	AI状態_戦闘警戒	AI status_combat alert
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200030	アニメIDオフセット[0]00_000000	Anime ID offset [0] 00_000000
+200031	アニメIDオフセット[1]00_000000	Anime ID offset [1] 00_000000
+200050	行動パターン変化0	Behavior pattern change 0
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+200200	AI割り込み判定_右に弾かれた_強	AI interrupt judgment_played to the right_strong
+200201	AI割り込み判定_左に弾かれた_強	AI interrupt judgment_played to the left_strong
+200205	AI割り込み判定_右に弾かれた_弱	AI interrupt judgment_played to the right_weak
+200206	AI割り込み判定_左に弾かれた_弱	AI interrupt judgment_played to the left_weak
+200210	AI割り込み判定_右に弾いた_強	AI interrupt judgment_played to the right_strong
+200211	AI割り込み判定_左に弾いた_強	AI interrupt judgment_played to the left_strong
+200215	AI割り込み判定_右に弾いた_弱	AI interrupt judgment_played to the right_weak
+200216	AI割り込み判定_左に弾いた_弱	AI interrupt judgment_played to the left_weak
+200300	AI割り込み判定_右に弾かれた_特殊_強	AI interrupt judgment_played to the right_special_strong
+200301	AI割り込み判定_左に弾かれた_特殊_強	AI interrupt judgment_played to the left_special_strong
+201000	イベント制御_ボスBGM停止	Event control_Boss BGM stop
+205060	ロジック判定用_音に対してリアクションしない_永続	For logic judgment_Do not react to sound_Permanent
+205080	ロジック判定用_状態遷移しない_永続	For logic judgment_No state transition_Permanent
+205090	ロジック判定用_仮死状態で忘れない_永続	For logic judgment_Remember in asphyxia_Permanent
+220010	敵リアクション再生_めくらまし（血煙）	Enemy reaction playback _ blinding (blood smoke)
+220081	灰袋無効(永続)	Ash bag invalid (permanent)
+220400	発見UI非表示	Discover UI Hide
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+220601	汎用_視覚0聴覚0(瞬間)	General purpose_Visual 0 Hearing 0 (momentary)
+221002	パリィ割り込みランクC	Parry interrupt rank C
+230100	爆竹_特攻キャラ定義	Flag as Beast for Firecracker
+230612	敵回し_敵回しVFX_橙_大	Enemy turn _ Enemy turn VFX_Orange_Large
+230617	敵回し_敵回しVFX_金_大	Enemy turn _ Enemy turn VFX_ Fri _ Large
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241200	【共通AI分岐】ボス	[Common AI branch] Boss
+255100	【NTC】夜叉猿_爆竹リアクションクールタイム	[NTC] Yasha Ape_Firecracker Reaction Cool Time
+275100	【NTC】HP・体幹総量変化_夜叉猿_初戦	[NTC] HP / Total amount of trunk change_Yasha Ape_First match
+275101	【NTC】HP・体幹総量変化_夜叉猿_二戦目	[NTC] HP / Total amount of trunk change_Yasha Ape_Second race
+300321	体幹ダメージ倍率0（瞬間）	Trunk damage multiplier 0 (instantaneous)
+300340	SAダメージ倍率0（永続）	SA damage multiplier 0 (permanent)
+300341	SAダメージ倍率0（瞬間）	SA damage multiplier 0 (instantaneous)
+300361	状態異常無効（瞬間）	Abnormal condition invalid (momentary)
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+400110	被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）	Make sure to turn from the behavior when damaged (life is infinite)
+400200	クリティカル_姿勢が低いときジャンプ蹴りが有効	Jump kick is effective when critical _ posture is low
+400240	クリティカル_飛び跳ねているとき軽射/対空が有効	Critical_Light fire / anti-aircraft is effective when jumping
+401000	敵HP完全回復	Enemy HP full recovery
+510000	【NTC】ワイヤーがヒット	[NTC] Wire hits
+510010	【NTC】ワイヤーがヒット_8910に遷移	[NTC] Wire transitions to hit _8910
+510011	【NTC】ワイヤーがヒット_8911に遷移	[NTC] Wire transitions to hit _8911
+3500030	【NTC】破戒僧_ダメージ倍率0	[NTC] Haunting Monk_Damage Magnification 0
+3510020	【NTC】夜叉猿_戦闘開始キャンセル可能	[NTC] Yasha Ape_Battle start can be canceled
+3510050	【NTC】夜叉猿_刀にワイヤー可能	[NTC] Yasha Ape_Sword can be wired
+3510060	【NTC】夜叉猿_AI判定_見失い中	[NTC] Yasha Ape_AI Judgment_Lost
+3510070	【NTC】夜叉猿_SAダメージをアップ　中ダメージ時	[NTC] Yasha Ape_SA Increases damage During medium damage
+3510071	【NTC】夜叉猿_SAダメージをアップ 小ダメージ時	[NTC] Yasha Ape_SA Increases damage When small damage occurs
+3510100	【NTC】夜叉猿_渓谷の猿判定用	[NTC] Yasha Ape_For determining monkeys in the valley
+3510110	【NTC】夜叉猿_HU時にダメージ倍率を変化	[NTC] Change the damage multiplier when Yasha Ape_HU
+3510500	【NTC】夜叉猿_SFX_常駐：首からぽたぽた血が垂れる	[NTC] Yasha Ape_SFX_Resident: Blood drips from the neck
+3510600	【NTC】夜叉猿_首を斬られた	[NTC] Yasha Ape_The neck was cut
+3510700	【NTC】夜叉猿_カメラ切替_近距離で伸び上がる攻撃	[NTC] Yasha Ape_Camera switching_Attack that grows at a short distance
+3510701	【NTC】夜叉猿_カメラ切替_近距離でさらに伸び上がる攻撃	[NTC] Yasha Ape_Camera switching_Attack that grows further at close range
+3510900	【NTC】夜叉猿_嫁猿命令用	[NTC] Yasha Ape_for bride monkey command
+3510901	【NTC】夜叉猿_嫁猿命令用	[NTC] Yasha Ape_for bride monkey command
+3510902	【NTC】夜叉猿_嫁猿命令用	[NTC] Yasha Ape_for bride monkey command
+3510903	【NTC】夜叉猿_嫁猿命令用	[NTC] Yasha Ape_for bride monkey command
+3510904	【NTC】夜叉猿_嫁猿命令用	[NTC] Yasha Ape_for bride monkey command
+3510905	【NTC】夜叉猿_嫁猿命令用	[NTC] Yasha Ape_for bride monkey command
+3510991	【NTC】夜叉猿_HU時にSA変化	[NTC] SA change at Yasha Ape_HU

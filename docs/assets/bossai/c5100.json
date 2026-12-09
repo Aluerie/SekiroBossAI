@@ -1,0 +1,1758 @@
+{
+ "boss": "Guardian Ape, Headless Ape and the Brown ape",
+ "chr": "c5100",
+ "prefixes": [{"p": "B", "npc": [51000010]}, {"p": "S", "npc": [51000100], "group": 100}],
+ "acts": {
+  "A1": {
+   "n": "Rush",
+   "m": "a3000 \u2192 a3001",
+   "cd": "15 s",
+   "d": "Runs up to about 9.6 m. Two arm swipes (0.67 s, 1.50 s; 96 each), then pounds the floor with his left arm as he turns, and swipes: 0.67, 1.00, 1.73 s (64, 64, 80)."
+  },
+  "A2": {
+   "n": "Low sweep \u2192 uppercut",
+   "m": "a3003 \u2192 a3004",
+   "cd": "15 s",
+   "d": "A low sweep at 0.67 s (96), then a high sweep (0.33 s, 80) and a left uppercut (1.93 s, 160)."
+  },
+  "A4": {
+   "n": "Backhands",
+   "m": "a3013",
+   "d": "Two backhands at you behind him: 0.60 s and 1.67 s (48 each)."
+  },
+  "A5": {
+   "n": "Sweep \u2192 leap or hop",
+   "m": "a3009, then a5211 or a3023",
+   "cd": "20 s",
+   "d": "Runs to about 12 m and sweeps at 1.10 s (96). Then a big leap forward (a5211) or a drumming hop back (a3023: two small hits at 0.53 s, 48 each). With 70% HP or more he then circles you for 3.5 s."
+  },
+  "A6": {
+   "n": "a3018 (no hit)",
+   "m": "a3018",
+   "cd": "30 s",
+   "d": "No hitbox in its timeline; 10.1 s long. From 1.23 to 2.90 s you can grapple to the sword in his neck (3510050). Not below 60% HP, and not within 30 s of the last a3018."
+  },
+  "A7": {
+   "n": "Drumming rush",
+   "m": "a3019 \u2192 a3020",
+   "cd": "10 s",
+   "d": "Runs to about 12 m. Drums his chest, then swipes left and right (0.97 s, 1.67 s; 96 each). 90% of the time he goes on: spins on his rear into slams (0.07 s 192, 0.30 s 96, 1.20 s 192) and pounces (2.80 s, 192)."
+  },
+  "A9": {
+   "n": "Sweep \u2192 flailing fall",
+   "m": "a3021",
+   "cd": "10 s",
+   "d": "Runs to about 7.6 m. A high sweep at 1.80 s (80), then he falls over and flails: four hits from 3.30 to 4.80 s (64 each)."
+  },
+  "A10": {
+   "n": "Charge \u2192 rush",
+   "m": "a3026, then a3000 \u2192 a3001 \u2192 a3002",
+   "d": "Bounds in from up to about 30 m (a3026). At 1.53 s the charge interrupt may replace the rest. Otherwise 50%: the whole rush, ending as he falls on you and flails (a3002: four hits from 2.30 to 3.80 s, 64 each); 30%: swipes and floor pounding (a3000 \u2192 a3001); 20%: the charge alone."
+  },
+  "A11": {
+   "n": "Charge \u2192 sweep",
+   "m": "a3026 \u2192 a3009",
+   "d": "Bounds in, then the sweep at 1.10 s (96). The charge interrupt at 1.53 s applies here too."
+  },
+  "A12": {
+   "n": "Dung throw",
+   "m": "a3014",
+   "d": "Throws dung at 3.17 s: 144 damage, 84 posture and a big stagger."
+  },
+  "A13": {
+   "n": "Swipes, watching his back",
+   "m": "a3000",
+   "cd": "15 s (on a3015)",
+   "d": "Two arm swipes (0.67 s, 1.50 s; 96 each). If you get behind him within 8 m meanwhile, he leaps back and throws dung (see interrupts)."
+  },
+  "A14": {
+   "n": "Grab",
+   "m": "a3016",
+   "cd": "10 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Runs to about 9.6 m, then grabs at 1.80 s (64 on the catch)."
+  },
+  "A18": {
+   "n": "a3018 (no hit)",
+   "m": "a3018",
+   "cd": "5 s",
+   "d": "The same a3018 as A6: no hitbox in its timeline, and you can grapple to his sword from 1.23 to 2.90 s."
+  },
+  "A33": {
+   "n": "Drumming sideways",
+   "m": "a3024 / a3025",
+   "d": "Drums towards a side with 15 m of room: two pairs of small hits (0.53 s, 1.33 s; 48 each). Goes left (a3024) when both sides have room. Then no A33 or A34 for 5 s, and no A36 or A42 for 25 s."
+  },
+  "A34": {
+   "n": "Drumming sideways",
+   "m": "a3025 / a3024",
+   "d": "Like A33, but goes right (a3025) when both sides have room."
+  },
+  "A36": {
+   "n": "Side spin \u2192 drumming",
+   "m": "a5202 / a5203, then a3022 / a3023",
+   "d": "Spins to a side with room, then drums forward at you (a3022) if you're 10 m+ away and a coin flip says so, otherwise drums back (a3023). Two small hits at 0.53 s (48 each). Then no A36 or A42 for 25 s."
+  },
+  "A39": {
+   "n": "Back off",
+   "m": "walk / a5201",
+   "mv": 1,
+   "d": "Walks to 15 m if you're further, or backsteps (a5201) within 10 m, then circles."
+  },
+  "A42": {
+   "n": "Side spin",
+   "m": "a5202 / a5203",
+   "mv": 1,
+   "d": "Spins away to a side with room. Then no A36 or A42 for 3 s."
+  },
+  "A48": {
+   "n": "Charge",
+   "m": "a3026",
+   "d": "Bounds in; at 1.53 s the charge interrupt decides what follows."
+  },
+  "a3027": {
+   "n": "Passing grab",
+   "m": "a3027",
+   "t": [
+    "peril"
+   ],
+   "d": "Leaps past you and catches you at 1.77 s (32 on the catch). The game calls it \u3059\u308c\u9055\u3044\u306a\u304e\u6255\u3044, a passing sweep, but the hit is a grab."
+  },
+  "a3018": {
+   "n": "a3018 (no hit)",
+   "m": "a3018",
+   "d": "No hitbox in its timeline; you can grapple to his sword from 1.23 to 2.90 s. Then no a3018 from this interrupt or A6 for 30 s."
+  },
+  "a3015": {
+   "n": "Leap back \u2192 dung throw",
+   "m": "a3015 \u2192 a3014",
+   "d": "A big backstep with a fart (0.83 s, no damage), then the dung throw (3.17 s, 144)."
+  },
+  "a3031": {
+   "n": "Firecracker counter",
+   "m": "a3031",
+   "d": "Out of his firecracker reaction: slams you at 1.63 s (160)."
+  },
+  "a20006": {
+   "n": "Starts the fight",
+   "m": "a20006",
+   "mv": 1,
+   "d": "Leaves his waiting pose (a20005)."
+  },
+  "SA1": {
+   "n": "Sword cuts \u2192 slam or thrust",
+   "m": "a3000 \u2192 a3001 / a3002",
+   "cd": "8 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Runs to about 9.8 m. Two cuts (1.23 s, 1.77 s; 80 each), then 40% a slam (a3001: 1.00 s, 80), 60% a thrust (a3002: 0.47 s, 80). Either one calls the Brown ape in (3510905)."
+  },
+  "SA4": {
+   "n": "Leap \u2192 upside-down sweep",
+   "m": "a3005",
+   "cd": "8 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Runs to about 12 m, leaps and comes down head first, sweeping the ground at 2.93 s (192). Calls the Brown ape in at 2.43 s (3510905)."
+  },
+  "SA5": {
+   "n": "Advancing cuts",
+   "m": "a3006",
+   "cd": "8 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Runs to about 8 m, plants his left hand and advances with four cuts: 1.27, 1.80, 3.43, 4.43 s (80 each)."
+  },
+  "SA6": {
+   "n": "Scream",
+   "m": "a3007",
+   "cd": "12 s, hard, shared with SK11",
+   "t": [
+    "peril"
+   ],
+   "d": "Unblockable hits every 0.17 s from 2.57 to 5.37 s (8 damage each, with knockback). At 3.43 s it sends the Brown ape into her drumming rush (3510904)."
+  },
+  "SA7": {
+   "n": "Slide cut",
+   "m": "a3009",
+   "cd": "8 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Runs to about 8.6 m, stretches sideways and slides a low cut at 1.20 s (128). At 0.63 s the Brown ape may answer with a3029 (3510902)."
+  },
+  "SA8": {
+   "n": "Foot slashes",
+   "m": "a3011",
+   "cd": "8 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Two low cuts: 0.80 s and 1.43 s (80 each)."
+  },
+  "SA9": {
+   "n": "Writhing",
+   "m": "a3015",
+   "cd": "8 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Runs to about 7.2 m, then thrashes on the ground: 1.17, 1.83, 3.00, 3.60, 4.13 s (80, 96, 96, 96, 160). At 2.53 s, with you within 3 m, he goes on (a3016)."
+  },
+  "SA10": {
+   "n": "Dive",
+   "m": "a3012",
+   "cd": "14 s",
+   "d": "Runs to about 20 m and dives at you at 2.30 s (160). Calls the Brown ape in at 2.03 s (3510905)."
+  },
+  "SA12": {
+   "n": "To his spot \u2192 scream",
+   "m": "walk \u2192 a3007",
+   "d": "Walks to point 1702821 and screams (a3007)."
+  },
+  "SA21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "SA22": {
+   "n": "Side spin",
+   "m": "a5202 / a5203",
+   "mv": 1,
+   "d": "Spins to the side with room (towards you when both have it). Then weight 1 for 8 s."
+  },
+  "SA23": {
+   "n": "Circle",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you for 3 s. While holding back, stepping within 5 m in front of him makes him re-plan."
+  },
+  "SA24": {
+   "n": "Leap back",
+   "m": "a5211",
+   "mv": 1,
+   "d": "Leaps away from you. Then weight 1 for 8 s, unless he's holding back."
+  },
+  "SA27": {
+   "n": "Back off",
+   "m": "walk / a5211",
+   "mv": 1,
+   "d": "Walks to 15 m if you're further, or leaps back within 10 m, then circles."
+  },
+  "SA30": {
+   "n": "To the Brown ape",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks to within 8 m of her."
+  },
+  "SA40": {
+   "n": "Writhing \u2192 slam",
+   "m": "a3015 \u2192 a3016 \u2192 a3067",
+   "cd": "8 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Writhing (a3015), more writhing (a3016: 0.57, 1.10, 1.57 s; 96, 96, 160), then he gets up and slams at 2.13 s (96)."
+  },
+  "SA41": {
+   "n": "Upside-down sweep \u2192 slam",
+   "m": "a3005 \u2192 a3067",
+   "cd": "14 s",
+   "t": [
+    "peril"
+   ],
+   "d": "The perilous upside-down sweep (2.93 s, 192), then the standing slam (2.13 s, 96)."
+  },
+  "a100_3018": {
+   "n": "Calls the Brown ape",
+   "m": "a3018",
+   "d": "A long howl from 2.33 to 5.43 s (1 damage, 42 posture, unblockable), then he waits 3 s."
+  },
+  "a100_3016": {
+   "n": "More writhing",
+   "m": "a3016",
+   "t": [
+    "rc"
+   ],
+   "d": "Three more hits: 0.57, 1.10, 1.57 s (96, 96, 160)."
+  },
+  "a100_3012": {
+   "n": "Dive",
+   "m": "a3012",
+   "d": "Dives at you at 2.30 s (160)."
+  },
+  "SK1": {
+   "n": "Two cuts",
+   "m": "a3060",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "1.07 s and 1.60 s (80 each)."
+  },
+  "SK2": {
+   "n": "Slam",
+   "m": "a3061",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "1.00 s (80)."
+  },
+  "SK3": {
+   "n": "Foot slashes",
+   "m": "a3062",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.63 s and 1.27 s (80 each)."
+  },
+  "SK4": {
+   "n": "Five cuts",
+   "m": "a3063",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "1.77, 2.57, 3.63, 4.23, 6.23 s (80, 80, 64, 64, 80); the last is a big stagger and recoils. Resets his Kengeki count."
+  },
+  "SK5": {
+   "n": "Cut",
+   "m": "a3065",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.80 s (80)."
+  },
+  "SK6": {
+   "n": "Writhing",
+   "m": "a3066",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.20, 1.20, 1.77, 2.20 s (96, 96, 96, 160). At 0.73 s, with you within 3 m, he goes on (a3016)."
+  },
+  "SK7": {
+   "n": "Gets up \u2192 slam",
+   "m": "a3067",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "2.13 s (96). Resets his Kengeki count."
+  },
+  "SK8": {
+   "n": "Slide cut",
+   "m": "a3068",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Low slide at 1.13 s (128). Calls the Brown ape in at 1.00 s (3510905)."
+  },
+  "SK9": {
+   "n": "Cut",
+   "m": "a3069",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.63 s (80)."
+  },
+  "SK10": {
+   "n": "a3064 (no hit)",
+   "m": "a3064",
+   "t": [
+    "k"
+   ],
+   "d": "No hitbox in its timeline."
+  },
+  "SK11": {
+   "n": "Short scream",
+   "m": "a3050",
+   "cd": "25 s, hard, shared with SA6",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "An unblockable scream at 1.37 s (8). At 1.27 s it sends the Brown ape into her drumming rush (3510904)."
+  },
+  "BA2": {
+   "n": "Sweep \u2192 hop back",
+   "m": "a3009 \u2192 a3023",
+   "d": "The sweep (1.10 s, 96), then the drumming hop back (two small hits at 0.53 s, 48 each). The hop tells the Headless Ape to stop holding back (3510901)."
+  },
+  "BA11": {
+   "n": "Sweep",
+   "m": "a3009",
+   "d": "Runs to about 12 m and sweeps at 1.10 s (96)."
+  },
+  "BA20": {
+   "n": "Turns to him",
+   "m": "a20025",
+   "d": "Plays a20025 (10.7 s) facing the Headless Ape."
+  },
+  "BA21": {
+   "n": "Back to him",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks to within 8 m of the Headless Ape."
+  },
+  "BA27": {
+   "n": "Back off",
+   "m": "walk / a5201",
+   "mv": 1,
+   "d": "Walks to 15 m if you're further, or backsteps (a5201) within 10 m, then circles."
+  },
+  "BA39": {
+   "n": "Back off",
+   "m": "walk / a5201",
+   "mv": 1,
+   "d": "Walks to 15 m if you're further, or backsteps (a5201) within 10 m, then circles."
+  },
+  "BA41": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "BA42": {
+   "n": "Side spin",
+   "m": "a5202 / a5203",
+   "mv": 1,
+   "d": "Spins away to a side with room."
+  },
+  "BA43": {
+   "n": "Circle, circle, attack",
+   "m": "walk, then a3012 / a3018",
+   "d": "Counts her picks of BA43 (the count restarts 8 s after the first one). The first two times she circles for 2.5\u20133.5 s; the third time she plays a3012 (70%) or a3018 (30%), neither of which has a hitbox in its timeline. While the Headless Ape is in a move that holds 3510900 (his sword combo, scream, leap sweep, dive), she keeps circling."
+  },
+  "BA44": {
+   "n": "Leap back",
+   "m": "a5211",
+   "mv": 1,
+   "d": "Leaps away from you."
+  },
+  "a3019": {
+   "n": "Drumming rush",
+   "m": "a3019 \u2192 a3020",
+   "d": "Runs to within 5 m. Drums, swipes left and right (0.97 s, 1.67 s; 96 each), spins on her rear into slams (0.07 s 192, 0.30 s 96, 1.20 s 192) and pounces (2.80 s, 192). a3019 tells the Headless Ape to hold back; her next action is BA2."
+  },
+  "a3006": {
+   "n": "Uppercut",
+   "m": "a3006",
+   "d": "Runs to within 5 m, then a left uppercut at 1.40 s (160)."
+  },
+  "a3007": {
+   "n": "Leaping attack",
+   "m": "a3007",
+   "d": "Runs to within 25 m and leaps on you at 1.30 s (160)."
+  },
+  "a3029": {
+   "n": "a3029 (no hit)",
+   "m": "a3029",
+   "d": "No hitbox in its timeline. At most once every 8 s."
+  },
+  "a5201": {
+   "n": "Backstep",
+   "m": "a5201",
+   "mv": 1,
+   "d": "Steps back from you."
+  }
+ },
+ "charts": {
+  "choice1": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "You dead?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A39"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You're swimming or diving? (map event: AI command 20)",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A12"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "His big flinch just ended? (a20015 / a20016 send 5027)",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A48"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "After a4110 (it sends 5030), you 10 m+ away?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A18"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him? (90\u00b0)",
+     "kids": [
+      [
+       "7 m+",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 150
+         },
+         {
+          "a": "A11",
+          "w": 100
+         },
+         {
+          "a": "A42",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "< 7 m",
+       {
+        "pick": [
+         {
+          "a": "A4",
+          "w": 300
+         },
+         {
+          "a": "A10",
+          "w": 50
+         },
+         {
+          "a": "A11",
+          "w": 50
+         },
+         {
+          "a": "A42",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "22 m+",
+       {
+        "pick": [
+         {
+          "a": "A12",
+          "w": 250
+         },
+         {
+          "a": "A11",
+          "w": 100
+         },
+         {
+          "a": "A1",
+          "w": 50
+         },
+         {
+          "a": "A10",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "18\u201322 m",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 100
+         },
+         {
+          "a": "A11",
+          "w": 100
+         },
+         {
+          "a": "A1",
+          "w": 50
+         },
+         {
+          "a": "A5",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "12\u201318 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A6",
+          "w": 100,
+          "only": "HP over 60%"
+         },
+         {
+          "a": "A7",
+          "w": 100
+         },
+         {
+          "a": "A5",
+          "w": 50
+         },
+         {
+          "a": "A33",
+          "w": 50,
+          "only": "5 s after A33 / A34"
+         },
+         {
+          "a": "A34",
+          "w": 50,
+          "only": "5 s after A33 / A34"
+         }
+        ]
+       }
+      ],
+      [
+       "8\u201312 m",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 200,
+          "only": "HP over 60%"
+         },
+         {
+          "a": "A9",
+          "w": 150
+         },
+         {
+          "a": "A5",
+          "w": 100
+         },
+         {
+          "a": "A13",
+          "w": 100
+         },
+         {
+          "a": "A33",
+          "w": 100,
+          "only": "5 s after A33 / A34"
+         },
+         {
+          "a": "A34",
+          "w": 100,
+          "only": "5 s after A33 / A34"
+         },
+         {
+          "a": "A1",
+          "w": 75
+         },
+         {
+          "a": "A7",
+          "w": 75
+         },
+         {
+          "a": "A36",
+          "w": 50,
+          "only": "25 s after A33, A34, A36"
+         }
+        ]
+       }
+      ],
+      [
+       "< 8 m",
+       {
+        "pick": [
+         {
+          "a": "A14",
+          "w": 500
+         },
+         {
+          "a": "A2",
+          "w": 150
+         },
+         {
+          "a": "A9",
+          "w": 100
+         },
+         {
+          "a": "A33",
+          "w": 100,
+          "only": "5 s after A33 / A34"
+         },
+         {
+          "a": "A34",
+          "w": 100,
+          "only": "5 s after A33 / A34"
+         },
+         {
+          "a": "A13",
+          "w": 75
+         },
+         {
+          "a": "A1",
+          "w": 50
+         },
+         {
+          "a": "A5",
+          "w": 50
+         },
+         {
+          "a": "A7",
+          "w": 50
+         },
+         {
+          "a": "A36",
+          "w": 50,
+          "only": "25 s after A33, A34, A36"
+         },
+         {
+          "a": "A42",
+          "w": 50,
+          "also": "200 when a side within 2 m is blocked; 0 for 3 s after A42, 25 s after A33, A34, A36"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interrupts1": {
+   "start": "While he acts",
+   "kids": [
+    [
+     "",
+     {
+      "if": "His charge (a3026) reaches 1.53 s (5031)?",
+      "kids": [
+       [
+        "HP 60% or less",
+        {
+         "pick": [
+          {
+           "a": "a3027"
+          }
+         ]
+        }
+       ],
+       [
+        "you 10 m+ away, 30 s since his last a3018",
+        {
+         "pick": [
+          {
+           "a": "a3018"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You get behind him within 8 m during A13?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3015"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A firecracker makes him flinch (a20110 sends 5039 at 1.33 s)?",
+      "kids": [
+       [
+        "the second time on, you in front (150\u00b0)",
+        {
+         "pick": [
+          {
+           "a": "a3031"
+          }
+         ]
+        }
+       ],
+       [
+        "the first time",
+        {
+         "note": "Nothing: it only arms the counter for next time."
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Waiting at the start (a20005): you come within 15 m or hit him?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a20006"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "choice2": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect recoil active?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#kengeki-headless\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "AI command from the map? (Ashina Depths, after his first bar)",
+     "kids": [
+      [
+       "10",
+       {
+        "note": "Walks to point 1702871, turning first (a3017) if it's behind him."
+       }
+      ],
+      [
+       "11, once he's there",
+       {
+        "pick": [
+         {
+          "a": "a100_3018"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead?",
+     "kids": [
+      [
+       "in front (90\u00b0)",
+       {
+        "pick": [
+         {
+          "a": "SA27"
+         }
+        ]
+       }
+      ],
+      [
+       "elsewhere",
+       {
+        "pick": [
+         {
+          "a": "SA21"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Your guard is broken, and he isn't holding back?",
+     "kids": [
+      [
+       "about 20 m+",
+       {
+        "pick": [
+         {
+          "a": "SA9"
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "SA4"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Holding back? (the Brown ape's drumming rush, up to 14 s, or you're deathblowing someone)",
+     "kids": [
+      [
+       "he just screamed (SA6, SK11)",
+       {
+        "pick": [
+         {
+          "a": "SA24",
+          "w": 200
+         },
+         {
+          "a": "SA23",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "she's 10 m+ away",
+       {
+        "pick": [
+         {
+          "a": "SA30"
+         }
+        ]
+       }
+      ],
+      [
+       "you 20 m+",
+       {
+        "pick": [
+         {
+          "a": "SA23",
+          "w": 400
+         },
+         {
+          "a": "SA22",
+          "w": 200
+         }
+        ]
+       }
+      ],
+      [
+       "5\u201320 m",
+       {
+        "pick": [
+         {
+          "a": "SA23",
+          "w": 300
+         },
+         {
+          "a": "SA22",
+          "w": 200
+         }
+        ]
+       }
+      ],
+      [
+       "3\u20135 m",
+       {
+        "pick": [
+         {
+          "a": "SA24",
+          "w": 500
+         },
+         {
+          "a": "SA22",
+          "w": 200
+         },
+         {
+          "a": "SA23",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "< 3 m",
+       {
+        "pick": [
+         {
+          "a": "SA24",
+          "w": 400
+         },
+         {
+          "a": "SA22",
+          "w": 50
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him? (90\u00b0)",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "SA4",
+          "w": 100
+         },
+         {
+          "a": "SA22",
+          "w": 100
+         },
+         {
+          "a": "SA21",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "3\u201310 m",
+       {
+        "pick": [
+         {
+          "a": "SA4",
+          "w": 100
+         },
+         {
+          "a": "SA22",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "< 3 m",
+       {
+        "pick": [
+         {
+          "a": "SA6",
+          "w": 500
+         },
+         {
+          "a": "SA22",
+          "w": 100
+         },
+         {
+          "a": "SA24",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You're swimming or diving? (Sunken Valley: AI command 20)",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "SA12"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "20 m+",
+       {
+        "pick": [
+         {
+          "a": "SA10",
+          "w": 100
+         },
+         {
+          "a": "SA7",
+          "w": 60
+         },
+         {
+          "a": "SA5",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "10\u201320 m",
+       {
+        "pick": [
+         {
+          "a": "SA10",
+          "w": 120
+         },
+         {
+          "a": "SA41",
+          "w": 100,
+          "only": "Ashina Depths"
+         },
+         {
+          "a": "SA5",
+          "w": 60
+         },
+         {
+          "a": "SA7",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "3\u201310 m",
+       {
+        "pick": [
+         {
+          "a": "SA1",
+          "w": 100
+         },
+         {
+          "a": "SA5",
+          "w": 100
+         },
+         {
+          "a": "SA6",
+          "w": 100
+         },
+         {
+          "a": "SA7",
+          "w": 100
+         },
+         {
+          "a": "SA22",
+          "w": 100
+         },
+         {
+          "a": "SA24",
+          "w": 100
+         },
+         {
+          "a": "SA40",
+          "w": 100,
+          "only": "Ashina Depths"
+         },
+         {
+          "a": "SA41",
+          "w": 100,
+          "only": "Ashina Depths"
+         },
+         {
+          "a": "SA4",
+          "w": 50,
+          "only": "Sunken Valley"
+         },
+         {
+          "a": "SA9",
+          "w": 50,
+          "only": "Sunken Valley"
+         }
+        ]
+       }
+      ],
+      [
+       "< 3 m",
+       {
+        "pick": [
+         {
+          "a": "SA6",
+          "w": 500
+         },
+         {
+          "a": "SA8",
+          "w": 100
+         },
+         {
+          "a": "SA9",
+          "w": 100
+         },
+         {
+          "a": "SA22",
+          "w": 100
+         },
+         {
+          "a": "SA24",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "kengeki2": {
+   "start": "You perfectly deflect a \u21bb move",
+   "ladder": [
+    {
+     "if": "Recoil to his right? (a8600, a8602)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "His 2nd Kengeki or later? (SK4, SK7 reset the count)",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "SK4"
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "if": "Distance?",
+           "kids": [
+            [
+             "3 m+",
+             {
+              "pick": [
+               {
+                "a": "SK2",
+                "w": 100
+               },
+               {
+                "a": "SK11",
+                "w": 50
+               }
+              ]
+             }
+            ],
+            [
+             "1\u20133 m",
+             {
+              "pick": [
+               {
+                "a": "SK11",
+                "w": 200
+               },
+               {
+                "a": "SK1",
+                "w": 100
+               }
+              ]
+             }
+            ],
+            [
+             "< 1 m",
+             {
+              "pick": [
+               {
+                "a": "SK11",
+                "w": 200
+               },
+               {
+                "a": "SK3",
+                "w": 100
+               },
+               {
+                "a": "SK10",
+                "w": 50
+               }
+              ]
+             }
+            ]
+           ],
+           "ken": true
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "Recoil to his left? (a8601, a8603)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "His 2nd Kengeki or later? (SK4, SK7 reset the count)",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "SK7"
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "if": "Distance?",
+           "kids": [
+            [
+             "1 m+",
+             {
+              "pick": [
+               {
+                "a": "SK5",
+                "w": 100
+               },
+               {
+                "a": "SK6",
+                "w": 50
+               },
+               {
+                "a": "SK8",
+                "w": 50
+               }
+              ]
+             }
+            ],
+            [
+             "< 1 m",
+             {
+              "pick": [
+               {
+                "a": "SK9",
+                "w": 100
+               },
+               {
+                "a": "SK6",
+                "w": 50
+               }
+              ]
+             }
+            ]
+           ],
+           "ken": true
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    }
+   ]
+  },
+  "interrupts2": {
+   "start": "While he acts",
+   "kids": [
+    [
+     "",
+     {
+      "if": "His writhing reaches 5028 (a3015 at 2.53 s, a3066 at 0.73 s), you within 3 m?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a100_3016"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You use an item?",
+      "kids": [
+       [
+        "within about 20 m",
+        {
+         "pick": [
+          {
+           "a": "a100_3012"
+          }
+         ]
+        }
+       ],
+       [
+        "further",
+        {
+         "note": "He re-plans."
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "The Brown ape starts her drumming rush (a3019 sends 3510900)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He holds back: the third check of his normal choice, for up to 14 s or until she dies."
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "She hops back (a3023 sends 3510901)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He stops holding back and re-plans."
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Holding back, you step within 5 m in front of him while he circles?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He re-plans."
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "choice3": {
+   "start": "She picks a new action",
+   "ladder": [
+    {
+     "if": "AI command 10? (the Headless Ape is dying)",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "BA20"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "The Headless Ape is being deathblowed or dying? (5033)",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "BA39"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead?",
+     "kids": [
+      [
+       "in front (90\u00b0)",
+       {
+        "pick": [
+         {
+          "a": "BA27"
+         }
+        ]
+       }
+      ],
+      [
+       "elsewhere",
+       {
+        "pick": [
+         {
+          "a": "BA41"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind her? (90\u00b0)",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "BA42"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Her drumming rush just ended?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "BA2"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "The Headless Ape 10 m+ away?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "BA21"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "3 m+",
+       {
+        "pick": [
+         {
+          "a": "BA43"
+         }
+        ]
+       }
+      ],
+      [
+       "< 3 m",
+       {
+        "pick": [
+         {
+          "a": "BA11",
+          "w": 500
+         },
+         {
+          "a": "BA44",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "orders": {
+   "start": "While she acts, the Headless Ape's moves call her",
+   "kids": [
+    [
+     "",
+     {
+      "if": "His scream (a3007 at 3.43 s) or short scream (a3050 at 1.27 s)? (3510904)",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3019"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "His sword finisher, leap sweep, dive or slide-cut Kengeki, or his a8010 stagger? (3510905)",
+      "kids": [
+       [
+        "80%",
+        {
+         "pick": [
+          {
+           "a": "a3006"
+          }
+         ]
+        }
+       ],
+       [
+        "20%",
+        {
+         "pick": [
+          {
+           "a": "a3007"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "His slide cut, writhing, or you deflect him into a recoil? (3510902)",
+      "kids": [
+       [
+        "8 s since the last",
+        {
+         "pick": [
+          {
+           "a": "a3029"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "a100_8605 (his script never plays it) at 1.97 s? (3510903)",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3007"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "He's deathblowed or dies (a100_12000, a100_12090: 5034)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a5201"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A firecracker makes her flinch (a20110 sends 5039)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3031"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

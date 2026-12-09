@@ -1,0 +1,81 @@
+id	japanese	english
+30	パリィ崩され状態（投げ条件）	Parry collapsed state (throwing condition)
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3021	リジェネ_効果：HPリジェネ（小）	Pellet - Effect
+3040	エリクサー_発動 + 「治（大）」 + 効果：HP/体幹回復	Divine Grass - Heal
+3041	エリクサー_効果：状態異常回復	Divine Grass - All Status Cure
+3042	エリクサー_効果：病毒耐性回復	Divine Grass - Remove Poison Buildup
+3043	エリクサー_効果：病毒スリップダメージ消去	Divine Grass
+3044	エリクサー_効果：炎上耐性回復	Divine Grass - Remove Burn Buildup
+3045	エリクサー_効果：発狂耐性回復	Divine Grass - Remove Terror Buildup
+3061	おはぎ_効果：HPリジェネ（大）	Sweet Rice Ball - Heal
+3062	おはぎ_効果：体幹リジェネ（大）	Sweet Rice Ball - Posture Recovery
+3063	おはぎ_「続幹」（大）	Sweet Rice Ball
+5025	ロジック判定用 汎用効果6	General Purpose for Logic
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5200	戦闘バランス調整テスト_SA	Combat Balance Adjustment Test_SA
+5201	戦闘バランス調整テスト_HP75%～50%で体幹性能DOWN	Combat balance adjustment test_HP 75% -50% core performance DOWN
+5320	常駐ダメージアニメ変化【NTC標準】	Resident damage animation change [NTC standard]
+5350	ダメージアニメ変化【全て無効】（瞬間）	Damage animation change [All invalid] (moment)
+5353	ダメージアニメ変化【極小・小・中・押し　無効】（瞬間）	Damage animation change [minimal / small / medium / push invalid] (moment)
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5450	エネミー特殊待機中：イベント処理用	Enemy special standby: For event processing
+5900	【Behavior】空中ダメージ/崩れ/死亡アニメを再生する	[Behavior] Play aerial damage / collapse / death animation
+5910	【Behavior】着地モーションを出さない	[Behavior] No landing motion
+5920	【Behavior】落下防止アシストを無効化する	[Behavior] Disable fall prevention assist
+6080	【Behavior】リアクション保証時間中につき崩れない	[Behavior] It does not collapse during the reaction guarantee time
+9080	女毒追加ダメージ許可	O'Rin Poison Additional Effect Permission
+104022	クリティカル記号SFX_リアクション系_女毒	Critical VFX - O'Rin Poison
+104026	クリティカル記号SFX_リアクション系_指笛	Critical VFX - Finger Whistle
+107710	義手忍具_敵回し_敵回されリアクション	Divine Abduction - AI Sound
+110010	復活の術_死んだふり効果	Resurrection Technique_Pretending Dead Effect
+110015	復活の術_HP半分回復	Resurrection Technique_HP Half Recovery
+110060	死亡判定	Death judgment
+200000	AI状態_通常	AI state_normal
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+200200	AI割り込み判定_右に弾かれた_強	AI interrupt judgment_played to the right_strong
+200201	AI割り込み判定_左に弾かれた_強	AI interrupt judgment_played to the left_strong
+200205	AI割り込み判定_右に弾かれた_弱	AI interrupt judgment_played to the right_weak
+200206	AI割り込み判定_左に弾かれた_弱	AI interrupt judgment_played to the left_weak
+200210	AI割り込み判定_右に弾いた_強	AI interrupt judgment_played to the right_strong
+200211	AI割り込み判定_左に弾いた_強	AI interrupt judgment_played to the left_strong
+200216	AI割り込み判定_左に弾いた_弱	AI interrupt judgment_played to the left_weak
+200220	敵のジャストガード_弾き防御力強化	Enemy Just Guard_Playing Defense Strengthening
+200226	AI割り込み判定_左に弾いた_弱_特殊	AI interrupt judgment_played to the left_weak_special
+200229	AI割り込み判定_小太刀を弾いた	AI interrupt judgment_played Kodachi
+200230	特殊弾きアニメ再生	Special playing animation playback
+200231	特殊弾きアニメ2再生	Special playing animation 2 playback
+200250	AI割り込み判定_弱弾きカウント	AI interrupt judgment_weak play count
+200500	マップ視界タイプ【常に良好】	Map visibility type [always good]
+205090	ロジック判定用_仮死状態で忘れない_永続	For logic judgment_Remember in asphyxia_Permanent
+220010	敵リアクション再生_めくらまし（血煙）	Enemy reaction playback _ blinding (blood smoke)
+220020	傀儡忍殺_効果中判定用	Puppet Shinobi _ For judgment during effect
+220100	忍殺受付アイコン表示（VFXのみ）	Shinobi killing reception icon display (VFX only)
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+221000	パリィ割り込みランクA	Parry interrupt rank A
+230541	指笛LV3_短調_キャンセルタイミング	Malcontent - Apparition Madness Cancel
+230610	敵回し_敵回しVFX_橙_小	Enemy turn _ Enemy turn VFX_Orange_Small
+230615	敵回し_敵回しVFX_金_小	Enemy Turn_Enemy Turn VFX_Gold_Small
+230642	対霊_怨霊バリア_女奏者	Anti-spirit _ ghost barrier _ female player
+240000	【共通AI分岐】PCの復活の術を感知する	[Common AI branch] Detect the technique of PC revival
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+240200	【共通AI分岐】納刀アニメ中にPCに反応する	[Common AI branch] Reacts to the PC during the sword animation
+241100	【共通AI分岐】中ボス_音反応/探すアニメ有り	[Common AI branch] Middle boss_sound reaction / There is an animation to search
+300260	体幹回復_60/秒	Core recovery_60 / sec
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+400200	クリティカル_姿勢が低いときジャンプ蹴りが有効	Jump kick is effective when critical _ posture is low
+400240	クリティカル_飛び跳ねているとき軽射/対空が有効	Critical_Light fire / anti-aircraft is effective when jumping
+400400	チーム攻撃影響力0	Team attack influence 0
+3700000	【NTC】女奏者_反撃体勢	[NTC] Female player_Counterattack posture
+3700010	【NTC】女奏者_弱弾き_負け時の体幹削り量UP	[NTC] Female player _ Weak playing _ Increased amount of core scraping when losing
+3700020	【NTC】女奏者_AI判定用特殊効果_回り込み斬り180度	[NTC] Female player_Special effect for AI judgment_Slash around 180 degrees
+3700030	【NTC】女奏者_演奏SE再生	[NTC] Female player_Performance SE playback
+3700040	【NTC】女奏者_透明化	[NTC] Female player_transparency
+3700041	【NTC】女奏者_透明化_100％	[NTC] Female player_transparency_100%
+3700500	【NTC】女奏者_SFX_常駐　：半透明、霊エフェクト	[NTC] Female player_SFX_Resident: Translucent, spiritual effect
+3700600	【NTC】女奏者_ガード時部位偽装	[NTC] Female player_Disguised part when guarding

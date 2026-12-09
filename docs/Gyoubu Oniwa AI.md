@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [[Gyoubu Oniwa]] picks his next move, read from his decompiled AI script (`508000_battle.lua`) and his animation timelines. Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops out of the roll.
+How [[Gyoubu Oniwa]] picks his next move, read from his decompiled AI script (`508000_battle.lua`) and his animation timelines. Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll.
 
 - Red border, <span class="c-red">Perilous</span>: perilous attack.
 - <span class="c-blue">2nd bar</span>: second health bar only.
@@ -39,6 +39,12 @@ These cut into the action he's doing, triggered by timing windows in his animati
 <div class="bossai" data-boss="c5080" data-chart="interrupts"></div>
 
 Weights and cooldowns are the script's raw numbers. "Second bar" assumes the script's deathblow counter counts the deathblows he has left, which is how other bosses' scripts use it. Defined but unreachable acts and cut attacks are left out.
+
+## 🗺️ Map events: outside the AI script
+
+The arena's event script handles something the AI can't see:
+
+- **Stuck on a tree.** When he is in one of two spots of the arena while you are elsewhere and more than 4 m away, the event marks him as stuck on a tree, and his AI answers with A22, galloping free to a fixed point. The mark clears once you come within 3 m or he reaches that point.
 
 ## 📝 My notes
 

@@ -1,0 +1,1386 @@
+{
+ "boss": "Lone Shadows",
+ "chr": "c1470",
+ "acts": {
+  "A1": {
+   "n": "Double slash",
+   "m": "a3000 (+ a3026)",
+   "cd": "5 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Two slashes at 0.60 s and 1.13 s, 80 damage each; the second recoils. With the poison hand he adds a3026: a slash into a poison-hand strike (1.37 s)."
+  },
+  "A2": {
+   "n": "Rush → slash-through → sweep",
+   "m": "a3036 → a3003 → a3033",
+   "cd": "8 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Backsteps first if you are within 5 m. a3036 closes the gap, a3003 slashes through you (1.10 s, 80), then a perilous sweep (a3033, warning at once, hit at 1.10 s, 80)."
+  },
+  "A3": {
+   "n": "Upward kick → figure-eight slash",
+   "m": "a3062 → a3064",
+   "cd": "8 s",
+   "t": [
+    "rc"
+   ],
+   "d": "A kick (0.60 s, 96), then two slashes (0.90 s and 1.23 s, 80 each); the last one recoils."
+  },
+  "A4": {
+   "n": "Roundhouse → jump kick",
+   "m": "a3067 → a3018 / a3026",
+   "cd": "10 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Left roundhouse kick (0.60 s, 96), then a jump kick (0.70 s, 128, recoils). With the poison hand, a slash into a poison-hand strike (a3026) instead of the jump kick."
+  },
+  "A6": {
+   "n": "Jumping heel drop",
+   "m": "a3009",
+   "cd": "8 s",
+   "d": "Heel drop at 1.30 s, 112 damage."
+  },
+  "A8": {
+   "n": "Somersault kick",
+   "m": "a3011",
+   "cd": "8 s",
+   "d": "Runs in and flips at 0.53 s, 80 damage. His answer to you jumping."
+  },
+  "A11": {
+   "n": "Figure-eight slash",
+   "m": "a3017",
+   "cd": "5 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Two slashes at 0.73 s and 1.63 s, 80 each; the second recoils."
+  },
+  "A13": {
+   "n": "Figure-eight slash, slower",
+   "m": "a3020",
+   "cd": "15 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Two slashes at 0.83 s and 1.63 s, 80 each; the second recoils."
+  },
+  "A16": {
+   "n": "Slash → kick",
+   "m": "a3001",
+   "cd": "15 s",
+   "t": [
+    "rc"
+   ],
+   "d": "A slash at 0.67 s (80), then a kick at 1.47 s (96) that recoils."
+  },
+  "A17": {
+   "n": "Poison-hand stance",
+   "m": "a3021 → a3022 → a3022 → a3023",
+   "cd": "15 s",
+   "d": "Sidesteps for up to 1.5 s if you are within ~10 m, then holds a stance for up to ~8 s. The moment you are within 3.8 m or 5.5 m+ away, he lunges with two poison knifehand strikes (a3023, 0.67 s and 0.97 s, 48 each)."
+  },
+  "A19": {
+   "n": "Orders his dog",
+   "m": "a5201 ×2 → a3090",
+   "cd": "3 s",
+   "d": "Two backsteps if you are within 5 m and there's room, then the dog whistle (0.33 s) that sends his hound at you."
+  },
+  "A20": {
+   "n": "Whistles for his hounds",
+   "m": "a5201 ×2 → a3091",
+   "d": "Two backsteps if you are within 5 m, then a 5.3 s finger whistle. Hirata Masanaga's three Lone Shadow Hounds (78 HP each) come with it; when all three are down they come back, twice."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A22": {
+   "n": "Side step round",
+   "m": "a5202 / a5203",
+   "mv": 1,
+   "cd": "3 s",
+   "d": "A side step towards the side you're on, to get you in front again."
+  },
+  "A23": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks sideways round you for 2–3.5 s."
+  },
+  "A24": {
+   "n": "Backstep",
+   "m": "a5201 (×2)",
+   "mv": 1,
+   "d": "One backstep, or two (half the time, with 6 m of room)."
+  },
+  "A25": {
+   "n": "Back away",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks back to 5–7 m from you for 2–4 s."
+  },
+  "A27": {
+   "n": "Find a way to you",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks towards you, or to a spot below a ledge you stand on, or sideways when blocked."
+  },
+  "A29": {
+   "n": "Close in",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks to 8 m from you."
+  },
+  "A30": {
+   "n": "Kunai",
+   "m": "a3041",
+   "cd": "4 s",
+   "d": "Throws a kunai at 0.97 s."
+  },
+  "A32": {
+   "n": "Slash back → dog whistle",
+   "m": "a3005 → a3090",
+   "d": "Slashes as he leaps back (0.67 s, 80), sends his hound, then backs off."
+  },
+  "A33": {
+   "n": "Poison-hand combo",
+   "m": "a3027 → a3028 → a3029",
+   "cd": "8 s",
+   "d": "Poison-hand strike (1.37 s), another if you are within 4.8 m (a3028, 0.53 s), then two knifehand strikes (a3029, 0.90 s and 1.20 s). 48 damage each, plus poison."
+  },
+  "A35": {
+   "n": "Slash → poison-hand combo",
+   "m": "a3026 → a3028 → a3029",
+   "cd": "8 s",
+   "d": "Like A33, but opens with a slash into the strike (a3026)."
+  },
+  "A37": {
+   "n": "Upward kick → figure-eight slash, up close",
+   "m": "a3062 → a3064",
+   "cd": "5 s",
+   "t": [
+    "rc"
+   ],
+   "d": "A3's combo, but he walks to 1.2 m first. Shares A3's cooldown."
+  },
+  "A40": {
+   "n": "Catches his breath",
+   "m": "a5201 ×2 → a3040",
+   "d": "Two backsteps if you are within 5 m, then a 3.8 s rest that gives back 30% of his posture at 2.07 s."
+  },
+  "A42": {
+   "n": "Two kicks → thrust kick",
+   "m": "a3024 → a3034",
+   "t": [
+    "peril"
+   ],
+   "d": "Two kicks (0.93 s and 1.27 s, 64 each), then a perilous thrust kick (warning 0.33 s, hit 1.03 s, 160, recoils). Never in the area 1112250 the map marks."
+  },
+  "A43": {
+   "n": "Eats a candy",
+   "m": "a5201 ×2 → a3045",
+   "cd": "8 s",
+   "d": "Two backsteps if you are within 3 m, then eats a candy (1.10 s): for the rest of the fight he deals ×1.3 damage and ×1.5 posture damage, but it costs him 20% of his HP."
+  },
+  "K2": {
+   "n": "Roundhouse kick",
+   "m": "a3058",
+   "cd": "3 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.47 s, 64."
+  },
+  "K3": {
+   "n": "Horizontal slash",
+   "m": "a3051",
+   "cd": "5 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.43 s, 80."
+  },
+  "K4": {
+   "n": "Upward slash (→ thrust kick)",
+   "m": "a3055 (→ a3034)",
+   "cd": "5 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.50 s, 80. In the kick style he follows with the perilous thrust kick (a3034, 160)."
+  },
+  "K5": {
+   "n": "Slash → roundhouse",
+   "m": "a3056 → a3067",
+   "cd": "5 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "Slash at 0.40 s (80), then a roundhouse kick (0.60 s, 96)."
+  },
+  "K6": {
+   "n": "Kick rush",
+   "m": "a3019",
+   "cd": "20 s",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Four kicks (1.17–2.77 s, 48–64), a perilous warning at 2.87 s, then a pushing kick at 3.87 s (160, recoils)."
+  },
+  "K8": {
+   "n": "Roundhouse kick",
+   "m": "a3060",
+   "cd": "2 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.47 s, 64."
+  },
+  "K10": {
+   "n": "Hop back → jump kick",
+   "m": "a3031 → a3018",
+   "cd": "5 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "Jump kick at 0.70 s, 128."
+  },
+  "K11": {
+   "n": "Upward kick → thrust kick",
+   "m": "a3062 → a3008",
+   "t": [
+    "k",
+    "peril",
+    "rc"
+   ],
+   "d": "Kick at 0.60 s (96), then a perilous thrust kick (a3008, 1.03 s, 160)."
+  },
+  "K16": {
+   "n": "Figure-eight slash",
+   "m": "a3063",
+   "cd": "2 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.90 s and 1.27 s, 80 each."
+  },
+  "K18": {
+   "n": "Figure-eight slash",
+   "m": "a3064",
+   "cd": "2 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.90 s and 1.23 s, 80 each."
+  },
+  "K19": {
+   "n": "Reverse figure-eight slash",
+   "m": "a3069",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.93 s and 1.73 s, 80 each."
+  },
+  "K22": {
+   "n": "Poison-hand combo",
+   "m": "a3028 → a3029",
+   "cd": "20 s",
+   "t": [
+    "k"
+   ],
+   "d": "Three poison-hand strikes, 48 each."
+  },
+  "K26": {
+   "n": "Jumping heel drop",
+   "m": "a3009",
+   "t": [
+    "k"
+   ],
+   "d": "1.30 s, 112."
+  },
+  "K40": {
+   "n": "Heel drop → sweep",
+   "m": "a3009 → a3033",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Heel drop (112), then the perilous sweep (80)."
+  },
+  "K41": {
+   "n": "Backstep → dog whistle",
+   "m": "a5201 → a3090",
+   "cd": "4 s",
+   "t": [
+    "k"
+   ],
+   "d": "Leaps back and sends his hound."
+  },
+  "K24": {
+   "n": "Backstep",
+   "m": "a5201 (×2)",
+   "mv": 1,
+   "t": [
+    "k"
+   ],
+   "d": "Backs off instead of countering."
+  },
+  "a3023": {
+   "n": "Poison knifehand strikes",
+   "m": "a3023",
+   "d": "Two strikes at 0.67 s and 0.97 s, 48 each."
+  },
+  "a3018": {
+   "n": "Jump kick",
+   "m": "a3018",
+   "t": [
+    "rc"
+   ],
+   "d": "0.70 s, 128."
+  },
+  "a3003": {
+   "n": "Slash-through",
+   "m": "a3003",
+   "d": "1.10 s, 80."
+  },
+  "a3000": {
+   "n": "Double slash",
+   "m": "a3000",
+   "t": [
+    "rc"
+   ],
+   "d": "0.60 s and 1.13 s, 80 each."
+  },
+  "a3026": {
+   "n": "Slash → poison hand",
+   "m": "a3026",
+   "d": "Poison-hand strike at 1.37 s, 48."
+  },
+  "a3102": {
+   "n": "Deflects you",
+   "m": "a3102",
+   "d": "Half the time, when your attack is about to land, he deflects it."
+  },
+  "a5201": {
+   "n": "Backstep",
+   "m": "a5201",
+   "mv": 1,
+   "d": "Half the time, with room behind him, he leaps out of your combo."
+  },
+  "a3100": {
+   "n": "Blocks the shuriken",
+   "m": "a3100",
+   "d": "If he's facing you (within 20°), he blocks the shuriken."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect recoil active?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#kengeki\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Hirata Masanaga's first action?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A20"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Castle Masanaga: second bar, HP 90%+, posture 30% or less, not eaten one yet?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A43"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Can he reach you?",
+     "kids": [
+      [
+       "no path",
+       {
+        "pick": [
+         {
+          "a": "A30",
+          "w": 300
+         },
+         {
+          "a": "A27",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "you're high up / low down",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A13",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "other",
+       {
+        "pick": [
+         {
+          "a": "A27"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "In a group, told to watch or surround? (not Vilehand or his partner)",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Hangs back and circles you while others attack (common group behaviour). Hirata Masanaga instead keeps his distance: 12 m+ A29; 3–12 m mostly A23; closer mostly A25."
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Hirata Masanaga: hounds to call, 8 s since the last whistle?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A20"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You're behind him?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A22",
+          "w": 10000,
+          "only": "room to side-step"
+         },
+         {
+          "a": "A21",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Longswordsman: you 1.1 m+ below him?",
+     "kids": [
+      [
+       "3 m+",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 300
+         },
+         {
+          "a": "A6",
+          "w": 300
+         },
+         {
+          "a": "A37",
+          "w": 300
+         }
+        ]
+       }
+      ],
+      [
+       "< 3 m",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 300
+         },
+         {
+          "a": "A1",
+          "w": 250
+         },
+         {
+          "a": "A30",
+          "w": 250
+         },
+         {
+          "a": "A37",
+          "w": 200
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Longswordsman: you 1.1 m+ above him?",
+     "kids": [
+      [
+       "3 m+",
+       {
+        "pick": [
+         {
+          "a": "A30",
+          "w": 500
+         },
+         {
+          "a": "A37",
+          "w": 300
+         },
+         {
+          "a": "A27",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "< 3 m",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 300
+         },
+         {
+          "a": "A24",
+          "w": 300
+         },
+         {
+          "a": "A37",
+          "w": 300
+         },
+         {
+          "a": "A27",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Castle Masanaga: you 1.8 m+ above or below, within 2 m?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A37",
+          "w": 900
+         },
+         {
+          "a": "A24",
+          "w": 50
+         },
+         {
+          "a": "A27",
+          "w": 50
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Backstepped in the last 2 s?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A23",
+          "w": 10000
+         },
+         {
+          "a": "A1",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You're knocked down, kick style?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A6"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You jumped, within 4 m?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A8"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Vilehand (19%) or his partner (39%), told to surround?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Circles you instead of attacking."
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 200
+         },
+         {
+          "a": "A42",
+          "w": 100
+         },
+         {
+          "a": "A1",
+          "w": 10
+         },
+         {
+          "a": "A11",
+          "w": 10
+         },
+         {
+          "a": "A17",
+          "w": 400,
+          "only": "poison hand (Vilehand, Castle Masanaga)"
+         },
+         {
+          "a": "A35",
+          "w": 300,
+          "only": "poison hand (Vilehand, Castle Masanaga)"
+         }
+        ]
+       }
+      ],
+      [
+       "5–10 m",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 300
+         },
+         {
+          "a": "A42",
+          "w": 300
+         },
+         {
+          "a": "A3",
+          "w": 200
+         },
+         {
+          "a": "A23",
+          "w": 100
+         },
+         {
+          "a": "A1",
+          "w": 50
+         },
+         {
+          "a": "A11",
+          "w": 50
+         },
+         {
+          "a": "A16",
+          "w": 50
+         },
+         {
+          "a": "A17",
+          "w": 400,
+          "only": "poison hand (Vilehand, Castle Masanaga)"
+         },
+         {
+          "a": "A35",
+          "w": 300,
+          "only": "poison hand (Vilehand, Castle Masanaga)"
+         }
+        ]
+       }
+      ],
+      [
+       "3–5 m",
+       {
+        "pick": [
+         {
+          "a": "A3",
+          "w": 200
+         },
+         {
+          "a": "A4",
+          "w": 200
+         },
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A16",
+          "w": 100
+         },
+         {
+          "a": "A23",
+          "w": 100
+         },
+         {
+          "a": "A13",
+          "w": 50
+         },
+         {
+          "a": "A2",
+          "w": 20
+         },
+         {
+          "a": "A35",
+          "w": 250,
+          "only": "poison hand (Vilehand, Castle Masanaga)"
+         },
+         {
+          "a": "A25",
+          "w": 50,
+          "only": "poison hand (Vilehand, Castle Masanaga)"
+         }
+        ]
+       }
+      ],
+      [
+       "< 3 m",
+       {
+        "pick": [
+         {
+          "a": "A3",
+          "w": 200
+         },
+         {
+          "a": "A4",
+          "w": 200
+         },
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A11",
+          "w": 100
+         },
+         {
+          "a": "A13",
+          "w": 100
+         },
+         {
+          "a": "A16",
+          "w": 100
+         },
+         {
+          "a": "A24",
+          "w": 100
+         },
+         {
+          "a": "A2",
+          "w": 20
+         },
+         {
+          "a": "A33",
+          "w": 250,
+          "only": "poison hand (Vilehand, Castle Masanaga)"
+         },
+         {
+          "a": "A25",
+          "w": 50,
+          "only": "poison hand (Vilehand, Castle Masanaga)"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "extras": {
+   "start": "Then, whichever roll was set up above",
+   "kids": [
+    [
+     "",
+     {
+      "if": "He's below half HP?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "A4",
+           "w": 200,
+           "also": "added to its weight"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "His hound is within 30 m, 5 s since the last order?",
+      "kids": [
+       [
+        "2.5 m+",
+        {
+         "pick": [
+          {
+           "a": "A19",
+           "w": 10000
+          }
+         ]
+        }
+       ],
+       [
+        "< 2.5 m",
+        {
+         "pick": [
+          {
+           "a": "A32",
+           "w": 1000
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "His posture 60%+ full, 20 s since the last rest?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "A40",
+           "w": 500
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "kengeki": {
+   "start": "You deflect a ↻ move, or he deflects you",
+   "ladder": [
+    {
+     "if": "Strong special recoil, left (a8604)?",
+     "ken": true,
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K6",
+          "w": 100,
+          "also": "or no counter, 50"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You 4 m+ away?",
+     "ken": true,
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "No Kengeki: back to the normal choice"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Longswordsman: you 1.1 m+ below him?",
+     "ken": true,
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K18",
+          "w": 500
+         },
+         {
+          "a": "K26",
+          "w": 400
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "He deflected you, strong? (a8400 / a8401)",
+     "ken": true,
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K6",
+          "w": 650
+         },
+         {
+          "a": "K22",
+          "w": 650,
+          "only": "poison hand (Vilehand, Castle Masanaga)"
+         },
+         {
+          "a": "K5",
+          "w": 350
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "4th deflect exchange in a row?",
+     "ken": true,
+     "kids": [
+      [
+       "below half HP",
+       {
+        "pick": [
+         {
+          "a": "K10",
+          "w": 100
+         },
+         {
+          "a": "K40",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "K40"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Which recoil?",
+     "ken": true,
+     "kids": [
+      [
+       "you deflected him, weak, right (a8700)",
+       {
+        "pick": [
+         {
+          "a": "K2",
+          "w": 300,
+          "only": "within 2 m"
+         },
+         {
+          "a": "K16",
+          "w": 200
+         },
+         {
+          "a": "K3",
+          "w": 100
+         },
+         {
+          "a": "K8",
+          "w": 100,
+          "only": "within 2 m"
+         }
+        ]
+       }
+      ],
+      [
+       "you deflected him, strong, right (a8600)",
+       {
+        "pick": [
+         {
+          "a": "K18",
+          "w": 300
+         },
+         {
+          "a": "K24",
+          "w": 300
+         },
+         {
+          "a": "K11",
+          "w": 200
+         },
+         {
+          "a": "K10",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "you deflected him, weak, left (a8701)",
+       {
+        "pick": [
+         {
+          "a": "K4",
+          "w": 300
+         },
+         {
+          "a": "K2",
+          "w": 200,
+          "only": "within 2 m"
+         }
+        ]
+       }
+      ],
+      [
+       "you deflected him, strong, left (a8601)",
+       {
+        "pick": [
+         {
+          "a": "K24",
+          "w": 300
+         },
+         {
+          "a": "K19",
+          "w": 100
+         },
+         {
+          "a": "K10",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "he deflected you, weak, right (a8501)",
+       {
+        "pick": [
+         {
+          "a": "K41",
+          "w": 10000,
+          "only": "his hound within 30 m"
+         },
+         {
+          "a": "K2",
+          "w": 200,
+          "only": "within 2 m"
+         },
+         {
+          "a": "K3",
+          "w": 200
+         },
+         {
+          "a": "K8",
+          "w": 200,
+          "only": "within 2 m"
+         }
+        ]
+       }
+      ],
+      [
+       "he deflected you, weak, left (a8500)",
+       {
+        "pick": [
+         {
+          "a": "K41",
+          "w": 10000,
+          "only": "his hound within 30 m"
+         },
+         {
+          "a": "K4",
+          "w": 300
+         },
+         {
+          "a": "K2",
+          "w": 200,
+          "only": "within 2 m"
+         }
+        ]
+       }
+      ],
+      [
+       "weak special, right (a8702)",
+       {
+        "pick": [
+         {
+          "a": "K2",
+          "w": 300,
+          "only": "within 2 m"
+         },
+         {
+          "a": "K3",
+          "w": 200
+         }
+        ]
+       }
+      ],
+      [
+       "strong special, right (a8602)",
+       {
+        "pick": [
+         {
+          "a": "K18",
+          "w": 300
+         },
+         {
+          "a": "K24",
+          "w": 300
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "Your attack is about to land?",
+      "kids": [
+       [
+        "50%",
+        {
+         "pick": [
+          {
+           "a": "a3102"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You hit him?",
+      "kids": [
+       [
+        "50%, room behind, no backstep in 6 s",
+        {
+         "pick": [
+          {
+           "a": "a5201"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Poison-hand stance, you within 3.8 m or 5.5 m+?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3023"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "One of his attacks ends (5029), you 3–9 m away?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3018",
+           "w": 50
+          },
+          {
+           "a": "a3003",
+           "w": 50
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You use an item?",
+      "kids": [
+       [
+        "< 2.5 m",
+        {
+         "pick": [
+          {
+           "a": "a3000"
+          }
+         ]
+        }
+       ],
+       [
+        "2.5–5 m",
+        {
+         "pick": [
+          {
+           "a": "a3018"
+          }
+         ]
+        }
+       ],
+       [
+        "5 m+, poison hand, close enough",
+        {
+         "pick": [
+          {
+           "a": "a3026"
+          }
+         ]
+        }
+       ],
+       [
+        "further",
+        {
+         "note": "Picks a new action at once"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A shuriken hits him?",
+      "kids": [
+       [
+        "facing you",
+        {
+         "pick": [
+          {
+           "a": "a3100"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

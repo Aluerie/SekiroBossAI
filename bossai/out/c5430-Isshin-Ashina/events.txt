@@ -1,0 +1,825 @@
+Starting SpEffects (NpcParam spEffectID0-31):
+  54300000:
+    200030 アニメIDオフセット[0]00_000000
+    200004 AI状態_発見/戦闘
+    221000 パリィ割り込みランクA
+    200080 忍殺時体液タイプ_通常
+    230611 敵回し_敵回しVFX_橙_中
+    5320 常駐ダメージアニメ変化【NTC標準】
+    5375 SA時ダメージアニメ変化【蹴りのみ有効】
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    241200 【共通AI分岐】ボス
+    200051 行動パターン変化1
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    230616 敵回し_敵回しVFX_金_中
+    220081 灰袋無効(永続)
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    3540140 【NTC】蘇った剣聖_病床の剣聖_SFX判定
+    300605 HP80%以下で体幹性能DOWN　（体幹エリート用）
+    300606 HP60%以下で体幹性能DOWN　（体幹エリート用）
+    300607 HP40%以下で体幹性能DOWN　（体幹エリート用）
+  54300080:
+    200030 アニメIDオフセット[0]00_000000
+    221000 パリィ割り込みランクA
+    200080 忍殺時体液タイプ_通常
+    30201 【会話】ダメージ完全無効_無抵抗NPC用
+    5375 SA時ダメージアニメ変化【蹴りのみ有効】
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    230630 敵回し_無効（常駐）
+    241200 【共通AI分岐】ボス
+    200051 行動パターン変化1
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    3540140 【NTC】蘇った剣聖_病床の剣聖_SFX判定
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  54300180:
+    200030 アニメIDオフセット[0]00_000000
+    221000 パリィ割り込みランクA
+    200080 忍殺時体液タイプ_通常
+    30201 【会話】ダメージ完全無効_無抵抗NPC用
+    5375 SA時ダメージアニメ変化【蹴りのみ有効】
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    230630 敵回し_無効（常駐）
+    241200 【共通AI分岐】ボス
+    200051 行動パターン変化1
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    3540140 【NTC】蘇った剣聖_病床の剣聖_SFX判定
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  54301080:
+    200030 アニメIDオフセット[0]00_000000
+    221000 パリィ割り込みランクA
+    200080 忍殺時体液タイプ_通常
+    30201 【会話】ダメージ完全無効_無抵抗NPC用
+    5375 SA時ダメージアニメ変化【蹴りのみ有効】
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    230630 敵回し_無効（常駐）
+    241200 【共通AI分岐】ボス
+    200051 行動パターン変化1
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    3540140 【NTC】蘇った剣聖_病床の剣聖_SFX判定
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  54302080:
+    200030 アニメIDオフセット[0]00_000000
+    221000 パリィ割り込みランクA
+    200080 忍殺時体液タイプ_通常
+    30201 【会話】ダメージ完全無効_無抵抗NPC用
+    5375 SA時ダメージアニメ変化【蹴りのみ有効】
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    230630 敵回し_無効（常駐）
+    241200 【共通AI分岐】ボス
+    200051 行動パターン変化1
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    3540140 【NTC】蘇った剣聖_病床の剣聖_SFX判定
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  54309000:
+    200030 アニメIDオフセット[0]00_000000
+    200004 AI状態_発見/戦闘
+    221000 パリィ割り込みランクA
+    200080 忍殺時体液タイプ_通常
+    230611 敵回し_敵回しVFX_橙_中
+    5320 常駐ダメージアニメ変化【NTC標準】
+    5375 SA時ダメージアニメ変化【蹴りのみ有効】
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    241200 【共通AI分岐】ボス
+    200051 行動パターン変化1
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    230616 敵回し_敵回しVFX_金_中
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    3540140 【NTC】蘇った剣聖_病床の剣聖_SFX判定
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+
+Map events that name him (entity 1100707, 1110705, 1110713, 1110920), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m11_01_00_00 event 11110100
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 1; Target Event Flag ID: 0
+    1  Set Character Backread State  Entity ID: 1110715; Removed: 1
+    2  Set Character Backread State  Entity ID: 1110850; Removed: 1
+    3  Set Character Backread State  Entity ID: 1110900; Removed: 1
+    4  Set Character Backread State  Entity ID: 1110920 (him); Removed: 1
+    5  END Unconditionally  Execution End Type: 0
+    6  Label 0  
+    7  IF Event Flag  Result Condition Group: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9316
+    8  Set SpEffect  Entity ID: 10000; SpEffect ID: 4700 ワープ禁止
+    9  Set SpEffect  Entity ID: 10000; SpEffect ID: 4701 アイテム使用リクエスト不可
+   10  Set Character Invincibility  Entity ID: 10000; Disabled/Enabled: 1
+   11  Set Event Flag  Event Flag ID: 8305; Flag State: 0
+   12  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11110101
+   13  WAIT Fixed Time (Seconds)  Time (Seconds): 7
+   14  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 11110101
+   15  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   16  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   17  Set Character Invincibility  Entity ID: 10000; Disabled/Enabled: 1
+   18  Set Menu Fade  Fade: 1; Fade Time (s): 0.5
+   19  Set SpEffect  Entity ID: 10000; SpEffect ID: 4702 全操作禁止
+   20  WAIT Fixed Time (Seconds)  Time (Seconds): 0.4
+   21  Set Character Backread State  Entity ID: 1110715; Removed: 0
+   22  Set Character Backread State  Entity ID: 1110850; Removed: 0
+   23  Set Character Backread State  Entity ID: 1110920 (him); Removed: 0
+   24  Set Event Flag  Event Flag ID: 11110101; Flag State: 1
+   25  Set Event Flag  Event Flag ID: 8305; Flag State: 1
+   26  Force Animation Playback  Entity ID: 8901000; Animation ID: 100; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   27  Activate Map Part  Map Part Entity ID: 8907100; State: 1
+   28  Activate Map Part  Map Part Entity ID: 8907000; State: 0
+   29  Activate Map Part  Map Part Entity ID: 8907010; State: 0
+   30  Activate Map Part  Map Part Entity ID: 8907015; State: 0
+   31  Activate Map Part  Map Part Entity ID: 8907020; State: 0
+   32  Activate Map Part  Map Part Entity ID: 8907030; State: 0
+   33  Activate Map Part  Map Part Entity ID: 8907040; State: 0
+   34  Activate Map Part  Map Part Entity ID: 8907050; State: 0
+   35  Activate Map Part  Map Part Entity ID: 8907060; State: 0
+   36  Activate Map Part  Map Part Entity ID: 8907070; State: 0
+   37  Activate Map Part  Map Part Entity ID: 8907075; State: 0
+   38  Activate Map Part  Map Part Entity ID: 8907080; State: 0
+   39  Activate Map Part  Map Part Entity ID: 8907085; State: 0
+   40  Activate Map Part  Map Part Entity ID: 8907090; State: 0
+   41  Set Area Gparam Sub ID  Area ID: 11; Block ID: 1; Gparam Sub ID: 0; Change Time (s): 0
+   42  Delete Map SFX  Entity ID: 1114419; Only Delete Root: 0
+   43  Set Lighting + UNKNOWN  Time of Day: 5; Unknown: 0
+   44  Set Area Envmap  Envmap ID: 4
+   45  WAIT Fixed Time (Frames)  Time (Frames): 1
+   46  Set Menu Fade  Fade: 0; Fade Time (s): 0.5
+   47  Play Cutscene and Warp Player With Lighting 2002[13]  Cutscene ID: 11010070; Playback Method: 16; Point Entity ID: 1112812; Area ID: 11; Block ID: 1; Player Entity ID: 10000; Time of Day: 3; Desired State: 1
+   48  Clear SpEffect  Entity ID: 10000; SpEffect ID: 4700 ワープ禁止
+   49  Clear SpEffect  Entity ID: 10000; SpEffect ID: 4701 アイテム使用リクエスト不可
+   50  Clear SpEffect  Entity ID: 10000; SpEffect ID: 4702 全操作禁止
+   51  Set Character Invincibility  Entity ID: 10000; Disabled/Enabled: 0
+   52  Set Lighting + UNKNOWN  Time of Day: 1; Unknown: 0
+   53  IF Ongoing Cutscene Finished  Result Condition Group: 0; Cutscene ID: 11010070
+   54  Set Event Flag  Event Flag ID: 9530; Flag State: 1
+   55  WAIT Fixed Time (Frames)  Time (Frames): 1
+   56  Set Event Flag  Event Flag ID: 8305; Flag State: 0
+   57  (De)activate Object  Target Object Entity ID: 1111952; State: 1
+   58  Change Character Enable State  Entity ID: 1110952; Disabled/Enabled: 1
+   59  Set Character Backread State  Entity ID: 1110715; Removed: 1
+   60  Set Character Backread State  Entity ID: 1110850; Removed: 1
+   61  Set Character Backread State  Entity ID: 1110920 (him); Removed: 1
+   62  Set Event Flag  Event Flag ID: 6900; Flag State: 0
+   63  Set Event Flag  Event Flag ID: 6901; Flag State: 1
+   64  Award Item Lot  Item Lot ID: 54300000
+   65  Disable Loading Screen Tips  Should Be Disabled: 1
+   66  Set Event Flag  Event Flag ID: 23; Flag State: 1
+   67  Set Event Flag  Event Flag ID: 6833; Flag State: 1
+   68  Award Achievement  Achievement ID: 12
+   69  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 6911
+   70  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6912
+   71  Set Event Flag  Event Flag ID: 6912; Flag State: 1
+   72  END Unconditionally  Execution End Type: 0
+   73  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6913
+   74  Set Event Flag  Event Flag ID: 6913; Flag State: 1
+   75  END Unconditionally  Execution End Type: 0
+   76  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6914
+   77  Set Event Flag  Event Flag ID: 6914; Flag State: 1
+   78  END Unconditionally  Execution End Type: 0
+   79  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6915
+   80  Set Event Flag  Event Flag ID: 6915; Flag State: 1
+   81  END Unconditionally  Execution End Type: 0
+   82  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6916
+   83  Set Event Flag  Event Flag ID: 6916; Flag State: 1
+   84  END Unconditionally  Execution End Type: 0
+   85  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6917
+   86  Set Event Flag  Event Flag ID: 6917; Flag State: 1
+   87  END Unconditionally  Execution End Type: 0
+   88  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6918
+   89  Set Event Flag  Event Flag ID: 6918; Flag State: 1
+   90  END Unconditionally  Execution End Type: 0
+   91  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6919
+   92  Set Event Flag  Event Flag ID: 6919; Flag State: 1
+   93  END Unconditionally  Execution End Type: 0
+
+== m11_01_00_00 event 11115920
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9316
+    1  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1110920 (him); SpEffect ID: 201000 イベント制御_ボスBGM停止; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 1110920 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    4  Set Event Flag  Event Flag ID: 11110920; Flag State: 1
+    5  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1110920 (him); Event Message ID: 50; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  Force Character Death  Entity ID: 1110920 (him); Should Receive Souls: 1
+    7  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    8  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+    9  Handle Boss Defeat  Entity ID: 1110920 (him)
+   10  Award Achievement  Achievement ID: 30
+   11  Set Event Flag  Event Flag ID: 9316; Flag State: 1
+   12  Set Event Flag  Event Flag ID: 6816; Flag State: 1
+   13  Set Event Flag  Event Flag ID: 11115929; Flag State: 0
+   14  Set Event Flag  Event Flag ID: 9316; Flag State: 1
+   15  Set Event Flag  Event Flag ID: 6816; Flag State: 1
+   16  Set Event Flag  Event Flag ID: 11110920; Flag State: 1
+   17  Set Event Flag  Event Flag ID: 11115722; Flag State: 0
+   18  Set Area CameraSetParam SubID  CameraSetParam SubID: -1
+   19  Set Event Flag  Event Flag ID: 1299; Flag State: 1
+
+== m11_01_00_00 event 11115930
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 9316
+    1  Change Character Enable State  Entity ID: 1110920 (him); Disabled/Enabled: 0
+    2  Set Character Animation State  Entity ID: 1110920 (him); Disabled/Enabled: 0
+    3  Set Character Backread State  Entity ID: 1110920 (him); Removed: 1
+    4  Set Character Backread State  Entity ID: 1110921; Removed: 1
+    5  Force Character Death  Entity ID: 1110920 (him); Should Receive Souls: 0
+    6  Set Event Flag  Event Flag ID: 11115929; Flag State: 0
+    7  END Unconditionally  Execution End Type: 0
+    8  Label 0  
+    9  Change Character Enable State  Entity ID: 1110920 (him); Disabled/Enabled: 0
+   10  Set Character Animation State  Entity ID: 1110920 (him); Disabled/Enabled: 0
+   11  Set Character Backread State  Entity ID: 1110920 (him); Removed: 1
+   12  Set Character Backread State  Entity ID: 1110921; Removed: 1
+   13  Set Event Flag  Event Flag ID: 11115929; Flag State: 0
+   14  IF In/Outside Area  Result Condition Group: 2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1112811; Number of Target Characters: 1
+   15  IF Player Standing On Hit  Result Condition Group: -1; Hit Entity ID: 1114801
+   16  IF Player Standing On Hit  Result Condition Group: -1; Hit Entity ID: 1114802
+   17  IF Player Standing On Hit  Result Condition Group: -1; Hit Entity ID: 1114803
+   18  IF Player Standing On Hit  Result Condition Group: -1; Hit Entity ID: 1114804
+   19  IF Condition Group  Result Condition Group: 2; Desired Condition Group State: 1; Target Condition Group: -1
+   20  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11115900
+   21  IF Character HP Value  Result Condition Group: 2; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   22  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+   23  Set Menu Fade  Fade: 1; Fade Time (s): 0.5
+   24  WAIT Fixed Time (Seconds)  Time (Seconds): 0.6
+   25  Set Character Backread State  Entity ID: 1110920 (him); Removed: 0
+   26  Set Character Backread State  Entity ID: 1110921; Removed: 0
+   27  Delete Map SFX  Entity ID: 1114837; Only Delete Root: 0
+   28  Delete Map SFX  Entity ID: 1114838; Only Delete Root: 0
+   29  Delete Map SFX  Entity ID: 1114839; Only Delete Root: 0
+   30  Set Menu Fade  Fade: 0; Fade Time (s): 0.5
+   31  Play Cutscene and Warp Player  Cutscene ID: 11010080; Playback Method: 16; Point Entity ID: 1112812; Area ID: 11; Block ID: 1; Player Entity ID: 10000
+   32  IF Ongoing Cutscene Finished  Result Condition Group: 0; Cutscene ID: 11010080
+   33  Set Event Flag  Event Flag ID: 11110809; Flag State: 1
+   34  Set Character Backread State  Entity ID: 1110900; Removed: 1
+   35  Set Character Backread State  Entity ID: 1110850; Removed: 1
+   36  Batch Set Event Flags  Event Flag ID Start: 1280; Event Flag ID End: 1294; Flag State: 0
+   37  Set Event Flag  Event Flag ID: 1290; Flag State: 1
+   38  Batch Set Event Flags  Event Flag ID Start: 1295; Event Flag ID End: 1296; Flag State: 0
+   39  Set Event Flag  Event Flag ID: 1296; Flag State: 1
+   40  Set Event Flag  Event Flag ID: 11115921; Flag State: 1
+   41  Set Event Flag  Event Flag ID: 11115929; Flag State: 1
+   42  Set Character Animation State  Entity ID: 1110920 (him); Disabled/Enabled: 1
+   43  Change Character Enable State  Entity ID: 1110920 (him); Disabled/Enabled: 1
+   44  Set Character Backread State  Entity ID: 1110920 (him); Removed: 0
+   45  Set Network Update Rate  Entity ID: 1110920 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   46  Set Character HP Bar Display  Entity ID: 1110920 (him); Disabled/Enabled: 0
+   47  Set Character AI State  Entity ID: 1110920 (him); Disabled/Enabled: 1
+   48  Request Character AI Re-plan  Entity ID: 1110920 (him)
+   49  Set Area CameraSetParam SubID  CameraSetParam SubID: 510
+   50  Set Lighting + UNKNOWN  Time of Day: 4; Unknown: 0
+   51  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   52  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 1110920 (him); Slot Number: 0; Name ID: 905401
+
+== m11_01_00_00 event 11115932
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9316
+    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 1110920 (him); Comparison Type: 0; Target Number of Health Bars: 1; Number of Target Characters: 1
+    2  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+    3  Set Event Flag  Event Flag ID: 11115922; Flag State: 1
+
+== m11_01_00_00 event 11115941
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 9316
+    1  END Unconditionally  Execution End Type: 0
+    2  Label 0  
+    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1110920 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    4  IF Character Has Event Message (New)  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8300
+    6  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    7  EzState Instruction Request  Entity ID: 1110920 (him); Command: 20200; Slot: 1
+    8  EzState Instruction Request  Entity ID: 10000; Command: 710206; Slot: 1
+    9  IF Character Has Event Message (New)  Result Condition Group: 0; Target Entity ID: 10000; Event Message ID: 10; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   10  END Unconditionally  Execution End Type: 1
+
+== m11_01_00_00 event 11115942
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9316
+    1  Set Character Immortality  Entity ID: 1110920 (him); Disabled/Enabled: 1
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1110920 (him); Event Message ID: 40; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set Character Immortality  Entity ID: 1110920 (him); Disabled/Enabled: 0
+    4  END Unconditionally  Execution End Type: 0
+
+== m11_01_00_00 event 11115944
+    0  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 1; Target Event Flag Type: 2; Target Event Flag ID: 0
+    1  Create Bullet Owner  Entity ID: 1110921
+    2  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1110920 (him); SpEffect ID: 3540510 【NTC】蘇った剣聖_病床：炎弾丸発射イベント発火用; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112960; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    4  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112961; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    5  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112962; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    6  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112963; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    7  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112964; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    8  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112965; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    9  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112966; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   10  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112967; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   11  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112968; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   12  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112969; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   13  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112970; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   14  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112971; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   15  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112972; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   16  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112973; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   17  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112974; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   18  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112975; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   19  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112976; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   20  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112977; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   21  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112978; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   22  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112979; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   23  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112980; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   24  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112981; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   25  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112982; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   26  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112983; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   27  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112984; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   28  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112985; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   29  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112986; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   30  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112987; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   31  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112988; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   32  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112989; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   33  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112990; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   34  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112991; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   35  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112992; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   36  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112993; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   37  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112994; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   38  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+   39  Set Event Flag  Event Flag ID: 11115944; Flag State: 1
+   40  END Unconditionally  Execution End Type: 1
+
+== m11_01_54_10 event 50
+    0  Set Character Backread State  Entity ID: 1110920 (him); Removed: 0
+    1  Set Character Animation State  Entity ID: 1110920 (him); Disabled/Enabled: 1
+    2  Change Character Enable State  Entity ID: 1110920 (him); Disabled/Enabled: 1
+    3  Initialize Event  Event Slot ID: 0; Event ID: 11115200; Parameters: [0]
+    4  Initialize Event  Event Slot ID: 0; Event ID: 11115205; Parameters: [0]
+    5  Change Character Enable State  Entity ID: 1700953; Disabled/Enabled: 0
+    6  (De)activate Object  Target Object Entity ID: 1701953; State: 0
+    7  Set Event Flag  Event Flag ID: 6000; Flag State: 0
+    8  Set Event Flag  Event Flag ID: 6001; Flag State: 1
+
+== m11_01_54_10 event 11115201
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 2; Target Event Flag ID: 0
+    1  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    2  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7000 成長ドーピング：隠し牢（チュートリアル）_デフォ
+    3  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7010 成長ドーピング：城下_朝
+    4  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7011 成長ドーピング：城下_昼
+    5  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7012 成長ドーピング：城下_夕
+    6  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7013 成長ドーピング：城下_夜
+    7  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7014 成長ドーピング：城下_鐘宵
+    8  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7020 成長ドーピング：武家屋敷前半_デフォ
+    9  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7024 成長ドーピング：武家屋敷前半_鐘宵
+   10  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7030 成長ドーピング：武家屋敷後半_朝
+   11  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7031 成長ドーピング：武家屋敷後半_昼
+   12  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7032 成長ドーピング：武家屋敷後半_夕
+   13  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7033 成長ドーピング：武家屋敷後半_夜
+   14  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7034 成長ドーピング：武家屋敷後半_鐘宵
+   15  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7040 成長ドーピング：本城_朝
+   16  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7041 成長ドーピング：本城_昼
+   17  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7042 成長ドーピング：本城_夕
+   18  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7043 成長ドーピング：本城_夜
+   19  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7044 成長ドーピング：本城_鐘宵
+   20  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7050 成長ドーピング：隠し牢_朝
+   21  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7051 成長ドーピング：隠し牢_昼
+   22  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7052 成長ドーピング：隠し牢_夕
+   23  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7053 成長ドーピング：隠し牢_夜
+   24  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7054 成長ドーピング：隠し牢_鐘宵
+   25  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7060 成長ドーピング：地下牢_朝
+   26  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7061 成長ドーピング：地下牢_昼
+   27  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7062 成長ドーピング：地下牢_夕
+   28  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7063 成長ドーピング：地下牢_夜
+   29  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7064 成長ドーピング：地下牢_鐘宵
+   30  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7070 成長ドーピング：寺_朝
+   31  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7071 成長ドーピング：寺_昼
+   32  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7072 成長ドーピング：寺_夕
+   33  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7073 成長ドーピング：寺_夜
+   34  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7074 成長ドーピング：寺_鐘宵
+   35  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7080 成長ドーピング：渓谷_朝
+   36  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7081 成長ドーピング：渓谷_昼
+   37  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7082 成長ドーピング：渓谷_夕
+   38  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7083 成長ドーピング：渓谷_夜
+   39  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7084 成長ドーピング：渓谷_鐘宵
+   40  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7090 成長ドーピング：渓谷下層_朝
+   41  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7091 成長ドーピング：渓谷下層_昼
+   42  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7092 成長ドーピング：渓谷下層_夕
+   43  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7093 成長ドーピング：渓谷下層_夜
+   44  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7094 成長ドーピング：渓谷下層_鐘宵
+   45  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7100 成長ドーピング：病み村_朝
+   46  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7101 成長ドーピング：病み村_昼
+   47  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7102 成長ドーピング：病み村_夕
+   48  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7103 成長ドーピング：病み村_夜
+   49  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7104 成長ドーピング：病み村_鐘宵
+   50  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7110 成長ドーピング：本城（忍軍襲来）_デフォ
+   51  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7114 成長ドーピング：本城（忍軍襲来）_鐘宵
+   52  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7120 成長ドーピング：武家屋敷（真相編）_デフォ
+   53  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7124 成長ドーピング：武家屋敷（真相編）_鐘宵
+   54  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7130 成長ドーピング：水没都_デフォ
+   55  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7134 成長ドーピング：水没都_鐘宵
+   56  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7140 成長ドーピング：本城（徳川襲来）_デフォ
+   57  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7144 成長ドーピング：本城（徳川襲来）_鐘宵
+   58  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7150 成長ドーピング：隠し牢（徳川襲来）_デフォ
+   59  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7154 成長ドーピング：隠し牢（徳川襲来）_鐘宵
+   60  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7160 成長ドーピング：城下（徳川襲来）_デフォ
+   61  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7164 成長ドーピング：城下（徳川襲来）_鐘宵
+   62  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7170 成長ドーピング：ゲーム終了_デフォ
+   63  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7174 成長ドーピング：ゲーム終了_鐘宵
+   64  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7500 周回ドーピング00：隠し牢（チュートリアル）_デフォ
+   65  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7510 周回ドーピング00：城下_朝
+   66  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7511 周回ドーピング00：城下_昼
+   67  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7512 周回ドーピング00：城下_夕
+   68  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7513 周回ドーピング00：城下_夜
+   69  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7514 周回ドーピング00：城下_鐘宵
+   70  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7520 周回ドーピング00：武家屋敷前半_デフォ
+   71  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7524 周回ドーピング00：武家屋敷前半_鐘宵
+   72  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7530 周回ドーピング00：武家屋敷後半_朝
+   73  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7531 周回ドーピング00：武家屋敷後半_昼
+   74  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7532 周回ドーピング00：武家屋敷後半_夕
+   75  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7533 周回ドーピング00：武家屋敷後半_夜
+   76  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7534 周回ドーピング00：武家屋敷後半_鐘宵
+   77  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7540 周回ドーピング00：本城_朝
+   78  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7541 周回ドーピング00：本城_昼
+   79  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7542 周回ドーピング00：本城_夕
+   80  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7543 周回ドーピング00：本城_夜
+   81  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7544 周回ドーピング00：本城_鐘宵
+   82  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7550 周回ドーピング00：隠し牢_朝
+   83  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7551 周回ドーピング00：隠し牢_昼
+   84  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7552 周回ドーピング00：隠し牢_夕
+   85  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7553 周回ドーピング00：隠し牢_夜
+   86  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7554 周回ドーピング00：隠し牢_鐘宵
+   87  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7560 周回ドーピング00：地下牢_朝
+   88  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7561 周回ドーピング00：地下牢_昼
+   89  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7562 周回ドーピング00：地下牢_夕
+   90  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7563 周回ドーピング00：地下牢_夜
+   91  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7564 周回ドーピング00：地下牢_鐘宵
+   92  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7570 周回ドーピング00：寺_朝
+   93  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7571 周回ドーピング00：寺_昼
+   94  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7572 周回ドーピング00：寺_夕
+   95  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7573 周回ドーピング00：寺_夜
+   96  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7574 周回ドーピング00：寺_鐘宵
+   97  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7580 周回ドーピング00：渓谷_朝
+   98  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7581 周回ドーピング00：渓谷_昼
+   99  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7582 周回ドーピング00：渓谷_夕
+  100  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7583 周回ドーピング00：渓谷_夜
+  101  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7584 周回ドーピング00：渓谷_鐘宵
+  102  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7590 周回ドーピング00：渓谷下層_朝
+  103  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7591 周回ドーピング00：渓谷下層_昼
+  104  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7592 周回ドーピング00：渓谷下層_夕
+  105  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7593 周回ドーピング00：渓谷下層_夜
+  106  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7594 周回ドーピング00：渓谷下層_鐘宵
+  107  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7600 周回ドーピング00：病み村_朝
+  108  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7601 周回ドーピング00：病み村_昼
+  109  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7602 周回ドーピング00：病み村_夕
+  110  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7603 周回ドーピング00：病み村_夜
+  111  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7604 周回ドーピング00：病み村_鐘宵
+  112  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7610 周回ドーピング00：本城（忍軍襲来）_デフォ
+  113  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7614 周回ドーピング00：本城（忍軍襲来）_鐘宵
+  114  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7620 周回ドーピング00：武家屋敷_真相編_デフォ
+  115  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7624 周回ドーピング00：武家屋敷_真相編_鐘宵
+  116  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7630 周回ドーピング00：水没都_デフォ
+  117  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7634 周回ドーピング00：水没都_鐘宵
+  118  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7640 周回ドーピング00：本城（徳川襲来）_デフォ
+  119  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7644 周回ドーピング00：本城（徳川襲来）_鐘宵
+  120  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7650 周回ドーピング00：隠し牢（徳川襲来）_デフォ
+  121  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7654 周回ドーピング00：隠し牢（徳川襲来）_鐘宵
+  122  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7660 周回ドーピング00：城下（徳川襲来）_デフォ
+  123  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7664 周回ドーピング00：城下（徳川襲来）_鐘宵
+  124  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7670 周回ドーピング00：ゲーム終了_デフォ
+  125  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7674 周回ドーピング00：ゲーム終了_鐘宵
+  126  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7700 成長ドーピング：隠し牢（チュートリアル）_1周目ハードモード_デフォ
+  127  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7710 成長ドーピング：城下_1周目ハードモード_朝
+  128  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7711 成長ドーピング：城下_1周目ハードモード_昼
+  129  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7712 成長ドーピング：城下_1周目ハードモード_夕
+  130  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7713 成長ドーピング：城下_1周目ハードモード_夜
+  131  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7714 成長ドーピング：城下_1周目ハードモード_鐘宵
+  132  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7720 成長ドーピング：武家屋敷前半_1周目ハードモード_デフォ
+  133  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7724 成長ドーピング：武家屋敷前半_1周目ハードモード_鐘宵
+  134  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7730 成長ドーピング：武家屋敷後半_1周目ハードモード_朝
+  135  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7731 成長ドーピング：武家屋敷後半_1周目ハードモード_昼
+  136  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7732 成長ドーピング：武家屋敷後半_1周目ハードモード_夕
+  137  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7733 成長ドーピング：武家屋敷後半_1周目ハードモード_夜
+  138  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7734 成長ドーピング：武家屋敷後半_1周目ハードモード_鐘宵
+  139  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7740 成長ドーピング：本城_1周目ハードモード_朝
+  140  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7741 成長ドーピング：本城_1周目ハードモード_昼
+  141  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7742 成長ドーピング：本城_1周目ハードモード_夕
+  142  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7743 成長ドーピング：本城_1周目ハードモード_夜
+  143  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7744 成長ドーピング：本城_1周目ハードモード_鐘宵
+  144  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7750 成長ドーピング：隠し牢_1周目ハードモード_朝
+  145  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7751 成長ドーピング：隠し牢_1周目ハードモード_昼
+  146  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7752 成長ドーピング：隠し牢_1周目ハードモード_夕
+  147  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7753 成長ドーピング：隠し牢_1周目ハードモード_夜
+  148  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7754 成長ドーピング：隠し牢_1周目ハードモード_鐘宵
+  149  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7760 成長ドーピング：地下牢_1周目ハードモード_朝
+  150  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7761 成長ドーピング：地下牢_1周目ハードモード_昼
+  151  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7762 成長ドーピング：地下牢_1周目ハードモード_夕
+  152  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7763 成長ドーピング：地下牢_1周目ハードモード_夜
+  153  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7764 成長ドーピング：地下牢_1周目ハードモード_鐘宵
+  154  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7770 成長ドーピング：寺_1周目ハードモード_朝
+  155  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7771 成長ドーピング：寺_1周目ハードモード_昼
+  156  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7772 成長ドーピング：寺_1周目ハードモード_夕
+  157  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7773 成長ドーピング：寺_1周目ハードモード_夜
+  158  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7774 成長ドーピング：寺_1周目ハードモード_鐘宵
+  159  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7780 成長ドーピング：渓谷_1周目ハードモード_朝
+  160  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7781 成長ドーピング：渓谷_1周目ハードモード_昼
+  161  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7782 成長ドーピング：渓谷_1周目ハードモード_夕
+  162  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7783 成長ドーピング：渓谷_1周目ハードモード_夜
+  163  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7784 成長ドーピング：渓谷_1周目ハードモード_鐘宵
+  164  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7790 成長ドーピング：渓谷下層_1周目ハードモード_朝
+  165  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7791 成長ドーピング：渓谷下層_1周目ハードモード_昼
+  166  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7792 成長ドーピング：渓谷下層_1周目ハードモード_夕
+  167  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7793 成長ドーピング：渓谷下層_1周目ハードモード_夜
+  168  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7794 成長ドーピング：渓谷下層_1周目ハードモード_鐘宵
+  169  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7800 成長ドーピング：病み村_1周目ハードモード_朝
+  170  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7801 成長ドーピング：病み村_1周目ハードモード_昼
+  171  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7802 成長ドーピング：病み村_1周目ハードモード_夕
+  172  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7803 成長ドーピング：病み村_1周目ハードモード_夜
+  173  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7804 成長ドーピング：病み村_1周目ハードモード_鐘宵
+  174  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7810 成長ドーピング：本城（忍軍襲来）_1周目ハードモード_デフォ
+  175  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7814 成長ドーピング：本城（忍軍襲来）_1周目ハードモード_鐘宵
+  176  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7820 成長ドーピング：武家屋敷（真相編）_1周目ハードモード_デフォ
+  177  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7824 成長ドーピング：武家屋敷（真相編）_1周目ハードモード_鐘宵
+  178  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7830 成長ドーピング：水没都_1周目ハードモード_デフォ
+  179  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7834 成長ドーピング：水没都_1周目ハードモード_鐘宵
+  180  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7840 成長ドーピング：本城（徳川襲来）_1周目ハードモード_デフォ
+  181  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7844 成長ドーピング：本城（徳川襲来）_1周目ハードモード_鐘宵
+  182  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7850 成長ドーピング：隠し牢（徳川襲来）_1周目ハードモード_デフォ
+  183  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7854 成長ドーピング：隠し牢（徳川襲来）_1周目ハードモード_鐘宵
+  184  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7860 成長ドーピング：城下（徳川襲来）_1周目ハードモード_デフォ
+  185  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7864 成長ドーピング：城下（徳川襲来）_1周目ハードモード_鐘宵
+  186  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7870 成長ドーピング：ゲーム終了_1周目ハードモード_デフォ
+  187  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7874 成長ドーピング：ゲーム終了_1周目ハードモード_鐘宵
+  188  Clear SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7903 ハードモード補正_ボス
+  189  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2310
+  190  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2330
+  191  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2340
+  192  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2350
+  193  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: -1
+  194  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6911
+  195  IF Player Has/Doesn't Have Item  Result Condition Group: 1; Item Type: 3; Item ID: 3730; Desired Possession State: 1
+  196  GOTO IF Condition Group State (Uncompiled)  Label: 2; Desired Condition Group State: 1; Target Condition Group: 1
+  197  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6911
+  198  GOTO IF Condition Group State (Uncompiled)  Label: 3; Desired Condition Group State: 1; Target Condition Group: 2
+  199  IF Player Has/Doesn't Have Item  Result Condition Group: 3; Item Type: 3; Item ID: 3730; Desired Possession State: 1
+  200  GOTO IF Condition Group State (Uncompiled)  Label: 4; Desired Condition Group State: 1; Target Condition Group: 3
+  201  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7986 成長ドーピング：本編での連戦ボス_全モード共用_デフォ
+  202  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7994 周回ドーピング00：全連戦本編での連戦ボス用_デフォ
+  203  GOTO Unconditionally  Label: 1
+  204  Label 2  
+  205  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7987 成長ドーピング：本編での連戦ボス_全モード共用_ハードモード_鐘宵
+  206  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7995 周回ドーピング00：全連戦用_ハードモード本編での連戦ボス用_鐘宵
+  207  GOTO Unconditionally  Label: 1
+  208  Label 3  
+  209  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7988 成長ドーピング：本編での連戦ボス_全モード共用_ハードモード_デフォ
+  210  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7996 周回ドーピング00：全連戦用_ハードモード本編での連戦ボス用_デフォ
+  211  GOTO Unconditionally  Label: 1
+  212  Label 4  
+  213  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7989 成長ドーピング：本編での連戦ボス_全モード共用__鐘宵
+  214  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7997 周回ドーピング00：全連戦用本編での連戦ボス用_鐘宵
+  215  GOTO Unconditionally  Label: 1
+  216  Label 0  
+  217  IF Event Flag  Result Condition Group: 4; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6911
+  218  IF Player Has/Doesn't Have Item  Result Condition Group: 4; Item Type: 3; Item ID: 3730; Desired Possession State: 1
+  219  GOTO IF Condition Group State (Uncompiled)  Label: 5; Desired Condition Group State: 1; Target Condition Group: 4
+  220  IF Event Flag  Result Condition Group: 5; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6911
+  221  GOTO IF Condition Group State (Uncompiled)  Label: 6; Desired Condition Group State: 1; Target Condition Group: 5
+  222  IF Player Has/Doesn't Have Item  Result Condition Group: 6; Item Type: 3; Item ID: 3730; Desired Possession State: 1
+  223  GOTO IF Condition Group State (Uncompiled)  Label: 7; Desired Condition Group State: 1; Target Condition Group: 6
+  224  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7986 成長ドーピング：本編での連戦ボス_全モード共用_デフォ
+  225  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7990 周回ドーピング00：単発再戦＋ストーリー連戦本編での連戦ボス用_デフォ
+  226  GOTO Unconditionally  Label: 1
+  227  Label 5  
+  228  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7987 成長ドーピング：本編での連戦ボス_全モード共用_ハードモード_鐘宵
+  229  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7991 周回ドーピング00：単発再戦＋ストーリー連戦本編での連戦ボス用_ハードモード_鐘宵
+  230  GOTO Unconditionally  Label: 1
+  231  Label 6  
+  232  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7988 成長ドーピング：本編での連戦ボス_全モード共用_ハードモード_デフォ
+  233  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7992 周回ドーピング00：単発再戦＋ストーリー連戦本編での連戦ボス用ハードモード_デフォ
+  234  GOTO Unconditionally  Label: 1
+  235  label 7  
+  236  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7989 成長ドーピング：本編での連戦ボス_全モード共用__鐘宵
+  237  Set SpEffect  Entity ID: 1110920 (him); SpEffect ID: 7993 周回ドーピング00：単発再戦＋ストーリー連戦本編での連戦ボス用_鐘宵
+  238  GOTO Unconditionally  Label: 1
+  239  Label 1  
+  240  END Unconditionally  Execution End Type: 0
+
+== m11_01_54_10 event 11115920
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9716
+    1  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1110920 (him); SpEffect ID: 201000 イベント制御_ボスBGM停止; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 1110920 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    4  Set Event Flag  Event Flag ID: 11110920; Flag State: 1
+    5  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1110920 (him); Event Message ID: 50; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  Force Character Death  Entity ID: 1110920 (him); Should Receive Souls: 1
+    7  Set Character Animation State  Entity ID: 1110920 (him); Disabled/Enabled: 0
+    8  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    9  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   10  Set Event Flag  Event Flag ID: 9716; Flag State: 1
+   11  Set Event Flag  Event Flag ID: 6816; Flag State: 1
+   12  Set Event Flag  Event Flag ID: 11115929; Flag State: 0
+   13  Set Event Flag  Event Flag ID: 9716; Flag State: 1
+   14  Set Event Flag  Event Flag ID: 6816; Flag State: 1
+   15  Set Event Flag  Event Flag ID: 11110920; Flag State: 1
+   16  Set Event Flag  Event Flag ID: 11115722; Flag State: 0
+   17  Set Area CameraSetParam SubID  CameraSetParam SubID: -1
+   18  Display Banner  Banner Type: 1
+   19  Set Event Flag  Event Flag ID: 1299; Flag State: 1
+   20  Set Event Flag  Event Flag ID: 9342; Flag State: 1
+
+== m11_01_54_10 event 11115930
+    0  Set Event Flag  Event Flag ID: 11110809; Flag State: 1
+    1  Batch Set Event Flags  Event Flag ID Start: 1280; Event Flag ID End: 1294; Flag State: 0
+    2  Set Event Flag  Event Flag ID: 1290; Flag State: 1
+    3  Batch Set Event Flags  Event Flag ID Start: 1295; Event Flag ID End: 1296; Flag State: 0
+    4  Set Event Flag  Event Flag ID: 1296; Flag State: 1
+    5  Set Event Flag  Event Flag ID: 11115921; Flag State: 1
+    6  Set Event Flag  Event Flag ID: 11115929; Flag State: 1
+    7  Set Character Animation State  Entity ID: 1110920 (him); Disabled/Enabled: 1
+    8  Change Character Enable State  Entity ID: 1110920 (him); Disabled/Enabled: 1
+    9  Set Character Backread State  Entity ID: 1110920 (him); Removed: 0
+   10  Set Network Update Rate  Entity ID: 1110920 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   11  Set Character HP Bar Display  Entity ID: 1110920 (him); Disabled/Enabled: 0
+   12  Set Character AI State  Entity ID: 1110920 (him); Disabled/Enabled: 1
+   13  Request Character AI Re-plan  Entity ID: 1110920 (him)
+   14  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   15  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 1110920 (him); Slot Number: 0; Name ID: 905401
+   16  Set SpEffect  Entity ID: 1110800; SpEffect ID: 7170 成長ドーピング：ゲーム終了_デフォ
+   17  Set SpEffect  Entity ID: 1110800; SpEffect ID: 7670 周回ドーピング00：ゲーム終了_デフォ
+
+== m11_01_54_10 event 11115932
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9716
+    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 1110920 (him); Comparison Type: 0; Target Number of Health Bars: 1; Number of Target Characters: 1
+    2  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+    3  Set Event Flag  Event Flag ID: 11115922; Flag State: 1
+
+== m11_01_54_10 event 11115941
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 9716
+    1  END Unconditionally  Execution End Type: 0
+    2  Label 0  
+    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1110920 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    4  IF Character Has Event Message (New)  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8300
+    6  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    7  EzState Instruction Request  Entity ID: 1110920 (him); Command: 20200; Slot: 1
+    8  EzState Instruction Request  Entity ID: 10000; Command: 710206; Slot: 1
+    9  IF Character Has Event Message (New)  Result Condition Group: 0; Target Entity ID: 10000; Event Message ID: 10; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   10  END Unconditionally  Execution End Type: 1
+
+== m11_01_54_10 event 11115942
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9716
+    1  Set Character Immortality  Entity ID: 1110920 (him); Disabled/Enabled: 1
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1110920 (him); Event Message ID: 40; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set Character Immortality  Entity ID: 1110920 (him); Disabled/Enabled: 0
+    4  END Unconditionally  Execution End Type: 0
+
+== m11_01_54_10 event 11115944
+    0  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 1; Target Event Flag Type: 2; Target Event Flag ID: 0
+    1  Create Bullet Owner  Entity ID: 1110921
+    2  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1110920 (him); SpEffect ID: 3540510 【NTC】蘇った剣聖_病床：炎弾丸発射イベント発火用; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112960; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    4  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112961; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    5  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112962; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    6  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112963; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    7  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112964; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    8  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112965; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    9  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112966; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   10  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112967; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   11  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112968; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   12  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112969; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   13  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112970; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   14  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112971; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   15  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112972; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   16  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112973; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   17  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112974; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   18  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112975; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   19  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112976; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   20  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112977; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   21  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112978; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   22  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112979; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   23  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112980; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   24  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112981; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   25  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112982; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   26  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112983; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   27  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112984; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   28  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112985; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   29  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112986; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   30  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112987; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   31  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112988; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   32  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112989; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   33  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112990; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   34  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112991; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   35  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112992; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   36  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112993; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   37  Shoot Bullet  Bullet Team Entity ID: 1110921; Bullet Producer Entity ID: 1112994; Dummypoly ID: -1; Behavior ID: 254000382; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   38  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+   39  Set Event Flag  Event Flag ID: 11115944; Flag State: 1
+   40  END Unconditionally  Execution End Type: 1
+
+== common_func template 11105790, started by:
+     m11_00_00_00 event 50, given 1100707
+   as run by the first of them:
+    0  Change Character Enable State  Entity ID: 1100707 (him); Disabled/Enabled: 0
+    1  Set Character Backread State  Entity ID: 1100707 (him); Removed: 1
+    2  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8310
+    3  GOTO IF Event Flag  Label: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1660
+    4  END Unconditionally  Execution End Type: 0
+    5  Label 0  
+    6  Change Character Enable State  Entity ID: 1100707 (him); Disabled/Enabled: 1
+    7  Set Character Backread State  Entity ID: 1100707 (him); Removed: 0
+    8  Set Character Invincibility  Entity ID: 1100707 (him); Disabled/Enabled: 1
+    9  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 71100500
+   10  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 71100501
+   11  END IF Condition Group State (Uncompiled)  Execution End Type: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   12  Force Animation Playback  Entity ID: 1100707 (him); Animation ID: 21003; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+
+== common_func template 11114700, started by:
+     m11_01_00_00 event 50, given 1110713
+   as run by the first of them:
+    0  Change Character Enable State  Entity ID: 1110713 (him); Disabled/Enabled: 0
+    1  Set Character Backread State  Entity ID: 1110713 (him); Removed: 1
+    2  GOTO IF Event Flag  Label: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1661
+    3  END Unconditionally  Execution End Type: 0
+    4  Label 0  
+    5  Set Multiplayer-dependent Buffs (Non-Boss)  Entity ID: 1110713 (him); Disabled/Enabled: 1
+    6  Change Character Enable State  Entity ID: 1110713 (him); Disabled/Enabled: 1
+    7  Set Character Backread State  Entity ID: 1110713 (him); Removed: 0
+
+== common_func template 11115760, started by:
+     m11_01_00_00 event 50, given 1110705 1110707 1111511 1111731 1117740 1117741
+   as run by the first of them:
+    0  Change Character Enable State  Entity ID: 1110705 (him); Disabled/Enabled: 0
+    1  Set Character Backread State  Entity ID: 1110705 (him); Removed: 1
+    2  Set Character Invincibility  Entity ID: 1110705 (him); Disabled/Enabled: 1
+    3  Change Character Enable State  Entity ID: 1110707; Disabled/Enabled: 0
+    4  Set Character Backread State  Entity ID: 1110707; Removed: 1
+    5  Set Character Invincibility  Entity ID: 1110707; Disabled/Enabled: 1
+    6  (De)activate Object  Target Object Entity ID: 1111511; State: 0
+    7  Set Object Treasure State  Target Object Entity ID: 1111511; State: 0
+    8  (De)activate Object  Target Object Entity ID: 1111731; State: 0
+    9  Set Object Treasure State  Target Object Entity ID: 1111731; State: 0
+   10  Activate Map Part  Map Part Entity ID: 1117740; State: 0
+   11  Activate Map Part  Map Part Entity ID: 1117741; State: 0
+   12  GOTO IF Event Flag  Label: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1280
+   13  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1281
+   14  GOTO IF Event Flag  Label: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1282
+   15  GOTO IF Event Flag  Label: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1283
+   16  END Unconditionally  Execution End Type: 0
+   17  Label 0  
+   18  (De)activate Object  Target Object Entity ID: 1111511; State: 1
+   19  Set Object Treasure State  Target Object Entity ID: 1111511; State: 1
+   20  END Unconditionally  Execution End Type: 0
+   21  Label 1  
+   22  Set Multiplayer-dependent Buffs (Non-Boss)  Entity ID: 1110705 (him); Disabled/Enabled: 1
+   23  Change Character Enable State  Entity ID: 1110705 (him); Disabled/Enabled: 1
+   24  Set Character Backread State  Entity ID: 1110705 (him); Removed: 0
+   25  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8301
+   26  Activate Map Part  Map Part Entity ID: 1117740; State: 1
+   27  END Unconditionally  Execution End Type: 0
+   28  Activate Map Part  Map Part Entity ID: 1117741; State: 1
+   29  END Unconditionally  Execution End Type: 0
+   30  Label 2  
+   31  Set Multiplayer-dependent Buffs (Non-Boss)  Entity ID: 1110707; Disabled/Enabled: 1
+   32  Change Character Enable State  Entity ID: 1110707; Disabled/Enabled: 1
+   33  Set Character Backread State  Entity ID: 1110707; Removed: 0
+   34  Force Animation Playback  Entity ID: 1110707; Animation ID: 21002; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   35  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6227
+   36  (De)activate Object  Target Object Entity ID: 1111731; State: 1
+   37  Set Object Treasure State  Target Object Entity ID: 1111731; State: 1
+   38  END Unconditionally  Execution End Type: 0
+
+== common_func template 11115762, started by:
+     m11_01_00_00 event 0, given 1110705 1111511
+   as run by the first of them:
+    0  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 1280
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 71110059
+    2  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 71100501
+    3  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 71100500
+    4  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    5  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    6  Batch Set Network-Connected Event Flags  Event Flag ID Start: 1280; Event Flag ID End: 1294; Flag State: 0
+    7  Set Network-Connected Event Flag  Event Flag ID: 1281; Flag State: 1
+    8  Set Multiplayer-dependent Buffs (Non-Boss)  Entity ID: 1110705 (him); Disabled/Enabled: 1
+    9  Change Character Enable State  Entity ID: 1110705 (him); Disabled/Enabled: 1
+   10  Set Character Backread State  Entity ID: 1110705 (him); Removed: 0
+   11  (De)activate Object  Target Object Entity ID: 1111511; State: 0
+   12  Set Object Treasure State  Target Object Entity ID: 1111511; State: 0
+
+== common_func template 20006070, started by:
+     m11_00_00_00 event 0, given 1100707 71100540
+     m11_01_00_00 event 0, given 1110713 71100541
+   as run by the first of them:
+    0  IF Event Flag  Result Condition Group: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 71100540
+    1  Set Event Flag  Event Flag ID: 71100540; Flag State: 0
+    2  Set SpEffect  Entity ID: 1100707 (him); SpEffect ID: 30600 【会話】会話開始時クイックターン
+    3  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1100707 (him); SpEffect ID: 30600 【会話】会話開始時クイックターン; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  END Unconditionally  Execution End Type: 1

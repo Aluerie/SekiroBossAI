@@ -13,8 +13,9 @@
     k: '<span class="ba-tag ba-t-k">Kengeki</span>',
     rc: '<span class="ba-rc" title="Recoils when deflected">↻</span>',
   };
-  // A37, K36, a3046; a boss whose later phases run another script numbers those SA1, SK1, a100_3012.
-  const NOTE_ID = /\b(S?[AK]\d+|a\d{3}_\d{4,5}|a\d{4,5})\b/;
+  // A37, K36, a3046; a boss whose later phases run another script numbers those SA1, SK1, a100_3012, and a
+  // partner fighting alongside him (the Brown ape next to the Headless Ape) BA1, BK1.
+  const NOTE_ID = /\b([SB]?[AK]\d+|a\d{3}_\d{4,5}|a\d{4,5})\b/;
   // Move clips live in the SekiroClips repo's site. Previewing locally, serve that repo's folder on port 8001.
   const LOCAL = ["127.0.0.1", "localhost"].includes(location.hostname);
   const CLIP_HOST = LOCAL ? "http://127.0.0.1:8001/" : "https://aluerie.github.io/SekiroClips/";
@@ -44,11 +45,19 @@
     button.textContent = "✕ clip";
   }
 
+  // Animation ids on a card show what the game files call their hits (cXXXX.names.json, written by
+  // `python -m bossai`): on hover, or on a tap, which spells the name out after the id.
+  const ANIM_ID = /\b(a\d{3}_\d{4,5}|a\d{4,5})\b/g;
+  const animIds = (data, text) => esc(text).replace(ANIM_ID, id => {
+    const name = data.names && data.names[id];
+    return name ? `<span class="ba-aid" tabindex="0" title="${esc(name)}" data-n="${esc(name)}">${id}</span>` : id;
+  });
+
   function card(data, item, max) {
     const o = Object.assign({}, data.acts[item.a], item);
     const t = o.t || [];
     const cls = ["ba-card", t.includes("peril") ? "ba-peril" : "", o.mv ? "ba-mv" : "", t.includes("k") ? "ba-kk" : ""].join(" ");
-    const id = /^S?[AK]\d/.test(item.a) ? `<span class="ba-id">${esc(item.a)}</span>` : "";
+    const id = /^[SB]?[AK]\d/.test(item.a) ? `<span class="ba-id">${esc(item.a)}</span>` : "";
     // "only if" is a condition for the move to be in the roll; "also" is any other remark (another weight, say).
     const extra = (item.only ? `<span>only if ${esc(item.only)}</span>` : "") + (item.also ? `<span>${esc(item.also)}</span>` : "");
     let meta = "";
@@ -59,8 +68,8 @@
       meta = `<div class="ba-meta">${extra}</div>`;
     }
     return `<div class="${cls}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => TAG[x]).join("")}</div>`
-      + `<div class="ba-top"><span class="ba-an">${esc(o.m)}</span>${o.cd ? `<span class="ba-an">cooldown ${esc(o.cd)}</span>` : ""}${clipButton(data, item.a)}</div>`
-      + `<p class="ba-d">${esc(o.d)}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
+      + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m)}</span>${o.cd ? `<span class="ba-an${/\bhard\b/.test(o.cd) ? " ba-hard" : ""}">cooldown ${esc(o.cd)}</span>` : ""}${clipButton(data, item.a)}</div>`
+      + `<p class="ba-d">${animIds(data, o.d)}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
   }
 
   function build(data) {
@@ -165,11 +174,14 @@
     const notes = collectNotes(article);
     for (const el of charts) {
       const boss = el.dataset.boss;
-      // The chart, plus its clips when the boss has any (cXXXX.clips.json, written by `python -m clips publish`).
+      // The chart, plus its clips when the boss has any (cXXXX.clips.json, written by `python -m clips publish`)
+      // and the game files' attack names (cXXXX.names.json, written by `python -m bossai`).
+      const optional = name => fetch(BASE + boss + name).then(r => (r.ok ? r.json() : null)).catch(() => null);
       cache[boss] = cache[boss] || Promise.all([
         fetch(BASE + boss + ".json").then(r => r.json()),
-        fetch(BASE + boss + ".clips.json").then(r => (r.ok ? r.json() : null)).catch(() => null),
-      ]).then(([data, media]) => Object.assign(data, {media}));
+        optional(".clips.json"),
+        optional(".names.json"),
+      ]).then(([data, media, names]) => Object.assign(data, {media, names}));
       let data;
       try {
         data = await cache[boss];
@@ -187,6 +199,8 @@
       el.addEventListener("click", e => {
         const button = e.target.closest(".ba-play");
         if (button) toggleClip(button);
+        const aid = e.target.closest(".ba-aid");
+        if (aid) aid.classList.toggle("ba-open");
       });
       new ResizeObserver(() => draw(el)).observe(el.firstElementChild);
       draw(el);

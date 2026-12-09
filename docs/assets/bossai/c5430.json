@@ -32,7 +32,7 @@
   "A6": {
    "n": "Two cuts → low sweep",
    "m": "a3004 → a3005",
-   "d": "Two quick cuts (0.83 s, 1.53 s), then a perilous low sweep at 1.13 s into a3005: jump it.",
+   "d": "Two quick cuts (0.83 s, 1.53 s), then a perilous low sweep at 1.13 s into a3005.",
    "cd": "15 s",
    "t": [
     "peril",
@@ -51,7 +51,7 @@
   "A10": {
    "n": "Right sweep → perilous thrust",
    "m": "a3013 → a3003",
-   "d": "A right sweep (0.70 s), then A light cut (0.30 s), then a perilous thrust at 1.43 s: Mikiri it.",
+   "d": "A right sweep (0.70 s), then A light cut (0.30 s), then a perilous thrust at 1.43 s.",
    "cd": "15 s",
    "t": [
     "peril",
@@ -129,7 +129,7 @@
   "A42": {
    "n": "Double iai: sets his sword on fire",
    "m": "a3032 → a3080",
-   "d": "Two iai cuts at 2.63 s and 2.90 s that start the flame phase, then the invisible iai combo a3080: cuts at 1.50 s, four delayed cuts 2.50–3.10 s, a last one at 3.77 s.",
+   "d": "Two iai cuts at 2.63 s and 2.90 s that start the flame phase (the first time, the map's event also sets the arena on fire), then the invisible iai combo a3080: cuts at 1.50 s, four delayed cuts 2.50–3.10 s, a last one at 3.77 s.",
    "cd": "30 s",
    "t": [
     "p2",
@@ -207,7 +207,7 @@
   "K7": {
    "n": "Step → perilous turning thrust",
    "m": "a3018 → a3026",
-   "d": "Steps, then turns right into a perilous thrust at 0.73 s: Mikiri it.",
+   "d": "Steps, then turns right into a perilous thrust at 0.73 s.",
    "cd": "8 s",
    "t": [
     "k",
@@ -237,7 +237,7 @@
   "K11": {
    "n": "Perilous thrust",
    "m": "a3003",
-   "d": "A light cut (0.30 s), then a perilous thrust at 1.43 s: Mikiri it.",
+   "d": "A light cut (0.30 s), then a perilous thrust at 1.43 s.",
    "cd": "15 s",
    "t": [
     "k",

@@ -23,7 +23,7 @@ Obsidian vault in `docs/`, published with Material for MkDocs. `website/hooks/ob
 
 ## 🧠 Boss AI
 
-`python -m bossai cXXXX` extracts a boss's decompiled AI scripts, attacks and animation timelines into `bossai/out/cXXXX/`, which is committed together with a hand-written `README.md` summing up that boss's AI. `bossai/README.md` explains how to read them; charts are drawn on the website from `docs/assets/bossai/cXXXX.json` (see "Charts on the website" in that README). Shared game-file readers live in `gamedata/`, with all game and tool paths in `gamedata/paths.py`.
+`python -m bossai cXXXX` extracts a boss's decompiled AI scripts, attacks and animation timelines into `bossai/out/cXXXX-Name/` (e.g. `c5080-Gyoubu-Oniwa`, named by `gamedata.names.chr_folder`), which is committed together with a hand-written `README.md` summing up that boss's AI. `bossai/README.md` explains how to read them; charts are drawn on the website from `docs/assets/bossai/cXXXX.json` (see "Charts on the website" in that README). Shared game-file readers live in `gamedata/`, with all game and tool paths in `gamedata/paths.py`.
 
 ## 🎞️ Boss clips
 

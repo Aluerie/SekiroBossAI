@@ -1,0 +1,1947 @@
+Starting SpEffects (NpcParam spEffectID0-31):
+  51000000:
+    200030 アニメIDオフセット[0]00_000000
+    200004 AI状態_発見/戦闘
+    221002 パリィ割り込みランクC
+    200080 忍殺時体液タイプ_通常
+    230612 敵回し_敵回しVFX_橙_大
+    230100 爆竹_特攻キャラ定義
+    5306 常駐ダメージアニメ変化【汎用/小のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    220081 灰袋無効(永続)
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    241200 【共通AI分岐】ボス
+    230617 敵回し_敵回しVFX_金_大
+    3510100 【NTC】夜叉猿_渓谷の猿判定用
+    5020 ロジック判定用 汎用効果1
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  51000010:
+    200030 アニメIDオフセット[0]00_000000
+    200004 AI状態_発見/戦闘
+    221002 パリィ割り込みランクC
+    200080 忍殺時体液タイプ_通常
+    230612 敵回し_敵回しVFX_橙_大
+    230100 爆竹_特攻キャラ定義
+    5306 常駐ダメージアニメ変化【汎用/小のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    220081 灰袋無効(永続)
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    241200 【共通AI分岐】ボス
+    230617 敵回し_敵回しVFX_金_大
+    200050 行動パターン変化0
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  51000100:
+    200031 アニメIDオフセット[1]00_000000
+    200004 AI状態_発見/戦闘
+    221002 パリィ割り込みランクC
+    200080 忍殺時体液タイプ_通常
+    230612 敵回し_敵回しVFX_橙_大
+    90111 毒無効
+    5305 常駐ダメージアニメ変化【汎用/中のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    220081 灰袋無効(永続)
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    3510500 【NTC】夜叉猿_SFX_常駐：首からぽたぽた血が垂れる
+    241200 【共通AI分岐】ボス
+    230617 敵回し_敵回しVFX_金_大
+    6071 【Behavior】爆竹リアクションへ遷移させない_永続
+    5021 ロジック判定用 汎用効果2
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    6011 【Behavior】炎上リアクション再生しない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  51009000:
+    200030 アニメIDオフセット[0]00_000000
+    200004 AI状態_発見/戦闘
+    221002 パリィ割り込みランクC
+    200080 忍殺時体液タイプ_通常
+    230612 敵回し_敵回しVFX_橙_大
+    230100 爆竹_特攻キャラ定義
+    5306 常駐ダメージアニメ変化【汎用/小のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    220081 灰袋無効(永続)
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    241200 【共通AI分岐】ボス
+    230617 敵回し_敵回しVFX_金_大
+    3510100 【NTC】夜叉猿_渓谷の猿判定用
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  51009001:
+    200031 アニメIDオフセット[1]00_000000
+    200004 AI状態_発見/戦闘
+    221002 パリィ割り込みランクC
+    200080 忍殺時体液タイプ_通常
+    230612 敵回し_敵回しVFX_橙_大
+    90111 毒無効
+    5305 常駐ダメージアニメ変化【汎用/中のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    220081 灰袋無効(永続)
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    3510500 【NTC】夜叉猿_SFX_常駐：首からぽたぽた血が垂れる
+    241200 【共通AI分岐】ボス
+    230617 敵回し_敵回しVFX_金_大
+    6071 【Behavior】爆竹リアクションへ遷移させない_永続
+    5021 ロジック判定用 汎用効果2
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    6011 【Behavior】炎上リアクション再生しない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  51009010:
+    200030 アニメIDオフセット[0]00_000000
+    200004 AI状態_発見/戦闘
+    221002 パリィ割り込みランクC
+    200080 忍殺時体液タイプ_通常
+    230612 敵回し_敵回しVFX_橙_大
+    230100 爆竹_特攻キャラ定義
+    5306 常駐ダメージアニメ変化【汎用/小のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    220081 灰袋無効(永続)
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    241200 【共通AI分岐】ボス
+    230617 敵回し_敵回しVFX_金_大
+    200050 行動パターン変化0
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  51009090:
+    200030 アニメIDオフセット[0]00_000000
+    200004 AI状態_発見/戦闘
+    221002 パリィ割り込みランクC
+    200080 忍殺時体液タイプ_通常
+    230612 敵回し_敵回しVFX_橙_大
+    230100 爆竹_特攻キャラ定義
+    5306 常駐ダメージアニメ変化【汎用/小のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    220081 灰袋無効(永続)
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    241200 【共通AI分岐】ボス
+    230617 敵回し_敵回しVFX_金_大
+    3510100 【NTC】夜叉猿_渓谷の猿判定用
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  51009091:
+    200031 アニメIDオフセット[1]00_000000
+    200004 AI状態_発見/戦闘
+    221002 パリィ割り込みランクC
+    200080 忍殺時体液タイプ_通常
+    230612 敵回し_敵回しVFX_橙_大
+    5305 常駐ダメージアニメ変化【汎用/中のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    220081 灰袋無効(永続)
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    3510500 【NTC】夜叉猿_SFX_常駐：首からぽたぽた血が垂れる
+    241200 【共通AI分岐】ボス
+    230617 敵回し_敵回しVFX_金_大
+    6071 【Behavior】爆竹リアクションへ遷移させない_永続
+    5021 ロジック判定用 汎用効果2
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    6011 【Behavior】炎上リアクション再生しない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  51009095:
+    200030 アニメIDオフセット[0]00_000000
+    200004 AI状態_発見/戦闘
+    221002 パリィ割り込みランクC
+    200080 忍殺時体液タイプ_通常
+    230612 敵回し_敵回しVFX_橙_大
+    230100 爆竹_特攻キャラ定義
+    5306 常駐ダメージアニメ変化【汎用/小のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    220081 灰袋無効(永続)
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    241200 【共通AI分岐】ボス
+    230617 敵回し_敵回しVFX_金_大
+    3510100 【NTC】夜叉猿_渓谷の猿判定用
+    300340 SAダメージ倍率0（永続）
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  51009096:
+    200031 アニメIDオフセット[1]00_000000
+    200004 AI状態_発見/戦闘
+    221002 パリィ割り込みランクC
+    200080 忍殺時体液タイプ_通常
+    230612 敵回し_敵回しVFX_橙_大
+    5305 常駐ダメージアニメ変化【汎用/中のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    220081 灰袋無効(永続)
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    3510500 【NTC】夜叉猿_SFX_常駐：首からぽたぽた血が垂れる
+    241200 【共通AI分岐】ボス
+    230617 敵回し_敵回しVFX_金_大
+    6071 【Behavior】爆竹リアクションへ遷移させない_永続
+    300340 SAダメージ倍率0（永続）
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    6011 【Behavior】炎上リアクション再生しない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+
+Map events that name him (entity 1700800, 1700850, 1700852), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m17_00_00_00 event 11705800
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  IF Character Has SpEffect  Result Condition Group: -5; Target Entity ID: 1700800 (him); SpEffect ID: 201000 イベント制御_ボスBGM停止; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Dead/Alive  Result Condition Group: -5; Target Entity ID: 1700800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -5
+    4  Set Event Flag  Event Flag ID: 11700800; Flag State: 1
+    5  IF Character Has Event Message  Result Condition Group: -1; Target Entity ID: 1700800 (him); Event Message ID: 30; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 1700800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    8  Handle Boss Defeat  Entity ID: 1700800 (him)
+    9  Set Event Flag  Event Flag ID: 11700800; Flag State: 1
+   10  Set Event Flag  Event Flag ID: 6804; Flag State: 1
+   11  Set Event Flag  Event Flag ID: 9304; Flag State: 1
+   12  Award Achievement  Achievement ID: 23
+   13  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 3510200 【NTC】夜叉猿と蟲、チームタイプ変更
+   14  Set SpEffect  Entity ID: 1700801; SpEffect ID: 3510200 【NTC】夜叉猿と蟲、チームタイプ変更
+   15  Set Area CameraSetParam SubID  CameraSetParam SubID: -1
+
+== m17_00_00_00 event 11705810
+    0  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+    1  GOTO IF Event Flag  Label: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    2  GOTO Unconditionally  Label: 2
+    3  Label 0  
+    4  Change Character Enable State  Entity ID: 1700800 (him); Disabled/Enabled: 0
+    5  Change Character Enable State  Entity ID: 1700801; Disabled/Enabled: 0
+    6  Set Character Animation State  Entity ID: 1700800 (him); Disabled/Enabled: 0
+    7  Set Character Animation State  Entity ID: 1700801; Disabled/Enabled: 0
+    8  END Unconditionally  Execution End Type: 0
+    9  Label 2  
+   10  Set Lock On Point  Entity ID: 1700800 (him); Lock On Dummypoly ID: 220; Desired State: 1
+   11  Set Lock On Point  Entity ID: 1700800 (him); Lock On Dummypoly ID: 221; Desired State: 0
+   12  Set Character Immortality  Entity ID: 1700800 (him); Disabled/Enabled: 1
+   13  Change Character Enable State  Entity ID: 1700801; Disabled/Enabled: 0
+   14  Set Character Animation State  Entity ID: 1700801; Disabled/Enabled: 0
+   15  Set Character HP Bar Display  Entity ID: 1700800 (him); Disabled/Enabled: 0
+   16  Set Character HP Bar Display  Entity ID: 1700801; Disabled/Enabled: 0
+   17  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 21005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   18  IF Character AI State  Result Condition Group: -1; Target Entity ID: 1700800 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   19  IF Entity In/Outside Radius Of Entity  Result Condition Group: -1; Desired State: 1; Target Entity A ID: 10000; Target Entity B ID: 1700800 (him); Target Distance: 30; Minimum Number of Targets: 1
+   20  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1702825; Number of Target Characters: 1
+   21  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   22  Set Event Flag  Event Flag ID: 11700801; Flag State: 1
+   23  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   24  Set Character Backread State  Entity ID: 1700800 (him); Removed: 0
+   25  Set Character Backread State  Entity ID: 1700801; Removed: 0
+   26  Set Network Update Rate  Entity ID: 1700800 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   27  Set Network Update Rate  Entity ID: 1700801; Use Fixed Frequency: 1; Update Frequency: 0
+   28  Set Character AI State  Entity ID: 1700800 (him); Disabled/Enabled: 1
+   29  Set Event Flag  Event Flag ID: 11705801; Flag State: 1
+   30  Force Character Target  Targeter Entity ID: 1700800 (him); Targeted Entity ID: 10000
+   31  WAIT Fixed Time (Seconds)  Time (Seconds): 5
+   32  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 1700800 (him); Slot Number: 0; Name ID: 905100
+   33  Set Area CameraSetParam SubID  CameraSetParam SubID: 500
+
+== m17_00_00_00 event 11705820
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705801
+    2  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1700800 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    5  EzState Instruction Request  Entity ID: 1700800 (him); Command: 20200; Slot: 1
+    6  EzState Instruction Request  Entity ID: 10000; Command: 710203; Slot: 1
+    7  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 10000; Event Message ID: 10; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    8  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705821
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 20; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Elapsed Seconds  Result Condition Group: 0; Target Time (Seconds): 12
+    3  EzState Instruction Request  Entity ID: 1700800 (him); Command: 20000; Slot: 1
+    4  Set Character AI ID  Entity ID: 1700800 (him); AI ID: 51000100
+    5  Request Character AI Re-plan  Entity ID: 1700800 (him)
+    6  Set Lock On Point  Entity ID: 1700800 (him); Lock On Dummypoly ID: 220; Desired State: 0
+    7  Set Lock On Point  Entity ID: 1700800 (him); Lock On Dummypoly ID: 221; Desired State: 1
+    8  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5304 常駐ダメージアニメ変化【汎用/大のみ】
+    9  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+   10  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+   11  END Unconditionally  Execution End Type: 0
+
+== m17_00_00_00 event 11705822
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 60; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 1700800 (him); Slot Number: 0; Name ID: 905100
+
+== m17_00_00_00 event 11705823
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set Character Immortality  Entity ID: 1700800 (him); Disabled/Enabled: 0
+    4  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705824
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 50; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set Character Immortality  Entity ID: 1700800 (him); Disabled/Enabled: 1
+    4  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705825
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 30; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  EzState Instruction Request  Entity ID: 1700800 (him); Command: 20020; Slot: 1
+    3  IF Elapsed Seconds  Result Condition Group: 0; Target Time (Seconds): 1
+    4  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 3510530 【NTC】夜叉猿_SFX_パーティクル
+    5  IF Elapsed Seconds  Result Condition Group: 0; Target Time (Seconds): 0.2
+    6  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 3510520 【NTC】夜叉猿_SFX_常駐：透明化する
+    7  IF Elapsed Seconds  Result Condition Group: 0; Target Time (Seconds): 0.5
+    8  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 3510540 【NTC】夜叉猿_SFX_死亡爆発
+    9  Set Character Animation State  Entity ID: 1700800 (him); Disabled/Enabled: 0
+   10  IF Elapsed Seconds  Result Condition Group: 0; Target Time (Seconds): 4
+   11  Play SE  Entity ID: 1700800 (him); Sound Type: 5; Sound ID: 651021
+
+== m17_00_00_00 event 11705826
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 40; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Issue Short Warp Request  Entity ID: 1700801; Warp Type: 2; Warp Destination Entity ID: 1700800 (him); Dummypoly ID: 260
+    4  Change Character Enable State  Entity ID: 1700801; Disabled/Enabled: 1
+    5  Force Animation Playback  Entity ID: 1700801; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    6  Set Event Flag  Event Flag ID: 6814; Flag State: 1
+    7  Set Event Flag  Event Flag ID: 9314; Flag State: 1
+    8  Display Banner  Banner Type: 5
+
+== m17_00_00_00 event 11705827
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700800 (him); SpEffect ID: 200030 アニメIDオフセット[0]00_000000; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 70; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5304 常駐ダメージアニメ変化【汎用/大のみ】
+    4  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+    5  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+    6  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+    7  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 80; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+    9  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+   10  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5304 常駐ダメージアニメ変化【汎用/大のみ】
+   11  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+   12  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 90; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   13  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5304 常駐ダメージアニメ変化【汎用/大のみ】
+   14  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+   15  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+   16  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+   17  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705828
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  IF Character Backread Status  Result Condition Group: 0; Target Entity ID: 1700800 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  Create NPC Part  Entity ID: 1700800 (him); NPC Part ID: 1; NPC Part Group IDx: 1; NPC Part HP: 240; Damage Correction: 1; Body Damage Compensation: 1; Is Invincible: 0; Start In Stopped State: 0
+    3  Set NPC Part HP  Entity ID: 1700800 (him); NPC Part ID: 1; Desired HP: 240; Should Allow HP Above Max HP: 0
+    4  Set NPC Part SE and SFX  Entity ID: 1700800 (him); NPC Part ID: 1; Defense Material SE ID: 110; Defense Material SFX ID: 110
+    5  END Unconditionally  Execution End Type: 0
+
+== m17_00_00_00 event 11705829
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  IF NPC Part HP  Result Condition Group: 0; Target Entity ID: 1700800 (him); NPC Part ID: 1; HP Threshold: 0; Comparison Type: 5
+    2  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705821
+    3  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1700800 (him); SpEffect ID: 5029 ロジック判定用 汎用効果10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 0; Target Condition Group: 1
+    5  Set NPC Part HP  Entity ID: 1700800 (him); NPC Part ID: 1; Desired HP: 1; Should Allow HP Above Max HP: 0
+    6  GOTO Unconditionally  Label: 20
+    7  Label 0  
+    8  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20016; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    9  Set NPC Part HP  Entity ID: 1700800 (him); NPC Part ID: 1; Desired HP: 240; Should Allow HP Above Max HP: 0
+   10  Label 20  
+   11  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705830
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  Create NPC Part  Entity ID: 1700800 (him); NPC Part ID: 2; NPC Part Group IDx: 7; NPC Part HP: 1; Damage Correction: 1; Body Damage Compensation: 1; Is Invincible: 0; Start In Stopped State: 0
+    2  Set NPC Part Damaging Prosthetic  Character Entity ID: 1700800 (him); NPC Part ID: 2; Part-Damaging Prosthetic: 11
+    3  IF NPC Part HP  Result Condition Group: 0; Target Entity ID: 1700800 (him); NPC Part ID: 2; HP Threshold: 0; Comparison Type: 5
+    4  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    5  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705831
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1700800 (him); SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character In View Range  Result Condition Group: 1; Viewed Entity ID: 10000; Viewer Entity ID: 1700800 (him); Angle (degrees): 260; Min Distance: 0; Max Distance: 15; Desired State: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    4  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 3510030 【NTC】夜叉猿_ダメージ部位偽装
+    5  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700800 (him); SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Character In View Range  Result Condition Group: -2; Viewed Entity ID: 10000; Viewer Entity ID: 1700800 (him); Angle (degrees): 260; Min Distance: 0; Max Distance: 15; Desired State: 0
+    7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
+    8  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 3510030 【NTC】夜叉猿_ダメージ部位偽装
+    9  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705832
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700800 (him); SpEffect ID: 3510700 【NTC】夜叉猿_カメラ切替_近距離で伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  Set Area CameraSetParam SubID  CameraSetParam SubID: 501
+    3  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700800 (him); SpEffect ID: 3510700 【NTC】夜叉猿_カメラ切替_近距離で伸び上がる攻撃; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    4  Set Area CameraSetParam SubID  CameraSetParam SubID: 500
+    5  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705833
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700800 (him); SpEffect ID: 200031 アニメIDオフセット[1]00_000000; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 100; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+    4  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+    5  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+    6  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 100; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+    8  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+    9  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+   10  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705834
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  IF Player Swim State  Result Condition Group: -1; Swim State: 0
+    2  IF Player Swim State  Result Condition Group: -1; Swim State: 1
+    3  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 0; Target Condition Group: -1
+    4  Request Character AI Command  Entity ID: 1700800 (him); Command ID: 20; Slot Number: 0
+    5  END Unconditionally  Execution End Type: 1
+    6  Label 0  
+    7  Request Character AI Command  Entity ID: 1700800 (him); Command ID: -1; Slot Number: 0
+    8  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705835
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700800 (him); SpEffect ID: 3510600 【NTC】夜叉猿_首を斬られた; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  Set Event Flag  Event Flag ID: 11700810; Flag State: 1
+    3  WAIT Fixed Time (Seconds)  Time (Seconds): 7.5
+    4  Display Boss Health Bar  Disabled/Enabled: 0; Entity ID: 1700800 (him); Slot Number: 0; Name ID: 905100
+    5  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    6  Display Banner  Banner Type: 1
+    7  WAIT Fixed Time (Seconds)  Time (Seconds): 10.5
+    8  Set Event Flag  Event Flag ID: 11705802; Flag State: 1
+    9  END Unconditionally  Execution End Type: 0
+
+== m17_00_00_00 event 11705836
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  Set Character AI State  Entity ID: 1700800 (him); Disabled/Enabled: 0
+    2  Set Character Animation State  Entity ID: 1700800 (him); Disabled/Enabled: 0
+    3  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1702830; Number of Target Characters: 1
+    4  Set Character AI State  Entity ID: 1700800 (him); Disabled/Enabled: 1
+    5  Set Character Animation State  Entity ID: 1700800 (him); Disabled/Enabled: 1
+    6  END Unconditionally  Execution End Type: 0
+
+== m17_00_00_00 event 11705838
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
+    1  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700800 (him); SpEffect ID: 3510701 【NTC】夜叉猿_カメラ切替_近距離でさらに伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  Set Area CameraSetParam SubID  CameraSetParam SubID: 502
+    3  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700800 (him); SpEffect ID: 3510701 【NTC】夜叉猿_カメラ切替_近距離でさらに伸び上がる攻撃; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    4  Set Area CameraSetParam SubID  CameraSetParam SubID: 500
+    5  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705850
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9307
+    2  IF Character Has SpEffect  Result Condition Group: -5; Target Entity ID: 1700850 (him); SpEffect ID: 201000 イベント制御_ボスBGM停止; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Dead/Alive  Result Condition Group: -5; Target Entity ID: 1700850 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -5
+    5  Set Event Flag  Event Flag ID: 11700850; Flag State: 1
+    6  IF Character Has Event Message  Result Condition Group: -1; Target Entity ID: 1700850 (him); Event Message ID: 30; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 1700850 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    9  Handle Boss Defeat  Entity ID: 1700850 (him)
+   10  Set Event Flag  Event Flag ID: 9307; Flag State: 1
+   11  Set Area CameraSetParam SubID  CameraSetParam SubID: -1
+
+== m17_00_00_00 event 11705860
+    0  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+    1  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    3  GOTO IF Event Flag  Label: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9307
+    4  GOTO Unconditionally  Label: 3
+    5  Label 0  
+    6  Change Character Enable State  Entity ID: 1700850 (him); Disabled/Enabled: 0
+    7  Set Character Animation State  Entity ID: 1700850 (him); Disabled/Enabled: 0
+    8  Change Character Enable State  Entity ID: 1700851; Disabled/Enabled: 0
+    9  Set Character Animation State  Entity ID: 1700851; Disabled/Enabled: 0
+   10  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+   11  Set Character Animation State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+   12  END Unconditionally  Execution End Type: 0
+   13  Label 1  
+   14  Change Character Enable State  Entity ID: 1700850 (him); Disabled/Enabled: 0
+   15  Set Character Animation State  Entity ID: 1700850 (him); Disabled/Enabled: 0
+   16  Force Character Death  Entity ID: 1700850 (him); Should Receive Souls: 0
+   17  Change Character Enable State  Entity ID: 1700851; Disabled/Enabled: 0
+   18  Set Character Animation State  Entity ID: 1700851; Disabled/Enabled: 0
+   19  Force Character Death  Entity ID: 1700851; Should Receive Souls: 0
+   20  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+   21  Set Character Animation State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+   22  Force Character Death  Entity ID: 1700852 (him); Should Receive Souls: 0
+   23  END Unconditionally  Execution End Type: 0
+   24  Label 2  
+   25  GOTO IF Event Flag  Label: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 9307
+   26  Set Lock On Point  Entity ID: 1700850 (him); Lock On Dummypoly ID: 220; Desired State: 0
+   27  Set Lock On Point  Entity ID: 1700850 (him); Lock On Dummypoly ID: 221; Desired State: 1
+   28  Warp Character and Copy Floor  Entity ID: 1700850 (him); Warp Type: 1; Warp Destination Entity ID: 1702862; Dummypoly ID: -1; Entity ID to Copy Floor From: 1700850 (him)
+   29  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 21000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   30  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 10; Switch Type: 0
+   31  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 11; Switch Type: 0
+   32  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 0; Switch Type: 1
+   33  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 1; Switch Type: 1
+   34  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 12; Switch Type: 1
+   35  Set Character HP Bar Display  Entity ID: 1700850 (him); Disabled/Enabled: 0
+   36  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 3510200 【NTC】夜叉猿と蟲、チームタイプ変更
+   37  Set SpEffect  Entity ID: 1700851; SpEffect ID: 3510200 【NTC】夜叉猿と蟲、チームタイプ変更
+   38  Change Character Enable State  Entity ID: 1700851; Disabled/Enabled: 0
+   39  Set Character Animation State  Entity ID: 1700851; Disabled/Enabled: 0
+   40  END Unconditionally  Execution End Type: 0
+   41  Label 3  
+   42  Set Character Immortality  Entity ID: 1700850 (him); Disabled/Enabled: 1
+   43  Change Character Enable State  Entity ID: 1700851; Disabled/Enabled: 0
+   44  Set Character Animation State  Entity ID: 1700851; Disabled/Enabled: 0
+   45  Set Lock On Point  Entity ID: 1700850 (him); Lock On Dummypoly ID: 220; Desired State: 0
+   46  Set Lock On Point  Entity ID: 1700850 (him); Lock On Dummypoly ID: 221; Desired State: 1
+   47  Set Character HP Bar Display  Entity ID: 1700850 (him); Disabled/Enabled: 0
+   48  Set Character HP Bar Display  Entity ID: 1700851; Disabled/Enabled: 0
+   49  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 21005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   50  Set Character AI State  Entity ID: 1700850 (him); Disabled/Enabled: 0
+   51  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1702870; Number of Target Characters: 1
+   52  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   53  Set Event Flag  Event Flag ID: 11700851; Flag State: 1
+   54  Set Event Flag  Event Flag ID: 11705851; Flag State: 1
+   55  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 20005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   56  Set Character Backread State  Entity ID: 1700850 (him); Removed: 0
+   57  Set Character Backread State  Entity ID: 1700851; Removed: 0
+   58  Set Network Update Rate  Entity ID: 1700850 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   59  Set Network Update Rate  Entity ID: 1700851; Use Fixed Frequency: 1; Update Frequency: 0
+   60  Set Character AI State  Entity ID: 1700850 (him); Disabled/Enabled: 1
+   61  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   62  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 1700850 (him); Slot Number: 0; Name ID: 905100
+   63  Force Character Target  Targeter Entity ID: 1700850 (him); Targeted Entity ID: 10000
+   64  Set Area CameraSetParam SubID  CameraSetParam SubID: 500
+
+== m17_00_00_00 event 11705862
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1700850 (him); SpEffect ID: 3510700 【NTC】夜叉猿_カメラ切替_近距離で伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1700852 (him); SpEffect ID: 3510700 【NTC】夜叉猿_カメラ切替_近距離で伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    5  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705880
+    6  Set Area CameraSetParam SubID  CameraSetParam SubID: 501
+    7  SKIP Unconditionally  Number Of Skipped Lines: 1
+    8  Set Area CameraSetParam SubID  CameraSetParam SubID: 511
+    9  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700850 (him); SpEffect ID: 3510700 【NTC】夜叉猿_カメラ切替_近距離で伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   10  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700852 (him); SpEffect ID: 3510700 【NTC】夜叉猿_カメラ切替_近距離で伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   11  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 0; Target Condition Group: -2
+   12  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705880
+   13  Set Area CameraSetParam SubID  CameraSetParam SubID: 500
+   14  SKIP Unconditionally  Number Of Skipped Lines: 1
+   15  Set Area CameraSetParam SubID  CameraSetParam SubID: 510
+   16  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705870
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700850 (him); Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set Character Immortality  Entity ID: 1700850 (him); Disabled/Enabled: 0
+    4  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705871
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700850 (him); Event Message ID: 50; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set Character Immortality  Entity ID: 1700850 (him); Disabled/Enabled: 1
+    4  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705872
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9307
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700850 (him); Event Message ID: 30; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  EzState Instruction Request  Entity ID: 1700850 (him); Command: 21000; Slot: 1
+    4  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 3510200 【NTC】夜叉猿と蟲、チームタイプ変更
+    5  Set SpEffect  Entity ID: 1700851; SpEffect ID: 3510200 【NTC】夜叉猿と蟲、チームタイプ変更
+    6  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 3510200 【NTC】夜叉猿と蟲、チームタイプ変更
+    7  END Unconditionally  Execution End Type: 0
+
+== m17_00_00_00 event 11705873
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700850 (him); Event Message ID: 40; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Issue Short Warp Request  Entity ID: 1700851; Warp Type: 2; Warp Destination Entity ID: 1700850 (him); Dummypoly ID: 260
+    4  Change Character Enable State  Entity ID: 1700851; Disabled/Enabled: 1
+    5  Force Animation Playback  Entity ID: 1700851; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    6  Set Event Flag  Event Flag ID: 6814; Flag State: 1
+    7  Set Event Flag  Event Flag ID: 9314; Flag State: 1
+    8  Display Banner  Banner Type: 5
+    9  Award Achievement  Achievement ID: 24
+
+== m17_00_00_00 event 11705874
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  Create NPC Part  Entity ID: 1700850 (him); NPC Part ID: 10; NPC Part Group IDx: 7; NPC Part HP: 1; Damage Correction: 1; Body Damage Compensation: 1; Is Invincible: 0; Start In Stopped State: 0
+    3  Set NPC Part Damaging Prosthetic  Character Entity ID: 1700850 (him); NPC Part ID: 10; Part-Damaging Prosthetic: 11
+    4  IF NPC Part HP  Result Condition Group: 0; Target Entity ID: 1700850 (him); NPC Part ID: 10; HP Threshold: 0; Comparison Type: 5
+    5  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    6  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705875
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1700850 (him); SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character In View Range  Result Condition Group: 1; Viewed Entity ID: 10000; Viewer Entity ID: 1700850 (him); Angle (degrees): 260; Min Distance: 0; Max Distance: 15; Desired State: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    5  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 3510030 【NTC】夜叉猿_ダメージ部位偽装
+    6  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700850 (him); SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Character In View Range  Result Condition Group: -2; Viewed Entity ID: 10000; Viewer Entity ID: 1700850 (him); Angle (degrees): 260; Min Distance: 0; Max Distance: 15; Desired State: 0
+    8  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
+    9  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 3510030 【NTC】夜叉猿_ダメージ部位偽装
+   10  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705876
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1700850 (him); SpEffect ID: 3510701 【NTC】夜叉猿_カメラ切替_近距離でさらに伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1700852 (him); SpEffect ID: 3510701 【NTC】夜叉猿_カメラ切替_近距離でさらに伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    5  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705880
+    6  Set Area CameraSetParam SubID  CameraSetParam SubID: 502
+    7  SKIP Unconditionally  Number Of Skipped Lines: 1
+    8  Set Area CameraSetParam SubID  CameraSetParam SubID: 512
+    9  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700850 (him); SpEffect ID: 3510701 【NTC】夜叉猿_カメラ切替_近距離でさらに伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   10  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700852 (him); SpEffect ID: 3510701 【NTC】夜叉猿_カメラ切替_近距離でさらに伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   11  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 0; Target Condition Group: -2
+   12  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705880
+   13  Set Area CameraSetParam SubID  CameraSetParam SubID: 500
+   14  SKIP Unconditionally  Number Of Skipped Lines: 1
+   15  Set Area CameraSetParam SubID  CameraSetParam SubID: 510
+   16  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705880
+    0  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+    1  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    3  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9307
+    4  GOTO Unconditionally  Label: 3
+    5  Label 0  
+    6  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+    7  END Unconditionally  Execution End Type: 0
+    8  Label 1  
+    9  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+   10  Force Character Death  Entity ID: 1700852 (him); Should Receive Souls: 0
+   11  END Unconditionally  Execution End Type: 0
+   12  Label 3  
+   13  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+   14  Set Character Animation State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+   15  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705851
+   16  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1700850 (him); Comparison Type: 0; Target Number of Health Bars: 1; Number of Target Characters: 1
+   17  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   18  Request Character AI Command  Entity ID: 1700850 (him); Command ID: 10; Slot Number: 0
+   19  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 1700850 (him); Area Entity ID: 1702871; Number of Target Characters: 1
+   20  Request Character AI Command  Entity ID: 1700850 (him); Command ID: 11; Slot Number: 0
+   21  Request Character AI Re-plan  Entity ID: 1700850 (him)
+   22  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+   23  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 1
+   24  Set Character Animation State  Entity ID: 1700852 (him); Disabled/Enabled: 1
+   25  Set Character Backread State  Entity ID: 1700852 (him); Removed: 0
+   26  Set Network Update Rate  Entity ID: 1700852 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   27  Force Animation Playback  Entity ID: 1700852 (him); Animation ID: 20020; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   28  Set Lock On Point  Entity ID: 1700852 (him); Lock On Dummypoly ID: 220; Desired State: 1
+   29  Set Lock On Point  Entity ID: 1700852 (him); Lock On Dummypoly ID: 221; Desired State: 0
+   30  Set Lock On Point  Entity ID: 1700852 (him); Lock On Dummypoly ID: 650; Desired State: 0
+   31  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   32  Request Character AI Command  Entity ID: 1700850 (him); Command ID: 0; Slot Number: 0
+   33  Request Character AI Re-plan  Entity ID: 1700850 (him)
+   34  Set Area CameraSetParam SubID  CameraSetParam SubID: 510
+   35  Set Character Event Target  Entity ID: 1700852 (him); Entity ID 2: 1700850 (him)
+   36  Set Character Event Target  Entity ID: 1700850 (him); Entity ID 2: 1700852 (him)
+   37  END Unconditionally  Execution End Type: 0
+
+== m17_00_00_00 event 11705881
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705851
+    2  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    4  EzState Instruction Request  Entity ID: 1700852 (him); Command: 20200; Slot: 1
+    5  EzState Instruction Request  Entity ID: 10000; Command: 710203; Slot: 1
+    6  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 10000; Event Message ID: 10; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    7  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705882
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700852 (him); Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set Character Immortality  Entity ID: 1700852 (him); Disabled/Enabled: 0
+    4  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705883
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700852 (him); Event Message ID: 50; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set Character Immortality  Entity ID: 1700852 (him); Disabled/Enabled: 1
+    4  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705884
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700850 (him); SpEffect ID: 5035 ロジック判定用 汎用効果16; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Request Character AI Command  Entity ID: 1700852 (him); Command ID: 10; Slot Number: 0
+    4  Request Character AI Re-plan  Entity ID: 1700852 (him)
+    5  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 1700852 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+    7  Set Character Animation State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+    8  END Unconditionally  Execution End Type: 0
+
+== m17_00_00_00 event 11705886
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9307
+    1  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700852 (him); SpEffect ID: 200030 アニメIDオフセット[0]00_000000; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700852 (him); Event Message ID: 70; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5304 常駐ダメージアニメ変化【汎用/大のみ】
+    4  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+    5  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+    6  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+    7  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700852 (him); Event Message ID: 80; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+    9  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+   10  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5304 常駐ダメージアニメ変化【汎用/大のみ】
+   11  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+   12  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700852 (him); Event Message ID: 90; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   13  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5304 常駐ダメージアニメ変化【汎用/大のみ】
+   14  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+   15  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+   16  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+   17  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_00 event 11705201
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 2; Target Event Flag ID: 0
+    1  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    2  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7000 成長ドーピング：隠し牢（チュートリアル）_デフォ
+    3  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7010 成長ドーピング：城下_朝
+    4  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7011 成長ドーピング：城下_昼
+    5  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7012 成長ドーピング：城下_夕
+    6  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7013 成長ドーピング：城下_夜
+    7  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7014 成長ドーピング：城下_鐘宵
+    8  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7020 成長ドーピング：武家屋敷前半_デフォ
+    9  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7024 成長ドーピング：武家屋敷前半_鐘宵
+   10  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7030 成長ドーピング：武家屋敷後半_朝
+   11  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7031 成長ドーピング：武家屋敷後半_昼
+   12  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7032 成長ドーピング：武家屋敷後半_夕
+   13  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7033 成長ドーピング：武家屋敷後半_夜
+   14  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7034 成長ドーピング：武家屋敷後半_鐘宵
+   15  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7040 成長ドーピング：本城_朝
+   16  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7041 成長ドーピング：本城_昼
+   17  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7042 成長ドーピング：本城_夕
+   18  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7043 成長ドーピング：本城_夜
+   19  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7044 成長ドーピング：本城_鐘宵
+   20  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7050 成長ドーピング：隠し牢_朝
+   21  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7051 成長ドーピング：隠し牢_昼
+   22  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7052 成長ドーピング：隠し牢_夕
+   23  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7053 成長ドーピング：隠し牢_夜
+   24  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7054 成長ドーピング：隠し牢_鐘宵
+   25  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7060 成長ドーピング：地下牢_朝
+   26  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7061 成長ドーピング：地下牢_昼
+   27  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7062 成長ドーピング：地下牢_夕
+   28  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7063 成長ドーピング：地下牢_夜
+   29  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7064 成長ドーピング：地下牢_鐘宵
+   30  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7070 成長ドーピング：寺_朝
+   31  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7071 成長ドーピング：寺_昼
+   32  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7072 成長ドーピング：寺_夕
+   33  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7073 成長ドーピング：寺_夜
+   34  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7074 成長ドーピング：寺_鐘宵
+   35  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7080 成長ドーピング：渓谷_朝
+   36  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7081 成長ドーピング：渓谷_昼
+   37  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7082 成長ドーピング：渓谷_夕
+   38  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7083 成長ドーピング：渓谷_夜
+   39  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7084 成長ドーピング：渓谷_鐘宵
+   40  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7090 成長ドーピング：渓谷下層_朝
+   41  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7091 成長ドーピング：渓谷下層_昼
+   42  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7092 成長ドーピング：渓谷下層_夕
+   43  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7093 成長ドーピング：渓谷下層_夜
+   44  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7094 成長ドーピング：渓谷下層_鐘宵
+   45  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7100 成長ドーピング：病み村_朝
+   46  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7101 成長ドーピング：病み村_昼
+   47  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7102 成長ドーピング：病み村_夕
+   48  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7103 成長ドーピング：病み村_夜
+   49  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7104 成長ドーピング：病み村_鐘宵
+   50  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7110 成長ドーピング：本城（忍軍襲来）_デフォ
+   51  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7114 成長ドーピング：本城（忍軍襲来）_鐘宵
+   52  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7120 成長ドーピング：武家屋敷（真相編）_デフォ
+   53  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7124 成長ドーピング：武家屋敷（真相編）_鐘宵
+   54  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7130 成長ドーピング：水没都_デフォ
+   55  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7134 成長ドーピング：水没都_鐘宵
+   56  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7140 成長ドーピング：本城（徳川襲来）_デフォ
+   57  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7144 成長ドーピング：本城（徳川襲来）_鐘宵
+   58  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7150 成長ドーピング：隠し牢（徳川襲来）_デフォ
+   59  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7154 成長ドーピング：隠し牢（徳川襲来）_鐘宵
+   60  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7160 成長ドーピング：城下（徳川襲来）_デフォ
+   61  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7164 成長ドーピング：城下（徳川襲来）_鐘宵
+   62  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7170 成長ドーピング：ゲーム終了_デフォ
+   63  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7174 成長ドーピング：ゲーム終了_鐘宵
+   64  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7500 周回ドーピング00：隠し牢（チュートリアル）_デフォ
+   65  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7510 周回ドーピング00：城下_朝
+   66  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7511 周回ドーピング00：城下_昼
+   67  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7512 周回ドーピング00：城下_夕
+   68  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7513 周回ドーピング00：城下_夜
+   69  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7514 周回ドーピング00：城下_鐘宵
+   70  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7520 周回ドーピング00：武家屋敷前半_デフォ
+   71  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7524 周回ドーピング00：武家屋敷前半_鐘宵
+   72  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7530 周回ドーピング00：武家屋敷後半_朝
+   73  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7531 周回ドーピング00：武家屋敷後半_昼
+   74  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7532 周回ドーピング00：武家屋敷後半_夕
+   75  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7533 周回ドーピング00：武家屋敷後半_夜
+   76  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7534 周回ドーピング00：武家屋敷後半_鐘宵
+   77  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7540 周回ドーピング00：本城_朝
+   78  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7541 周回ドーピング00：本城_昼
+   79  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7542 周回ドーピング00：本城_夕
+   80  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7543 周回ドーピング00：本城_夜
+   81  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7544 周回ドーピング00：本城_鐘宵
+   82  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7550 周回ドーピング00：隠し牢_朝
+   83  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7551 周回ドーピング00：隠し牢_昼
+   84  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7552 周回ドーピング00：隠し牢_夕
+   85  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7553 周回ドーピング00：隠し牢_夜
+   86  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7554 周回ドーピング00：隠し牢_鐘宵
+   87  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7560 周回ドーピング00：地下牢_朝
+   88  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7561 周回ドーピング00：地下牢_昼
+   89  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7562 周回ドーピング00：地下牢_夕
+   90  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7563 周回ドーピング00：地下牢_夜
+   91  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7564 周回ドーピング00：地下牢_鐘宵
+   92  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7570 周回ドーピング00：寺_朝
+   93  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7571 周回ドーピング00：寺_昼
+   94  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7572 周回ドーピング00：寺_夕
+   95  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7573 周回ドーピング00：寺_夜
+   96  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7574 周回ドーピング00：寺_鐘宵
+   97  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7580 周回ドーピング00：渓谷_朝
+   98  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7581 周回ドーピング00：渓谷_昼
+   99  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7582 周回ドーピング00：渓谷_夕
+  100  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7583 周回ドーピング00：渓谷_夜
+  101  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7584 周回ドーピング00：渓谷_鐘宵
+  102  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7590 周回ドーピング00：渓谷下層_朝
+  103  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7591 周回ドーピング00：渓谷下層_昼
+  104  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7592 周回ドーピング00：渓谷下層_夕
+  105  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7593 周回ドーピング00：渓谷下層_夜
+  106  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7594 周回ドーピング00：渓谷下層_鐘宵
+  107  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7600 周回ドーピング00：病み村_朝
+  108  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7601 周回ドーピング00：病み村_昼
+  109  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7602 周回ドーピング00：病み村_夕
+  110  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7603 周回ドーピング00：病み村_夜
+  111  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7604 周回ドーピング00：病み村_鐘宵
+  112  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7610 周回ドーピング00：本城（忍軍襲来）_デフォ
+  113  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7614 周回ドーピング00：本城（忍軍襲来）_鐘宵
+  114  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7620 周回ドーピング00：武家屋敷_真相編_デフォ
+  115  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7624 周回ドーピング00：武家屋敷_真相編_鐘宵
+  116  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7630 周回ドーピング00：水没都_デフォ
+  117  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7634 周回ドーピング00：水没都_鐘宵
+  118  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7640 周回ドーピング00：本城（徳川襲来）_デフォ
+  119  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7644 周回ドーピング00：本城（徳川襲来）_鐘宵
+  120  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7650 周回ドーピング00：隠し牢（徳川襲来）_デフォ
+  121  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7654 周回ドーピング00：隠し牢（徳川襲来）_鐘宵
+  122  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7660 周回ドーピング00：城下（徳川襲来）_デフォ
+  123  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7664 周回ドーピング00：城下（徳川襲来）_鐘宵
+  124  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7670 周回ドーピング00：ゲーム終了_デフォ
+  125  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7674 周回ドーピング00：ゲーム終了_鐘宵
+  126  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7700 成長ドーピング：隠し牢（チュートリアル）_1周目ハードモード_デフォ
+  127  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7710 成長ドーピング：城下_1周目ハードモード_朝
+  128  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7711 成長ドーピング：城下_1周目ハードモード_昼
+  129  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7712 成長ドーピング：城下_1周目ハードモード_夕
+  130  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7713 成長ドーピング：城下_1周目ハードモード_夜
+  131  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7714 成長ドーピング：城下_1周目ハードモード_鐘宵
+  132  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7720 成長ドーピング：武家屋敷前半_1周目ハードモード_デフォ
+  133  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7724 成長ドーピング：武家屋敷前半_1周目ハードモード_鐘宵
+  134  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7730 成長ドーピング：武家屋敷後半_1周目ハードモード_朝
+  135  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7731 成長ドーピング：武家屋敷後半_1周目ハードモード_昼
+  136  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7732 成長ドーピング：武家屋敷後半_1周目ハードモード_夕
+  137  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7733 成長ドーピング：武家屋敷後半_1周目ハードモード_夜
+  138  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7734 成長ドーピング：武家屋敷後半_1周目ハードモード_鐘宵
+  139  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7740 成長ドーピング：本城_1周目ハードモード_朝
+  140  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7741 成長ドーピング：本城_1周目ハードモード_昼
+  141  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7742 成長ドーピング：本城_1周目ハードモード_夕
+  142  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7743 成長ドーピング：本城_1周目ハードモード_夜
+  143  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7744 成長ドーピング：本城_1周目ハードモード_鐘宵
+  144  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7750 成長ドーピング：隠し牢_1周目ハードモード_朝
+  145  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7751 成長ドーピング：隠し牢_1周目ハードモード_昼
+  146  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7752 成長ドーピング：隠し牢_1周目ハードモード_夕
+  147  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7753 成長ドーピング：隠し牢_1周目ハードモード_夜
+  148  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7754 成長ドーピング：隠し牢_1周目ハードモード_鐘宵
+  149  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7760 成長ドーピング：地下牢_1周目ハードモード_朝
+  150  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7761 成長ドーピング：地下牢_1周目ハードモード_昼
+  151  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7762 成長ドーピング：地下牢_1周目ハードモード_夕
+  152  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7763 成長ドーピング：地下牢_1周目ハードモード_夜
+  153  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7764 成長ドーピング：地下牢_1周目ハードモード_鐘宵
+  154  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7770 成長ドーピング：寺_1周目ハードモード_朝
+  155  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7771 成長ドーピング：寺_1周目ハードモード_昼
+  156  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7772 成長ドーピング：寺_1周目ハードモード_夕
+  157  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7773 成長ドーピング：寺_1周目ハードモード_夜
+  158  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7774 成長ドーピング：寺_1周目ハードモード_鐘宵
+  159  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7780 成長ドーピング：渓谷_1周目ハードモード_朝
+  160  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7781 成長ドーピング：渓谷_1周目ハードモード_昼
+  161  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7782 成長ドーピング：渓谷_1周目ハードモード_夕
+  162  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7783 成長ドーピング：渓谷_1周目ハードモード_夜
+  163  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7784 成長ドーピング：渓谷_1周目ハードモード_鐘宵
+  164  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7790 成長ドーピング：渓谷下層_1周目ハードモード_朝
+  165  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7791 成長ドーピング：渓谷下層_1周目ハードモード_昼
+  166  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7792 成長ドーピング：渓谷下層_1周目ハードモード_夕
+  167  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7793 成長ドーピング：渓谷下層_1周目ハードモード_夜
+  168  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7794 成長ドーピング：渓谷下層_1周目ハードモード_鐘宵
+  169  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7800 成長ドーピング：病み村_1周目ハードモード_朝
+  170  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7801 成長ドーピング：病み村_1周目ハードモード_昼
+  171  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7802 成長ドーピング：病み村_1周目ハードモード_夕
+  172  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7803 成長ドーピング：病み村_1周目ハードモード_夜
+  173  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7804 成長ドーピング：病み村_1周目ハードモード_鐘宵
+  174  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7810 成長ドーピング：本城（忍軍襲来）_1周目ハードモード_デフォ
+  175  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7814 成長ドーピング：本城（忍軍襲来）_1周目ハードモード_鐘宵
+  176  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7820 成長ドーピング：武家屋敷（真相編）_1周目ハードモード_デフォ
+  177  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7824 成長ドーピング：武家屋敷（真相編）_1周目ハードモード_鐘宵
+  178  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7830 成長ドーピング：水没都_1周目ハードモード_デフォ
+  179  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7834 成長ドーピング：水没都_1周目ハードモード_鐘宵
+  180  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7840 成長ドーピング：本城（徳川襲来）_1周目ハードモード_デフォ
+  181  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7844 成長ドーピング：本城（徳川襲来）_1周目ハードモード_鐘宵
+  182  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7850 成長ドーピング：隠し牢（徳川襲来）_1周目ハードモード_デフォ
+  183  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7854 成長ドーピング：隠し牢（徳川襲来）_1周目ハードモード_鐘宵
+  184  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7860 成長ドーピング：城下（徳川襲来）_1周目ハードモード_デフォ
+  185  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7864 成長ドーピング：城下（徳川襲来）_1周目ハードモード_鐘宵
+  186  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7870 成長ドーピング：ゲーム終了_1周目ハードモード_デフォ
+  187  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7874 成長ドーピング：ゲーム終了_1周目ハードモード_鐘宵
+  188  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7903 ハードモード補正_ボス
+  189  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2310
+  190  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2330
+  191  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2340
+  192  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2350
+  193  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: -1
+  194  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6911
+  195  IF Player Has/Doesn't Have Item  Result Condition Group: 1; Item Type: 3; Item ID: 3730; Desired Possession State: 1
+  196  GOTO IF Condition Group State (Uncompiled)  Label: 2; Desired Condition Group State: 1; Target Condition Group: 1
+  197  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6911
+  198  GOTO IF Condition Group State (Uncompiled)  Label: 3; Desired Condition Group State: 1; Target Condition Group: 2
+  199  IF Player Has/Doesn't Have Item  Result Condition Group: 3; Item Type: 3; Item ID: 3730; Desired Possession State: 1
+  200  GOTO IF Condition Group State (Uncompiled)  Label: 4; Desired Condition Group State: 1; Target Condition Group: 3
+  201  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7930 成長ドーピング：夜叉猿_全モード共用_デフォ
+  202  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7938 周回ドーピング00：夜叉猿_全連戦用_デフォ
+  203  GOTO Unconditionally  Label: 1
+  204  Label 2  
+  205  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7931 成長ドーピング：夜叉猿_全モード共用_ハードモード_鐘宵
+  206  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7939 周回ドーピング00：夜叉猿_全連戦用_ハードモード_鐘宵
+  207  GOTO Unconditionally  Label: 1
+  208  Label 3  
+  209  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7932 成長ドーピング：夜叉猿_全モード共用_ハードモード_デフォ
+  210  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7940 周回ドーピング00：夜叉猿_全連戦用_ハードモード_デフォ
+  211  GOTO Unconditionally  Label: 1
+  212  Label 4  
+  213  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7933 成長ドーピング：夜叉猿_全モード共用_鐘宵
+  214  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7941 周回ドーピング00：夜叉猿_全連戦用_鐘宵
+  215  GOTO Unconditionally  Label: 1
+  216  Label 0  
+  217  IF Event Flag  Result Condition Group: 4; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6911
+  218  IF Player Has/Doesn't Have Item  Result Condition Group: 4; Item Type: 3; Item ID: 3730; Desired Possession State: 1
+  219  GOTO IF Condition Group State (Uncompiled)  Label: 5; Desired Condition Group State: 1; Target Condition Group: 4
+  220  IF Event Flag  Result Condition Group: 5; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6911
+  221  GOTO IF Condition Group State (Uncompiled)  Label: 6; Desired Condition Group State: 1; Target Condition Group: 5
+  222  IF Player Has/Doesn't Have Item  Result Condition Group: 6; Item Type: 3; Item ID: 3730; Desired Possession State: 1
+  223  GOTO IF Condition Group State (Uncompiled)  Label: 7; Desired Condition Group State: 1; Target Condition Group: 6
+  224  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7930 成長ドーピング：夜叉猿_全モード共用_デフォ
+  225  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7934 周回ドーピング00：夜叉猿_単発再戦＋ストーリー連戦共用_デフォ
+  226  GOTO Unconditionally  Label: 1
+  227  Label 5  
+  228  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7931 成長ドーピング：夜叉猿_全モード共用_ハードモード_鐘宵
+  229  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7935 周回ドーピング00：夜叉猿_単発再戦＋ストーリー連戦共用_ハードモード_鐘宵
+  230  GOTO Unconditionally  Label: 1
+  231  Label 6  
+  232  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7932 成長ドーピング：夜叉猿_全モード共用_ハードモード_デフォ
+  233  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7936 周回ドーピング00：夜叉猿_単発再戦＋ストーリー連戦共用_ハードモード_デフォ
+  234  GOTO Unconditionally  Label: 1
+  235  label 7  
+  236  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7933 成長ドーピング：夜叉猿_全モード共用_鐘宵
+  237  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7937 周回ドーピング00：夜叉猿_単発再戦＋ストーリー連戦共用_鐘宵
+  238  GOTO Unconditionally  Label: 1
+  239  Label 1  
+  240  END Unconditionally  Execution End Type: 0
+
+== m17_00_51_00 event 11705800
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  IF Character Has SpEffect  Result Condition Group: -5; Target Entity ID: 1700800 (him); SpEffect ID: 201000 イベント制御_ボスBGM停止; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Dead/Alive  Result Condition Group: -5; Target Entity ID: 1700800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -5
+    4  Set Event Flag  Event Flag ID: 11700800; Flag State: 1
+    5  IF Character Has Event Message  Result Condition Group: -1; Target Entity ID: 1700800 (him); Event Message ID: 30; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 1700800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    8  Display Banner  Banner Type: 1
+    9  Set Event Flag  Event Flag ID: 11700800; Flag State: 1
+   10  Set Event Flag  Event Flag ID: 6804; Flag State: 1
+   11  Set Event Flag  Event Flag ID: 9704; Flag State: 1
+   12  Display Boss Health Bar  Disabled/Enabled: 0; Entity ID: 1700800 (him); Slot Number: 0; Name ID: 905100
+   13  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 3510200 【NTC】夜叉猿と蟲、チームタイプ変更
+   14  Set SpEffect  Entity ID: 1700801; SpEffect ID: 3510200 【NTC】夜叉猿と蟲、チームタイプ変更
+   15  Set Area CameraSetParam SubID  CameraSetParam SubID: -1
+   16  Set Event Flag  Event Flag ID: 9334; Flag State: 1
+
+== m17_00_51_00 event 11705810
+    0  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+    1  GOTO IF Event Flag  Label: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    2  GOTO Unconditionally  Label: 2
+    3  Label 0  
+    4  Change Character Enable State  Entity ID: 1700800 (him); Disabled/Enabled: 0
+    5  Change Character Enable State  Entity ID: 1700801; Disabled/Enabled: 0
+    6  Set Character Animation State  Entity ID: 1700800 (him); Disabled/Enabled: 0
+    7  Set Character Animation State  Entity ID: 1700801; Disabled/Enabled: 0
+    8  END Unconditionally  Execution End Type: 0
+    9  Label 2  
+   10  Set Lock On Point  Entity ID: 1700800 (him); Lock On Dummypoly ID: 220; Desired State: 1
+   11  Set Lock On Point  Entity ID: 1700800 (him); Lock On Dummypoly ID: 221; Desired State: 0
+   12  Set Character Immortality  Entity ID: 1700800 (him); Disabled/Enabled: 1
+   13  Change Character Enable State  Entity ID: 1700801; Disabled/Enabled: 0
+   14  Set Character Animation State  Entity ID: 1700801; Disabled/Enabled: 0
+   15  Set Character HP Bar Display  Entity ID: 1700800 (him); Disabled/Enabled: 0
+   16  Set Character HP Bar Display  Entity ID: 1700801; Disabled/Enabled: 0
+   17  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 21005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   18  IF Character AI State  Result Condition Group: -1; Target Entity ID: 1700800 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   19  IF Entity In/Outside Radius Of Entity  Result Condition Group: -1; Desired State: 1; Target Entity A ID: 10000; Target Entity B ID: 1700800 (him); Target Distance: 30; Minimum Number of Targets: 1
+   20  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1702825; Number of Target Characters: 1
+   21  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   22  Set Event Flag  Event Flag ID: 11700801; Flag State: 1
+   23  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   24  Set Character Backread State  Entity ID: 1700800 (him); Removed: 0
+   25  Set Character Backread State  Entity ID: 1700801; Removed: 0
+   26  Set Network Update Rate  Entity ID: 1700800 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   27  Set Network Update Rate  Entity ID: 1700801; Use Fixed Frequency: 1; Update Frequency: 0
+   28  Set Character AI State  Entity ID: 1700800 (him); Disabled/Enabled: 1
+   29  Set Event Flag  Event Flag ID: 11705801; Flag State: 1
+   30  Force Character Target  Targeter Entity ID: 1700800 (him); Targeted Entity ID: 10000
+   31  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7081 成長ドーピング：渓谷_昼
+   32  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 7581 周回ドーピング00：渓谷_昼
+   33  WAIT Fixed Time (Seconds)  Time (Seconds): 5
+   34  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 1700800 (him); Slot Number: 0; Name ID: 905100
+   35  Set Area CameraSetParam SubID  CameraSetParam SubID: 500
+
+== m17_00_51_00 event 11705820
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705801
+    2  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1700800 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    5  EzState Instruction Request  Entity ID: 1700800 (him); Command: 20200; Slot: 1
+    6  EzState Instruction Request  Entity ID: 10000; Command: 710203; Slot: 1
+    7  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 10000; Event Message ID: 10; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    8  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_00 event 11705821
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 20; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Elapsed Seconds  Result Condition Group: 0; Target Time (Seconds): 12
+    3  EzState Instruction Request  Entity ID: 1700800 (him); Command: 20000; Slot: 1
+    4  Set Character AI ID  Entity ID: 1700800 (him); AI ID: 51000100
+    5  Request Character AI Re-plan  Entity ID: 1700800 (him)
+    6  Set Lock On Point  Entity ID: 1700800 (him); Lock On Dummypoly ID: 220; Desired State: 0
+    7  Set Lock On Point  Entity ID: 1700800 (him); Lock On Dummypoly ID: 221; Desired State: 1
+    8  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5304 常駐ダメージアニメ変化【汎用/大のみ】
+    9  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+   10  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+   11  END Unconditionally  Execution End Type: 0
+
+== m17_00_51_00 event 11705822
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 60; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 1700800 (him); Slot Number: 0; Name ID: 905100
+
+== m17_00_51_00 event 11705823
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set Character Immortality  Entity ID: 1700800 (him); Disabled/Enabled: 0
+    4  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_00 event 11705824
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 50; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set Character Immortality  Entity ID: 1700800 (him); Disabled/Enabled: 1
+    4  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_00 event 11705825
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 30; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  EzState Instruction Request  Entity ID: 1700800 (him); Command: 20020; Slot: 1
+    3  IF Elapsed Seconds  Result Condition Group: 0; Target Time (Seconds): 1
+    4  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 3510530 【NTC】夜叉猿_SFX_パーティクル
+    5  IF Elapsed Seconds  Result Condition Group: 0; Target Time (Seconds): 0.2
+    6  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 3510520 【NTC】夜叉猿_SFX_常駐：透明化する
+    7  IF Elapsed Seconds  Result Condition Group: 0; Target Time (Seconds): 0.5
+    8  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 3510540 【NTC】夜叉猿_SFX_死亡爆発
+    9  Set Character Animation State  Entity ID: 1700800 (him); Disabled/Enabled: 0
+   10  IF Elapsed Seconds  Result Condition Group: 0; Target Time (Seconds): 4
+   11  Play SE  Entity ID: 1700800 (him); Sound Type: 5; Sound ID: 651021
+
+== m17_00_51_00 event 11705826
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 40; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Issue Short Warp Request  Entity ID: 1700801; Warp Type: 2; Warp Destination Entity ID: 1700800 (him); Dummypoly ID: 260
+    4  Change Character Enable State  Entity ID: 1700801; Disabled/Enabled: 1
+    5  Force Animation Playback  Entity ID: 1700801; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    6  Set Event Flag  Event Flag ID: 6814; Flag State: 1
+    7  Set Event Flag  Event Flag ID: 9314; Flag State: 1
+    8  Display Banner  Banner Type: 5
+
+== m17_00_51_00 event 11705827
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700800 (him); SpEffect ID: 200030 アニメIDオフセット[0]00_000000; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 70; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5304 常駐ダメージアニメ変化【汎用/大のみ】
+    4  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+    5  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+    6  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+    7  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 80; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+    9  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+   10  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5304 常駐ダメージアニメ変化【汎用/大のみ】
+   11  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+   12  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 90; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   13  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5304 常駐ダメージアニメ変化【汎用/大のみ】
+   14  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+   15  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+   16  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+   17  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_00 event 11705828
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  IF Character Backread Status  Result Condition Group: 0; Target Entity ID: 1700800 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  Create NPC Part  Entity ID: 1700800 (him); NPC Part ID: 1; NPC Part Group IDx: 1; NPC Part HP: 240; Damage Correction: 1; Body Damage Compensation: 1; Is Invincible: 0; Start In Stopped State: 0
+    3  Set NPC Part HP  Entity ID: 1700800 (him); NPC Part ID: 1; Desired HP: 240; Should Allow HP Above Max HP: 0
+    4  Set NPC Part SE and SFX  Entity ID: 1700800 (him); NPC Part ID: 1; Defense Material SE ID: 110; Defense Material SFX ID: 110
+    5  END Unconditionally  Execution End Type: 0
+
+== m17_00_51_00 event 11705829
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  IF NPC Part HP  Result Condition Group: 0; Target Entity ID: 1700800 (him); NPC Part ID: 1; HP Threshold: 0; Comparison Type: 5
+    2  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705821
+    3  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1700800 (him); SpEffect ID: 5029 ロジック判定用 汎用効果10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 0; Target Condition Group: 1
+    5  Set NPC Part HP  Entity ID: 1700800 (him); NPC Part ID: 1; Desired HP: 1; Should Allow HP Above Max HP: 0
+    6  GOTO Unconditionally  Label: 20
+    7  Label 0  
+    8  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20016; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    9  Set NPC Part HP  Entity ID: 1700800 (him); NPC Part ID: 1; Desired HP: 240; Should Allow HP Above Max HP: 0
+   10  Label 20  
+   11  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_00 event 11705830
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  Create NPC Part  Entity ID: 1700800 (him); NPC Part ID: 2; NPC Part Group IDx: 7; NPC Part HP: 1; Damage Correction: 1; Body Damage Compensation: 1; Is Invincible: 0; Start In Stopped State: 0
+    2  Set NPC Part Damaging Prosthetic  Character Entity ID: 1700800 (him); NPC Part ID: 2; Part-Damaging Prosthetic: 11
+    3  IF NPC Part HP  Result Condition Group: 0; Target Entity ID: 1700800 (him); NPC Part ID: 2; HP Threshold: 0; Comparison Type: 5
+    4  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    5  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_00 event 11705831
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1700800 (him); SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character In View Range  Result Condition Group: 1; Viewed Entity ID: 10000; Viewer Entity ID: 1700800 (him); Angle (degrees): 260; Min Distance: 0; Max Distance: 15; Desired State: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    4  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 3510030 【NTC】夜叉猿_ダメージ部位偽装
+    5  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700800 (him); SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Character In View Range  Result Condition Group: -2; Viewed Entity ID: 10000; Viewer Entity ID: 1700800 (him); Angle (degrees): 260; Min Distance: 0; Max Distance: 15; Desired State: 0
+    7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
+    8  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 3510030 【NTC】夜叉猿_ダメージ部位偽装
+    9  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_00 event 11705832
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700800 (him); SpEffect ID: 3510700 【NTC】夜叉猿_カメラ切替_近距離で伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  Set Area CameraSetParam SubID  CameraSetParam SubID: 501
+    3  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700800 (him); SpEffect ID: 3510700 【NTC】夜叉猿_カメラ切替_近距離で伸び上がる攻撃; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    4  Set Area CameraSetParam SubID  CameraSetParam SubID: 500
+    5  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_00 event 11705833
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700800 (him); SpEffect ID: 200031 アニメIDオフセット[1]00_000000; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 100; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+    4  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+    5  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+    6  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 100; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  Clear SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+    8  Set SpEffect  Entity ID: 1700800 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+    9  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+   10  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_00 event 11705834
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  IF Player Swim State  Result Condition Group: -1; Swim State: 0
+    2  IF Player Swim State  Result Condition Group: -1; Swim State: 1
+    3  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 0; Target Condition Group: -1
+    4  Request Character AI Command  Entity ID: 1700800 (him); Command ID: 20; Slot Number: 0
+    5  END Unconditionally  Execution End Type: 1
+    6  Label 0  
+    7  Request Character AI Command  Entity ID: 1700800 (him); Command ID: -1; Slot Number: 0
+    8  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_00 event 11705835
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700800 (him); SpEffect ID: 3510600 【NTC】夜叉猿_首を斬られた; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  Set Event Flag  Event Flag ID: 11700810; Flag State: 1
+    3  WAIT Fixed Time (Seconds)  Time (Seconds): 7.5
+    4  Display Boss Health Bar  Disabled/Enabled: 0; Entity ID: 1700800 (him); Slot Number: 0; Name ID: 905100
+    5  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    6  Display Banner  Banner Type: 1
+    7  WAIT Fixed Time (Seconds)  Time (Seconds): 10.5
+    8  Set Event Flag  Event Flag ID: 11705802; Flag State: 1
+    9  END Unconditionally  Execution End Type: 0
+
+== m17_00_51_00 event 11705836
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  Set Character AI State  Entity ID: 1700800 (him); Disabled/Enabled: 0
+    2  Set Character Animation State  Entity ID: 1700800 (him); Disabled/Enabled: 0
+    3  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1702830; Number of Target Characters: 1
+    4  Set Character AI State  Entity ID: 1700800 (him); Disabled/Enabled: 1
+    5  Set Character Animation State  Entity ID: 1700800 (him); Disabled/Enabled: 1
+    6  END Unconditionally  Execution End Type: 0
+
+== m17_00_51_00 event 11705838
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
+    1  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700800 (him); SpEffect ID: 3510701 【NTC】夜叉猿_カメラ切替_近距離でさらに伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  Set Area CameraSetParam SubID  CameraSetParam SubID: 502
+    3  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700800 (him); SpEffect ID: 3510701 【NTC】夜叉猿_カメラ切替_近距離でさらに伸び上がる攻撃; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    4  Set Area CameraSetParam SubID  CameraSetParam SubID: 500
+    5  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_01 event 11705201
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 2; Target Event Flag ID: 0
+    1  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    2  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7000 成長ドーピング：隠し牢（チュートリアル）_デフォ
+    3  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7010 成長ドーピング：城下_朝
+    4  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7011 成長ドーピング：城下_昼
+    5  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7012 成長ドーピング：城下_夕
+    6  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7013 成長ドーピング：城下_夜
+    7  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7014 成長ドーピング：城下_鐘宵
+    8  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7020 成長ドーピング：武家屋敷前半_デフォ
+    9  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7024 成長ドーピング：武家屋敷前半_鐘宵
+   10  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7030 成長ドーピング：武家屋敷後半_朝
+   11  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7031 成長ドーピング：武家屋敷後半_昼
+   12  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7032 成長ドーピング：武家屋敷後半_夕
+   13  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7033 成長ドーピング：武家屋敷後半_夜
+   14  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7034 成長ドーピング：武家屋敷後半_鐘宵
+   15  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7040 成長ドーピング：本城_朝
+   16  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7041 成長ドーピング：本城_昼
+   17  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7042 成長ドーピング：本城_夕
+   18  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7043 成長ドーピング：本城_夜
+   19  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7044 成長ドーピング：本城_鐘宵
+   20  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7050 成長ドーピング：隠し牢_朝
+   21  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7051 成長ドーピング：隠し牢_昼
+   22  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7052 成長ドーピング：隠し牢_夕
+   23  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7053 成長ドーピング：隠し牢_夜
+   24  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7054 成長ドーピング：隠し牢_鐘宵
+   25  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7060 成長ドーピング：地下牢_朝
+   26  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7061 成長ドーピング：地下牢_昼
+   27  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7062 成長ドーピング：地下牢_夕
+   28  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7063 成長ドーピング：地下牢_夜
+   29  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7064 成長ドーピング：地下牢_鐘宵
+   30  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7070 成長ドーピング：寺_朝
+   31  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7071 成長ドーピング：寺_昼
+   32  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7072 成長ドーピング：寺_夕
+   33  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7073 成長ドーピング：寺_夜
+   34  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7074 成長ドーピング：寺_鐘宵
+   35  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7080 成長ドーピング：渓谷_朝
+   36  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7081 成長ドーピング：渓谷_昼
+   37  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7082 成長ドーピング：渓谷_夕
+   38  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7083 成長ドーピング：渓谷_夜
+   39  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7084 成長ドーピング：渓谷_鐘宵
+   40  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7090 成長ドーピング：渓谷下層_朝
+   41  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7091 成長ドーピング：渓谷下層_昼
+   42  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7092 成長ドーピング：渓谷下層_夕
+   43  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7093 成長ドーピング：渓谷下層_夜
+   44  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7094 成長ドーピング：渓谷下層_鐘宵
+   45  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7100 成長ドーピング：病み村_朝
+   46  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7101 成長ドーピング：病み村_昼
+   47  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7102 成長ドーピング：病み村_夕
+   48  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7103 成長ドーピング：病み村_夜
+   49  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7104 成長ドーピング：病み村_鐘宵
+   50  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7110 成長ドーピング：本城（忍軍襲来）_デフォ
+   51  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7114 成長ドーピング：本城（忍軍襲来）_鐘宵
+   52  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7120 成長ドーピング：武家屋敷（真相編）_デフォ
+   53  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7124 成長ドーピング：武家屋敷（真相編）_鐘宵
+   54  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7130 成長ドーピング：水没都_デフォ
+   55  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7134 成長ドーピング：水没都_鐘宵
+   56  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7140 成長ドーピング：本城（徳川襲来）_デフォ
+   57  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7144 成長ドーピング：本城（徳川襲来）_鐘宵
+   58  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7150 成長ドーピング：隠し牢（徳川襲来）_デフォ
+   59  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7154 成長ドーピング：隠し牢（徳川襲来）_鐘宵
+   60  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7160 成長ドーピング：城下（徳川襲来）_デフォ
+   61  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7164 成長ドーピング：城下（徳川襲来）_鐘宵
+   62  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7170 成長ドーピング：ゲーム終了_デフォ
+   63  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7174 成長ドーピング：ゲーム終了_鐘宵
+   64  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7500 周回ドーピング00：隠し牢（チュートリアル）_デフォ
+   65  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7510 周回ドーピング00：城下_朝
+   66  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7511 周回ドーピング00：城下_昼
+   67  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7512 周回ドーピング00：城下_夕
+   68  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7513 周回ドーピング00：城下_夜
+   69  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7514 周回ドーピング00：城下_鐘宵
+   70  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7520 周回ドーピング00：武家屋敷前半_デフォ
+   71  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7524 周回ドーピング00：武家屋敷前半_鐘宵
+   72  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7530 周回ドーピング00：武家屋敷後半_朝
+   73  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7531 周回ドーピング00：武家屋敷後半_昼
+   74  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7532 周回ドーピング00：武家屋敷後半_夕
+   75  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7533 周回ドーピング00：武家屋敷後半_夜
+   76  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7534 周回ドーピング00：武家屋敷後半_鐘宵
+   77  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7540 周回ドーピング00：本城_朝
+   78  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7541 周回ドーピング00：本城_昼
+   79  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7542 周回ドーピング00：本城_夕
+   80  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7543 周回ドーピング00：本城_夜
+   81  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7544 周回ドーピング00：本城_鐘宵
+   82  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7550 周回ドーピング00：隠し牢_朝
+   83  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7551 周回ドーピング00：隠し牢_昼
+   84  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7552 周回ドーピング00：隠し牢_夕
+   85  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7553 周回ドーピング00：隠し牢_夜
+   86  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7554 周回ドーピング00：隠し牢_鐘宵
+   87  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7560 周回ドーピング00：地下牢_朝
+   88  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7561 周回ドーピング00：地下牢_昼
+   89  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7562 周回ドーピング00：地下牢_夕
+   90  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7563 周回ドーピング00：地下牢_夜
+   91  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7564 周回ドーピング00：地下牢_鐘宵
+   92  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7570 周回ドーピング00：寺_朝
+   93  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7571 周回ドーピング00：寺_昼
+   94  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7572 周回ドーピング00：寺_夕
+   95  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7573 周回ドーピング00：寺_夜
+   96  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7574 周回ドーピング00：寺_鐘宵
+   97  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7580 周回ドーピング00：渓谷_朝
+   98  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7581 周回ドーピング00：渓谷_昼
+   99  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7582 周回ドーピング00：渓谷_夕
+  100  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7583 周回ドーピング00：渓谷_夜
+  101  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7584 周回ドーピング00：渓谷_鐘宵
+  102  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7590 周回ドーピング00：渓谷下層_朝
+  103  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7591 周回ドーピング00：渓谷下層_昼
+  104  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7592 周回ドーピング00：渓谷下層_夕
+  105  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7593 周回ドーピング00：渓谷下層_夜
+  106  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7594 周回ドーピング00：渓谷下層_鐘宵
+  107  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7600 周回ドーピング00：病み村_朝
+  108  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7601 周回ドーピング00：病み村_昼
+  109  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7602 周回ドーピング00：病み村_夕
+  110  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7603 周回ドーピング00：病み村_夜
+  111  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7604 周回ドーピング00：病み村_鐘宵
+  112  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7610 周回ドーピング00：本城（忍軍襲来）_デフォ
+  113  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7614 周回ドーピング00：本城（忍軍襲来）_鐘宵
+  114  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7620 周回ドーピング00：武家屋敷_真相編_デフォ
+  115  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7624 周回ドーピング00：武家屋敷_真相編_鐘宵
+  116  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7630 周回ドーピング00：水没都_デフォ
+  117  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7634 周回ドーピング00：水没都_鐘宵
+  118  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7640 周回ドーピング00：本城（徳川襲来）_デフォ
+  119  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7644 周回ドーピング00：本城（徳川襲来）_鐘宵
+  120  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7650 周回ドーピング00：隠し牢（徳川襲来）_デフォ
+  121  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7654 周回ドーピング00：隠し牢（徳川襲来）_鐘宵
+  122  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7660 周回ドーピング00：城下（徳川襲来）_デフォ
+  123  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7664 周回ドーピング00：城下（徳川襲来）_鐘宵
+  124  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7670 周回ドーピング00：ゲーム終了_デフォ
+  125  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7674 周回ドーピング00：ゲーム終了_鐘宵
+  126  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7700 成長ドーピング：隠し牢（チュートリアル）_1周目ハードモード_デフォ
+  127  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7710 成長ドーピング：城下_1周目ハードモード_朝
+  128  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7711 成長ドーピング：城下_1周目ハードモード_昼
+  129  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7712 成長ドーピング：城下_1周目ハードモード_夕
+  130  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7713 成長ドーピング：城下_1周目ハードモード_夜
+  131  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7714 成長ドーピング：城下_1周目ハードモード_鐘宵
+  132  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7720 成長ドーピング：武家屋敷前半_1周目ハードモード_デフォ
+  133  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7724 成長ドーピング：武家屋敷前半_1周目ハードモード_鐘宵
+  134  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7730 成長ドーピング：武家屋敷後半_1周目ハードモード_朝
+  135  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7731 成長ドーピング：武家屋敷後半_1周目ハードモード_昼
+  136  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7732 成長ドーピング：武家屋敷後半_1周目ハードモード_夕
+  137  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7733 成長ドーピング：武家屋敷後半_1周目ハードモード_夜
+  138  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7734 成長ドーピング：武家屋敷後半_1周目ハードモード_鐘宵
+  139  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7740 成長ドーピング：本城_1周目ハードモード_朝
+  140  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7741 成長ドーピング：本城_1周目ハードモード_昼
+  141  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7742 成長ドーピング：本城_1周目ハードモード_夕
+  142  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7743 成長ドーピング：本城_1周目ハードモード_夜
+  143  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7744 成長ドーピング：本城_1周目ハードモード_鐘宵
+  144  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7750 成長ドーピング：隠し牢_1周目ハードモード_朝
+  145  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7751 成長ドーピング：隠し牢_1周目ハードモード_昼
+  146  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7752 成長ドーピング：隠し牢_1周目ハードモード_夕
+  147  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7753 成長ドーピング：隠し牢_1周目ハードモード_夜
+  148  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7754 成長ドーピング：隠し牢_1周目ハードモード_鐘宵
+  149  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7760 成長ドーピング：地下牢_1周目ハードモード_朝
+  150  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7761 成長ドーピング：地下牢_1周目ハードモード_昼
+  151  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7762 成長ドーピング：地下牢_1周目ハードモード_夕
+  152  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7763 成長ドーピング：地下牢_1周目ハードモード_夜
+  153  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7764 成長ドーピング：地下牢_1周目ハードモード_鐘宵
+  154  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7770 成長ドーピング：寺_1周目ハードモード_朝
+  155  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7771 成長ドーピング：寺_1周目ハードモード_昼
+  156  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7772 成長ドーピング：寺_1周目ハードモード_夕
+  157  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7773 成長ドーピング：寺_1周目ハードモード_夜
+  158  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7774 成長ドーピング：寺_1周目ハードモード_鐘宵
+  159  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7780 成長ドーピング：渓谷_1周目ハードモード_朝
+  160  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7781 成長ドーピング：渓谷_1周目ハードモード_昼
+  161  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7782 成長ドーピング：渓谷_1周目ハードモード_夕
+  162  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7783 成長ドーピング：渓谷_1周目ハードモード_夜
+  163  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7784 成長ドーピング：渓谷_1周目ハードモード_鐘宵
+  164  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7790 成長ドーピング：渓谷下層_1周目ハードモード_朝
+  165  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7791 成長ドーピング：渓谷下層_1周目ハードモード_昼
+  166  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7792 成長ドーピング：渓谷下層_1周目ハードモード_夕
+  167  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7793 成長ドーピング：渓谷下層_1周目ハードモード_夜
+  168  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7794 成長ドーピング：渓谷下層_1周目ハードモード_鐘宵
+  169  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7800 成長ドーピング：病み村_1周目ハードモード_朝
+  170  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7801 成長ドーピング：病み村_1周目ハードモード_昼
+  171  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7802 成長ドーピング：病み村_1周目ハードモード_夕
+  172  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7803 成長ドーピング：病み村_1周目ハードモード_夜
+  173  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7804 成長ドーピング：病み村_1周目ハードモード_鐘宵
+  174  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7810 成長ドーピング：本城（忍軍襲来）_1周目ハードモード_デフォ
+  175  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7814 成長ドーピング：本城（忍軍襲来）_1周目ハードモード_鐘宵
+  176  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7820 成長ドーピング：武家屋敷（真相編）_1周目ハードモード_デフォ
+  177  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7824 成長ドーピング：武家屋敷（真相編）_1周目ハードモード_鐘宵
+  178  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7830 成長ドーピング：水没都_1周目ハードモード_デフォ
+  179  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7834 成長ドーピング：水没都_1周目ハードモード_鐘宵
+  180  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7840 成長ドーピング：本城（徳川襲来）_1周目ハードモード_デフォ
+  181  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7844 成長ドーピング：本城（徳川襲来）_1周目ハードモード_鐘宵
+  182  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7850 成長ドーピング：隠し牢（徳川襲来）_1周目ハードモード_デフォ
+  183  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7854 成長ドーピング：隠し牢（徳川襲来）_1周目ハードモード_鐘宵
+  184  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7860 成長ドーピング：城下（徳川襲来）_1周目ハードモード_デフォ
+  185  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7864 成長ドーピング：城下（徳川襲来）_1周目ハードモード_鐘宵
+  186  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7870 成長ドーピング：ゲーム終了_1周目ハードモード_デフォ
+  187  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7874 成長ドーピング：ゲーム終了_1周目ハードモード_鐘宵
+  188  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7903 ハードモード補正_ボス
+  189  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7000 成長ドーピング：隠し牢（チュートリアル）_デフォ
+  190  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7010 成長ドーピング：城下_朝
+  191  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7011 成長ドーピング：城下_昼
+  192  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7012 成長ドーピング：城下_夕
+  193  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7013 成長ドーピング：城下_夜
+  194  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7014 成長ドーピング：城下_鐘宵
+  195  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7020 成長ドーピング：武家屋敷前半_デフォ
+  196  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7024 成長ドーピング：武家屋敷前半_鐘宵
+  197  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7030 成長ドーピング：武家屋敷後半_朝
+  198  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7031 成長ドーピング：武家屋敷後半_昼
+  199  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7032 成長ドーピング：武家屋敷後半_夕
+  200  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7033 成長ドーピング：武家屋敷後半_夜
+  201  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7034 成長ドーピング：武家屋敷後半_鐘宵
+  202  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7040 成長ドーピング：本城_朝
+  203  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7041 成長ドーピング：本城_昼
+  204  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7042 成長ドーピング：本城_夕
+  205  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7043 成長ドーピング：本城_夜
+  206  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7044 成長ドーピング：本城_鐘宵
+  207  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7050 成長ドーピング：隠し牢_朝
+  208  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7051 成長ドーピング：隠し牢_昼
+  209  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7052 成長ドーピング：隠し牢_夕
+  210  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7053 成長ドーピング：隠し牢_夜
+  211  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7054 成長ドーピング：隠し牢_鐘宵
+  212  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7060 成長ドーピング：地下牢_朝
+  213  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7061 成長ドーピング：地下牢_昼
+  214  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7062 成長ドーピング：地下牢_夕
+  215  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7063 成長ドーピング：地下牢_夜
+  216  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7064 成長ドーピング：地下牢_鐘宵
+  217  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7070 成長ドーピング：寺_朝
+  218  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7071 成長ドーピング：寺_昼
+  219  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7072 成長ドーピング：寺_夕
+  220  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7073 成長ドーピング：寺_夜
+  221  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7074 成長ドーピング：寺_鐘宵
+  222  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7080 成長ドーピング：渓谷_朝
+  223  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7081 成長ドーピング：渓谷_昼
+  224  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7082 成長ドーピング：渓谷_夕
+  225  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7083 成長ドーピング：渓谷_夜
+  226  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7084 成長ドーピング：渓谷_鐘宵
+  227  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7090 成長ドーピング：渓谷下層_朝
+  228  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7091 成長ドーピング：渓谷下層_昼
+  229  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7092 成長ドーピング：渓谷下層_夕
+  230  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7093 成長ドーピング：渓谷下層_夜
+  231  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7094 成長ドーピング：渓谷下層_鐘宵
+  232  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7100 成長ドーピング：病み村_朝
+  233  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7101 成長ドーピング：病み村_昼
+  234  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7102 成長ドーピング：病み村_夕
+  235  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7103 成長ドーピング：病み村_夜
+  236  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7104 成長ドーピング：病み村_鐘宵
+  237  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7110 成長ドーピング：本城（忍軍襲来）_デフォ
+  238  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7114 成長ドーピング：本城（忍軍襲来）_鐘宵
+  239  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7120 成長ドーピング：武家屋敷（真相編）_デフォ
+  240  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7124 成長ドーピング：武家屋敷（真相編）_鐘宵
+  241  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7130 成長ドーピング：水没都_デフォ
+  242  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7134 成長ドーピング：水没都_鐘宵
+  243  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7140 成長ドーピング：本城（徳川襲来）_デフォ
+  244  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7144 成長ドーピング：本城（徳川襲来）_鐘宵
+  245  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7150 成長ドーピング：隠し牢（徳川襲来）_デフォ
+  246  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7154 成長ドーピング：隠し牢（徳川襲来）_鐘宵
+  247  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7160 成長ドーピング：城下（徳川襲来）_デフォ
+  248  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7164 成長ドーピング：城下（徳川襲来）_鐘宵
+  249  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7170 成長ドーピング：ゲーム終了_デフォ
+  250  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7174 成長ドーピング：ゲーム終了_鐘宵
+  251  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7500 周回ドーピング00：隠し牢（チュートリアル）_デフォ
+  252  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7510 周回ドーピング00：城下_朝
+  253  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7511 周回ドーピング00：城下_昼
+  254  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7512 周回ドーピング00：城下_夕
+  255  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7513 周回ドーピング00：城下_夜
+  256  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7514 周回ドーピング00：城下_鐘宵
+  257  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7520 周回ドーピング00：武家屋敷前半_デフォ
+  258  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7524 周回ドーピング00：武家屋敷前半_鐘宵
+  259  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7530 周回ドーピング00：武家屋敷後半_朝
+  260  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7531 周回ドーピング00：武家屋敷後半_昼
+  261  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7532 周回ドーピング00：武家屋敷後半_夕
+  262  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7533 周回ドーピング00：武家屋敷後半_夜
+  263  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7534 周回ドーピング00：武家屋敷後半_鐘宵
+  264  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7540 周回ドーピング00：本城_朝
+  265  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7541 周回ドーピング00：本城_昼
+  266  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7542 周回ドーピング00：本城_夕
+  267  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7543 周回ドーピング00：本城_夜
+  268  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7544 周回ドーピング00：本城_鐘宵
+  269  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7550 周回ドーピング00：隠し牢_朝
+  270  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7551 周回ドーピング00：隠し牢_昼
+  271  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7552 周回ドーピング00：隠し牢_夕
+  272  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7553 周回ドーピング00：隠し牢_夜
+  273  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7554 周回ドーピング00：隠し牢_鐘宵
+  274  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7560 周回ドーピング00：地下牢_朝
+  275  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7561 周回ドーピング00：地下牢_昼
+  276  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7562 周回ドーピング00：地下牢_夕
+  277  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7563 周回ドーピング00：地下牢_夜
+  278  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7564 周回ドーピング00：地下牢_鐘宵
+  279  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7570 周回ドーピング00：寺_朝
+  280  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7571 周回ドーピング00：寺_昼
+  281  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7572 周回ドーピング00：寺_夕
+  282  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7573 周回ドーピング00：寺_夜
+  283  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7574 周回ドーピング00：寺_鐘宵
+  284  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7580 周回ドーピング00：渓谷_朝
+  285  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7581 周回ドーピング00：渓谷_昼
+  286  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7582 周回ドーピング00：渓谷_夕
+  287  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7583 周回ドーピング00：渓谷_夜
+  288  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7584 周回ドーピング00：渓谷_鐘宵
+  289  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7590 周回ドーピング00：渓谷下層_朝
+  290  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7591 周回ドーピング00：渓谷下層_昼
+  291  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7592 周回ドーピング00：渓谷下層_夕
+  292  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7593 周回ドーピング00：渓谷下層_夜
+  293  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7594 周回ドーピング00：渓谷下層_鐘宵
+  294  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7600 周回ドーピング00：病み村_朝
+  295  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7601 周回ドーピング00：病み村_昼
+  296  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7602 周回ドーピング00：病み村_夕
+  297  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7603 周回ドーピング00：病み村_夜
+  298  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7604 周回ドーピング00：病み村_鐘宵
+  299  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7610 周回ドーピング00：本城（忍軍襲来）_デフォ
+  300  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7614 周回ドーピング00：本城（忍軍襲来）_鐘宵
+  301  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7620 周回ドーピング00：武家屋敷_真相編_デフォ
+  302  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7624 周回ドーピング00：武家屋敷_真相編_鐘宵
+  303  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7630 周回ドーピング00：水没都_デフォ
+  304  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7634 周回ドーピング00：水没都_鐘宵
+  305  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7640 周回ドーピング00：本城（徳川襲来）_デフォ
+  306  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7644 周回ドーピング00：本城（徳川襲来）_鐘宵
+  307  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7650 周回ドーピング00：隠し牢（徳川襲来）_デフォ
+  308  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7654 周回ドーピング00：隠し牢（徳川襲来）_鐘宵
+  309  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7660 周回ドーピング00：城下（徳川襲来）_デフォ
+  310  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7664 周回ドーピング00：城下（徳川襲来）_鐘宵
+  311  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7670 周回ドーピング00：ゲーム終了_デフォ
+  312  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7674 周回ドーピング00：ゲーム終了_鐘宵
+  313  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7700 成長ドーピング：隠し牢（チュートリアル）_1周目ハードモード_デフォ
+  314  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7710 成長ドーピング：城下_1周目ハードモード_朝
+  315  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7711 成長ドーピング：城下_1周目ハードモード_昼
+  316  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7712 成長ドーピング：城下_1周目ハードモード_夕
+  317  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7713 成長ドーピング：城下_1周目ハードモード_夜
+  318  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7714 成長ドーピング：城下_1周目ハードモード_鐘宵
+  319  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7720 成長ドーピング：武家屋敷前半_1周目ハードモード_デフォ
+  320  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7724 成長ドーピング：武家屋敷前半_1周目ハードモード_鐘宵
+  321  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7730 成長ドーピング：武家屋敷後半_1周目ハードモード_朝
+  322  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7731 成長ドーピング：武家屋敷後半_1周目ハードモード_昼
+  323  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7732 成長ドーピング：武家屋敷後半_1周目ハードモード_夕
+  324  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7733 成長ドーピング：武家屋敷後半_1周目ハードモード_夜
+  325  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7734 成長ドーピング：武家屋敷後半_1周目ハードモード_鐘宵
+  326  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7740 成長ドーピング：本城_1周目ハードモード_朝
+  327  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7741 成長ドーピング：本城_1周目ハードモード_昼
+  328  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7742 成長ドーピング：本城_1周目ハードモード_夕
+  329  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7743 成長ドーピング：本城_1周目ハードモード_夜
+  330  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7744 成長ドーピング：本城_1周目ハードモード_鐘宵
+  331  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7750 成長ドーピング：隠し牢_1周目ハードモード_朝
+  332  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7751 成長ドーピング：隠し牢_1周目ハードモード_昼
+  333  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7752 成長ドーピング：隠し牢_1周目ハードモード_夕
+  334  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7753 成長ドーピング：隠し牢_1周目ハードモード_夜
+  335  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7754 成長ドーピング：隠し牢_1周目ハードモード_鐘宵
+  336  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7760 成長ドーピング：地下牢_1周目ハードモード_朝
+  337  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7761 成長ドーピング：地下牢_1周目ハードモード_昼
+  338  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7762 成長ドーピング：地下牢_1周目ハードモード_夕
+  339  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7763 成長ドーピング：地下牢_1周目ハードモード_夜
+  340  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7764 成長ドーピング：地下牢_1周目ハードモード_鐘宵
+  341  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7770 成長ドーピング：寺_1周目ハードモード_朝
+  342  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7771 成長ドーピング：寺_1周目ハードモード_昼
+  343  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7772 成長ドーピング：寺_1周目ハードモード_夕
+  344  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7773 成長ドーピング：寺_1周目ハードモード_夜
+  345  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7774 成長ドーピング：寺_1周目ハードモード_鐘宵
+  346  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7780 成長ドーピング：渓谷_1周目ハードモード_朝
+  347  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7781 成長ドーピング：渓谷_1周目ハードモード_昼
+  348  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7782 成長ドーピング：渓谷_1周目ハードモード_夕
+  349  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7783 成長ドーピング：渓谷_1周目ハードモード_夜
+  350  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7784 成長ドーピング：渓谷_1周目ハードモード_鐘宵
+  351  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7790 成長ドーピング：渓谷下層_1周目ハードモード_朝
+  352  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7791 成長ドーピング：渓谷下層_1周目ハードモード_昼
+  353  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7792 成長ドーピング：渓谷下層_1周目ハードモード_夕
+  354  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7793 成長ドーピング：渓谷下層_1周目ハードモード_夜
+  355  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7794 成長ドーピング：渓谷下層_1周目ハードモード_鐘宵
+  356  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7800 成長ドーピング：病み村_1周目ハードモード_朝
+  357  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7801 成長ドーピング：病み村_1周目ハードモード_昼
+  358  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7802 成長ドーピング：病み村_1周目ハードモード_夕
+  359  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7803 成長ドーピング：病み村_1周目ハードモード_夜
+  360  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7804 成長ドーピング：病み村_1周目ハードモード_鐘宵
+  361  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7810 成長ドーピング：本城（忍軍襲来）_1周目ハードモード_デフォ
+  362  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7814 成長ドーピング：本城（忍軍襲来）_1周目ハードモード_鐘宵
+  363  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7820 成長ドーピング：武家屋敷（真相編）_1周目ハードモード_デフォ
+  364  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7824 成長ドーピング：武家屋敷（真相編）_1周目ハードモード_鐘宵
+  365  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7830 成長ドーピング：水没都_1周目ハードモード_デフォ
+  366  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7834 成長ドーピング：水没都_1周目ハードモード_鐘宵
+  367  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7840 成長ドーピング：本城（徳川襲来）_1周目ハードモード_デフォ
+  368  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7844 成長ドーピング：本城（徳川襲来）_1周目ハードモード_鐘宵
+  369  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7850 成長ドーピング：隠し牢（徳川襲来）_1周目ハードモード_デフォ
+  370  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7854 成長ドーピング：隠し牢（徳川襲来）_1周目ハードモード_鐘宵
+  371  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7860 成長ドーピング：城下（徳川襲来）_1周目ハードモード_デフォ
+  372  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7864 成長ドーピング：城下（徳川襲来）_1周目ハードモード_鐘宵
+  373  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7870 成長ドーピング：ゲーム終了_1周目ハードモード_デフォ
+  374  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7874 成長ドーピング：ゲーム終了_1周目ハードモード_鐘宵
+  375  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7903 ハードモード補正_ボス
+  376  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2310
+  377  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2330
+  378  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2340
+  379  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 2350
+  380  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: -1
+  381  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6911
+  382  IF Player Has/Doesn't Have Item  Result Condition Group: 1; Item Type: 3; Item ID: 3730; Desired Possession State: 1
+  383  GOTO IF Condition Group State (Uncompiled)  Label: 2; Desired Condition Group State: 1; Target Condition Group: 1
+  384  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6911
+  385  GOTO IF Condition Group State (Uncompiled)  Label: 3; Desired Condition Group State: 1; Target Condition Group: 2
+  386  IF Player Has/Doesn't Have Item  Result Condition Group: 3; Item Type: 3; Item ID: 3730; Desired Possession State: 1
+  387  GOTO IF Condition Group State (Uncompiled)  Label: 4; Desired Condition Group State: 1; Target Condition Group: 3
+  388  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7950 成長ドーピング：全モード共用_デフォ
+  389  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7958 周回ドーピング00：全連戦用_デフォ
+  390  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7950 成長ドーピング：全モード共用_デフォ
+  391  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7958 周回ドーピング00：全連戦用_デフォ
+  392  GOTO Unconditionally  Label: 1
+  393  Label 2  
+  394  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7951 成長ドーピング：全モード共用_ハードモード_鐘宵
+  395  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7959 周回ドーピング00：全連戦用_ハードモード_鐘宵
+  396  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7951 成長ドーピング：全モード共用_ハードモード_鐘宵
+  397  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7959 周回ドーピング00：全連戦用_ハードモード_鐘宵
+  398  GOTO Unconditionally  Label: 1
+  399  Label 3  
+  400  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7952 成長ドーピング：全モード共用_ハードモード_デフォ
+  401  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7960 周回ドーピング00：全連戦用_ハードモード_デフォ
+  402  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7952 成長ドーピング：全モード共用_ハードモード_デフォ
+  403  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7960 周回ドーピング00：全連戦用_ハードモード_デフォ
+  404  GOTO Unconditionally  Label: 1
+  405  Label 4  
+  406  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7953 成長ドーピング：全モード共用_鐘宵
+  407  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7961 周回ドーピング00：全連戦用_鐘宵
+  408  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7953 成長ドーピング：全モード共用_鐘宵
+  409  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7961 周回ドーピング00：全連戦用_鐘宵
+  410  GOTO Unconditionally  Label: 1
+  411  Label 0  
+  412  IF Event Flag  Result Condition Group: 4; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6911
+  413  IF Player Has/Doesn't Have Item  Result Condition Group: 4; Item Type: 3; Item ID: 3730; Desired Possession State: 1
+  414  GOTO IF Condition Group State (Uncompiled)  Label: 5; Desired Condition Group State: 1; Target Condition Group: 4
+  415  IF Event Flag  Result Condition Group: 5; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6911
+  416  GOTO IF Condition Group State (Uncompiled)  Label: 6; Desired Condition Group State: 1; Target Condition Group: 5
+  417  IF Player Has/Doesn't Have Item  Result Condition Group: 6; Item Type: 3; Item ID: 3730; Desired Possession State: 1
+  418  GOTO IF Condition Group State (Uncompiled)  Label: 7; Desired Condition Group State: 1; Target Condition Group: 6
+  419  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7950 成長ドーピング：全モード共用_デフォ
+  420  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7954 周回ドーピング00：単発再戦＋ストーリー連戦共用_デフォ
+  421  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7950 成長ドーピング：全モード共用_デフォ
+  422  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7954 周回ドーピング00：単発再戦＋ストーリー連戦共用_デフォ
+  423  GOTO Unconditionally  Label: 1
+  424  Label 5  
+  425  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7951 成長ドーピング：全モード共用_ハードモード_鐘宵
+  426  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7955 周回ドーピング00：単発再戦＋ストーリー連戦共用_ハードモード_鐘宵
+  427  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7951 成長ドーピング：全モード共用_ハードモード_鐘宵
+  428  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7955 周回ドーピング00：単発再戦＋ストーリー連戦共用_ハードモード_鐘宵
+  429  GOTO Unconditionally  Label: 1
+  430  Label 6  
+  431  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7952 成長ドーピング：全モード共用_ハードモード_デフォ
+  432  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7956 周回ドーピング00：単発再戦＋ストーリー連戦共用_ハードモード_デフォ
+  433  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7952 成長ドーピング：全モード共用_ハードモード_デフォ
+  434  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7956 周回ドーピング00：単発再戦＋ストーリー連戦共用_ハードモード_デフォ
+  435  GOTO Unconditionally  Label: 1
+  436  label 7  
+  437  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7953 成長ドーピング：全モード共用_鐘宵
+  438  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 7957 周回ドーピング00：単発再戦＋ストーリー連戦共用_鐘宵
+  439  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7953 成長ドーピング：全モード共用_鐘宵
+  440  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 7957 周回ドーピング00：単発再戦＋ストーリー連戦共用_鐘宵
+  441  GOTO Unconditionally  Label: 1
+  442  Label 1  
+  443  END Unconditionally  Execution End Type: 0
+
+== m17_00_51_01 event 11705850
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9307
+    2  IF Character Has SpEffect  Result Condition Group: -5; Target Entity ID: 1700850 (him); SpEffect ID: 201000 イベント制御_ボスBGM停止; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Dead/Alive  Result Condition Group: -5; Target Entity ID: 1700850 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -5
+    5  Set Event Flag  Event Flag ID: 11700850; Flag State: 1
+    6  IF Character Has Event Message  Result Condition Group: -1; Target Entity ID: 1700850 (him); Event Message ID: 30; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 1700850 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    9  Set Event Flag  Event Flag ID: 11700850; Flag State: 1
+   10  Display Banner  Banner Type: 1
+   11  Set Event Flag  Event Flag ID: 9335; Flag State: 1
+   12  Display Boss Health Bar  Disabled/Enabled: 0; Entity ID: 1700850 (him); Slot Number: 0; Name ID: 905100
+   13  Set Area CameraSetParam SubID  CameraSetParam SubID: -1
+
+== m17_00_51_01 event 11705860
+    0  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+    1  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    3  GOTO IF Event Flag  Label: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9307
+    4  GOTO Unconditionally  Label: 3
+    5  Label 0  
+    6  Change Character Enable State  Entity ID: 1700850 (him); Disabled/Enabled: 0
+    7  Set Character Animation State  Entity ID: 1700850 (him); Disabled/Enabled: 0
+    8  Change Character Enable State  Entity ID: 1700851; Disabled/Enabled: 0
+    9  Set Character Animation State  Entity ID: 1700851; Disabled/Enabled: 0
+   10  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+   11  Set Character Animation State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+   12  END Unconditionally  Execution End Type: 0
+   13  Label 1  
+   14  Change Character Enable State  Entity ID: 1700850 (him); Disabled/Enabled: 0
+   15  Set Character Animation State  Entity ID: 1700850 (him); Disabled/Enabled: 0
+   16  Force Character Death  Entity ID: 1700850 (him); Should Receive Souls: 0
+   17  Change Character Enable State  Entity ID: 1700851; Disabled/Enabled: 0
+   18  Set Character Animation State  Entity ID: 1700851; Disabled/Enabled: 0
+   19  Force Character Death  Entity ID: 1700851; Should Receive Souls: 0
+   20  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+   21  Set Character Animation State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+   22  Force Character Death  Entity ID: 1700852 (him); Should Receive Souls: 0
+   23  END Unconditionally  Execution End Type: 0
+   24  Label 2  
+   25  GOTO IF Event Flag  Label: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 9307
+   26  Set Lock On Point  Entity ID: 1700850 (him); Lock On Dummypoly ID: 220; Desired State: 0
+   27  Set Lock On Point  Entity ID: 1700850 (him); Lock On Dummypoly ID: 221; Desired State: 1
+   28  Warp Character and Copy Floor  Entity ID: 1700850 (him); Warp Type: 1; Warp Destination Entity ID: 1702862; Dummypoly ID: -1; Entity ID to Copy Floor From: 1700850 (him)
+   29  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 21000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   30  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 10; Switch Type: 0
+   31  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 11; Switch Type: 0
+   32  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 0; Switch Type: 1
+   33  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 1; Switch Type: 1
+   34  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 12; Switch Type: 1
+   35  Set Character HP Bar Display  Entity ID: 1700850 (him); Disabled/Enabled: 0
+   36  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 3510200 【NTC】夜叉猿と蟲、チームタイプ変更
+   37  Set SpEffect  Entity ID: 1700851; SpEffect ID: 3510200 【NTC】夜叉猿と蟲、チームタイプ変更
+   38  Change Character Enable State  Entity ID: 1700851; Disabled/Enabled: 0
+   39  Set Character Animation State  Entity ID: 1700851; Disabled/Enabled: 0
+   40  END Unconditionally  Execution End Type: 0
+   41  Label 3  
+   42  Set Character Immortality  Entity ID: 1700850 (him); Disabled/Enabled: 1
+   43  Change Character Enable State  Entity ID: 1700851; Disabled/Enabled: 0
+   44  Set Character Animation State  Entity ID: 1700851; Disabled/Enabled: 0
+   45  Set Lock On Point  Entity ID: 1700850 (him); Lock On Dummypoly ID: 220; Desired State: 0
+   46  Set Lock On Point  Entity ID: 1700850 (him); Lock On Dummypoly ID: 221; Desired State: 1
+   47  Set Character HP Bar Display  Entity ID: 1700850 (him); Disabled/Enabled: 0
+   48  Set Character HP Bar Display  Entity ID: 1700851; Disabled/Enabled: 0
+   49  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 21005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   50  Set Character AI State  Entity ID: 1700850 (him); Disabled/Enabled: 0
+   51  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1702870; Number of Target Characters: 1
+   52  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   53  Set Event Flag  Event Flag ID: 11700851; Flag State: 1
+   54  Set Event Flag  Event Flag ID: 11705851; Flag State: 1
+   55  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 20005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   56  Set Character Backread State  Entity ID: 1700850 (him); Removed: 0
+   57  Set Character Backread State  Entity ID: 1700851; Removed: 0
+   58  Set Network Update Rate  Entity ID: 1700850 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   59  Set Network Update Rate  Entity ID: 1700851; Use Fixed Frequency: 1; Update Frequency: 0
+   60  Set Character AI State  Entity ID: 1700850 (him); Disabled/Enabled: 1
+   61  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   62  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 1700850 (him); Slot Number: 0; Name ID: 905100
+   63  Force Character Target  Targeter Entity ID: 1700850 (him); Targeted Entity ID: 10000
+   64  Set Area CameraSetParam SubID  CameraSetParam SubID: 500
+
+== m17_00_51_01 event 11705862
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1700850 (him); SpEffect ID: 3510700 【NTC】夜叉猿_カメラ切替_近距離で伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1700852 (him); SpEffect ID: 3510700 【NTC】夜叉猿_カメラ切替_近距離で伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    5  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705880
+    6  Set Area CameraSetParam SubID  CameraSetParam SubID: 501
+    7  SKIP Unconditionally  Number Of Skipped Lines: 1
+    8  Set Area CameraSetParam SubID  CameraSetParam SubID: 511
+    9  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700850 (him); SpEffect ID: 3510700 【NTC】夜叉猿_カメラ切替_近距離で伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   10  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700852 (him); SpEffect ID: 3510700 【NTC】夜叉猿_カメラ切替_近距離で伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   11  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 0; Target Condition Group: -2
+   12  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705880
+   13  Set Area CameraSetParam SubID  CameraSetParam SubID: 500
+   14  SKIP Unconditionally  Number Of Skipped Lines: 1
+   15  Set Area CameraSetParam SubID  CameraSetParam SubID: 510
+   16  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_01 event 11705870
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700850 (him); Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set Character Immortality  Entity ID: 1700850 (him); Disabled/Enabled: 0
+    4  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_01 event 11705871
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700850 (him); Event Message ID: 50; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set Character Immortality  Entity ID: 1700850 (him); Disabled/Enabled: 1
+    4  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_01 event 11705872
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9307
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700850 (him); Event Message ID: 30; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  EzState Instruction Request  Entity ID: 1700850 (him); Command: 21000; Slot: 1
+    4  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 3510200 【NTC】夜叉猿と蟲、チームタイプ変更
+    5  Set SpEffect  Entity ID: 1700851; SpEffect ID: 3510200 【NTC】夜叉猿と蟲、チームタイプ変更
+    6  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 3510200 【NTC】夜叉猿と蟲、チームタイプ変更
+    7  END Unconditionally  Execution End Type: 0
+
+== m17_00_51_01 event 11705873
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700850 (him); Event Message ID: 40; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Issue Short Warp Request  Entity ID: 1700851; Warp Type: 2; Warp Destination Entity ID: 1700850 (him); Dummypoly ID: 260
+    4  Change Character Enable State  Entity ID: 1700851; Disabled/Enabled: 1
+    5  Force Animation Playback  Entity ID: 1700851; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    6  Display Banner  Banner Type: 5
+
+== m17_00_51_01 event 11705874
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  Create NPC Part  Entity ID: 1700850 (him); NPC Part ID: 10; NPC Part Group IDx: 7; NPC Part HP: 1; Damage Correction: 1; Body Damage Compensation: 1; Is Invincible: 0; Start In Stopped State: 0
+    3  Set NPC Part Damaging Prosthetic  Character Entity ID: 1700850 (him); NPC Part ID: 10; Part-Damaging Prosthetic: 11
+    4  IF NPC Part HP  Result Condition Group: 0; Target Entity ID: 1700850 (him); NPC Part ID: 10; HP Threshold: 0; Comparison Type: 5
+    5  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    6  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_01 event 11705875
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1700850 (him); SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character In View Range  Result Condition Group: 1; Viewed Entity ID: 10000; Viewer Entity ID: 1700850 (him); Angle (degrees): 260; Min Distance: 0; Max Distance: 15; Desired State: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    5  Set SpEffect  Entity ID: 1700850 (him); SpEffect ID: 3510030 【NTC】夜叉猿_ダメージ部位偽装
+    6  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700850 (him); SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Character In View Range  Result Condition Group: -2; Viewed Entity ID: 10000; Viewer Entity ID: 1700850 (him); Angle (degrees): 260; Min Distance: 0; Max Distance: 15; Desired State: 0
+    8  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
+    9  Clear SpEffect  Entity ID: 1700850 (him); SpEffect ID: 3510030 【NTC】夜叉猿_ダメージ部位偽装
+   10  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_01 event 11705876
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1700850 (him); SpEffect ID: 3510701 【NTC】夜叉猿_カメラ切替_近距離でさらに伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1700852 (him); SpEffect ID: 3510701 【NTC】夜叉猿_カメラ切替_近距離でさらに伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    5  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705880
+    6  Set Area CameraSetParam SubID  CameraSetParam SubID: 502
+    7  SKIP Unconditionally  Number Of Skipped Lines: 1
+    8  Set Area CameraSetParam SubID  CameraSetParam SubID: 512
+    9  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700850 (him); SpEffect ID: 3510701 【NTC】夜叉猿_カメラ切替_近距離でさらに伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   10  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700852 (him); SpEffect ID: 3510701 【NTC】夜叉猿_カメラ切替_近距離でさらに伸び上がる攻撃; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   11  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 0; Target Condition Group: -2
+   12  SKIP IF Event Flag  Number Of Skipped Lines: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705880
+   13  Set Area CameraSetParam SubID  CameraSetParam SubID: 500
+   14  SKIP Unconditionally  Number Of Skipped Lines: 1
+   15  Set Area CameraSetParam SubID  CameraSetParam SubID: 510
+   16  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_01 event 11705880
+    0  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+    1  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    3  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9307
+    4  GOTO Unconditionally  Label: 3
+    5  Label 0  
+    6  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+    7  END Unconditionally  Execution End Type: 0
+    8  Label 1  
+    9  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+   10  Force Character Death  Entity ID: 1700852 (him); Should Receive Souls: 0
+   11  END Unconditionally  Execution End Type: 0
+   12  Label 3  
+   13  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+   14  Set Character Animation State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+   15  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705851
+   16  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1700850 (him); Comparison Type: 0; Target Number of Health Bars: 1; Number of Target Characters: 1
+   17  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   18  Request Character AI Command  Entity ID: 1700850 (him); Command ID: 10; Slot Number: 0
+   19  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 1700850 (him); Area Entity ID: 1702871; Number of Target Characters: 1
+   20  Request Character AI Command  Entity ID: 1700850 (him); Command ID: 11; Slot Number: 0
+   21  Request Character AI Re-plan  Entity ID: 1700850 (him)
+   22  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+   23  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 1
+   24  Set Character Animation State  Entity ID: 1700852 (him); Disabled/Enabled: 1
+   25  Set Character Backread State  Entity ID: 1700852 (him); Removed: 0
+   26  Set Network Update Rate  Entity ID: 1700852 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   27  Force Animation Playback  Entity ID: 1700852 (him); Animation ID: 20020; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   28  Set Lock On Point  Entity ID: 1700852 (him); Lock On Dummypoly ID: 220; Desired State: 1
+   29  Set Lock On Point  Entity ID: 1700852 (him); Lock On Dummypoly ID: 221; Desired State: 0
+   30  Set Lock On Point  Entity ID: 1700852 (him); Lock On Dummypoly ID: 650; Desired State: 0
+   31  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   32  Request Character AI Command  Entity ID: 1700850 (him); Command ID: 0; Slot Number: 0
+   33  Request Character AI Re-plan  Entity ID: 1700850 (him)
+   34  Set Area CameraSetParam SubID  CameraSetParam SubID: 510
+   35  Set Character Event Target  Entity ID: 1700852 (him); Entity ID 2: 1700850 (him)
+   36  Set Character Event Target  Entity ID: 1700850 (him); Entity ID 2: 1700852 (him)
+   37  END Unconditionally  Execution End Type: 0
+
+== m17_00_51_01 event 11705881
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705851
+    2  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    4  EzState Instruction Request  Entity ID: 1700852 (him); Command: 20200; Slot: 1
+    5  EzState Instruction Request  Entity ID: 10000; Command: 710203; Slot: 1
+    6  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 10000; Event Message ID: 10; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    7  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_01 event 11705882
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700852 (him); Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set Character Immortality  Entity ID: 1700852 (him); Disabled/Enabled: 0
+    4  END Unconditionally  Execution End Type: 1
+
+== m17_00_51_01 event 11705884
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8303
+    2  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700850 (him); SpEffect ID: 5035 ロジック判定用 汎用効果16; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Request Character AI Command  Entity ID: 1700852 (him); Command ID: 10; Slot Number: 0
+    4  Request Character AI Re-plan  Entity ID: 1700852 (him)
+    5  IF Character Dead/Alive  Result Condition Group: 0; Target Entity ID: 1700852 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+    7  Set Character Animation State  Entity ID: 1700852 (him); Disabled/Enabled: 0
+    8  END Unconditionally  Execution End Type: 0
+
+== m17_00_51_01 event 11705886
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9307
+    1  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1700852 (him); SpEffect ID: 200030 アニメIDオフセット[0]00_000000; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700852 (him); Event Message ID: 70; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5304 常駐ダメージアニメ変化【汎用/大のみ】
+    4  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+    5  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+    6  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+    7  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700852 (him); Event Message ID: 80; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+    9  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+   10  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5304 常駐ダメージアニメ変化【汎用/大のみ】
+   11  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+   12  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700852 (him); Event Message ID: 90; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   13  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5304 常駐ダメージアニメ変化【汎用/大のみ】
+   14  Clear SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5305 常駐ダメージアニメ変化【汎用/中のみ】
+   15  Set SpEffect  Entity ID: 1700852 (him); SpEffect ID: 5306 常駐ダメージアニメ変化【汎用/小のみ】
+   16  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+   17  END Unconditionally  Execution End Type: 1

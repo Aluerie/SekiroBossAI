@@ -34,7 +34,7 @@ class Event:
 class Animation:
     id: int
     events: list = field(default_factory=list)
-    imported: bool = False  # events come from another animation
+    imported_from: int | None = None  # the animation whose events this one copies (a3092 copies a8603)
 
 
 @cache
@@ -65,7 +65,8 @@ def read_tae(data):
     for k in range(count):
         aid, at = q(table + 16 * k), q(table + 16 * k + 8)
         headers, file_ref, n = q(at), q(at + 24), i32(at + 32)
-        anim = Animation(aid, imported=q(file_ref) == 1)
+        # A file reference of type 1 imports another animation: its data starts with an offset, then that id.
+        anim = Animation(aid, imported_from=i32(q(file_ref + 8) + 8) if q(file_ref) == 1 else None)
         for e in range(n):
             h = headers + 24 * e
             start, end = struct.unpack_from("<f", data, q(h))[0], struct.unpack_from("<f", data, q(h + 8))[0]

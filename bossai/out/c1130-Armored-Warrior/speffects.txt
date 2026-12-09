@@ -1,0 +1,46 @@
+id	japanese	english
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3060	おはぎ_発動 + 「続治」（大）	Sweet Rice Ball - VFX
+3065	おはぎ（惜別）_発動 + 「続治」（大）	Sweet Rice Ball 2 - VFX
+5025	ロジック判定用 汎用効果6	General Purpose for Logic
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5027	ロジック判定用 汎用効果8	General Purpose for Logic
+5030	ロジック判定用 汎用効果11	General Purpose for Logic
+5031	ロジック判定用 汎用効果12	General Purpose for Logic
+5032	ロジック判定用 汎用効果13	General Purpose for Logic
+5033	ロジック判定用 汎用効果14	General Purpose for Logic
+5303	常駐ダメージアニメ変化【汎用/中・吹っ飛び(小)のみ】	Resident damage animation change [general purpose / medium / blow-off (small) only]
+5350	ダメージアニメ変化【全て無効】（瞬間）	Damage animation change [All invalid] (moment)
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5360	SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】	Damage animation change at SA [No animation (additional animation playback)]
+5920	【Behavior】落下防止アシストを無効化する	[Behavior] Disable fall prevention assist
+8300	目眩ましリアクション中	During dizziness reaction
+30000	【会話】アニメ状態判定用00	[Conversation] 00 for animation status judgment
+30009	【会話】アニメ状態判定用09	[Conversation] For animation status judgment 09
+90011	毒＆炎上無効　（炎上出血）	Poison &amp; flaming invalid (flaming bleeding)
+113000	手裏剣_体幹回復速度減少	Shuriken Posture Recovery Reduction
+200000	AI状態_通常	AI state_normal
+200001	AI状態_非戦闘警戒	AI state_non-combat vigilance
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+200200	AI割り込み判定_右に弾かれた_強	AI interrupt judgment_played to the right_strong
+200201	AI割り込み判定_左に弾かれた_強	AI interrupt judgment_played to the left_strong
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+221002	パリィ割り込みランクC	Parry interrupt rank C
+230611	敵回し_敵回しVFX_橙_中	Enemy turn _ Enemy turn VFX_Orange_Medium
+230616	敵回し_敵回しVFX_金_中	Enemy Turn_Enemy Turn VFX_Gold_Medium
+240000	【共通AI分岐】PCの復活の術を感知する	[Common AI branch] Detect the technique of PC revival
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241100	【共通AI分岐】中ボス_音反応/探すアニメ有り	[Common AI branch] Middle boss_sound reaction / There is an animation to search
+251130	【NTC】南蛮甲冑_爆竹リアクションクールタイム	[NTC] Nanban Armor_Firecracker Reaction Cool Time
+251131	【NTC】南蛮甲冑_にぎり灰リアクションクールタイム	[NTC] Nanban Armor_Nigiri Ash Reaction Cool Time
+300610	HPリセット	HP Reset
+3113000	【NTC】南蛮甲冑_ダッシュ斬り上げ判定用	[NTC] Nanban armor _ for dash slashing judgment
+3113020	【NTC】南蛮甲冑_壁に衝突	[NTC] Nanban armor _ collides with the wall
+3113030	【NTC】南蛮甲冑_落下したらうつ伏せ	[NTC] Nanban armor _ Prone when falling
+3113031	【NTC】南蛮甲冑_落下したら仰向け	[NTC] Nanban Armor_Lie on your back if you fall
+3113060	【NTC】南蛮甲冑_落下準備_仰向け	[NTC] Nanban Armor_Preparation for Fall_Lying
+3113061	【NTC】南蛮甲冑_落下準備_うつ伏せ	[NTC] Nanban Armor_Preparation for Fall_Prone
+3113080	【NTC】南蛮甲冑_落ちた判定	[NTC] Nanban Armor_Failed Judgment
+3113090	【NTC】南蛮甲冑_マップ当たり無効化する	[NTC] Nanban Armor _ Disable per map

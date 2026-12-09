@@ -1,0 +1,29 @@
+id	japanese	english
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3020	リジェネ_発動 + 「続治（小）」	Pellet - VFX
+3021	リジェネ_効果：HPリジェネ（小）	Pellet - Effect
+3040	エリクサー_発動 + 「治（大）」 + 効果：HP/体幹回復	Divine Grass - Heal
+3043	エリクサー_効果：病毒スリップダメージ消去	Divine Grass
+3044	エリクサー_効果：炎上耐性回復	Divine Grass - Remove Burn Buildup
+3045	エリクサー_効果：発狂耐性回復	Divine Grass - Remove Terror Buildup
+3046	エリクサー_「癒（大）」	Divine Grass - VFX
+5300	常駐ダメージアニメ変化【汎用/全て無効(加算アニメ出ない)】	Resident damage animation change [general purpose / all invalid (additional animation does not appear)]
+5360	SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】	Damage animation change at SA [No animation (additional animation playback)]
+90011	毒＆炎上無効　（炎上出血）	Poison &amp; flaming invalid (flaming bleeding)
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200051	行動パターン変化1	Behavior pattern change 1
+200081	忍殺時体液タイプ_幻影	Blood Type During Deathblow - Illusion
+205060	ロジック判定用_音に対してリアクションしない_永続	For logic judgment_Do not react to sound_Permanent
+205080	ロジック判定用_状態遷移しない_永続	For logic judgment_No state transition_Permanent
+205090	ロジック判定用_仮死状態で忘れない_永続	For logic judgment_Remember in asphyxia_Permanent
+230630	敵回し_無効（常駐）	Enemy turn_invalid (resident)
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241900	【共通AI分岐】基本アニメ無し	[Common AI branch] No basic animation
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+400300	移動開始時のクイックターン禁止	Prohibition of quick turn at the start of movement
+3507000	【NTC】長の梟_位置入れ替え忍術_空中	[NTC] Chief Owl_Position Swap Ninjutsu_Aerial
+3507001	【NTC】長の梟_位置入れ替え忍術_地上	[NTC] Chief Owl_Position Swap Ninjutsu_Ground
+3507002	【NTC】長の梟_位置入れ替え忍術_確定発動	[NTC] Chief Owl_Position Swap Ninjutsu_Definite Activation
+3507010	【NTC】長の梟_長に呼ばれた	[NTC] Called by the chief owl

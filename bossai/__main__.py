@@ -1,13 +1,14 @@
 """Extract what is needed to read an enemy's AI: decompiled Lua scripts, attack data and animation timelines.
 
 Usage: uv run python -m bossai c5080
-Writes bossai/out/c5080/, and the generated reference part of its README.md. Some characters reuse another
+Writes bossai/out/c5080-Gyoubu-Oniwa/, and the generated reference part of its README.md. Some characters reuse another
 model's animations (Isshin Ashina, c5430, plays the Sword Saint's c5400 ones): then the animations come from the
 model their BehaviorParam rows belong to, or from --anim. Paths to the game and tools are in gamedata/paths.py.
 """
 
 import argparse
 import csv
+import json
 import re
 import subprocess
 import sys
@@ -16,13 +17,20 @@ from pathlib import Path
 
 from bossai import reference
 from gamedata.archives import open_bnd
+from gamedata.emevd import calls, decode
+from gamedata.msb import placements
+from gamedata.names import chr_folder, chr_name
 from gamedata.params import enum, names, param
 from gamedata.paths import CHR, LUA_DECOMPILER, SCRIPTS
 from gamedata.tae import read_tae
 
 OUT = Path(__file__).parent / "out"
+# The website's chart data: cXXXX.json written by hand, cXXXX.names.json by this command.
+CHARTS = Path(__file__).parent.parent / "docs" / "assets" / "bossai"
 # SpEffects that almost every animation adds; they only clutter the timeline.
 NOISE = {400300, 200004}
+# TAE SetEzStateRequestID: an event message that map events wait for with "IF Character Has Event Message".
+MESSAGE = 231
 
 
 def split_name(text):
@@ -40,13 +48,13 @@ def npc_rows(chr_num):
     return sorted(i for i in param("NpcParam") if i // 10000 == chr_num)
 
 
-def decompile(npcs, out):
-    """Decompile every battle and logic script the character's NPC rows use. Return the script ids and the
-    (battle, logic) pairs the think rows name."""
+def decompile(chr_num, npcs, placed, out):
+    """Decompile every battle and logic script the character's NPC rows and placements use. Return the script ids
+    and the (battle, logic) pairs the think rows name."""
     # Map events can switch an enemy to a think row no NpcParam row names (the Sword Saint's later phases use
-    # 54000100), so take every think row that starts with the character's number too.
-    chr_num = npcs[0] // 10000
-    rows = set(npcs) | {i for i in param("NpcThinkParam") if i // 10000 == chr_num}
+    # 54000100), so take every think row that starts with the character's number too, and the ones the maps give.
+    rows = {i for i in npcs if i // 10000 == chr_num} | {i for i in param("NpcThinkParam") if i // 10000 == chr_num}
+    rows |= {t for _, _, t, _ in placed}
     # A think row names a battle script and a logic script; fetch only those (Fire Isshin borrows the Sword
     # Saint's logic, not his battle script).
     wanted, pairs = set(), set()
@@ -73,6 +81,18 @@ def decompile(npcs, out):
     return sorted(goals), pairs
 
 
+def ai_constants():
+    """{name: number} of the shared constants in ai_define.lua (aicommon.luabnd.dcx), which scripts sometimes use
+    as slot numbers: ai:SetTimer(AI_TIMER_PARRY_INTERVAL, 0.1) is timer 14."""
+    blob = open_bnd(SCRIPTS / "aicommon.luabnd.dcx")["ai_define.lua"]
+    with tempfile.TemporaryDirectory() as tmp:
+        src, dec = Path(tmp) / "ai_define.lua", Path(tmp) / "ai_define.dec.lua"
+        src.write_bytes(blob)
+        subprocess.run([LUA_DECOMPILER, src, "-o", dec], check=True, capture_output=True)
+        text = dec.read_text(encoding="utf-8", errors="replace")
+    return {m[1]: int(m[2]) for m in re.finditer(r"^([A-Za-z_]\w*) = (-?\d+)\s*$", text, re.MULTILINE)}
+
+
 def behaviors(npcs):
     """Return [(judge id, behavior row, attack row or None, names)] for the character's BehaviorParam rows."""
     variations = {param("NpcParam")[i]["behaviorVariationId"] for i in npcs}
@@ -91,6 +111,17 @@ def behaviors(npcs):
                 a = atk.get(bullets[b["refId"]]["atkId_Bullet"])
             rows.append((rid % 1000, rid, b, a, split_name(names("BehaviorParam", "Japanese").get(rid, ""))))
     return rows
+
+
+# AtkParam's damage fields besides atkPhys, by their Smithbox names (atkDark is what Inner Genichiro's ghostly
+# rising slash deals).
+ELEMENTS = {"atkMag": "magic", "atkFire": "fire", "atkThun": "lightning", "atkDark": "dark"}
+
+
+def damage(a):
+    """Damage by type: "64", or "0 + 160 lightning" for an attack that only deals lightning."""
+    extra = [f"{a[k]} {name}" for k, name in ELEMENTS.items() if a[k]]
+    return " + ".join([str(a["atkPhys"]), *extra]) if extra else a["atkPhys"]
 
 
 def write_attacks(rows, out):
@@ -133,7 +164,7 @@ def write_attacks(rows, out):
                     kind,
                     en,
                     jp,
-                    a["atkPhys"],
+                    damage(a),
                     a["directAtkStamDamage"],
                     a["dmgLevel"],
                     attr.get(a["atkAttribute"], a["atkAttribute"]),
@@ -146,6 +177,11 @@ def write_attacks(rows, out):
                     warn,
                 ]
             )
+
+
+def anim_label(aid):
+    """a3007 for group a000, a100_3007 for the animations a SpEffect's animIdOffset swaps in."""
+    return f"a{aid}" if aid < 100000000 else f"a{aid // 1000000:03d}_{aid % 100000000}"
 
 
 def write_timeline(anims, rows, scripts_text, out):
@@ -163,14 +199,14 @@ def write_timeline(anims, rows, scripts_text, out):
         if not 3000 <= aid % 100000000 < 100000:
             continue
         hits = [
-            e for e in anim.events if e.type in (1, 2) or (e.type in (66, 67) and e.args.get("SpEffectID") not in NOISE)
+            e
+            for e in anim.events
+            if e.type in (1, 2, MESSAGE) or (e.type in (66, 67) and e.args.get("SpEffectID") not in NOISE)
         ]
         length = max((e.end for e in anim.events if e.end < 1000), default=0)
         mark = "*" if aid % 100000000 in used else " "
-        label = f"a{aid}" if aid < 100000000 else f"a{aid // 1000000:03d}_{aid % 100000000}"
-        lines.append(
-            f"{mark} {label}  ~{length:.2f}s{'  (events imported from another animation)' if anim.imported else ''}"
-        )
+        imported = f"  (events imported from {anim_label(anim.imported_from)})" if anim.imported_from else ""
+        lines.append(f"{mark} {anim_label(aid)}  ~{length:.2f}s{imported}")
         for e in hits:
             span = f"{e.start:6.2f}-{min(e.end, 99):5.2f}"
             if e.type in (1, 2):
@@ -179,6 +215,8 @@ def write_timeline(anims, rows, scripts_text, out):
                 what = "HIT" if e.type == 1 else "BULLET"
                 extra = "" if a else "  [no AtkParam]"
                 lines.append(f"    {span} {what} j{judge} {name}{extra}")
+            elif e.type == MESSAGE:
+                lines.append(f"    {span} MSG {e.args['EzStateRequestID']} (event message: see events.txt)")
             else:
                 sid = e.args["SpEffectID"]
                 lines.append(f"    {span} SPFX {sid} {split_name(sp_names.get(sid, '?'))[1] or sp_names.get(sid, '?')}")
@@ -191,9 +229,127 @@ def write_timeline(anims, rows, scripts_text, out):
     (out / "timeline.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-def write_speffects(anims, scripts_text, out):
-    """speffects.txt: every SpEffect the scripts or animations mention, with its name."""
+def attack_name(en, jp):
+    """'Right vertical swing from standby (右縦振り)' from the row names 'c1130: Nanban armor_right vertical swing
+    from standby' and 'c1130:南蛮甲冑_待機からの右縦振り': the model id and the enemy's name dropped. The English is a
+    machine translation ('Extrude' for 押し出し, a shove), so the Japanese comes along."""
+
+    def strip(s):
+        s = re.sub(r"^c\d{4}:\s*", "", s.strip())
+        return s.split("_", 1)[1].strip() if "_" in s else s
+
+    en, jp = strip(en), strip(jp)
+    en = en[:1].upper() + en[1:]
+    return f"{en} ({jp})" if en and jp and jp != en else en or jp
+
+
+def write_names(anims, rows, chr_id):
+    """docs/assets/bossai/cXXXX.names.json: {animation label: what the game files call its hits}, for the chart
+    cards' hover text on animation ids. Only hits that can reach you and deal damage count, not perilous warnings,
+    sonar bullets, Mikiri dummies or hitboxes that break objects."""
+    by_judge = {judge: (a, attack_name(en, jp)) for judge, _, _, a, (en, jp) in rows}
+    out = {}
+    for aid, anim in sorted(anims.items()):
+        if not 3000 <= aid % 100000000 < 100000:
+            continue
+        hits = []
+        for e in anim.events:
+            a, name = by_judge.get(e.args.get("BehaviorJudgeID"), (None, "")) if e.type in (1, 2) else (None, "")
+            hurts = a and (a["atkPhys"] or any(a[k] for k in ELEMENTS))
+            if hurts and a["opposeTarget"] and name:
+                hits.append(name)
+        if hits:
+            out[anim_label(aid)] = " · ".join(dict.fromkeys(hits))
+    path = CHARTS / f"{chr_id}.names.json"
+    path.write_bytes((json.dumps(out, indent=1, ensure_ascii=False) + "\n").encode("utf-8"))
+
+
+def starting_speffects(npcs):
+    """{NpcParam id: [SpEffect ids]}: the SpEffects each row gives the character from the start."""
+    rows = param("NpcParam")
+    return {i: [v for k, v in rows[i].items() if re.fullmatch(r"spEffectID\d+", k) and v > 0] for i in npcs}
+
+
+def map_events(entities):
+    """{(map, event, template, params): [(name, args)]}: every map event run that names one of the entities. A run
+    of a common_func template is keyed by the map and event that started it, plus the template's id."""
+    runs = {}
+    for c in calls():
+        key = (c.map, c.origin, c.event, c.params) if c.origin is not None else (c.map, c.event, None, c.params)
+        runs.setdefault(key, []).append(decode(c.instruction))
+    return {
+        k: v
+        for k, v in runs.items()
+        if any(x in entities for _, args in v for name, x in args.items() if "Entity" in name and isinstance(x, int))
+    }
+
+
+def ai_runs(placed):
+    """[{(battle, logic)}]: per placed enemy, the script pairs of every think row it runs: the one the map gives it
+    and the ones its map events switch it to (Set Character AI ID). One enemy's scripts share its AI's slots."""
+    runs = {}
+    for _, entity, think, _ in placed:
+        if entity:
+            runs.setdefault(entity, set()).add(think)
+    for steps in map_events(set(runs)).values():
+        for name, args in steps:
+            if name == "Set Character AI ID" and args.get("Entity ID") in runs:
+                runs[args["Entity ID"]].add(args["AI ID"])
+    thinks = param("NpcThinkParam")
+    return [{(thinks[t]["battleGoalID"], thinks[t]["logicId"]) for t in rows if t in thinks} for rows in runs.values()]
+
+
+def write_events(npcs, entities, out):
+    """events.txt: the SpEffects the character starts with, then every map event that names it, decoded. Map events
+    do what the AI scripts can't see: HP thresholds, SpEffect swaps, AI swaps, leashes, health bars."""
+    sp_names = names("SpEffectParam", "Japanese")
+
+    def sp(i):
+        return f"{i} {split_name(sp_names.get(i, '?'))[1] or sp_names.get(i, '?')}"
+
+    def value(name, v):
+        if isinstance(v, float):
+            return f"{v:g}"
+        if "Entity" in name and v in entities:
+            return f"{v} (him)"
+        if "SpEffect" in name and v > 0:
+            return sp(v)
+        return str(v)
+
+    lines = ["Starting SpEffects (NpcParam spEffectID0-31):"]
+    for npc, ids in starting_speffects(npcs).items():
+        lines += [f"  {npc}:"] + [f"    {sp(i)}" for i in ids]
+    lines += [
+        "",
+        "Map events that name him (entity " + ", ".join(map(str, sorted(entities))) + "), as they run.",
+        "IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).",
+        "Runs of shared common_func templates come after the map's own events.",
+    ]
+    found = map_events(entities)
+    # A template runs once per enemy it is given: print it once, with every start listed above it.
+    by_template = {}
+    for map_name, event, template, params in found:
+        if template:
+            by_template.setdefault(template, []).append((map_name, event, params))
+    for map_name, event, template, params in sorted(found, key=lambda k: (k[2] is not None, k[2] or 0, k[:2])):
+        if template:
+            starts = by_template.pop(template, None)
+            if starts is None:
+                continue
+            lines += ["", f"== common_func template {template}, started by:"]
+            lines += [f"     {m} event {e}, given {' '.join(map(str, p))}" for m, e, p in sorted(starts)]
+            lines.append("   as run by the first of them:")
+        else:
+            lines += ["", f"== {map_name} event {event}"]
+        for n, (name, args) in enumerate(found[map_name, event, template, params]):
+            lines.append(f"  {n:3}  {name}  " + "; ".join(f"{k}: {value(k, v)}" for k, v in args.items()))
+    (out / "events.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
+def write_speffects(anims, scripts_text, npcs, out):
+    """speffects.txt: every SpEffect the scripts, animations or NpcParam rows mention, with its name."""
     ids = {int(n) for n in re.findall(r"\b(\d{4,7})\b", scripts_text)}
+    ids |= {i for row in starting_speffects(npcs).values() for i in row}
     ids |= {e.args["SpEffectID"] for a in anims.values() for e in a.events if e.type in (66, 67)}
     rows = param("SpEffectParam")
     en, jp = names("SpEffectParam"), names("SpEffectParam", "Japanese")
@@ -205,16 +361,22 @@ def write_speffects(anims, scripts_text, out):
     (out / "speffects.txt").write_text("id\tjapanese\tenglish\n" + "\n".join(lines) + "\n", encoding="utf-8")
 
 
+def has_animations(chr_id):
+    """Whether the model's anibnd has animations of its own: Inner Isshin's c5403.tae is empty."""
+    path = CHR / f"{chr_id}.anibnd.dcx"
+    return path.exists() and bool(read_tae(open_bnd(path)[f"{chr_id}.tae"]))
+
+
 def animation_source(chr_id, npcs, override):
     """Return the character id whose anibnd holds the animations: the override, the character itself, or the
     model its behavior rows belong to (behaviorVariationId 54000 is c5400)."""
     if override:
         return override
-    if (CHR / f"{chr_id}.anibnd.dcx").exists():
+    if has_animations(chr_id):
         return chr_id
     for var in sorted({param("NpcParam")[i]["behaviorVariationId"] for i in npcs}):
         other = f"c{var // 10:04d}"
-        if (CHR / f"{other}.anibnd.dcx").exists():
+        if has_animations(other):
             return other
     sys.exit(f"No {chr_id}.anibnd.dcx; give the model whose animations it uses with --anim.")
 
@@ -226,15 +388,19 @@ def main():
     args = parser.parse_args()
     chr_id = args.chr.lower() if args.chr.lower().startswith("c") else f"c{args.chr}"
     chr_num = int(chr_id[1:])
-    out = OUT / chr_id
-    out.mkdir(parents=True, exist_ok=True)
-
-    npcs = npc_rows(chr_num)
+    # Which think row each placed enemy runs is set in the maps, not in NpcParam; scripts can branch on it.
+    placed = placements(chr_num)
+    # A model with no rows of its own borrows another's: Inner Genichiro (c7103) is placed with Genichiro's.
+    npcs = npc_rows(chr_num) or sorted({npc for _, _, _, npc in placed})
     if not npcs:
         sys.exit(f"No NpcParam rows for {chr_id}.")
+    out = OUT / chr_folder(chr_id)
+    out.mkdir(parents=True, exist_ok=True)
     npc_names = names("NpcParam")
     print("NPC rows:", ", ".join(f"{i} {npc_names.get(i, '')}".strip() for i in npcs))
-    goals, pairs = decompile(npcs, out)
+    for map_name, entity, think, npc in placed:
+        print(f"  {map_name}: entity {entity}, NpcParam {npc} {npc_names.get(npc, '')}, think row {think}")
+    goals, pairs = decompile(chr_num, npcs, placed, out)
     print("AI scripts:", ", ".join(map(str, goals)))
     scripts_text = "\n".join(p.read_text(encoding="utf-8", errors="replace") for p in out.glob("*.lua"))
 
@@ -245,8 +411,10 @@ def main():
     rows = behaviors(npcs)
     write_attacks(rows, out)
     write_timeline(anims, rows, scripts_text, out)
-    write_speffects(anims, scripts_text, out)
-    reference.write(out, pairs, anims, npc_names.get(npcs[0], chr_id))
+    write_names(anims, rows, chr_id)
+    write_speffects(anims, scripts_text, npcs, out)
+    write_events(npcs, {entity for _, entity, _, _ in placed} - {0}, out)
+    reference.write(out, pairs, anims, chr_name(chr_id) or chr_id, ai_constants(), ai_runs(placed))
     print(f"Wrote {out}")
 
 

@@ -8,14 +8,18 @@ Everything is set in [`gamedata/paths.py`](../gamedata/paths.py). It needs:
 
 | What | Used for |
 |---|---|
-| Sekiro install | `oo2core_6_win64.dll` (Oodle) and `script/*.luabnd.dcx` (AI scripts) |
-| Files unpacked with UXM | `chr/cXXXX.anibnd.dcx` (animation timelines) |
-| `mods/param/gameparam/gameparam.parambnd.dcx` | Params. These are the ModEngine ones, so they can contain mod edits |
+| Sekiro install | `oo2core_6_win64.dll` (Oodle) |
+| Files unpacked with [UXM Selective Unpack](https://github.com/Nordgaren/UXM-Selective-Unpack) into `C:\_GAMES\Modding\_SEKIRO` | `chr/cXXXX.anibnd.dcx` (animation timelines), `script/*.luabnd.dcx` (AI scripts), `param/gameparam/gameparam.parambnd.dcx` (params, vanilla), `map/mapstudio/*.msb.dcx` (enemy placements), `event/*.emevd.dcx` (map event scripts) |
 | [Smithbox](https://github.com/vawser/Smithbox) | Param layouts, enums and community row names (English and Japanese) |
 | [DSAnimStudio](https://github.com/Meowmaritus/DSAnimStudio) | `Res/TAE.Template.SDT.xml`: names and layouts of TAE events |
 | [DSLuaDecompiler](https://github.com/katalash/DSLuaDecompiler) | Turns the compiled Lua into readable Lua |
+| [DarkScript3](https://github.com/AinTunez/DarkScript3) | `Resources/sekiro-common.emedf.json`: names and layouts of event instructions |
 
 Python reads the archives itself (zlib and Oodle), so WitchyBND isn't needed.
+
+`gamedata/msb.py` finds where a model is placed in the maps, with each enemy's entity id, NpcParam and think row (`python -m bossai` prints them). `gamedata/emevd.py` reads the map event scripts with their template parameters filled in: `calls()` lists every instruction as it runs, so you can search for the events that touch an entity id or a SpEffect. The scripts often wait for a SpEffect the AI or an animation sets (a phase change, a whistle), and that's where to look when a script reacts to something it never causes itself.
+
+`gamedata/fmg.py` reads the game's text (`msg/engus`). `gamedata/names.py` uses it for the output folder names: the name the game shows on the boss's health bar, or the words several bosses sharing one model have in common (`c1470-Lone-Shadow`), falling back to Smithbox's row names for models without a health bar.
 
 ## 🚀 Usage
 
@@ -23,15 +27,18 @@ Python reads the archives itself (zlib and Oodle), so WitchyBND isn't needed.
 uv run python -m bossai c5080
 ```
 
-The character id is the `cXXXX` of the model (Gyoubu is `c5080`). It writes `bossai/out/c5080/`:
+The character id is the `cXXXX` of the model (Gyoubu is `c5080`). It writes `bossai/out/c5080-Gyoubu-Oniwa/` (the id plus the model's name, so the folders are easy to tell apart):
 
 | File | What |
 |---|---|
 | `NNNNNN_battle.lua` | Decompiled battle script: picks the moves |
 | `NNNNNN_logic.lua` | Decompiled logic script: target and state handling |
-| `attacks.csv` | Every BehaviorParam row: Japanese name, damage, posture damage, damage type, whether it can be blocked or deflected, what happens on a perfect deflect, grabs |
-| `timeline.txt` | Every animation: hitboxes, bullets and SpEffects with their timings. `*` marks the ones the scripts mention |
-| `speffects.txt` | Every SpEffect the scripts or the animations mention, with its name |
+| `attacks.csv` | Every BehaviorParam row: Japanese name, damage (physical, plus any magic, fire, lightning or dark: `32 + 128 magic`), posture damage, damage type, whether it can be blocked or deflected, what happens on a perfect deflect, grabs |
+| `timeline.txt` | Every animation: hitboxes, bullets, SpEffects and event messages (`MSG`) with their timings. `*` marks the ones the scripts mention. An animation that copies another's events says so, e.g. `a3092 (events imported from a8603)`, and the events are listed under the source |
+| `speffects.txt` | Every SpEffect the scripts, the animations or his NpcParam rows mention, with its name |
+| `events.txt` | The SpEffects he starts with (NpcParam), then every map event that names him, decoded: what the AI script can't see |
+
+A model with no NpcParam rows of its own is found through its placements: the NpcParam and think rows its map entities use. Inner Genichiro (`c7103`, `c7113`) is placed with Genichiro's rooftop rows and his own think rows.
 
 `out/` is committed, so the scripts can be read without the game. Rerunning the command overwrites the generated files but never deletes anything; delete a file yourself when a change means it is no longer extracted.
 
@@ -42,12 +49,13 @@ Each folder has a `README.md` in two parts:
 - **Hand-written, at the top:** how that boss's AI works and what is odd in it. Write it for every new boss; the command never touches it.
 - **🧾 Reference, generated:** everything between `<!-- bossai:generated -->` and `<!-- /bossai:generated -->` is rewritten on every run (the command creates the README with a stub heading if there is none). It has, for each fight script and the logic script paired with it:
   - **Landmarks:** line ranges of `Activate`, `Interrupt`, `Kengeki_Activate`, `Parry` and the other non-act functions, and where the weights, cooldowns and act table start.
-  - **Acts:** every act with its lines, the animations it plays (following calls to other functions), the weights it gets and where, its cooldown, and what keeps it from happening: never weighted, not defined, a cooldown on an animation it doesn't play, a cooldown that reads another act's weight, places that zero it.
+  - **Acts:** every act with its lines, the animations it plays (following calls to other functions), the weights it gets and where, its cooldowns (animation, seconds, soft or hard), and what keeps it from happening: never weighted, not defined, a cooldown that also waits after another act's animation or on one no act plays, a cooldown that reads another act's weight, places that zero it.
   - **Signals from animations:** each SpEffect the script reads that animations send (logic signals 5025 to 5039, Kengeki recoils, boss states). It lists which animations of the script's group send it and when, and where the script reads it. An attack animation the script never plays gets a `†`.
-  - **Number slots and timers:** every `SetNumber`/`GetNumber` and `SetTimer`/`IsFinishTimer`/`GetTimer` slot, what sets it to what, and where it is read.
   - **SpEffect checks:** every SpEffect the script tests, on whom, its name in the game files, and where.
 
-  **Bold** marks something that can't work as written: a signal nothing (or only animations the script never plays) sends, a weighted act that isn't defined, a slot read but never set, a weight overwritten by another act's cooldown.
+  - **Slots, once per enemy:** every `SetNumber`/`GetNumber` and `SetTimer`/`IsFinishTimer`/`GetTimer` slot, what sets it to what, and where it is read. Slots belong to the enemy's AI, so one table covers every script one placed enemy runs: its logic script and each phase's battle script (the think rows the map gives it and the ones its events switch it to). Two enemies that share a logic script, like the Ape Duo's apes, get a table each. A named slot shows its number from `ai_define.lua` (`14 (AI_TIMER_PARRY_INTERVAL)`); a name nothing defines is bold.
+
+  **Bold** marks something that can't work as written: a signal nothing (or only animations the script never plays) sends, a weighted act that isn't defined, a slot read but never set or named by an undefined constant, a weight overwritten by another act's cooldown.
 
 The Meaning columns come from `bossai/glossary.csv` (`key,meaning`). Write a meaning there once and it shows up for every boss after:
 
@@ -55,8 +63,9 @@ The Meaning columns come from `bossai/glossary.csv` (`key,meaning`). Write a mea
 |---|---|
 | `speffect:110450` | A SpEffect, in every script |
 | `speffect:540000_battle:5025` | A SpEffect in one script (logic signals mean something different in each boss) |
-| `number:508000_battle:7` | Number slot 7 of one script |
+| `number:508000_battle:7` | Number slot 7 of one script (its table shows the line of each script that has one, labelled when they differ) |
 | `timer:508000_battle:3` | Timer 3 of one script |
+| `timer:AI_TIMER_PARRY_INTERVAL` | A named slot, in every script |
 
 Fill in the slots and signals while working out a new boss, then rerun the command.
 
@@ -64,19 +73,22 @@ Fill in the slots and signals while working out a new boss, then rerun the comma
 
 - **Shared animations.** A model without its own `anibnd` (Fire Isshin, `c5430`) plays another one's. The command then reads the model its BehaviorParam rows point to (`c5400`), or the one given with `--anim c5400`.
 - **Animation groups.** One TAE can hold several sets: `a000_` (ids 3000+) and `a100_` (ids 100003000+). A SpEffect with `animIdOffset` (200031 is `100000000`) moves the boss onto the second set, and from then on the scripts' numbers mean those animations. `timeline.txt` lists them as `a100_3007`.
-- **AI swaps.** The map's event script can switch an enemy to another think row mid-fight, with `2004[19] (entity, NpcThinkParam id)` in its EMEVD. The command also decompiles every think row that starts with the character's number (Sword Saint: 54000000 for his first bar, 54000100 after the swap). Search `event/*.emevd.dcx` for the think id to see what triggers the swap.
+- **AI swaps.** The map's event script can switch an enemy to another think row mid-fight, with `2004[19] (entity, NpcThinkParam id)` in its EMEVD. The command also decompiles every think row that starts with the character's number (Sword Saint: 54000000 for his first bar, 54000100 after the swap). `events.txt` shows what triggers the swap (`Set Character AI ID`).
 - **Dead branches.** An interrupt that waits for a logic signal (`5025` to `5039`) only fires if one of the animations that script plays sends it: check `timeline.txt`. Watch for copy-paste slips such as `probabilities[31] = SetCoolTime(..., probabilities[22], ...)`.
 
 ## 🌳 Charts on the website
 
 A boss's flowchart is data in `docs/assets/bossai/cXXXX.json`, drawn by `docs/assets/bossai/bossai.js` (styles in `sekiro.css`, under "Boss AI flowcharts"). Gyoubu's [`c5080.json`](../docs/assets/bossai/c5080.json) is the example to copy:
 
-- `acts`: every move, keyed by the act number (`A37`, Kengeki `K36`) or the animation of an interrupt (`a3046`). `n` name, `m` animations, `cd` cooldown, `d` description, `t` tags (`peril`, `p2` second bar only, `k` Kengeki, `rc` recoils when deflected), `mv: 1` for movement.
+- `acts`: every move, keyed by the act number (`A37`, Kengeki `K36`) or the animation of an interrupt (`a3046`, or `a100_3012` from the second animation group). When one model runs several scripts, the second one's acts are `SA`/`SK` (Sword Saint's spear bars, the Headless Ape) and a partner's are `BA`/`BK` (the Brown ape), so all of them fit in one file. `n` name, `m` animations, `cd` cooldown (cooldowns are soft unless the text says `hard`, which the card shows in red), `d` description, `t` tags (`peril`, `p2` second bar only, `k` Kengeki, `rc` recoils when deflected), `mv: 1` for movement.
+- `prefixes`: for a chart with `SA`/`BA` cards, how the clip cutter tells from an animation log row which script chose the act, e.g. `[{"p": "S", "group": 100}]` (Sword Saint: his spear bars play group `a100_`) or `[{"p": "B", "npc": [51000010]}, {"p": "S", "npc": [51000100], "group": 100}]` (the Brown ape's NpcParam, then the Headless Ape). The first rule whose `npc` (NpcParam ids, not think rows) or `group` matches wins; no match is a plain `A`/`K` card.
 - `charts`: named charts. A ladder (`start` plus `ladder`) is a column of checks, the first match wins. Other nodes are `{"if": question, "kids": [[label, node], ...]}` (add `"ken": true` for the Kengeki colour), `{"pick": [{"a": "A37", "w": 150, "only": "..."}]}` (a weighted roll; any act field can be overridden here) and `{"note": "html"}`.
 
 The page goes in `docs/Boss AI/`: copy `Gyoubu Oniwa AI.md`. Each `<div class="bossai" data-boss="c5080" data-chart="choice"></div>` draws one chart. Under its `## 📝 My notes` heading, one `###` heading per move with the move id in it (`### 🖌️ A37 Combo 1`); on the website, whatever is written under it is shown inside that move's card, and the section itself is hidden.
 
 Cards can play a clip of their move: [`clips/README.md`](../clips/README.md) explains how they are recorded, cut and published.
+
+Card text describes what the move looks like, not what the game files call it. Those names are one hover away instead: `python -m bossai` writes `docs/assets/bossai/cXXXX.names.json` (`{"a3007": "Thrust from the right position (右構えからの突き)"}`, every damaging hit of the animation), and any animation id on a card, in `m` or `d`, shows them on hover; a tap spells them out after the id. The English is the community's machine translation, so the Japanese comes along.
 
 ## 📖 Reading the battle script
 
@@ -85,12 +97,31 @@ Cards can play a clip of their move: [`clips/README.md`](../clips/README.md) exp
 - `ai:GetDist(TARGET_ENE_0)` is the distance to the player in metres. `IsInsideTarget(TARGET_ENE_0, AI_DIR_TYPE_F/B/L/R, angle)` checks whether the player is inside a cone of that width in front of, behind, left of or right of the boss.
 - `ai:HasSpecialEffectId(TARGET_SELF, id)` reads a state, usually set by the current animation's TAE.
 - `ai:GetNinsatsuNum()` most likely counts the deathblows the boss has left, so `<= 1` means his last health bar. Most bosses' scripts compare it with `<= 1`.
-- `SetCoolTime(ai, goal, anim, seconds, weight, 1)` zeroes the weight if that animation played within the last `seconds`. When the animation doesn't exist, the cooldown never applies.
+- `SetCoolTime(ai, goal, anim, seconds, weight, cooldownWeight)` replaces the weight with `cooldownWeight` if that animation played within the last `seconds` (`common_func_FDP.lua` in `aicommon.luabnd.dcx`). The pick is a plain weighted roll, so the last argument matters:
+  - **Soft cooldown** (`1`, almost every one in Sekiro): the act stays in the roll at weight 1. Next to weights of 100 or more it all but disappears, but when everything else in that roll is 0 it is the only choice and comes every time.
+  - **Hard cooldown** (`0`): the act can't be picked. Only the headless Guardian Ape's screams (SA6, SK11), Sword Saint Isshin's double light wave (SA45) and Isshin Ashina's unused A49 use one.
+
+  An act can have several cooldowns, one per animation; often one is on another act's animation, so the two share a wait. When the animation doesn't exist, that cooldown never applies.
 - A weight that is never set above zero makes the act unreachable. Many scripts define acts they never use.
 
 `Goal.ActNN` functions queue animations with `goal:AddSubGoal(...)`. `ComboTunable`/`ComboRepeat` chain animations into a combo, `ApproachTarget`/`LeaveTarget` walk, `SidewayMove` circles, and `ai:SetNumber`/`SetTimer` keep state between decisions.
 
-`Goal.Kengeki_Activate` runs first in `Activate`. `ReturnKengekiSpecialEffect` returns the deflect state the boss is in, and its acts are the counters after you perfectly deflect him:
+### ✂️ Combos that stop early
+
+The attack goals' arguments are `(goal, life, animation, target, successDist, ...)`. The arguments after `successDist` differ by goal: the `Tunable`/`Spin` ones take turn time and turn angle next, and all of them end with up/down angles. Each goal also checks a fixed angle: `ComboRepeat`, `ComboAttackTunableSpin` and `GuardBreakAttack` need you in front of him, and the others check no angle. Sekiro's own goal scripts, in `aicommon.luabnd.dcx`, show these arguments and angles. They all hand the move to `CommonAttack`, which runs inside the game's exe.
+
+What `CommonAttack` does with them comes from [ERAiAPI](https://eladidu.github.io/readable-ds-lua/), a reconstruction of Elden Ring's AI, so it is not yet checked in Sekiro:
+
+- As the attack ends, if you are farther than `successDist` or outside its angle, the goal fails. A failed subgoal fails the whole act, he picks again, and the rest of the combo never plays. `9999` means no range check. Scripts usually write `3.8 - ai:GetMapHitRadius(TARGET_SELF)`, his collision radius subtracted.
+- An attack that connects counts as a success, so a hit may carry the combo on even when you are out of range. It is not certain which of the two checks wins.
+- `ComboRepeat`/`ComboFinal` cut the previous attack short at its combo-cancel window (a TAE event), so "as the attack ends" is that moment, not the end of the animation.
+- `:SetFailedEndOption(AI_GOAL_FAILED_END_OPT__PARENT_NEXT_SUB_GOAL)` on a subgoal turns a failure into "go on to the next one".
+
+The reference's act table writes these checks after the animation: `a3001 (≤3.8-r, in front)`. It shows them only where a later subgoal can still play.
+
+The same site documents most `ai:`/`goal:` functions (`AiFunc`, `GoalFunc`) and the `INTERUPT_*` types `Goal.Interrupt` branches on. Sekiro-only functions such as `GetNinsatsuNum` and `GetSpRate` are not on it.
+
+`Goal.Kengeki_Activate` runs first in `Activate` (and `Activate` stops there when it returns true: the Armored Warrior's forgets the `return`, so his normal choice runs too). `ReturnKengekiSpecialEffect` returns the deflect state the boss is in, and its acts are the counters after you perfectly deflect him:
 
 | SpEffect | Meaning |
 |---|---|
@@ -98,6 +129,16 @@ Cards can play a clip of their move: [`clips/README.md`](../clips/README.md) exp
 | 200227 / 200228 | Strong special recoil right / left (`a8602` / `a8603`) |
 
 `Goal.Interrupt` reacts during an action, mostly to SpEffects the TAE adds at a set moment: `5026` to `5039` are generic "logic judgment" signals. Find which animation adds one in `timeline.txt` to know when the branch can fire. `Goal.Damaged` runs when he takes damage.
+
+## 🗺️ Reading the map events
+
+The AI script only picks moves. The map's event script (`event/*.emevd.dcx`) changes the boss from outside, and a lot of a fight's mechanics live there: stagger sizes, HP thresholds, AI swaps, immortality between bars, getting stuck on terrain. Read `events.txt` for every boss, not only the scripts.
+
+- **Starting SpEffects** at the top of the file: the `常駐ダメージアニメ変化` ones (5303 to 5306) decide which stagger animations he can play.
+- **Event messages.** `IF Character Has Event Message` waits for an animation to send a message; `MSG` lines in `timeline.txt` show which animations send which message, and when. The Blazing Bull's stagger size steps up at 80% and 50% HP this way.
+- **Check the starting state before trusting an event.** Gyoubu's map has the same kind of stagger swap, but it waits for a message only the short stagger sends, and he starts on long staggers only: it never fires.
+- **Condition groups.** `IF` lines add to a group: negative groups are OR, positive are AND, and group 0 makes the event wait until it holds. `END Unconditionally` with end type 1 restarts the event.
+- Each `common_func template` is shared by many enemies (health bars, drops, respawn); it is printed once with every start listed above it. The map's own events, first in the file, are the boss-specific ones.
 
 ## 🎯 Reading the attacks
 

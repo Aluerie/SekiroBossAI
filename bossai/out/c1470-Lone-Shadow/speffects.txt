@@ -1,0 +1,109 @@
+id	japanese	english
+1000	武器魔法強化1	Weapon magic enhancement 1
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3020	リジェネ_発動 + 「続治（小）」	Pellet - VFX
+3021	リジェネ_効果：HPリジェネ（小）	Pellet - Effect
+3040	エリクサー_発動 + 「治（大）」 + 効果：HP/体幹回復	Divine Grass - Heal
+3041	エリクサー_効果：状態異常回復	Divine Grass - All Status Cure
+3045	エリクサー_効果：発狂耐性回復	Divine Grass - Remove Terror Buildup
+3051	変若水血栓_効果：SA付与	Red Lump - Effect
+3060	おはぎ_発動 + 「続治」（大）	Sweet Rice Ball - VFX
+3062	おはぎ_効果：体幹リジェネ（大）	Sweet Rice Ball - Posture Recovery
+3063	おはぎ_「続幹」（大）	Sweet Rice Ball
+3200	病毒回復_発動 + 「癒」 + 効果：状態回復	Antidote Powder - VFX
+3220	発狂回復_発動 + 「癒」 + 効果：状態回復	Pacifying Agent - VFX
+5000	非戦闘行動 走り化	Non-combat behavior running
+5010	ロジック判定用 初回行動用	For logic judgment For initial action
+5020	ロジック判定用 汎用効果1	General Purpose for Logic
+5021	ロジック判定用 汎用効果2	General Purpose for Logic
+5022	ロジック判定用 汎用効果3	General Purpose for Logic
+5023	ロジック判定用 汎用効果4	General Purpose for Logic
+5025	ロジック判定用 汎用効果6	General Purpose for Logic
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5027	ロジック判定用 汎用効果8	General Purpose for Logic
+5028	ロジック判定用 汎用効果9	General Purpose for Logic
+5029	ロジック判定用 汎用効果10	General Purpose for Logic
+5030	ロジック判定用 汎用効果11	General Purpose for Logic
+5031	ロジック判定用 汎用効果12	General Purpose for Logic
+5032	ロジック判定用 汎用効果13	General Purpose for Logic
+5033	ロジック判定用 汎用効果14	General Purpose for Logic
+5034	ロジック判定用 汎用効果15	General Purpose for Logic
+5201	戦闘バランス調整テスト_HP75%～50%で体幹性能DOWN	Combat balance adjustment test_HP 75% -50% core performance DOWN
+5202	戦闘バランス調整テスト_HP50%～25%で体幹性能DOWN	Combat balance adjustment test_HP 50% -25% core performance DOWN
+5203	戦闘バランス調整テスト_HP25%～0%で体幹性能DOWN	Combat balance adjustment test _HP 25% to 0%, core performance DOWN
+5320	常駐ダメージアニメ変化【NTC標準】	Resident damage animation change [NTC standard]
+5341	ダメージアニメ変化【孤影衆】【大以下無効】（瞬間）	Damage animation change [Lonely people] [Void below large] (moment)
+5358	ダメージアニメ変化【大・吹っ飛びのみ】(瞬間)	Damage animation change [Large / Blow-off only] (moment)
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5450	エネミー特殊待機中：イベント処理用	Enemy special standby: For event processing
+5501	※旧仕様　【NTC】クリティカル表現VFX_手裏剣	* Old specification [NTC] Critical expression VFX_ Shuriken
+5900	【Behavior】空中ダメージ/崩れ/死亡アニメを再生する	[Behavior] Play aerial damage / collapse / death animation
+5910	【Behavior】着地モーションを出さない	[Behavior] No landing motion
+5920	【Behavior】落下防止アシストを無効化する	[Behavior] Disable fall prevention assist
+6060	【Behavior】ジャンプ前判定	[Behavior] Judgment before jump
+8002	リフレッシュ_状態異常回復全て	Refresh_Abnormal state recovery All
+8300	目眩ましリアクション中	During dizziness reaction
+90111	毒無効	Poison invalid
+109031	プレイヤーダウン中/追討ち受付	Player Down / Revenge Reception
+110120	PCジャンプ開始_垂直	PC jump start_vertical
+110125	PC崩れ中判定	Judgment during PC collapse
+110270	敵AI参照_鉄扇ガード	Enemy AI reference_Iron fan guard
+118000	血煙忍殺タイプ指定_通常_赤血	Blood smoke shinobi type designation_normal_ red blood
+118200	傀儡忍殺タイプ指定_通常	Puppet ninja killing type designation_normal
+118400	付与忍殺タイプ指定_通常_赤血	Granted Ninja Type Designation_Normal_Red Blood
+200000	AI状態_通常	AI state_normal
+200001	AI状態_非戦闘警戒	AI state_non-combat vigilance
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200030	アニメIDオフセット[0]00_000000	Anime ID offset [0] 00_000000
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+200200	AI割り込み判定_右に弾かれた_強	AI interrupt judgment_played to the right_strong
+200201	AI割り込み判定_左に弾かれた_強	AI interrupt judgment_played to the left_strong
+200205	AI割り込み判定_右に弾かれた_弱	AI interrupt judgment_played to the right_weak
+200206	AI割り込み判定_左に弾かれた_弱	AI interrupt judgment_played to the left_weak
+200210	AI割り込み判定_右に弾いた_強	AI interrupt judgment_played to the right_strong
+200211	AI割り込み判定_左に弾いた_強	AI interrupt judgment_played to the left_strong
+200215	AI割り込み判定_右に弾いた_弱	AI interrupt judgment_played to the right_weak
+200216	AI割り込み判定_左に弾いた_弱	AI interrupt judgment_played to the left_weak
+200220	敵のジャストガード_弾き防御力強化	Enemy Just Guard_Playing Defense Strengthening
+200225	AI割り込み判定_右に弾いた_弱_特殊	AI interrupt judgment_played to the right_weak_special
+200227	AI割り込み判定_右に弾いた_強_特殊	AI interrupt judgment_played to the right_strong_special
+200228	AI割り込み判定_左に弾いた_強_特殊	AI interrupt judgment_played to the left_strong_special
+200229	AI割り込み判定_小太刀を弾いた	AI interrupt judgment_played Kodachi
+200230	特殊弾きアニメ再生	Special playing animation playback
+200250	AI割り込み判定_弱弾きカウント	AI interrupt judgment_weak play count
+205025	ロジック判定用 汎用効果6　周期発動	General-purpose effect for logic judgment 6 cycles activated
+205027	ロジック判定用 汎用効果8　周期発動	General-purpose effect for logic judgment 8 cycles activated
+205028	ロジック判定用 汎用効果9　周期発動	General-purpose effect for logic judgment 9 cycles activated
+205051	ロジック判定用_common_logicで何もしない_瞬間	Do nothing with _common_logic for logic judgment_moment
+220020	傀儡忍殺_効果中判定用	Puppet Shinobi _ For judgment during effect
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+221000	パリィ割り込みランクA	Parry interrupt rank A
+230611	敵回し_敵回しVFX_橙_中	Enemy turn _ Enemy turn VFX_Orange_Medium
+230616	敵回し_敵回しVFX_金_中	Enemy Turn_Enemy Turn VFX_Gold_Medium
+240000	【共通AI分岐】PCの復活の術を感知する	[Common AI branch] Detect the technique of PC revival
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+240200	【共通AI分岐】納刀アニメ中にPCに反応する	[Common AI branch] Reacts to the PC during the sword animation
+241000	【共通AI分岐】雑魚_音反応/探すアニメ有り	[Common AI branch] Small fish_sound reaction / There is an animation to search
+241100	【共通AI分岐】中ボス_音反応/探すアニメ有り	[Common AI branch] Middle boss_sound reaction / There is an animation to search
+261470	【キャラ識別】c1470_孤影衆	[Character identification] c1470_Kageshu
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300605	HP80%以下で体幹性能DOWN　（体幹エリート用）	Lower Posture Recovery When Below 80% HP
+300606	HP60%以下で体幹性能DOWN　（体幹エリート用）	Lower Posture Recovery When Below 60% HP
+300607	HP40%以下で体幹性能DOWN　（体幹エリート用）	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+310009	【NTC】戦闘チュートリアル_落武者 全ての忍殺判定用	[NTC] Combat Tutorial_Ochimusha For all Shinobi killing judgments
+400200	クリティカル_姿勢が低いときジャンプ蹴りが有効	Jump kick is effective when critical _ posture is low
+400210	クリティカル_ガードしているとき刺突が有効	Puncture is effective when critical_guarding
+400240	クリティカル_飛び跳ねているとき軽射/対空が有効	Critical_Light fire / anti-aircraft is effective when jumping
+400400	チーム攻撃影響力0	Team attack influence 0
+3115030	【NTC】イヌ_犬笛命令可能	[NTC] Dog_dog whistle can be ordered
+3147010	【NTC】孤影衆__屋根の上からあびせ蹴りをした	[NTC] Lonely people __ I kicked from the roof
+3147100	【NTC】孤影衆_武家屋敷_屋根から飛び降りる	[NTC] Kokageshu_Samurai Residence_Jump off the roof
+3147110	【NTC】孤影衆_武家屋敷_ジェネレイト_開始	[NTC] Kokageshu_Samurai Residence_Generate_Start
+3147111	【NTC】孤影衆_武家屋敷_ジェネレイト_終了	[NTC] Kokageshu_Samurai Residence_Generate_End
+3147120	【NTC】孤影衆_攻撃強化_デメリットVFXのみ	[NTC] Lonely people_Attack enhancement_Disadvantages VFX only
+3147500	【NTC】孤影衆_武家屋敷_初回行動が指笛	[NTC] Kokageshu_Samurai Residence_First action is a finger whistle
+3147520	【NTC】孤影衆_武家屋敷_初回行動が飴を使う	[NTC] Kokageshu_Samurai Residence_First action uses candy

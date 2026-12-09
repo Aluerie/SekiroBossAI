@@ -1,0 +1,120 @@
+id	japanese	english
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3020	リジェネ_発動 + 「続治（小）」	Pellet - VFX
+3021	リジェネ_効果：HPリジェネ（小）	Pellet - Effect
+3040	エリクサー_発動 + 「治（大）」 + 効果：HP/体幹回復	Divine Grass - Heal
+3041	エリクサー_効果：状態異常回復	Divine Grass - All Status Cure
+3042	エリクサー_効果：病毒耐性回復	Divine Grass - Remove Poison Buildup
+3043	エリクサー_効果：病毒スリップダメージ消去	Divine Grass
+3044	エリクサー_効果：炎上耐性回復	Divine Grass - Remove Burn Buildup
+3045	エリクサー_効果：発狂耐性回復	Divine Grass - Remove Terror Buildup
+3050	変若水血栓_発動 + 「赤目」	Red Lump - VFX
+3060	おはぎ_発動 + 「続治」（大）	Sweet Rice Ball - VFX
+3062	おはぎ_効果：体幹リジェネ（大）	Sweet Rice Ball - Posture Recovery
+3063	おはぎ_「続幹」（大）	Sweet Rice Ball
+3065	おはぎ（惜別）_発動 + 「続治」（大）	Sweet Rice Ball 2 - VFX
+3071	柿_効果：体幹リジェネ（大）	Persimmon - Effect
+3075	柿（下男）_発動 + 「続幹」（大）	Taro Persimmon - VFX
+3076	柿（下男）_効果：体幹リジェネ（大）	Taro Persimmon - Effect
+3080	稚児米_発動 + 「続治（中）」	Rice - VFX
+3085	稚児米_細雪_発動 + 「続治（中）」	Fine Snow - VFX
+5025	ロジック判定用 汎用効果6	General Purpose for Logic
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5028	ロジック判定用 汎用効果9	General Purpose for Logic
+5029	ロジック判定用 汎用効果10	General Purpose for Logic
+5030	ロジック判定用 汎用効果11	General Purpose for Logic
+5031	ロジック判定用 汎用効果12	General Purpose for Logic
+5201	戦闘バランス調整テスト_HP75%～50%で体幹性能DOWN	Combat balance adjustment test_HP 75% -50% core performance DOWN
+5202	戦闘バランス調整テスト_HP50%～25%で体幹性能DOWN	Combat balance adjustment test_HP 50% -25% core performance DOWN
+5203	戦闘バランス調整テスト_HP25%～0%で体幹性能DOWN	Combat balance adjustment test _HP 25% to 0%, core performance DOWN
+5211	戦闘バランス調整テスト_ボス_HP全快	Battle balance adjustment test_Boss_HP complete recovery
+5325	常駐ダメージアニメ変化【ライバル】	Resident damage animation change [rival]
+5350	ダメージアニメ変化【全て無効】（瞬間）	Damage animation change [All invalid] (moment)
+5353	ダメージアニメ変化【極小・小・中・押し　無効】（瞬間）	Damage animation change [minimal / small / medium / push invalid] (moment)
+5358	ダメージアニメ変化【大・吹っ飛びのみ】(瞬間)	Damage animation change [Large / Blow-off only] (moment)
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5375	SA時ダメージアニメ変化【蹴りのみ有効】	Damage animation change at SA [Kick only effective]
+5390	ダメージアニメ変化【吹っ飛びのみ】(瞬間)	Damage animation change [Blow-off only] (moment)
+5900	【Behavior】空中ダメージ/崩れ/死亡アニメを再生する	[Behavior] Play aerial damage / collapse / death animation
+5910	【Behavior】着地モーションを出さない	[Behavior] No landing motion
+5920	【Behavior】落下防止アシストを無効化する	[Behavior] Disable fall prevention assist
+6000	【Behavior】 ステップで押せる	[Behavior] Can be pressed in steps
+6021	【Behavior】雷ダメージアニメを再生する	[Behavior] Play lightning damage animation
+6030	【Behavior】雷ダメージ有効_8秒	[Behavior] Lightning damage effective _8 seconds
+6031	【Behavior】雷ダメージ有効_2.5秒_ライバル用	[Behavior] Lightning damage effective_2.5 seconds_for rivals
+9445	感電_状態異常アイコン表示	Shock Icon
+9461	感電ダメージ倍率変化_0.25倍	Electric shock damage magnification change _0.25 times
+9492	感電_帯電エンチャント【弱雷_強度3】	Electric shock_charged enchantment [weak lightning_strength 3]
+9505	感電_放電_親【弱雷】	Electric shock_Discharge_Parent [Weak lightning]
+9506	感電_放電_親【強雷】	Electric shock_discharge_parent [strong lightning]
+9507	感電_放電_子【弱雷/強雷】	Electric shock_discharge_child [lightning / strong lightning]
+9508	感電_放電_子【弱雷/強雷】	Electric shock_discharge_child [lightning / strong lightning]
+30000	【会話】アニメ状態判定用00	[Conversation] 00 for animation status judgment
+30001	【会話】アニメ状態判定用01	[Conversation] 01 for animation status judgment
+30002	【会話】アニメ状態判定用02	[Conversation] For animation status judgment 02
+30003	【会話】アニメ状態判定用03	[Conversation] For animation status judgment 03
+100000	移動中（歩行）	On the move (walking)
+100235	PC：弱帯電ダメージ用スーパーアーマー	PC: Super armor for weak charge damage
+100274	PC：逆足ガード開始可能	PC: Reverse foot guard can be started
+100328	PC：ストームジャンプ遷移可能	PC: Storm jump transition possible
+107710	義手忍具_敵回し_敵回されリアクション	Divine Abduction - AI Sound
+109031	プレイヤーダウン中/追討ち受付	Player Down / Revenge Reception
+109900	ダッシュ中_敵AI参照	Dashing_Refer to Enemy AI
+109970	敵AI参照_突き	Enemy AI reference_Push
+109980	敵AI参照_ガード/ジャスガ不可攻撃	Enemy AI reference_Guard / Jasuga non-attack
+110010	復活の術_死んだふり効果	Resurrection Technique_Pretending Dead Effect
+110015	復活の術_HP半分回復	Resurrection Technique_HP Half Recovery
+110060	死亡判定	Death judgment
+110125	PC崩れ中判定	Judgment during PC collapse
+110450	敵AI参照_見えない居合連撃1	Enemy AI reference_Invisible Iai continuous attack 1
+110500	敵AI参照_溜め忍び刺し	Enemy AI reference _ Accumulation sneak stab
+110501	敵AI参照_忍び刺し	Enemy AI reference_Sneak stab
+110621	敵AI参照_居合斬りに対する専用対処命令	Enemy AI reference_Dedicated response command for Iai slashing
+200002	AI状態_戦闘警戒	AI status_combat alert
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200050	行動パターン変化0	Behavior pattern change 0
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+200200	AI割り込み判定_右に弾かれた_強	AI interrupt judgment_played to the right_strong
+200201	AI割り込み判定_左に弾かれた_強	AI interrupt judgment_played to the left_strong
+200205	AI割り込み判定_右に弾かれた_弱	AI interrupt judgment_played to the right_weak
+200206	AI割り込み判定_左に弾かれた_弱	AI interrupt judgment_played to the left_weak
+200210	AI割り込み判定_右に弾いた_強	AI interrupt judgment_played to the right_strong
+200211	AI割り込み判定_左に弾いた_強	AI interrupt judgment_played to the left_strong
+200215	AI割り込み判定_右に弾いた_弱	AI interrupt judgment_played to the right_weak
+200216	AI割り込み判定_左に弾いた_弱	AI interrupt judgment_played to the left_weak
+200220	敵のジャストガード_弾き防御力強化	Enemy Just Guard_Playing Defense Strengthening
+200229	AI割り込み判定_小太刀を弾いた	AI interrupt judgment_played Kodachi
+200231	特殊弾きアニメ2再生	Special playing animation 2 playback
+200250	AI割り込み判定_弱弾きカウント	AI interrupt judgment_weak play count
+201000	イベント制御_ボスBGM停止	Event control_Boss BGM stop
+205060	ロジック判定用_音に対してリアクションしない_永続	For logic judgment_Do not react to sound_Permanent
+205080	ロジック判定用_状態遷移しない_永続	For logic judgment_No state transition_Permanent
+205090	ロジック判定用_仮死状態で忘れない_永続	For logic judgment_Remember in asphyxia_Permanent
+220010	敵リアクション再生_めくらまし（血煙）	Enemy reaction playback _ blinding (blood smoke)
+220100	忍殺受付アイコン表示（VFXのみ）	Shinobi killing reception icon display (VFX only)
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+221000	パリィ割り込みランクA	Parry interrupt rank A
+221001	パリィ割り込みランクB	Parry interrupt rank B
+230611	敵回し_敵回しVFX_橙_中	Enemy turn _ Enemy turn VFX_Orange_Medium
+230616	敵回し_敵回しVFX_金_中	Enemy Turn_Enemy Turn VFX_Gold_Medium
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241200	【共通AI分岐】ボス	[Common AI branch] Boss
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+400110	被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）	Make sure to turn from the behavior when damaged (life is infinite)
+400200	クリティカル_姿勢が低いときジャンプ蹴りが有効	Jump kick is effective when critical _ posture is low
+400240	クリティカル_飛び跳ねているとき軽射/対空が有効	Critical_Light fire / anti-aircraft is effective when jumping
+400244	クリティカル_飛び跳ねているとき軽射/対空が有効_PC	Critical _ Light fire / anti-aircraft is effective when jumping _ PC
+3710000	【NTC】ライバル_投げ後横移動ロジック判定用	[NTC] Rival_For lateral movement logic judgment after throwing
+3710010	【NTC】ライバル_攻撃がガードされなかった判定（剣戟カウントを減らす）	[NTC] Judgment that rival _ attack was not guarded (reduce swashbuckler count)
+3710020	【NTC】ライバル_忍殺された判定（剣戟カウントを0にする）	[NTC] Rival_Shinobi Judgment (Set the swashbuckler count to 0)
+3710030	AI割り込み判定_加算弾かれ	AI interrupt judgment_addition played
+3710031	AI割り込み判定_みぎに弾かれた_強_直接攻撃につなげる1	AI interrupt judgment _ played by Migi _ strong _ connect to direct attack 1
+3710032	AI割り込み判定_ひだりに弾かれた_強_直接攻撃につなげる1	AI interrupt judgment _ flipped by folds _ strong _ connect to direct attack 1
+3710040	【NTC】ライバル_隙	[NTC] Rival_Gap
+3711000	【NTC】ライバル（裸）_ダッシュ八艘飛び突きが命中した	[NTC] Rival (naked) _ Dash Eight stabs hit
+3711500	【NTC】ライバル（裸）_3戦目_ススキ野原	[NTC] Rival (naked) _ 3rd round _ Susuki field
+3711920	【NTC】ライバル（裸）_雷無効（雷返しに備える）	[NTC] Rival (naked) _ Lightning invalid (preparing for lightning return)

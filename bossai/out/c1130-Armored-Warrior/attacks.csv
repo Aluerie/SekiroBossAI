@@ -1,0 +1,23 @@
+judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflectable,on_deflect,grab,hits,speffects,note
+100,211300100,attack,c1130: Nanban armor_right vertical swing from standby,c1130:南蛮甲冑_待機からの右縦振り,96,24,3,Slash,yes,yes,recoil left,,player,,
+101,211300101,attack,c1130: Nanban armor_approaching from standby,c1130:南蛮甲冑_待機からの接近振りおろし,128,36,3,Slash,yes,yes,recoil right,,player,,
+102,211300102,attack,c1130: Nanban armor_approach swing down (for cancellation),c1130:南蛮甲冑_接近振りおろし（キャンセル用）,160,48,9,Slash,yes,yes,flinch only,,player,,
+103,211300103,attack,c1130: Nanban Armor_Tackle from Standby,c1130:南蛮甲冑_待機からのタックル,176,54,10,Thrust,no,yes,flinch only,,player,104000,
+110,211300110,attack,c1130: Nanban armor _ thrust from standby,c1130:南蛮甲冑_待機からの突き,96,24,3,Slash,yes,yes,recoil right,,player,,
+111,211300111,attack,c1130: Nanban armor _ right torso from right stance,c1130:南蛮甲冑_右構えからの右胴,80,24,3,Slash,yes,yes,recoil left,,player,,
+112,211300112,attack,c1130: Nanban Armor_Tackle from the right position,c1130:南蛮甲冑_右構えからのタックル,,,,,,,,,,,missing AtkParam row: never hits
+120,211300120,attack,c1130: Nanban armor _ thrust from the right position,c1130:南蛮甲冑_右構えからの突き,176,54,10,Slash,yes,yes,flinch only,,player,,
+130,211300130,attack,c1130: Nanban armor _ rounded up from the right position,c1130:南蛮甲冑_右構えからの切り上げ,144,42,6,Slash,yes,yes,flinch only,,player,,
+140,211300140,attack,c1130: Nanban Armor_Vertical Slash from Left Position,c1130:南蛮甲冑_左構えからの縦斬り,144,42,6,Slash,yes,yes,recoil left,,player,,
+150,211300150,attack,c1130: Nanban armor_left torso from left stance,c1130:南蛮甲冑_左構えからの左胴,144,42,6,Slash,yes,yes,recoil left,,player,,
+160,211300160,attack,c1130: Nanban Armor_Extrude,c1130:南蛮甲冑_押し出し,32,24,3,Slash,yes,yes,flinch only,,player,,
+170,211300170,attack,c1130: Nanban armor _ thrust from the right position,c1130:南蛮甲冑_右構えからの突き,160,48,10,Thrust,no,yes,flinch only,,player,104000,
+400,211300400,attack,c1130: Nanban Armor_4 Rush 1,c1130:南蛮甲冑_4連ラッシュ1,96,24,3,Slash,yes,yes,flinch only,,player,,
+401,211300401,attack,c1130: Nanban Armor_4 Rush 2,c1130:南蛮甲冑_4連ラッシュ2,96,24,3,Slash,yes,yes,flinch only,,player,,
+402,211300402,attack,c1130: Nanban Armor_4 Rush 3,c1130:南蛮甲冑_4連ラッシュ3,96,24,3,Slash,yes,yes,flinch only,,player,,
+403,211300403,attack,c1130: Nanban Armor_4 Ream Rush 4,c1130:南蛮甲冑_4連ラッシュ4,160,48,6,Slash,yes,yes,recoil left,,player,,
+410,211300410,attack,c1130: Nanban Armor _ Angry Slash,c1130:南蛮甲冑_怒りぶった斬り,192,54,3,Slash,yes,yes,recoil left,,player,,
+900,211300900,bullet,c1130: Nanban Armor_Collision Detection Sonar,c1130:南蛮甲冑_衝突検出ソナー,0,0,0,Neutral,no,no,,,player,,
+940,211300940,attack,c1130: Nanban armor _ parted out dummy,c1130:南蛮甲冑_見切られダミー,0,0,0,Thrust,no,no,,,player,,
+950,211300950,attack,c1130: Nanban Armor_Object Destruction,c1130:南蛮甲冑_オブジェ破壊,0,24,0,Slash,yes,yes,flinch only,,player,,
+980,211300980,bullet,Nanban Armor_Dummy Bullet_Dangerous Attack Prediction,南蛮甲冑_ダミー弾丸_危険な攻撃予兆,0,0,0,Neutral,no,no,,,player,,perilous warning

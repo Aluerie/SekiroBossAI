@@ -6,16 +6,16 @@ hide:
   - toc
 ---
 
-# 🧠 Sword Saint Isshin: AI
+# 🧠 Isshin, the Sword Saint: AI
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [[Sword Saint Isshin]] picks his next move, read from his decompiled AI scripts and his animation timelines. He runs two scripts:
+How [[Sword Saint Isshin|Isshin, the Sword Saint]] picks his next move, read from his decompiled AI scripts and his animation timelines. He runs two scripts:
 
 - `540000_battle.lua` for his first bar: sword only. It is also the base of [[Fire Isshin AI|Fire Isshin's AI]].
 - `540010_battle.lua` for his last two bars: spear, pistol, and lightning on the last one. His phase change (A40) sets an animation offset (SpEffect 200031), and the map's event script waits for it and swaps his AI. From then on every animation number refers to his second set (`a100_` in the game files): a3007 is the jumping spear strike there, not the Tsubame-gaeshi it is on his first bar. Acts of this script are numbered SA and SK here.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops out of the roll.
+Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll. The double light wave SA45 has a hard cooldown (red on its card): it drops out of the roll.
 
 - Red border, <span class="c-red">Perilous</span>: perilous attack.
 - Blue card, <span class="c-orange">Kengeki</span>: his counters after a deflect.
@@ -60,7 +60,7 @@ Lightning replaces two moves on his last bar: the jumping spear strike a3009 bec
 - **K31 never happens** on his first bar, for the same copy-paste reason as Fire Isshin's: its weight comes from slot 22.
 - **A6's cooldown is set on a3019**, which his first-bar script never plays, so A6 has no cooldown; and A9's is set on a3004, A6's animation.
 - His first bar never grabs: the grab interrupt waits for a timing signal that none of his sword animations send.
-- `m11_02_54_01.emevd` switches the same fight to two other scripts (540300 and 540310) with a few extra moves. It looks like a variant of the fight; this page covers the main one in `m11_02_00_00.emevd`.
+- Inner Isshin, his Reflection of Strength refight, runs copies of these scripts with changes: see [[Inner Isshin AI]].
 
 Weights and cooldowns are the scripts' raw numbers. Distances are the script's numbers; most of them subtract his body radius. "Last bar" assumes the script's deathblow counter counts the deathblows he has left. Defined but unreachable acts are left out.
 
@@ -178,7 +178,7 @@ Weights and cooldowns are the scripts' raw numbers. Distances are the script's n
 
 ### 🎇 SK4 Backstep sweep → pistol → spear
 
-### 🎇 SK5 Body slash
+### 🎇 SK5 Passing body cut
 
 ### 🎇 SK6 Pistol shot (→ low spear sweep)
 

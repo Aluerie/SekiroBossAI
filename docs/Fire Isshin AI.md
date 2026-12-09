@@ -6,11 +6,11 @@ hide:
   - toc
 ---
 
-# 🧠 Fire Isshin: AI
+# 🧠 Isshin Ashina: AI
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [[Fire Isshin]] (Isshin Ashina, the Shura ending) picks his next move, read from his decompiled AI script (`543000_battle.lua`) and his animation timelines. The game files call him the Sword Saint on his sickbed (病床の剣聖): he is the Sword Saint's first bar with flame moves added for his second bar. Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops out of the roll.
+How [[Fire Isshin]] (Isshin Ashina, the Shura ending) picks his next move, read from his decompiled AI script (`543000_battle.lua`) and his animation timelines. The game files call him the Sword Saint on his sickbed (病床の剣聖): he is the Sword Saint's first bar with flame moves added for his second bar. Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll.
 
 - Red border, <span class="c-red">Perilous</span>: perilous attack.
 - <span class="c-blue">2nd bar</span>: his second bar, after A42 has set his sword on fire.

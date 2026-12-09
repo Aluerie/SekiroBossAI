@@ -1,0 +1,47 @@
+id	japanese	english
+1000	武器魔法強化1	Weapon magic enhancement 1
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3020	リジェネ_発動 + 「続治（小）」	Pellet - VFX
+5025	ロジック判定用 汎用効果6	General Purpose for Logic
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5027	ロジック判定用 汎用効果8	General Purpose for Logic
+5306	常駐ダメージアニメ変化【汎用/小のみ】	Resident damage animation change [general purpose / small only]
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5360	SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】	Damage animation change at SA [No animation (additional animation playback)]
+5920	【Behavior】落下防止アシストを無効化する	[Behavior] Disable fall prevention assist
+6030	【Behavior】雷ダメージ有効_8秒	[Behavior] Lightning damage effective _8 seconds
+6032	【Behavior】雷ダメージ有効_1秒	[Behavior] Lightning damage effective _1 seconds
+104020	クリティカル記号SFX_リアクション系_爆竹	Critical VFX - Firecracker
+109031	プレイヤーダウン中/追討ち受付	Player Down / Revenge Reception
+110060	死亡判定	Death judgment
+200000	AI状態_通常	AI state_normal
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200030	アニメIDオフセット[0]00_000000	Anime ID offset [0] 00_000000
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+200200	AI割り込み判定_右に弾かれた_強	AI interrupt judgment_played to the right_strong
+200201	AI割り込み判定_左に弾かれた_強	AI interrupt judgment_played to the left_strong
+205090	ロジック判定用_仮死状態で忘れない_永続	For logic judgment_Remember in asphyxia_Permanent
+220081	灰袋無効(永続)	Ash bag invalid (permanent)
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+221002	パリィ割り込みランクC	Parry interrupt rank C
+230100	爆竹_特攻キャラ定義	Flag as Beast for Firecracker
+230612	敵回し_敵回しVFX_橙_大	Enemy turn _ Enemy turn VFX_Orange_Large
+230617	敵回し_敵回しVFX_金_大	Enemy turn _ Enemy turn VFX_ Fri _ Large
+240000	【共通AI分岐】PCの復活の術を感知する	[Common AI branch] Detect the technique of PC revival
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241110	【共通AI分岐】中ボス_音反応/探すアニメ無し	[Common AI branch] Middle boss_sound reaction / No animation to search
+251370	【NTC】火牛_爆竹リアクションクールタイム	[NTC] Fire cow_firecracker reaction cool time
+300341	SAダメージ倍率0（瞬間）	SA damage multiplier 0 (instantaneous)
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+400300	移動開始時のクイックターン禁止	Prohibition of quick turn at the start of movement
+3137000	【NTC】火牛_走行中判定	[NTC] Fire cow_Running judgment
+3137001	【NTC】火牛_怒り中判定	[NTC] Fire cow _ angry judgment
+3137004	【NTC】火牛_近接判定	[NTC] Fire cow_proximity judgment
+3137005	【NTC】火牛_SFX_常駐：丸太の火	[NTC] Fire cow_SFX_Resident: Log fire
+3137010	【NTC】火牛_頭部ダメ判定用	[NTC] Fire cow_for head failure judgment
+3137040	【NTC】火牛_炎上攻撃判定用	[NTC] Fire cow_for burning attack judgment
+3138040	【NTC】インスマウス火牛_霊属性攻撃判定用	[NTC] Innsmouth Fire Cow_For spirit attribute attack judgment

@@ -1,6 +1,7 @@
 {
  "boss": "Isshin, the Sword Saint",
  "chr": "c5400",
+ "prefixes": [{"p": "S", "group": 100}],
  "acts": {
   "A1": {
    "n": "Three-hit combo",
@@ -32,7 +33,7 @@
   "A6": {
    "n": "Two cuts → low sweep",
    "m": "a3004 → a3005",
-   "d": "Two quick cuts (0.83 s, 1.53 s), then a perilous low sweep at 1.13 s into a3005: jump it.",
+   "d": "Two quick cuts (0.83 s, 1.53 s), then a perilous low sweep at 1.13 s into a3005.",
    "cd": "none (its cooldown is set on a3019, which this script never plays)",
    "t": [
     "peril",
@@ -42,7 +43,7 @@
   "A10": {
    "n": "Right sweep → perilous thrust",
    "m": "a3013 → a3003",
-   "d": "A right sweep (0.70 s), then A light cut (0.30 s), then a perilous thrust at 1.43 s: Mikiri it.",
+   "d": "A right sweep (0.70 s), then A light cut (0.30 s), then a perilous thrust at 1.43 s.",
    "cd": "15 s",
    "t": [
     "peril",
@@ -124,7 +125,7 @@
   "K7": {
    "n": "Step → perilous turning thrust",
    "m": "a3018 → a3026",
-   "d": "Steps, then turns right into a perilous thrust at 0.73 s: Mikiri it.",
+   "d": "Steps, then turns right into a perilous thrust at 0.73 s.",
    "cd": "8 s",
    "t": [
     "k",
@@ -154,7 +155,7 @@
   "K11": {
    "n": "Perilous thrust",
    "m": "a3003",
-   "d": "A light cut (0.30 s), then a perilous thrust at 1.43 s: Mikiri it.",
+   "d": "A light cut (0.30 s), then a perilous thrust at 1.43 s.",
    "cd": "15 s",
    "t": [
     "k",
@@ -354,7 +355,7 @@
   "SA8": {
    "n": "Five-hit rush",
    "m": "a3020 → a3021 or a3032",
-   "d": "Five hits from 0.97 s to 3.27 s. Then either more spear hits and a perilous spear thrust (3.13 s, Mikiri it), or a big iai (2.37 s).",
+   "d": "Five hits from 0.97 s to 3.27 s. Then either more spear hits and a perilous spear thrust (3.13 s), or a big iai (2.37 s).",
    "cd": "30 s",
    "t": [
     "peril",
@@ -379,7 +380,7 @@
   "SA12": {
    "n": "Turning cuts → perilous spear thrust",
    "m": "a3024 → a3016",
-   "d": "Two turning hits (0.80 s, 1.77 s), then a perilous spear thrust at 0.97 s: Mikiri it.",
+   "d": "Two turning hits (0.80 s, 1.77 s), then a perilous spear thrust at 0.97 s.",
    "cd": "20 s",
    "t": [
     "peril",
@@ -389,7 +390,7 @@
   "SA13": {
    "n": "Backstep sweep → pistol → spear",
    "m": "a3022 or lightning a3055 → a3018 → a3016 or a3014",
-   "d": "A backstepping spear sweep (0.83 s); on his last bar it is lightning (warning 0.63 s, bolt 1.63 s). If the pistol is ready, a four-shot volley follows, then a perilous spear thrust (80%) or a perilous low spear sweep (20%, jump it).",
+   "d": "A backstepping spear sweep (0.83 s); on his last bar it is lightning (warning 0.63 s, bolt 1.63 s). If the pistol is ready, a four-shot volley follows, then a perilous spear thrust (80%) or a perilous low spear sweep (20%).",
    "cd": "20 s",
    "t": [
     "peril"
@@ -437,7 +438,7 @@
   "SA40": {
    "n": "Perilous spear thrust",
    "m": "a3016",
-   "d": "Runs to 8 m; a perilous spear thrust at 0.97 s: Mikiri it.",
+   "d": "Runs to 8 m; a perilous spear thrust at 0.97 s.",
    "cd": "20 s, set on a3004",
    "t": [
     "peril",
@@ -448,7 +449,7 @@
    "n": "Double light wave",
    "m": "a3090",
    "d": "Two sword slashes (1.47 s, 2.27 s), each sending a wave of light.",
-   "cd": "30 s",
+   "cd": "30 s, hard",
    "t": [
     "rc"
    ]
@@ -494,9 +495,9 @@
    ]
   },
   "SK5": {
-   "n": "Body slash",
+   "n": "Passing body cut",
    "m": "a3011",
-   "d": "A drawing body slash at 0.93 s.",
+   "d": "A drawing body cut at 0.93 s that carries him past and away from you. On his last bar, if it leaves him over 5 m away with you in front, his next move is the light wave (SA45).",
    "cd": "15 s",
    "t": [
     "k"
@@ -505,7 +506,7 @@
   "SK6": {
    "n": "Pistol shot (→ low spear sweep)",
    "m": "a3019 (→ a3006)",
-   "d": "One pistol shot at 0.83 s; half the time a perilous low spear sweep follows (1.13 s): jump it.",
+   "d": "One pistol shot at 0.83 s; half the time a perilous low spear sweep follows (1.13 s).",
    "cd": "15 s",
    "t": [
     "k",
@@ -552,7 +553,7 @@
   "SK31": {
    "n": "Perilous spear thrust, long knockback",
    "m": "a3017",
-   "d": "A perilous spear thrust at 0.97 s: Mikiri it.",
+   "d": "A perilous spear thrust at 0.97 s.",
    "cd": "15 s",
    "t": [
     "k",

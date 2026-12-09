@@ -1,0 +1,904 @@
+{
+ "boss": "Blazing Bull and Sakura Bull",
+ "chr": "c1370",
+ "acts": {
+  "A1": {
+   "n": "Charge",
+   "m": "a3015, then a3005 / a3006 / a3032",
+   "d": "Starts running if he isn't (a3015). While running he re-plans every half second: with a wall within 10 m ahead he wheels away from it (a3005 right, a3006 left, a3032 back round), otherwise he keeps running at you. His hits come from the interrupts below."
+  },
+  "A2": {
+   "n": "Wheel round to you",
+   "m": "a3005 / a3006 / a3032 / a3033, or a3007",
+   "d": "Starts running if he isn't. Within 8 m he wheels round away from the nearest wall (a3005, a3006, a3032), or tosses his head as he drifts (a3033, 0.47 s, 96) when walls are close on all sides. From further, a wide U-turn (a3007)."
+  },
+  "A4": {
+   "n": "Raging rush",
+   "m": "a3026 → a3023",
+   "d": "Flailing horns: hits at 0.10 s (84), 0.73 s (60) and 1.43 s (84), then two more (0.10 s, 84; 0.73 s, 60)."
+  },
+  "A5": {
+   "n": "Rodeo swing",
+   "m": "a3010 / a3011",
+   "cd": "3 s",
+   "d": "Swings his horns towards the side you're on: 0.47 s, 72."
+  },
+  "A6": {
+   "n": "Head toss",
+   "m": "a3012",
+   "d": "Runs to 6 m, then tosses his horns up on the spot at 0.90 s, 96."
+  },
+  "A7": {
+   "n": "Head swings",
+   "m": "a3014",
+   "cd": "5 s",
+   "d": "Two horn swings (0.80 s and 1.93 s, 60 each), and his body hits too (80)."
+  },
+  "A8": {
+   "n": "Head-shaking start",
+   "m": "a3013",
+   "d": "Three horn shakes as he sets off (0.57 s, 1.10 s, 1.83 s: 24, 24, 36), then he's running."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A26": {
+   "n": "Wait",
+   "m": "",
+   "mv": 1,
+   "d": "Waits half a second."
+  },
+  "A27": {
+   "n": "Find a way to you",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks towards you, or sideways when blocked."
+  },
+  "A29": {
+   "n": "Back to his post",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks towards the middle of his area (point 2502572)."
+  },
+  "A30": {
+   "n": "Back into his area",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks back to point 2502572; his next action is then A33."
+  },
+  "A31": {
+   "n": "Pulls up",
+   "m": "a3016",
+   "d": "Stops running, which resets his count of rush passes. If you're within 12 m in front at 1.20–2.10 s, he tosses or rushes (see interrupts)."
+  },
+  "A32": {
+   "n": "Roams",
+   "m": "a3014 / a3013 / a3016 / walk",
+   "d": "Stays near his post: head swings, a head-shaking start, pulling up, or a walk back towards the point."
+  },
+  "A33": {
+   "n": "Back to his spot",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks to point 2502573."
+  },
+  "K1": {
+   "n": "Swerving tackle",
+   "m": "a3017",
+   "t": [
+    "k"
+   ],
+   "d": "Swerves and slams his body into you at 1.00 s, 80."
+  },
+  "K2": {
+   "n": "Swerving tackle",
+   "m": "a3018",
+   "t": [
+    "k"
+   ],
+   "d": "The other way: 1.00 s, 80."
+  },
+  "a3000": {
+   "n": "Rush",
+   "m": "a3000",
+   "t": [
+    "rc"
+   ],
+   "d": "Lowers his horns into you at 0.80 s, 132. He recoils when it is deflected."
+  },
+  "a3033": {
+   "n": "Drift toss",
+   "m": "a3033",
+   "d": "Drifts and tosses his horns up at 0.47 s, 96."
+  },
+  "a3017": {
+   "n": "Swerving tackle",
+   "m": "a3017 / a3018",
+   "d": "Swerves aside and body-slams you at 1.00 s, 80."
+  },
+  "a3012": {
+   "n": "Head toss",
+   "m": "a3012",
+   "d": "0.90 s, 96."
+  },
+  "a3013": {
+   "n": "Head-shaking start",
+   "m": "a3013",
+   "d": "0.57, 1.10 and 1.83 s."
+  },
+  "a3010": {
+   "n": "Rodeo swing",
+   "m": "a3010 / a3011",
+   "d": "0.47 s, 72, towards the side you're on."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "You dead?",
+     "kids": [
+      [
+       "in front",
+       {
+        "pick": [
+         {
+          "a": "A1"
+         }
+        ]
+       }
+      ],
+      [
+       "anywhere else",
+       {
+        "pick": [
+         {
+          "a": "A21"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Raging?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A4"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Running?",
+     "kids": [
+      [
+       "you at his side, 10 m+",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 50
+         },
+         {
+          "a": "A31",
+          "w": 8,
+          "also": "50 after 6+ rush passes"
+         }
+        ]
+       }
+      ],
+      [
+       "at his side, 4–10 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 50
+         },
+         {
+          "a": "A31",
+          "w": 50,
+          "only": "after 6+ rush passes"
+         }
+        ]
+       }
+      ],
+      [
+       "at his side, < 4 m",
+       {
+        "pick": [
+         {
+          "a": "A1"
+         }
+        ]
+       }
+      ],
+      [
+       "behind",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 100
+         },
+         {
+          "a": "A31",
+          "w": 50,
+          "only": "after 6+ rush passes"
+         }
+        ]
+       }
+      ],
+      [
+       "in front",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 50
+         },
+         {
+          "a": "A31",
+          "w": 50,
+          "only": "after 6+ rush passes, you 5 m+ away"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Standing, you at his side?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         },
+         {
+          "a": "A27",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "4–10 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A6",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "< 4 m",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 100
+         },
+         {
+          "a": "A8",
+          "w": 50
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Standing, you behind him?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "just after a close toss",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 10000,
+          "only": "you're off to one side"
+         },
+         {
+          "a": "A2",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "4.5–10 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 100
+         },
+         {
+          "a": "A2",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "< 4.5 m",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 1000
+         },
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A2",
+          "w": 10
+         },
+         {
+          "a": "A21",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Standing, you in front: distance?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A8",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "just after a close toss",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 200,
+          "only": "within 6 m"
+         },
+         {
+          "a": "A7",
+          "w": 100
+         },
+         {
+          "a": "A5",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "< 10 m",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 100
+         },
+         {
+          "a": "A7",
+          "w": 100
+         },
+         {
+          "a": "A8",
+          "w": 100
+         },
+         {
+          "a": "A1",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "extras": {
+   "start": "Then, whichever roll was set up above",
+   "kids": [
+    [
+     "",
+     {
+      "if": "Running for 15 s or more?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "A31",
+           "w": 50,
+           "also": "and A1's weight ×0.1"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Standing, and the close toss was 10 s ago (or you got 10 m away)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "A8",
+           "w": 100,
+           "also": "replaces the roll"
+          },
+          {
+           "a": "A1",
+           "w": 1
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Less than 8 m of room ahead?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "A8 drops out."
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "sakura": {
+   "start": "Sakura Bull only: this replaces the roll",
+   "ladder": [
+    {
+     "if": "He's outside his area?",
+     "kids": [
+      [
+       "running",
+       {
+        "pick": [
+         {
+          "a": "A31"
+         }
+        ]
+       }
+      ],
+      [
+       "1–3 s after he left it",
+       {
+        "pick": [
+         {
+          "a": "A30"
+         }
+        ]
+       }
+      ],
+      [
+       "you in front",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 100
+         },
+         {
+          "a": "A7",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You're outside his area?",
+     "kids": [
+      [
+       "in the outer area, 20 m+ away",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 50,
+          "only": "you in front"
+         },
+         {
+          "a": "A8",
+          "w": 50,
+          "only": "you in front"
+         },
+         {
+          "a": "A2",
+          "w": 50,
+          "only": "otherwise"
+         }
+        ]
+       }
+      ],
+      [
+       "he's running",
+       {
+        "pick": [
+         {
+          "a": "A31"
+         }
+        ]
+       }
+      ],
+      [
+       "< 4 m",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 100,
+          "only": "you in front"
+         },
+         {
+          "a": "A7",
+          "w": 100,
+          "only": "you in front"
+         },
+         {
+          "a": "A5",
+          "w": 100,
+          "only": "otherwise"
+         },
+         {
+          "a": "A21",
+          "w": 10,
+          "only": "otherwise"
+         }
+        ]
+       }
+      ],
+      [
+       "4 m+",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 100
+         },
+         {
+          "a": "A26",
+          "w": 100,
+          "only": "you in front"
+         },
+         {
+          "a": "A29",
+          "w": 100,
+          "only": "you in front"
+         },
+         {
+          "a": "A21",
+          "w": 100,
+          "only": "otherwise"
+         },
+         {
+          "a": "A1",
+          "w": 50,
+          "only": "20 m+"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Just walked back in (A30)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A33"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While he runs or turns",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You come into his front (90°, 10 m) while he's running?",
+      "kids": [
+       [
+        "within 3 s of the last time",
+        {
+         "pick": [
+          {
+           "a": "a3033"
+          }
+         ]
+        }
+       ],
+       [
+        "a wall within 14 m ahead",
+        {
+         "pick": [
+          {
+           "a": "a3017",
+           "d": "Swerves away from the nearer wall (a3017 / a3018), or rushes (a3000) when the walls are behind."
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 4 m",
+        {
+         "pick": [
+          {
+           "a": "a3033"
+          }
+         ]
+        }
+       ],
+       [
+        "4–6 m",
+        {
+         "pick": [
+          {
+           "a": "a3000",
+           "w": 60
+          },
+          {
+           "a": "a3017",
+           "w": 40,
+           "only": "after 3+ rush passes, room to that side"
+          }
+         ]
+        }
+       ],
+       [
+        "6–10 m",
+        {
+         "pick": [
+          {
+           "a": "a3000",
+           "w": 70
+          },
+          {
+           "a": "a3033",
+           "w": 30,
+           "also": "after a short rush"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You're within 12 m, 60° in front, while he turns (a3005, a3006, a3007, a3016, a3032 ...)?",
+      "kids": [
+       [
+        "≤ 3.4 m, or 15% after 6+ passes",
+        {
+         "pick": [
+          {
+           "a": "a3033",
+           "d": "A close toss: marks him for 10 s (the 'just after a close toss' rows)."
+          }
+         ]
+        }
+       ],
+       [
+        "further",
+        {
+         "pick": [
+          {
+           "a": "a3000",
+           "also": "70% after 6+ passes: then the drift toss"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A firecracker stops him (a20110), 4.23 s in, stamina over 25%?",
+      "kids": [
+       [
+        "at his side within 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3010"
+          }
+         ]
+        }
+       ],
+       [
+        "< 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3012",
+           "w": 50
+          },
+          {
+           "a": "a3013",
+           "w": 50
+          }
+         ]
+        }
+       ],
+       [
+        "5–10 m",
+        {
+         "pick": [
+          {
+           "a": "a3000"
+          }
+         ]
+        }
+       ],
+       [
+        "10 m+",
+        {
+         "pick": [
+          {
+           "a": "a3013"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "His final stagger (a8020, 2.47 s), or a firecracker with his stamina low (5.23 s)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "A4"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "kengeki": {
+   "start": "You deflect his rush hard enough that he recoils",
+   "ladder": [
+    {
+     "if": "Which way?",
+     "ken": true,
+     "kids": [
+      [
+       "right (a8600)",
+       {
+        "pick": [
+         {
+          "a": "K1"
+         }
+        ]
+       }
+      ],
+      [
+       "left",
+       {
+        "pick": [
+         {
+          "a": "K2"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

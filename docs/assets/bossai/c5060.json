@@ -1,0 +1,2196 @@
+{
+ "boss": "Owl",
+ "chr": "c5060",
+ "prefixes": [{"p": "S", "npc": [50600000]}],
+ "acts": {
+  "A1": {
+   "n": "Slash combo",
+   "m": "a3000 → a3001 → (a3013 → a3017 | a3023 | a3024)",
+   "cd": "5 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Runs to 4.8 m. A slash (0.57 s, 112) and a second (0.33 s, 96). Then 30%: a shoulder bash (0.53 s, 1) into a blow-off slash (0.90 s, 112) and the explosion slash (a3017: firebombs at 0.33 s, cut at 1.13 s, 104 + 104 fire, knockdown). Otherwise 56%: a zigzag dash (a3023), no attack. Or 14%: the perilous low dive slash (a3024, 0.80 s, 96)."
+  },
+  "A3": {
+   "n": "Zigzag → low dive → charged downswing",
+   "m": "a3023 / a3021 → a3024 → a3027",
+   "cd": "10 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Zigzag dash (a3023 within 5 m, a3021 further), the perilous low dive slash (a3024: warning at the start, cut at 0.80 s, 96), then a charged downswing (a3027, 1.67 s, 208, 72 posture)."
+  },
+  "A4": {
+   "n": "Front kick",
+   "m": "a3005",
+   "cd": "4 s",
+   "d": "Runs to 2.8 m. A kick at 0.47 s (1 damage, 30 posture). If it hits you, he follows up (see interrupts)."
+  },
+  "A6": {
+   "n": "Two shuriken → jump slash",
+   "m": "a3009 → a3014 → a3003",
+   "cd": "15 s",
+   "d": "Runs to about 9 m. Shuriken (0.67 s), a second (0.17 s), 32 each, then a jumping forward-roll slash (a3003, 0.97 s, 144)."
+  },
+  "A7": {
+   "n": "Firecracker",
+   "m": "a3010",
+   "cd": "15 s",
+   "d": "Firecrackers at 0.63 s (no damage). Not in his distance rolls: he only throws it when he takes a breather up close."
+  },
+  "A8": {
+   "n": "Rush slash combo",
+   "m": "a3011 → a3016 → (a3001 → a3013 → a3017 | a3024)",
+   "cd": "10 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Runs to 11 m. A rush slash (0.80 s, 112), two quick cuts (0.47 s, 48; 0.73 s, 64). Then half the time a slash, the shoulder bash and the explosion slash (104 + 104 fire); otherwise the perilous low dive slash (a3024)."
+  },
+  "A9": {
+   "n": "Curving rush → explosion slash",
+   "m": "a3015 → a3000 → a3068 → a3017",
+   "cd": "10 s",
+   "d": "Runs to 9 m. A rush slash curving left (0.83 s, 112), a slash (0.57 s, 112), the shoulder bash (a3068, 0.83 s, 112), then the explosion slash (1.13 s, 104 + 104 fire, knockdown)."
+  },
+  "A10": {
+   "n": "Firecracker → shuriken dash slash",
+   "m": "a3010 → a3018",
+   "cd": "15 s",
+   "d": "Runs to 4.8 m. Firecrackers (0.63 s), then a shuriken (0.67 s) and a dashing multi-hit slash (1.13–1.43 s, 144, knockdown)."
+  },
+  "A11": {
+   "n": "Zigzag → shuriken → jump slash / dash slash",
+   "m": "a3021 → a3025 → a3003 / a3018",
+   "cd": "10 s",
+   "d": "A zigzag dash, a shuriken (0.80 s), then 60% the jumping forward-roll slash (a3003, 144), 40% the shuriken dash slash (a3018, 144)."
+  },
+  "A12": {
+   "n": "Shuriken dash slash",
+   "m": "a3018",
+   "cd": "10 s",
+   "d": "Runs to 11 m. A shuriken (0.67 s), then a dashing multi-hit slash (1.13–1.43 s, 144, knockdown)."
+  },
+  "A15": {
+   "n": "Rush slash → low sweep → downswing",
+   "m": "a3011 → a3016 → a3004 → a3027",
+   "cd": "10 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Runs to 11 m. A rush slash (0.80 s, 112), two quick cuts, the perilous low sweep (a3004: warning at the start, 0.87 s, 96), then the charged downswing (1.67 s, 208)."
+  },
+  "A17": {
+   "n": "Firecracker / zigzag → perilous thrust",
+   "m": "a3010 / a3020 → a3021 → a3033",
+   "cd": "16 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Within 10 m: walks in, firecrackers, then the perilous thrust. Further: two zigzag dashes, then the thrust. The thrust (a3033): warning at 0.67 s, lunge at 1.47 s, 144. If it hits you, he follows up (see interrupts)."
+  },
+  "A20": {
+   "n": "Calls the owl → perilous thrust",
+   "m": "(a3010 →) a3043 / a3042 → a3033",
+   "t": [
+    "peril",
+    "p2"
+   ],
+   "d": "Within 5 m he opens with firecrackers. He calls his bird, which appears on him and dives along the ground (owl a3004: warning at 0.90 s, 1.50 s, 128, unblockable). Then his own perilous thrust (1.47 s, 144). Once every 30 s."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A23": {
+   "n": "Circle",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you for 2.5–3.5 s. Resets his attack counter."
+  },
+  "A24": {
+   "n": "Backstep → circle",
+   "m": "a5201 → walk",
+   "mv": 1,
+   "d": "Backsteps (if there's room), then circles. Resets his attack counter."
+  },
+  "A26": {
+   "n": "Wait",
+   "m": "",
+   "mv": 1,
+   "d": "Waits while he is invisible (the owl is attacking in his place)."
+  },
+  "A28": {
+   "n": "Circle / walk up",
+   "m": "walk",
+   "mv": 1,
+   "d": "Backs off within 5 m, circles at 5–7 m, walks up from further."
+  },
+  "A30": {
+   "n": "Side backstep",
+   "m": "a5202 / a5203",
+   "mv": 1,
+   "d": "A backstep to the side. a5202 makes his next pick A11 (6.5 m+) or A3."
+  },
+  "A31": {
+   "n": "Sidestep",
+   "m": "walk",
+   "mv": 1,
+   "d": "A quick sidestep, 1.8 s."
+  },
+  "A37": {
+   "n": "Low falling slash",
+   "m": "a3036",
+   "t": [
+    "rc"
+   ],
+   "d": "0.57 s, 128."
+  },
+  "A39": {
+   "n": "Warp charge slash",
+   "m": "a3038",
+   "t": [
+    "rc"
+   ],
+   "d": "0.97 s, 128."
+  },
+  "A40": {
+   "n": "Crushing throw",
+   "m": "a3040",
+   "d": "Runs to 4 m and grabs (0.57 s, 32), then throws you (192)."
+  },
+  "A42": {
+   "n": "Backstep: the owl takes over",
+   "m": "a5201",
+   "t": [
+    "p2"
+   ],
+   "d": "His first move on his second bar. At 0.73 s of the backstep he vanishes, and his bird appears where he stood and attacks (see the bird's chart)."
+  },
+  "K1": {
+   "n": "Counter slash",
+   "m": "a3061",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.43 s, 96."
+  },
+  "K2": {
+   "n": "Counter slash",
+   "m": "a3066",
+   "cd": "2 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.43 s, 96."
+  },
+  "K3": {
+   "n": "Firecracker",
+   "m": "a3064",
+   "cd": "5 s",
+   "t": [
+    "k"
+   ],
+   "d": "Firecrackers at 0.33 s."
+  },
+  "K4": {
+   "n": "Shoulder bash → explosion slash",
+   "m": "a3068 → a3017",
+   "cd": "5 s",
+   "t": [
+    "k"
+   ],
+   "d": "Shoulder bash (0.47 s, 1; 0.83 s, 112), then the explosion slash (1.13 s, 104 + 104 fire, knockdown)."
+  },
+  "K5": {
+   "n": "Two quick cuts",
+   "m": "a3063",
+   "t": [
+    "k"
+   ],
+   "d": "0.47 s, 48; 0.77 s, 64."
+  },
+  "K6": {
+   "n": "Slash",
+   "m": "a3060",
+   "cd": "2 s",
+   "t": [
+    "k"
+   ],
+   "d": "0.57 s, 96."
+  },
+  "K7": {
+   "n": "Horizontal slash",
+   "m": "a3065",
+   "cd": "2 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.53 s, 96."
+  },
+  "K8": {
+   "n": "Turning low sweep",
+   "m": "a3090",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Perilous: warning at the start, the sweep at 0.73 s, 112."
+  },
+  "K9": {
+   "n": "Charged downswing",
+   "m": "a3091",
+   "t": [
+    "k"
+   ],
+   "d": "1.60 s, 208, 72 posture."
+  },
+  "K11": {
+   "n": "Charged downswing",
+   "m": "a3026",
+   "t": [
+    "k"
+   ],
+   "d": "1.60 s, 208, 72 posture."
+  },
+  "K12": {
+   "n": "Front kick",
+   "m": "a3005",
+   "cd": "4 s",
+   "t": [
+    "k"
+   ],
+   "d": "0.47 s (1 damage, 30 posture). If it hits you, he follows up (see interrupts)."
+  },
+  "K13": {
+   "n": "Low dive slash",
+   "m": "a3024",
+   "cd": "5 s",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Perilous: 0.80 s, 96."
+  },
+  "K24": {
+   "n": "Backstep",
+   "m": "a5201",
+   "t": [
+    "k"
+   ],
+   "mv": 1,
+   "d": "Resets his attack counter."
+  },
+  "none": {
+   "n": "No counter",
+   "m": "",
+   "d": "He picks a new action at once."
+  },
+  "a3035": {
+   "n": "Falling slash",
+   "m": "a3035",
+   "t": [
+    "rc"
+   ],
+   "d": "Drops from the owl's position: 0.70 s, 176."
+  },
+  "a3006": {
+   "n": "Kick-jump",
+   "m": "a3006",
+   "d": "Jumps off you. No hit."
+  },
+  "a3007": {
+   "n": "Kick-jump → shuriken",
+   "m": "a3007",
+   "d": "Jumps off you and throws a shuriken back at you (0.60 s, 48)."
+  },
+  "a3034": {
+   "n": "Thrust follow-up",
+   "m": "a3034",
+   "d": "Leaps up (0.37 s), then two descending cuts (1.33 s, 1.73 s, 112 each)."
+  },
+  "a3003": {
+   "n": "Jump slash",
+   "m": "a3003",
+   "d": "A jumping forward-roll slash: 0.97 s, 144."
+  },
+  "a3041": {
+   "n": "Mikiri throw",
+   "m": "a3041",
+   "d": "Catches your thrust (0.07 s) and throws you: 32, then 208."
+  },
+  "a3103": {
+   "n": "Deflects you",
+   "m": "a3101 / a3103",
+   "d": "Deflects your attack."
+  },
+  "guard": {
+   "n": "Guards",
+   "m": "a3100",
+   "d": "Blocks."
+  },
+  "back": {
+   "n": "Backstep",
+   "m": "a5201",
+   "mv": 1,
+   "d": "Jumps back."
+  },
+  "pcbreak": {
+   "n": "Crushing throw",
+   "m": "a3040",
+   "d": "Grabs (0.57 s, 32) and throws you (192)."
+  },
+  "BA5": {
+   "n": "Swoop, wide",
+   "m": "a3009",
+   "cd": "10 s",
+   "d": "Flies at you; he swaps in at 2.47 s."
+  },
+  "BA7": {
+   "n": "Swoop, airborne",
+   "m": "a3003",
+   "cd": "10 s",
+   "d": "He swaps in high at 1.43 s and drops into the falling slash (a3035)."
+  },
+  "BA8": {
+   "n": "Swoop from the left",
+   "m": "a3006",
+   "cd": "10 s",
+   "d": "He swaps in at 1.93 s."
+  },
+  "BA9": {
+   "n": "Swoop from the right",
+   "m": "a3007",
+   "cd": "10 s",
+   "d": "He swaps in at 1.63 s."
+  },
+  "BA12": {
+   "n": "Rising swoop",
+   "m": "a3021",
+   "cd": "10 s",
+   "d": "He swaps in at 2.53 s."
+  },
+  "BA20": {
+   "n": "Low rush",
+   "m": "a20000 → a3004",
+   "t": [
+    "peril"
+   ],
+   "d": "Answers Owl's call (A20). Perilous: warning at 0.90 s, rushes along the ground at 1.50–2.17 s, 128, unblockable."
+  },
+  "BA10": {
+   "n": "Fly around",
+   "m": "flight",
+   "mv": 1,
+   "d": "Circles in the air."
+  },
+  "BA31": {
+   "n": "Hover",
+   "m": "a3043 / a3044",
+   "mv": 1,
+   "d": "Approaches to 7.5 m and hovers."
+  },
+  "SA1": {
+   "n": "Slash combo",
+   "m": "a3000 → a3001 → a3002 / a3063",
+   "cd": "5 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Walks (sometimes runs) to 4.8 m. A slash (0.57 s, 112), a second (0.33 s, 96), then half the time a third (a3002, 0.70 s, 144, recoils), otherwise two quick cuts (a3063: 0.47 s, 48; 0.77 s, 64)."
+  },
+  "SA2": {
+   "n": "Shuriken dash slash",
+   "m": "a3018",
+   "cd": "5 s",
+   "d": "Walks to 11 m. A shuriken (0.67 s), then a dashing multi-hit slash (1.13–1.43 s, 144, knockdown)."
+  },
+  "SA4": {
+   "n": "Front kick",
+   "m": "a3005",
+   "cd": "4 s",
+   "d": "Walks to 2.8 m. A kick at 0.47 s (1 damage, 30 posture). If it hits you, he follows up (see interrupts). Not within 12 s of a3007 or the poison balls."
+  },
+  "SA6": {
+   "n": "Two shuriken → jump slash",
+   "m": "a3009 → a3014 → a3003",
+   "cd": "8 s",
+   "d": "Walks to about 9 m. Shuriken (0.67 s), a second (0.17 s), 32 each, then a jumping forward-roll slash (a3003, 0.97 s, 144)."
+  },
+  "SA8": {
+   "n": "Rush slash → slash / kick",
+   "m": "a3011 → a3002 / a3005",
+   "t": [
+    "rc"
+   ],
+   "d": "Walks to 11 m. A rush slash (0.80 s, 112), then half the time a slash (a3002, 0.70 s, 144, recoils), otherwise the front kick. No cooldown."
+  },
+  "SA9": {
+   "n": "Curving rush → healing-block throw",
+   "m": "a3015 → a3032 / a3063",
+   "cd": "5 s",
+   "d": "Walks to 9 m. A rush slash curving left (0.83 s, 112), then he throws the healing-block powder (a3032, 0.63 s). If you are already blocked from healing, two quick cuts instead (a3063)."
+  },
+  "SA11": {
+   "n": "Healing-block throw",
+   "m": "a3031",
+   "cd": "5 s",
+   "d": "Runs to about 5 m and throws the powder (0.63 s) that blocks your healing. Not while it's on you."
+  },
+  "SA14": {
+   "n": "Posture recovery",
+   "m": "a3045",
+   "d": "For 3.27 s his hit reactions are swapped for 'recovering posture' ones (SpEffect 3506002). Only below 75% of his SP, once every 30 s."
+  },
+  "SA21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "SA28": {
+   "n": "Circle / walk up",
+   "m": "walk",
+   "mv": 1,
+   "d": "Backs off within 5 m, circles at 5–7 m, walks up from further."
+  },
+  "SA30": {
+   "n": "Side backstep",
+   "m": "a5202 / a5203",
+   "mv": 1,
+   "d": "A backstep to the side. Resets his attack counter. What follows depends on which (see the chart)."
+  },
+  "SA40": {
+   "n": "Crushing throw",
+   "m": "a3040",
+   "d": "Runs to 4 m and grabs (0.57 s, 32), then throws you (192)."
+  },
+  "SK1": {
+   "n": "Counter slash",
+   "m": "a3061",
+   "cd": "2 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.43 s, 96."
+  },
+  "SK2": {
+   "n": "Counter slash",
+   "m": "a3066",
+   "cd": "2 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.43 s, 96."
+  },
+  "SK3": {
+   "n": "Firecracker",
+   "m": "a3064",
+   "cd": "5 s",
+   "t": [
+    "k"
+   ],
+   "d": "Firecrackers at 0.33 s (no damage). Resets his attack counter."
+  },
+  "SK4": {
+   "n": "Shoulder bash → explosion slash",
+   "m": "a3068 → a3017",
+   "cd": "12 s",
+   "t": [
+    "k"
+   ],
+   "d": "Shoulder bash (0.47 s, 1; 0.83 s, 112), then the explosion slash (firebombs at 0.33 s, cut at 1.13 s, 104 + 104 fire, knockdown)."
+  },
+  "SK6": {
+   "n": "Slash",
+   "m": "a3060",
+   "cd": "2 s",
+   "t": [
+    "k"
+   ],
+   "d": "0.57 s, 96."
+  },
+  "SK7": {
+   "n": "Horizontal slash",
+   "m": "a3065",
+   "cd": "2 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "0.53 s, 96."
+  },
+  "SK8": {
+   "n": "Smoke bomb",
+   "m": "a3069",
+   "cd": "25 s",
+   "t": [
+    "k",
+    "p2"
+   ],
+   "d": "Throws a smoke bomb at 1.17 s and leaps off. Next he picks from the healing-block throw (300), SA8 (100) and SA9 (100)."
+  },
+  "SK9": {
+   "n": "Turning low sweep",
+   "m": "a3090",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Perilous: warning at the start, the sweep at 0.73 s, 112."
+  },
+  "SK10": {
+   "n": "Charged downswing",
+   "m": "a3091",
+   "t": [
+    "k"
+   ],
+   "d": "1.60 s, 208, 72 posture."
+  },
+  "SK12": {
+   "n": "Front kick",
+   "m": "a3005",
+   "cd": "4 s",
+   "t": [
+    "k"
+   ],
+   "d": "0.47 s (1 damage, 30 posture). If it hits you, he follows up (see interrupts)."
+  },
+  "SK24": {
+   "n": "Backstep",
+   "m": "a5201",
+   "t": [
+    "k"
+   ],
+   "mv": 1,
+   "d": "Resets his attack counter."
+  },
+  "a3030": {
+   "n": "Poison balls",
+   "m": "a3030",
+   "d": "Throws three rows of poison balls (0.57–0.67 s)."
+  },
+  "smoke": {
+   "n": "Smoke bomb escape",
+   "m": "a20006 / a20007 / a20008",
+   "d": "Ends the begging: a smoke bomb at 0.77 s, his HP refills for the second bar, and he leaps away. Next he picks from the healing-block throw (300), SA8 (100) and SA9 (100)."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect recoil active?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#kengeki\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "He's invisible (the owl is attacking)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A26"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Second bar, and the owl hasn't come out yet?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A42"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead, or faking death?",
+     "kids": [
+      [
+       "in front of him",
+       {
+        "pick": [
+         {
+          "a": "A28",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "anywhere else",
+       {
+        "pick": [
+         {
+          "a": "A21"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "He just swapped places with the owl, on the ground?",
+     "kids": [
+      [
+       "8 m+",
+       {
+        "pick": [
+         {
+          "a": "A39"
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A37"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Your guard is broken?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A40"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him?",
+     "kids": [
+      [
+       "7 m+",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         },
+         {
+          "a": "A30",
+          "w": 1
+         },
+         {
+          "a": "A31",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "5–7 m",
+       {
+        "pick": [
+         {
+          "a": "A30",
+          "w": 100
+         },
+         {
+          "a": "A31",
+          "w": 50
+         },
+         {
+          "a": "A21",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "< 5 m",
+       {
+        "pick": [
+         {
+          "a": "A30",
+          "w": 100
+         },
+         {
+          "a": "A31",
+          "w": 1
+         },
+         {
+          "a": "A21",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Right after the side backstep a5202?",
+     "kids": [
+      [
+       "6.5 m+",
+       {
+        "pick": [
+         {
+          "a": "A11"
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A3"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Attack counter 30 or more (a breather)?",
+     "kids": [
+      [
+       "3 m+",
+       {
+        "pick": [
+         {
+          "a": "A23"
+         }
+        ]
+       }
+      ],
+      [
+       "< 3 m",
+       {
+        "pick": [
+         {
+          "a": "A7",
+          "w": 100
+         },
+         {
+          "a": "A24",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Second bar, 3–12 m, 30 s since the last A20?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A20"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "A12",
+          "w": 300
+         },
+         {
+          "a": "A17",
+          "w": 300
+         },
+         {
+          "a": "A8",
+          "w": 200
+         },
+         {
+          "a": "A15",
+          "w": 200
+         },
+         {
+          "a": "A9",
+          "w": 150
+         },
+         {
+          "a": "A6",
+          "w": 100
+         },
+         {
+          "a": "A11",
+          "w": 100
+         },
+         {
+          "a": "A31",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "7–10 m",
+       {
+        "pick": [
+         {
+          "a": "A17",
+          "w": 300
+         },
+         {
+          "a": "A12",
+          "w": 250
+         },
+         {
+          "a": "A8",
+          "w": 200
+         },
+         {
+          "a": "A15",
+          "w": 200
+         },
+         {
+          "a": "A9",
+          "w": 150
+         },
+         {
+          "a": "A6",
+          "w": 100
+         },
+         {
+          "a": "A11",
+          "w": 100
+         },
+         {
+          "a": "A31",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "3–7 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 300
+         },
+         {
+          "a": "A30",
+          "w": 300
+         },
+         {
+          "a": "A3",
+          "w": 250
+         },
+         {
+          "a": "A4",
+          "w": 100
+         },
+         {
+          "a": "A10",
+          "w": 100
+         },
+         {
+          "a": "A17",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "< 3 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 400
+         },
+         {
+          "a": "A30",
+          "w": 250
+         },
+         {
+          "a": "A3",
+          "w": 200
+         },
+         {
+          "a": "A4",
+          "w": 100
+         },
+         {
+          "a": "A10",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "kengeki": {
+   "start": "A deflect lands, either way",
+   "ladder": [
+    {
+     "if": "Second bar, and the owl hasn't come out yet?",
+     "ken": true,
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "none"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "He deflected you, special weak left?",
+     "ken": true,
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K8",
+          "w": 200
+         },
+         {
+          "a": "K9",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "He deflected you, strong?",
+     "ken": true,
+     "kids": [
+      [
+       "3 m+",
+       {
+        "pick": [
+         {
+          "a": "none"
+         }
+        ]
+       }
+      ],
+      [
+       "right",
+       {
+        "pick": [
+         {
+          "a": "K12",
+          "w": 300
+         },
+         {
+          "a": "K1",
+          "w": 100
+         },
+         {
+          "a": "K5",
+          "w": 100
+         },
+         {
+          "a": "K11",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "left",
+       {
+        "pick": [
+         {
+          "a": "K12",
+          "w": 200
+         },
+         {
+          "a": "K2",
+          "w": 100
+         },
+         {
+          "a": "K4",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Attack counter 27 or more?",
+     "ken": true,
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K12",
+          "w": 150
+         },
+         {
+          "a": "K24",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Which deflect?",
+     "ken": true,
+     "kids": [
+      [
+       "3 m+",
+       {
+        "pick": [
+         {
+          "a": "none"
+         }
+        ]
+       }
+      ],
+      [
+       "you deflected him, he recoils right",
+       {
+        "pick": [
+         {
+          "a": "K5",
+          "w": 200
+         },
+         {
+          "a": "K3",
+          "w": 150
+         },
+         {
+          "a": "K1",
+          "w": 100
+         },
+         {
+          "a": "K6",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "you deflected him, he recoils left",
+       {
+        "pick": [
+         {
+          "a": "K13",
+          "w": 250
+         },
+         {
+          "a": "K2",
+          "w": 100
+         },
+         {
+          "a": "K7",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "he deflected you, weak, right",
+       {
+        "pick": [
+         {
+          "a": "K5",
+          "w": 500,
+          "only": "attack counter 30+"
+         },
+         {
+          "a": "K1",
+          "w": 200
+         },
+         {
+          "a": "K3",
+          "w": 100
+         },
+         {
+          "a": "K6",
+          "w": 100,
+          "only": "attack counter 30+"
+         }
+        ]
+       }
+      ],
+      [
+       "he deflected you, weak, left",
+       {
+        "pick": [
+         {
+          "a": "K2",
+          "w": 200
+         },
+         {
+          "a": "K7",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "Your attack is about to land, in front of him?",
+      "kids": [
+       [
+        "a rushing attack",
+        {
+         "pick": [
+          {
+           "a": "a3103",
+           "d": "A special deflect (a3103)."
+          }
+         ]
+        }
+       ],
+       [
+        "a thrust",
+        {
+         "pick": [
+          {
+           "a": "a3041"
+          }
+         ]
+        }
+       ],
+       [
+        "unblockable",
+        {
+         "pick": [
+          {
+           "a": "back"
+          }
+         ]
+        }
+       ],
+       [
+        "anything else",
+        {
+         "pick": [
+          {
+           "a": "a3103",
+           "only": "chance = number of your hits he blocked in a row × 100%"
+          },
+          {
+           "a": "guard",
+           "only": "otherwise"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "The owl swaps him in, in the air (BA7)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3035"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "His kick (a3005) hits you?",
+      "kids": [
+       [
+        "first bar",
+        {
+         "pick": [
+          {
+           "a": "a3006"
+          }
+         ]
+        }
+       ],
+       [
+        "second bar",
+        {
+         "pick": [
+          {
+           "a": "a3007"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "His perilous thrust (a3033) hits you?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3034"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You use an item in front of him?",
+      "kids": [
+       [
+        "< 5 m",
+        {
+         "note": "Picks a new action at once"
+        }
+       ],
+       [
+        "5–9 m",
+        {
+         "pick": [
+          {
+           "a": "a3003"
+          }
+         ]
+        }
+       ],
+       [
+        "further",
+        {
+         "note": "Picks a new action at once"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Your guard breaks?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "pcbreak"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A shuriken hits him?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "guard"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  },
+  "bird": {
+   "start": "The owl picks a new action",
+   "ladder": [
+    {
+     "if": "Owl called it (A20)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "BA20"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Owl vanished and sent it in?",
+     "kids": [
+      [
+       "12 m+",
+       {
+        "pick": [
+         {
+          "a": "BA8",
+          "w": 100
+         },
+         {
+          "a": "BA9",
+          "w": 100
+         },
+         {
+          "a": "BA5",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "8–12 m",
+       {
+        "pick": [
+         {
+          "a": "BA12",
+          "w": 200
+         },
+         {
+          "a": "BA5",
+          "w": 100
+         },
+         {
+          "a": "BA8",
+          "w": 100
+         },
+         {
+          "a": "BA9",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "4–8 m",
+       {
+        "pick": [
+         {
+          "a": "BA12",
+          "w": 200
+         },
+         {
+          "a": "BA7",
+          "w": 100
+         },
+         {
+          "a": "BA5",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "< 4 m",
+       {
+        "pick": [
+         {
+          "a": "BA7",
+          "w": 100
+         },
+         {
+          "a": "BA5",
+          "w": 50
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Otherwise",
+     "kids": [
+      [
+       "",
+       {
+        "pick": [
+         {
+          "a": "BA10",
+          "w": 100
+         },
+         {
+          "a": "BA31",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "choiceS": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect recoil active?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#kengeki\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead, or faking death?",
+     "kids": [
+      [
+       "in front of him",
+       {
+        "pick": [
+         {
+          "a": "SA28",
+          "w": 100
+         },
+         {
+          "a": "SA21",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "anywhere else",
+       {
+        "pick": [
+         {
+          "a": "SA21"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Your guard is broken?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "SA40"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "SA30",
+          "w": 100
+         },
+         {
+          "a": "SA21",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Right after the poison balls?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "SA14",
+          "w": 400,
+          "only": "his SP below 75%"
+         },
+         {
+          "a": "SA2",
+          "w": 100
+         },
+         {
+          "a": "SA6",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Right after a side backstep?",
+     "kids": [
+      [
+       "a5202",
+       {
+        "pick": [
+         {
+          "a": "SA9",
+          "w": 200
+         },
+         {
+          "a": "SA6",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "a5203",
+       {
+        "pick": [
+         {
+          "a": "SA8",
+          "w": 200
+         },
+         {
+          "a": "SA6",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Right after a smoke bomb?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "SA11",
+          "w": 300
+         },
+         {
+          "a": "SA8",
+          "w": 100
+         },
+         {
+          "a": "SA9",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "SA6",
+          "w": 200
+         },
+         {
+          "a": "SA2",
+          "w": 100
+         },
+         {
+          "a": "SA8",
+          "w": 100
+         },
+         {
+          "a": "SA9",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "7–10 m",
+       {
+        "pick": [
+         {
+          "a": "SA9",
+          "w": 200
+         },
+         {
+          "a": "SA6",
+          "w": 100
+         },
+         {
+          "a": "SA8",
+          "w": 100
+         },
+         {
+          "a": "SA2",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "3–7 m",
+       {
+        "pick": [
+         {
+          "a": "SA1",
+          "w": 250
+         },
+         {
+          "a": "SA4",
+          "w": 150
+         },
+         {
+          "a": "SA11",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "< 3 m",
+       {
+        "pick": [
+         {
+          "a": "SA4",
+          "w": 250
+         },
+         {
+          "a": "SA1",
+          "w": 100
+         },
+         {
+          "a": "SA30",
+          "w": 100
+         },
+         {
+          "a": "SA11",
+          "w": 50
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "kengekiS": {
+   "start": "A deflect lands, either way",
+   "ladder": [
+    {
+     "if": "He deflected you, special weak left?",
+     "ken": true,
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "SK9",
+          "w": 200
+         },
+         {
+          "a": "SK10",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "He deflected you, strong?",
+     "ken": true,
+     "kids": [
+      [
+       "4 m+",
+       {
+        "pick": [
+         {
+          "a": "none"
+         }
+        ]
+       }
+      ],
+      [
+       "right",
+       {
+        "pick": [
+         {
+          "a": "SK12",
+          "w": 300
+         },
+         {
+          "a": "SK1",
+          "w": 150
+         }
+        ]
+       }
+      ],
+      [
+       "left",
+       {
+        "pick": [
+         {
+          "a": "SK8",
+          "w": 800
+         },
+         {
+          "a": "SK4",
+          "w": 300
+         },
+         {
+          "a": "SK12",
+          "w": 200
+         },
+         {
+          "a": "SK2",
+          "w": 150
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Attack counter 22 or more?",
+     "ken": true,
+     "kids": [
+      [
+       "4 m+",
+       {
+        "pick": [
+         {
+          "a": "none"
+         }
+        ]
+       }
+      ],
+      [
+       "he recoils left, or he deflected you weak left",
+       {
+        "pick": [
+         {
+          "a": "SK8",
+          "w": 300
+         },
+         {
+          "a": "SK24",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "other",
+       {
+        "pick": [
+         {
+          "a": "SK24"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Which deflect?",
+     "ken": true,
+     "kids": [
+      [
+       "4 m+",
+       {
+        "pick": [
+         {
+          "a": "none"
+         }
+        ]
+       }
+      ],
+      [
+       "you deflected him, he recoils right",
+       {
+        "pick": [
+         {
+          "a": "SK1",
+          "w": 100
+         },
+         {
+          "a": "SK3",
+          "w": 100
+         },
+         {
+          "a": "SK6",
+          "w": 100
+         },
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "you deflected him, he recoils left",
+       {
+        "pick": [
+         {
+          "a": "SK8",
+          "w": 1500
+         },
+         {
+          "a": "SK2",
+          "w": 100
+         },
+         {
+          "a": "SK7",
+          "w": 100
+         },
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "he deflected you, weak, right",
+       {
+        "pick": [
+         {
+          "a": "SK1",
+          "w": 200
+         },
+         {
+          "a": "SK6",
+          "w": 200
+         }
+        ]
+       }
+      ],
+      [
+       "he deflected you, weak, left",
+       {
+        "pick": [
+         {
+          "a": "SK8",
+          "w": 1500
+         },
+         {
+          "a": "SK2",
+          "w": 100
+         },
+         {
+          "a": "SK7",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interruptsS": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "Your attack is about to land?",
+      "kids": [
+       [
+        "while he begs, from any side",
+        {
+         "pick": [
+          {
+           "a": "smoke",
+           "d": "a20007. Not for a deathblow."
+          }
+         ]
+        }
+       ],
+       [
+        "a rushing attack, in front",
+        {
+         "pick": [
+          {
+           "a": "a3103",
+           "d": "A special deflect (a3103)."
+          }
+         ]
+        }
+       ],
+       [
+        "a thrust, in front",
+        {
+         "pick": [
+          {
+           "a": "a3041"
+          }
+         ]
+        }
+       ],
+       [
+        "unblockable, in front",
+        {
+         "pick": [
+          {
+           "a": "back"
+          }
+         ]
+        }
+       ],
+       [
+        "anything else, in front",
+        {
+         "pick": [
+          {
+           "a": "a3103",
+           "only": "chance = number of your hits he blocked in a row × 50%"
+          },
+          {
+           "a": "guard",
+           "only": "otherwise"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You come within 2 m while he begs (after 2.5 s)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "smoke",
+           "d": "a20006."
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "He begs a sixth time (a21003 loop)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "smoke",
+           "d": "a20008."
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A shuriken hits him?",
+      "kids": [
+       [
+        "while he begs",
+        {
+         "pick": [
+          {
+           "a": "smoke",
+           "d": "a20007."
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "pick": [
+          {
+           "a": "a3103",
+           "d": "A special deflect (a3103); for 2 s after it he always runs."
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "His kick (a3005) hits you?",
+      "kids": [
+       [
+        "first bar",
+        {
+         "pick": [
+          {
+           "a": "a3007"
+          }
+         ]
+        }
+       ],
+       [
+        "second bar",
+        {
+         "pick": [
+          {
+           "a": "a3030"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You use an item in front of him?",
+      "kids": [
+       [
+        "< 5 m",
+        {
+         "note": "Picks a new action at once"
+        }
+       ],
+       [
+        "5–9 m",
+        {
+         "pick": [
+          {
+           "a": "a3003"
+          }
+         ]
+        }
+       ],
+       [
+        "further",
+        {
+         "note": "Picks a new action at once"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Your guard breaks, within 8 m?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "pcbreak"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

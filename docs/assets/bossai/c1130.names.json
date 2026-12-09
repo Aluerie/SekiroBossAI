@@ -1,0 +1,22 @@
+{
+ "a3000": "Right vertical swing from standby (待機からの右縦振り)",
+ "a3001": "Approaching from standby (待機からの接近振りおろし)",
+ "a3002": "Approach swing down (for cancellation) (接近振りおろし（キャンセル用）)",
+ "a3003": "Tackle from Standby (待機からのタックル)",
+ "a3004": "Thrust from standby (待機からの突き)",
+ "a3005": "Right torso from right stance (右構えからの右胴)",
+ "a3006": "Extrude (押し出し)",
+ "a3007": "Thrust from the right position (右構えからの突き)",
+ "a3008": "Rounded up from the right position (右構えからの切り上げ)",
+ "a3009": "Vertical Slash from Left Position (左構えからの縦斬り)",
+ "a3010": "Left torso from left stance (左構えからの左胴)",
+ "a3011": "Extrude (押し出し)",
+ "a3012": "Thrust from the right position (右構えからの突き)",
+ "a3013": "Left torso from left stance (左構えからの左胴)",
+ "a3060": "Approach swing down (for cancellation) (接近振りおろし（キャンセル用）)",
+ "a3065": "Thrust from standby (待機からの突き)",
+ "a3091": "Angry Slash (怒りぶった斬り)",
+ "a3092": "4 Rush 1 (4連ラッシュ1) · 4 Rush 2 (4連ラッシュ2) · 4 Rush 3 (4連ラッシュ3) · 4 Ream Rush 4 (4連ラッシュ4)",
+ "a3093": "4 Rush 1 (4連ラッシュ1) · 4 Rush 2 (4連ラッシュ2) · 4 Rush 3 (4連ラッシュ3) · 4 Ream Rush 4 (4連ラッシュ4)",
+ "a3095": "4 Ream Rush 4 (4連ラッシュ4)"
+}

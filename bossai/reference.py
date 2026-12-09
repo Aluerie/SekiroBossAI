@@ -16,24 +16,63 @@ CAP = 8
 
 FUNC = re.compile(r"^(?:Goal|Logic)\.(\w+) = function|^function (\w+)|^(\w+) = function")
 REGIST = re.compile(r"acts\[(\d+)\] = REGIST_FUNC\(ai, goal, self\.(\w+)\)")
-COOL = re.compile(r"probabilities\[(\d+)\] = SetCoolTime\(ai, goal, (\w+), ([^,]+), probabilities\[(\d+)\]")
+# SetCoolTime's last argument is the weight while the animation is on cooldown: 1 keeps the act in the roll at
+# weight 1 (soft), 0 takes it out (hard).
+COOL = re.compile(r"probabilities\[(\d+)\] = SetCoolTime\(ai, goal, (\w+), ([^,]+), probabilities\[(\d+)\], ([^,)]+)\)")
 WEIGHT = re.compile(r"probabilities\[(\d+)\] = (?!SetCoolTime)(.+?)\s*$")
 SUBGOAL = re.compile(r"AddSubGoal\((\w+), [^,]+, (\w+)")
 CALL = re.compile(r"self\.(\w+)\(")
-NUM_SET = re.compile(r"(?:ai:SetNumber|:TimingSetNumber)\((\d+), ")
-NUM_GET = re.compile(r"ai:GetNumber\((\d+)\)")
-TIM_SET = re.compile(r"(?:ai:SetTimer|:TimingSetTimer)\((\d+), ")
-TIM_GET = re.compile(r"ai:(?:IsFinishTimer|GetTimer)\((\d+)\)")
+# A slot is a number or a named constant (AI_TIMER_PARRY_INTERVAL); the decompiler doesn't always call the AI `ai`.
+SLOT = r"(\d+|[A-Za-z_]\w*)"
+NUM_SET = re.compile(rf"(?:\b\w+:SetNumber|:TimingSetNumber)\({SLOT}, ")
+NUM_GET = re.compile(rf"\b\w+:GetNumber\({SLOT}\)")
+TIM_SET = re.compile(rf"(?:\b\w+:SetTimer|:TimingSetTimer)\({SLOT}, ")
+TIM_GET = re.compile(rf"\b\w+:(?:IsFinishTimer|GetTimer)\({SLOT}\)")
+CONST = re.compile(r"^(?:local )?([A-Za-z_]\w*) = (-?\d+)\s*$")
 HAS = re.compile(r"ai:HasSpecialEffectId\((TARGET_\w+), (\d+)\)")
 OBSERVE = re.compile(r"ai:AddObserveSpecialEffectAttribute\((TARGET_\w+), (\d+)\)")
-WHO = {"TARGET_SELF": "him", "TARGET_ENE_0": "you"}
+# The event target is the character a map event pairs him with (Set Character Event Target), e.g. a duo partner.
+WHO = {"TARGET_SELF": "him", "TARGET_ENE_0": "you", "TARGET_EVENT": "event target"}
 # AI state SpEffects (in combat, alerted) the game adds on its own; they aren't signals from animations.
 STATE = {200002, 200004}
+
+# The shared attack goals (aicommon.luabnd.dcx) all hand their move to CommonAttack, whose third parameter is
+# successDist; each also passes a fixed successAngle, the half-width of a cone in front of him. Per ERAiAPI
+# (https://eladidu.github.io/readable-ds-lua/, written for Elden Ring), the goal fails when, as it ends, you are
+# farther than successDist or outside that cone. A failed goal fails the act, the AI picks again, and the subgoals
+# after it never play: that is how a combo stops early. 180 is the full circle, so no angle check.
+ATTACK_GOALS = {
+    "Attack": 180,
+    "EndureAttack": 180,
+    "AttackImmediateAction": 180,
+    "AttackNonCancel": 180,
+    "StabCounterAttack": 180,
+    "AttackTunableSpin": 180,
+    "ComboAttack": None,  # its sixth parameter
+    "ComboAttack_SuccessAngle180": 180,
+    "ComboAttackTunableSpin": 90,
+    "ComboFinal": 180,
+    "ComboRepeat": 90,
+    "ComboRepeat_SuccessAngle180": 180,
+    "ComboTunable_SuccessAngle180": 180,
+    "GuardBreakAttack": 90,
+    "GuardBreakTunable": 90,
+    "NonspinningAttack": 180,
+    "NonspinningComboAttack": 180,
+    "NonspinningComboRepeat": 180,
+    "NonspinningComboFinal": 180,
+}
+# Scripts write 999 or 9999 for "no range check".
+NO_RANGE = 999
+RADIUS = re.compile(r"\b\w+:GetMapHitRadius\(TARGET_SELF\)")
+# With this failure option a failed goal lets the next subgoal play anyway.
+GO_ON = "AI_GOAL_FAILED_END_OPT__PARENT_NEXT_SUB_GOAL"
 
 
 def load_glossary():
     """Return {key: meaning} from glossary.csv: speffect:110450 for every script, speffect:540000_battle:5025
-    for one script, number:508000_battle:5 and timer:508000_battle:3 for a script's slots."""
+    for one script, number:508000_battle:5 and timer:508000_battle:3 for a script's slots (any script of the
+    group that shares them), timer:AI_TIMER_PARRY_INTERVAL for a named slot in every script."""
     if not GLOSSARY.exists():
         return {}
     with open(GLOSSARY, newline="", encoding="utf-8") as f:
@@ -61,6 +100,27 @@ def arg_at(line, i):
     return line[i:].strip()
 
 
+def call_args(line, i):
+    """The arguments of a call whose opening bracket is at index i, split at top-level commas."""
+    args, depth, start = [], 0, i + 1
+    for j in range(i + 1, len(line)):
+        c = line[j]
+        if c in "([{":
+            depth += 1
+        elif c in ")]}":
+            if depth == 0:
+                return [*args, line[start:j].strip()]
+            depth -= 1
+        elif c == "," and depth == 0:
+            args.append(line[start:j].strip())
+            start = j + 1
+    return [*args, line[start:].strip()]
+
+
+def indent(line):
+    return len(line) - len(line.lstrip())
+
+
 def esc(text):
     return str(text).replace("|", "\\|")
 
@@ -79,6 +139,8 @@ class Script:
                     self.funcs[-1] = (*self.funcs[-1][:2], i - 1)
                 self.funcs.append((m[1] or m[2] or m[3], i, len(self.lines)))
         self.span = {name: (a, b) for name, a, b in self.funcs}
+        # Constants the script defines at its top level, outside any function.
+        self.consts = {m[1]: int(m[2]) for line in self.lines if (m := CONST.match(line))}
 
     def owner(self, n):
         """Name of the function holding line n."""
@@ -130,25 +192,93 @@ class Reference:
                 return f"`{m[1]}`"
         return token
 
-    def own_anims(self, name):
+    def own_steps(self, name):
+        """[(animation, condition)] for each animation the function queues. The condition, like "≤3.8-r, in
+        front", is what keeps the act going past this attack (see ATTACK_GOALS); it is empty when nothing follows
+        the attack or it has no checks."""
         out = []
         for n, m in self.s.find(SUBGOAL, name):
             aid = self.resolve(name, m[2], n)
             if aid is not None and aid >= 3000:
-                out.append(aid)
+                out.append((aid, self.condition(name, n, m)))
         return out
 
-    def anims_of(self, name, seen=None):
-        """Animations a function plays, following calls to other functions of the script."""
+    def own_anims(self, name):
+        return [aid for aid, _ in self.own_steps(name)]
+
+    def condition(self, name, n, m):
+        goal = m[1].removeprefix("GOAL_COMMON_")
+        line = self.s.lines[n - 1]
+        if goal not in ATTACK_GOALS or GO_ON in line or not self.followed(name, n):
+            return ""
+        # [goal, life, animation, target, successDist, ...]
+        args = call_args(line, m.start() + len("AddSubGoal"))
+        parts = []
+        if len(args) > 4:
+            dist = RADIUS.sub("r", self.expr(name, args[4], n).strip("`"))
+            # 9999, or 999 - r: no range check either way.
+            lead = re.match(r"\d+(?:\.\d+)?", dist)
+            if not (lead and float(lead[0]) >= NO_RANGE):
+                parts.append("≤" + re.sub(r"\s*([-+])\s*", r"\1", dist))
+        angle = ATTACK_GOALS[goal]
+        if angle is None:
+            angle = self.expr(name, args[7], n).strip("`") if len(args) > 7 else "0"
+        angle = str(angle)
+        if angle == "90":
+            parts.append("in front")
+        elif angle not in ("180", "360"):
+            parts.append(f"within {angle}° of his front")
+        return ", ".join(parts)
+
+    def followed(self, name, n):
+        """Whether another subgoal plays after the one on line n: one later in its block, or after the block,
+        skipping any else branch the line's block belongs to. A return before it ends the act."""
+        level = indent(self.s.lines[n - 1])
+        skip = None  # indent of an else branch being skipped
+        for i, line in self.s.body(name):
+            if i <= n or not line.strip():
+                continue
+            ind, text = indent(line), line.strip()
+            if skip is not None:
+                if ind <= skip and text == "end":
+                    skip = None
+                    level = ind
+                continue
+            if ind < level and re.match(r"(else|elseif)\b", text):
+                skip = ind
+                continue
+            if ind < level:
+                level = ind
+            if "AddSubGoal(" in line:
+                return True
+            if ind <= level and text.startswith("return"):
+                return False
+        return False
+
+    def steps_of(self, name, seen=None):
+        """[(animation, condition)] a function queues, following calls to other functions of the script."""
         seen = seen or set()
         if name in seen:
             return []
         seen.add(name)
-        out = self.own_anims(name)
+        out = self.own_steps(name)
         for _, m in self.s.find(CALL, name):
             if m[1] in self.s.span and m[1] != name:
-                out += self.anims_of(m[1], seen)
+                out += self.steps_of(m[1], seen)
         return out
+
+    def anims_of(self, name):
+        """Animations a function plays, following calls to other functions of the script."""
+        return [aid for aid, _ in self.steps_of(name)]
+
+    def step_label(self, step):
+        aid, cond = step
+        return f"{self.label(aid)} ({cond})" if cond else self.label(aid)
+
+    def players(self, aid):
+        """The act functions that play an animation, in script order."""
+        acts = (name for name, _, _ in self.s.funcs if re.fullmatch(r"(Act|Kengeki)\d+", name))
+        return [name for name in acts if aid in self.anims_of(name)]
 
     def pick_group(self):
         """The animation group the script plays: the one holding the most of the animation ids it names
@@ -180,12 +310,12 @@ class Reference:
 
     def act_table(self, reg, table):
         s = self.s
-        weights, zeroed, cool = defaultdict(list), defaultdict(list), {}
+        weights, zeroed, cool = defaultdict(list), defaultdict(list), defaultdict(list)
         for n, m in s.find(WEIGHT, reg):
             i, v = int(m[1]), m[2]
             (zeroed if v == "0" else weights)[i].append(f"{v} (L{n})")
         for n, m in s.find(COOL, reg):
-            cool[int(m[1])] = (n, m)
+            cool[int(m[1])].append((n, m))
         calls = defaultdict(list)
         for n, m in s.find(CALL):
             if m[1] in s.span and s.owner(n) != m[1]:
@@ -201,27 +331,37 @@ class Reference:
                 rows.append(f"| {i} | | | | {cell(weights[i])} | | {'; '.join(notes)} |")
                 continue
             span = s.span.get(fn)
-            anims = self.anims_of(fn) if span else []
+            steps = self.steps_of(fn) if span else []
+            anims = [aid for aid, _ in steps]
             by = [c for c in calls[fn] if not c.startswith(reg)]
             if not span:
                 notes.append(f"**`{fn}` is not defined**" if weights[i] else f"`{fn}` is not defined, never weighted")
             elif not weights[i]:
                 notes.append(f"never weighted; called from {cell(by)}" if by else "never weighted, never called")
-            cd = ""
-            if i in cool:
-                n, m = cool[i]
+            cds = []
+            for n, m in cool[i]:
                 aid = self.resolve(reg, m[2], n)
-                cd = f"{self.label(aid) if aid else m[2]}, {self.expr(reg, m[3].strip(), n)} s (L{n})"
+                to = m[5].strip()
+                kind = {"0": "hard", "1": "soft"}.get(to, f"weight {self.expr(reg, to, n)}")
+                cds.append(f"{self.label(aid) if aid else m[2]}, {self.expr(reg, m[3].strip(), n)} s, {kind} (L{n})")
                 if aid and anims and aid not in anims:
-                    notes.append(f"cooldown is on {self.label(aid)}, which it doesn't play")
+                    # Often deliberate: the act also waits after another act's move. Only a cooldown on an
+                    # animation no act plays is dead.
+                    others = [f for f in self.players(aid) if f != fn]
+                    notes.append(
+                        f"also cools down after {self.label(aid)} ({cell(f'`{f}`' for f in others)})"
+                        if others
+                        else f"cooldown is on {self.label(aid)}, which no act plays"
+                    )
                 if int(m[4]) != i:
                     slip = f"cooldown reads probabilities[{m[4]}]"
                     notes.append(f"**{slip}, so its weight is replaced**" if weights[i] else slip)
+            cd = "; ".join(cds)
             if zeroed[i]:
                 notes.append("set to 0 at " + cell(z.split("(")[1].rstrip(")") for z in zeroed[i]))
             lines = f"{span[0]}–{span[1]}" if span else ""
             rows.append(
-                f"| {i} | `{fn}` | {lines} | {cell(map(self.label, anims))} | {cell(weights[i])} | {cd} | "
+                f"| {i} | `{fn}` | {lines} | {esc(cell(map(self.step_label, steps)))} | {cell(weights[i])} | {cd} | "
                 f"{esc('; '.join(notes))} |"
             )
         return rows
@@ -251,15 +391,16 @@ class Reference:
             uses.setdefault(sid, [])
         return uses, observed
 
-    def senders(self, sid):
-        """[(animation id, start)] of animations in the script's group that add the SpEffect."""
+    def senders(self, sid, any_group=False):
+        """[(animation id, start)] of animations in the script's group that add the SpEffect. With any_group, of
+        animations in every group, with the group kept in the id (100003001)."""
         out = []
         for aid, anim in self.anims.items():
-            if aid // 1000000 != self.group:
+            if aid // 1000000 != self.group and not any_group:
                 continue
             for e in anim.events:
                 if e.type in (66, 67) and e.args.get("SpEffectID") == sid:
-                    out.append((aid % 1000000, e.start))
+                    out.append((aid if any_group else aid % 1000000, e.start))
                     break
         return sorted(out)
 
@@ -278,6 +419,18 @@ class Reference:
 
         rows = ["| SpEffect | Sent by (animation @ s) | Read at | Meaning |", "|---|---|---|---|"]
         for sid in ids:
+            whos = {w for _, _, w in uses[sid]} or {observed.get(sid)}
+            if whos == {"event target"}:
+                # Sent by the partner's animations, which may be on another group (or another model): no † or bold.
+                snd = self.senders(sid, any_group=True)
+                full = (f"a{a // 1000000:03d}_{a % 1000000}" if a >= 1000000 else f"a{a}" for a, _ in snd)
+                who = "event target: " + (
+                    cell(f"{n} @{t:.2f}" for n, (_, t) in zip(full, snd, strict=True))
+                    or "none of this model's animations"
+                )
+                read = cell(f"{h} L{n}" for n, h, _ in uses[sid]) or "observed only"
+                rows.append(f"| {sid} | {who} | {read} | {esc(self.meaning(sid))} |")
+                continue
             snd = self.senders(sid)
             who = (
                 cell(f"{self.label(a)}{'†' if unplayed(a) else ''} @{t:.2f}" for a, t in snd)
@@ -302,23 +455,6 @@ class Reference:
             rows.append(f"| {sid} | {who} | {esc(self.sp_names.get(sid, ''))} | {esc(self.meaning(sid))} | {at} |")
         return rows
 
-    def slot_table(self, kind, set_re, get_re):
-        s = self.s
-        sets, gets = defaultdict(list), defaultdict(list)
-        for n, m in s.find(set_re):
-            sets[int(m[1])].append(f"{arg_at(s.lines[n - 1], m.end())} in {s.where(n)}")
-        for n, m in s.find(get_re):
-            gets[int(m[1])].append(s.where(n))
-        if not sets and not gets:
-            return []
-        unit = " s" if kind == "timer" else ""
-        rows = ["| Slot | Set to | Read in | Meaning |", "|---|---|---|---|"]
-        for i in sorted(set(sets) | set(gets)):
-            st = cell(x.replace(" in ", f"{unit} in ", 1) for x in sets[i]) or "**never set**"
-            rd = cell(gets[i]) or "never read"
-            rows.append(f"| {i} | {esc(st)} | {rd} | {esc(self.g.get(f'{kind}:{s.stem}:{i}', ''))} |")
-        return rows
-
     def render(self):
         out = [f"### 📜 `{self.s.path.name}`", ""]
         if self.acts:
@@ -331,16 +467,109 @@ class Reference:
             sig = self.signals(uses, observed)
             if sig:
                 out += ["#### 📡 Signals from animations", "", *sig, ""]
+        if uses:
+            out += ["#### ✨ SpEffect checks", "", *self.speffect_table(uses), ""]
+        return out
+
+
+class Slots:
+    """Number slots and timers of the scripts one enemy runs. Slots belong to the enemy's AI, not to a script:
+    its logic script and its battle scripts (one per phase) share them."""
+
+    def __init__(self, scripts, glossary, constants):
+        self.scripts, self.g = scripts, glossary
+        self.many = len(scripts) > 1
+        self.consts = constants
+
+    def where(self, s, n):
+        return f"{s.stem} {s.where(n)}" if self.many else s.where(n)
+
+    def key(self, s, token):
+        """The slot a call names: its number, the number a constant stands for, or the bare name if no script
+        defines it (the call then passes nil)."""
+        if token.isdigit():
+            return int(token)
+        value = s.consts.get(token, self.consts.get(token))
+        return (value, token) if value is not None else token
+
+    def label(self, key):
+        if isinstance(key, int):
+            return str(key)
+        if isinstance(key, tuple):
+            return f"{key[0]} (`{key[1]}`)"
+        return f"**`{key}`**"
+
+    def meaning(self, kind, key):
+        """The glossary line for the slot; one per script, labelled, when the scripts' lines differ (a phase can
+        use a slot its other phase doesn't)."""
+        if isinstance(key, str):
+            return "**not defined anywhere: the call passes nil**"
+        i = key[0] if isinstance(key, tuple) else key
+        found = {s.stem: self.g[k] for s in self.scripts if (k := f"{kind}:{s.stem}:{i}") in self.g}
+        if len(set(found.values())) > 1:
+            return "; ".join(f"{stem}: {m}" for stem, m in found.items())
+        if found:
+            return next(iter(found.values()))
+        return self.g.get(f"{kind}:{key[1]}", "") if isinstance(key, tuple) else ""
+
+    def table(self, kind, set_re, get_re):
+        sets, gets = defaultdict(list), defaultdict(list)
+        for s in self.scripts:
+            for n, m in s.find(set_re):
+                sets[self.key(s, m[1])].append(f"{arg_at(s.lines[n - 1], m.end())} in {self.where(s, n)}")
+            for n, m in s.find(get_re):
+                gets[self.key(s, m[1])].append(self.where(s, n))
+        if not sets and not gets:
+            return []
+        unit = " s" if kind == "timer" else ""
+        rows = ["| Slot | Set to | Read in | Meaning |", "|---|---|---|---|"]
+
+        def order(k):
+            return (0, k, "") if isinstance(k, int) else (0, *k) if isinstance(k, tuple) else (1, 0, k)
+
+        for k in sorted(set(sets) | set(gets), key=order):
+            st = cell(x.replace(" in ", f"{unit} in ", 1) for x in sets[k]) or "**never set**"
+            rd = cell(gets[k]) or "never read"
+            rows.append(f"| {self.label(k)} | {esc(st)} | {esc(rd)} | {esc(self.meaning(kind, k))} |")
+        return rows
+
+    def render(self):
+        out = []
         for title, kind, a, b in (
             ("🔢 Number slots", "number", NUM_SET, NUM_GET),
             ("⏱️ Timers", "timer", TIM_SET, TIM_GET),
         ):
-            t = self.slot_table(kind, a, b)
+            t = self.table(kind, a, b)
             if t:
                 out += [f"#### {title}", "", *t, ""]
-        if uses:
-            out += ["#### ✨ SpEffect checks", "", *self.speffect_table(uses), ""]
-        return out
+        if not out:
+            return []
+        files = ", ".join(f"`{s.path.name}`" for s in self.scripts)
+        head = [f"### 🔢 Slots: {files}", ""]
+        if self.many:
+            head += ["One table for these scripts: one enemy runs them all, and they share its AI's slots.", ""]
+        return head + out
+
+
+def slot_groups(scripts, pairs, runs):
+    """Groups of scripts that share slots: those one enemy runs (runs: per enemy, its (battle, logic) pairs, phases
+    included), and the battle and logic script of each think row no placed enemy runs. A logic script two enemies
+    run goes in both groups (the Ape Duo's apes share 510000_logic, not their slots)."""
+    by_id = defaultdict(list)
+    for s in scripts:
+        by_id[int(s.stem.split("_")[0]), s.stem.split("_")[1]].append(s)
+
+    def files(ps):
+        keys = {k for b, lg in ps for k in ((b, "battle"), (lg, "logic"))}
+        return [s for s in scripts if s in {x for k in keys for x in by_id[k]}]
+
+    covered = set().union(*runs)
+    groups = [files(ps) for ps in runs] + [files({p}) for p in sorted(pairs - covered)]
+    out = []
+    for g in sorted((g for g in groups if g), key=len, reverse=True):
+        if not any(set(g) <= set(o) for o in out):
+            out.append(g)
+    return sorted(out, key=lambda g: scripts.index(g[0]))
 
 
 def fight_scripts(out, pairs):
@@ -353,8 +582,9 @@ def fight_scripts(out, pairs):
     return battles + logics
 
 
-def write(out, pairs, anims, title):
-    """Write or refresh the generated part of out/README.md, keeping the hand-written text around it."""
+def write(out, pairs, anims, title, constants, runs):
+    """Write or refresh the generated part of out/README.md, keeping the hand-written text around it. constants
+    are the shared ai_define.lua ones, {name: number}; runs, per placed enemy, the (battle, logic) pairs it runs."""
     glossary = load_glossary()
     en, jp = names("SpEffectParam"), names("SpEffectParam", "Japanese")
     sp_names = {}
@@ -371,9 +601,17 @@ def write(out, pairs, anims, title):
         "add a line there to explain a SpEffect or slot for every boss. **Bold** marks something that can't "
         "work as written.",
         "",
+        "An animation marked like `a3001 (≤3.8-r, in front)` is an attack with more to come after it: it only "
+        "goes on if, as the attack ends, you are within that distance (`r` is his collision radius, which the "
+        "script subtracts) and in front of him. Otherwise the act ends there and he picks again. "
+        'See "Combos that stop early" in `bossai/README.md`.',
+        "",
     ]
-    for p in fight_scripts(out, pairs):
-        body += Reference(Script(p), anims, glossary, sp_names).render()
+    scripts = [Script(p) for p in fight_scripts(out, pairs)]
+    for s in scripts:
+        body += Reference(s, anims, glossary, sp_names).render()
+    for group in slot_groups(scripts, pairs, runs):
+        body += Slots(group, glossary, constants).render()
     body += [END]
     readme = out / "README.md"
     text = (

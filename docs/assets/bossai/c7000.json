@@ -1,0 +1,665 @@
+{
+ "boss": "O'Rin of the Water",
+ "chr": "c7000",
+ "acts": {
+  "A1": {
+   "n": "Dance combo",
+   "m": "a3000 → a3001 → a3002",
+   "cd": "6 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Walks to 4.8 m. A cut (0.63 s, 80), two quick cuts (0.40 s, 0.67 s, 48 each), then an upper finisher (0.17 s, 48; 0.87 s, 128, recoils)."
+  },
+  "A2": {
+   "n": "Vanishing dash",
+   "m": "a3034",
+   "d": "Turns transparent and darts forward (needs 5 m of room). At 0.70 s, if you are within 7.2 m, she reappears into two quick cuts (a3006, 48 each)."
+  },
+  "A4": {
+   "n": "Moving cuts",
+   "m": "a3003 → a3004",
+   "cd": "6 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Walks to 3.6 m. A cut moving left (0.90 s, 96, recoils), then right (0.77 s, 96, recoils)."
+  },
+  "A7": {
+   "n": "Jump slash",
+   "m": "(a5200 →) a3009",
+   "cd": "5 s",
+   "d": "Walks to 5 m (from 9 m+ she steps in first), then a jump slash at 1.43 s, 144. In the air (0.53–1.37 s) a shuriken knocks her down. At 1.70 s she follows up (see interrupts)."
+  },
+  "A9": {
+   "n": "Hop aside → step-in upswing",
+   "m": "a5212 / a5213 → a3017 (or a3009)",
+   "cd": "10 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Turns transparent and hops aside (needs 5 m of room), then a step-in upswing (a3017, 0.50 s, 128, recoils), or a quarter of the time the jump slash. Without room, just the upswing. Not for 8 s after A2 or A29."
+  },
+  "A10": {
+   "n": "Hop aside → jump slash",
+   "m": "a5212 → a3009",
+   "cd": "6 s",
+   "d": "Transparent hop, then the jump slash (1.43 s, 144)."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A24": {
+   "n": "Walk to you",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks to 6.8 m (11.8 m from far away), or right up to you when you're above or below her."
+  },
+  "A27": {
+   "n": "Find a way / circle",
+   "m": "walk",
+   "mv": 1,
+   "d": "Looks for a way to reach you, otherwise circles."
+  },
+  "A28": {
+   "n": "Circle",
+   "m": "walk",
+   "mv": 1,
+   "d": "Backs off within 5 m, circles at 5–7 m, walks up from further."
+  },
+  "A29": {
+   "n": "Drops down to you",
+   "m": "a3042",
+   "d": "Turns fully invisible and drops off the ledge to you; at 0.50 s, within 7.2 m, she reappears into two quick cuts (a3006)."
+  },
+  "K6": {
+   "n": "Wraparound slash, right",
+   "m": "a3066",
+   "cd": "3 s",
+   "t": [
+    "k"
+   ],
+   "d": "0.43 s, 80."
+  },
+  "K7": {
+   "n": "Wraparound slash, left",
+   "m": "a3062",
+   "t": [
+    "k"
+   ],
+   "d": "0.33 s, 80."
+  },
+  "K44": {
+   "n": "Vanishing combo",
+   "m": "a3093 → a3027 → a3061 → a3067 → a3061 → a3005",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Vanishes, then wraps round you: a big slash (1.63 s, 128), three quick slashes (80 each), and a perilous low sweep (a3005: warning 0.27 s, 64 at 0.13 s, 128 at 1.00 s). Resets her Kengeki count."
+  },
+  "K45": {
+   "n": "Vanishing combo",
+   "m": "a3092 → a3088 → a3026 → a3067 → a3061 → a3005",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Vanishes twice, then wraps round you: a big slash (1.57 s, 128), two quick slashes (80 each), and the perilous low sweep (a3005, 128 at 1.00 s). Resets her Kengeki count."
+  },
+  "none": {
+   "n": "No counter",
+   "m": "",
+   "d": "She picks a new action at once."
+  },
+  "a3006": {
+   "n": "Two quick cuts",
+   "m": "a3006",
+   "d": "0.40 s and 0.67 s, 48 each."
+  },
+  "a3023": {
+   "n": "Low sweep",
+   "m": "a3023",
+   "t": [
+    "peril"
+   ],
+   "d": "Perilous: warning at 0.27 s, the sweep at 1.20 s, 128."
+  },
+  "a3017": {
+   "n": "Step-in upswing",
+   "m": "a3017",
+   "t": [
+    "rc"
+   ],
+   "d": "0.50 s, 128."
+  },
+  "a3009": {
+   "n": "Jump slash",
+   "m": "a3009",
+   "d": "1.43 s, 144."
+  },
+  "a3021": {
+   "n": "Grab",
+   "m": "a3021",
+   "t": [
+    "peril"
+   ],
+   "d": "Perilous warning at 0.27 s, the grab at 1.37 s (96, then 128)."
+  },
+  "a3103": {
+   "n": "Deflects you",
+   "m": "a3101 / a3103",
+   "d": "Deflects your attack."
+  },
+  "guard": {
+   "n": "Guards",
+   "m": "a3100",
+   "d": "Blocks."
+  },
+  "back": {
+   "n": "Backstep",
+   "m": "a5201",
+   "mv": 1,
+   "d": "Jumps back."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "She picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect recoil active?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#kengeki\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead, or faking death?",
+     "kids": [
+      [
+       "in front of her",
+       {
+        "pick": [
+         {
+          "a": "A28",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "anywhere else",
+       {
+        "pick": [
+         {
+          "a": "A21"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Can she reach you?",
+     "kids": [
+      [
+       "you're high up / low down",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 150
+         },
+         {
+          "a": "A27",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "other",
+       {
+        "pick": [
+         {
+          "a": "A27"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You 1.8 m+ above or below her?",
+     "kids": [
+      [
+       "within 5 m",
+       {
+        "pick": [
+         {
+          "a": "A29",
+          "w": 500,
+          "only": "you below"
+         },
+         {
+          "a": "A24",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "further",
+       {
+        "pick": [
+         {
+          "a": "A1"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind her?",
+     "kids": [
+      [
+       "≤ 5 m",
+       {
+        "pick": [
+         {
+          "a": "A9",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "further",
+       {
+        "pick": [
+         {
+          "a": "A21"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "7 m+",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 200
+         },
+         {
+          "a": "A24",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "5–7 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 200
+         },
+         {
+          "a": "A4",
+          "w": 200
+         },
+         {
+          "a": "A7",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "< 5 m, you 1.2 m+ above or below",
+       {
+        "pick": [
+         {
+          "a": "A29",
+          "w": 100,
+          "only": "you below"
+         },
+         {
+          "a": "A24",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "3–5 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A4",
+          "w": 100
+         },
+         {
+          "a": "A9",
+          "w": 100
+         },
+         {
+          "a": "A10",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "< 3 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 150
+         },
+         {
+          "a": "A9",
+          "w": 150
+         },
+         {
+          "a": "A4",
+          "w": 100
+         },
+         {
+          "a": "A10",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "kengeki": {
+   "start": "A deflect lands, either way",
+   "ladder": [
+    {
+     "if": "Her Kengeki count 3 or more (it never resets otherwise)?",
+     "ken": true,
+     "kids": [
+      [
+       "last bar",
+       {
+        "pick": [
+         {
+          "a": "K44",
+          "w": 300,
+          "also": "against the pick below, 100"
+         }
+        ]
+       }
+      ],
+      [
+       "first bar",
+       {
+        "pick": [
+         {
+          "a": "K45",
+          "w": 300,
+          "also": "against the pick below, 100"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Which deflect?",
+     "ken": true,
+     "kids": [
+      [
+       "you deflected her (strong recoil)",
+       {
+        "pick": [
+         {
+          "a": "none"
+         }
+        ]
+       }
+      ],
+      [
+       "she deflected you, strong, right, < 3 m",
+       {
+        "pick": [
+         {
+          "a": "K7"
+         }
+        ]
+       }
+      ],
+      [
+       "she deflected you, strong, left, < 3 m",
+       {
+        "pick": [
+         {
+          "a": "K6"
+         }
+        ]
+       }
+      ],
+      [
+       "she deflected you, 3 m+",
+       {
+        "pick": [
+         {
+          "a": "none"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "Your attack is about to land, in front of her?",
+      "kids": [
+       [
+        "a rushing attack",
+        {
+         "pick": [
+          {
+           "a": "a3103"
+          }
+         ]
+        }
+       ],
+       [
+        "a thrust",
+        {
+         "pick": [
+          {
+           "a": "a3103",
+           "d": "Always deflects thrusts (a3101)."
+          }
+         ]
+        }
+       ],
+       [
+        "unblockable",
+        {
+         "pick": [
+          {
+           "a": "back"
+          }
+         ]
+        }
+       ],
+       [
+        "anything else",
+        {
+         "pick": [
+          {
+           "a": "a3103",
+           "only": "chance = number of your hits she blocked in a row × 100%"
+          },
+          {
+           "a": "guard",
+           "only": "otherwise"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "She breaks your guard?",
+      "kids": [
+       [
+        "60%",
+        {
+         "pick": [
+          {
+           "a": "a3021"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Jump slash lands (a3009, 1.70 s)?",
+      "kids": [
+       [
+        "≤ 3.3 m or so",
+        {
+         "pick": [
+          {
+           "a": "a3023"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 15 m",
+        {
+         "pick": [
+          {
+           "a": "a3017"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "She reappears (a3034 at 0.70 s, a3042 at 0.50 s)?",
+      "kids": [
+       [
+        "within 7.2 m",
+        {
+         "pick": [
+          {
+           "a": "a3006"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You use an item in front of her, within 10 m?",
+      "kids": [
+       [
+        "< 5 m",
+        {
+         "pick": [
+          {
+           "a": "a3017"
+          }
+         ]
+        }
+       ],
+       [
+        "5–7 m",
+        {
+         "pick": [
+          {
+           "a": "a3009"
+          }
+         ]
+        }
+       ],
+       [
+        "further",
+        {
+         "note": "Picks a new action at once"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A shuriken hits her?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "guard"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

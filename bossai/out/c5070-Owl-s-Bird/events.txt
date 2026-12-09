@@ -1,0 +1,602 @@
+Starting SpEffects (NpcParam spEffectID0-31):
+  50700000:
+    200081 忍殺時体液タイプ_幻影
+    90011 毒＆炎上無効　（炎上出血）
+    5300 常駐ダメージアニメ変化【汎用/全て無効(加算アニメ出ない)】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    230630 敵回し_無効（常駐）
+    241900 【共通AI分岐】基本アニメ無し
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  50709000:
+    200081 忍殺時体液タイプ_幻影
+    90011 毒＆炎上無効　（炎上出血）
+    5300 常駐ダメージアニメ変化【汎用/全て無効(加算アニメ出ない)】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    230630 敵回し_無効（常駐）
+    241900 【共通AI分岐】基本アニメ無し
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  50709001:
+    200004 AI状態_発見/戦闘
+    200081 忍殺時体液タイプ_幻影
+    90011 毒＆炎上無効　（炎上出血）
+    5300 常駐ダメージアニメ変化【汎用/全て無効(加算アニメ出ない)】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    230630 敵回し_無効（常駐）
+    241900 【共通AI分岐】基本アニメ無し
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+
+Map events that name him (entity 1000901, 1000991), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m10_00_00_00 event 11005360
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 2; Target Event Flag ID: 0
+    1  Change Character Enable State  Entity ID: 1000956; Disabled/Enabled: 0
+    2  (De)activate Object  Target Object Entity ID: 1001956; State: 0
+    3  Change Character Enable State  Entity ID: 1000990; Disabled/Enabled: 0
+    4  Set Character Animation State  Entity ID: 1000990; Disabled/Enabled: 0
+    5  Set Character Backread State  Entity ID: 1000990; Removed: 1
+    6  Change Character Enable State  Entity ID: 1000991 (him); Disabled/Enabled: 0
+    7  Set Character Animation State  Entity ID: 1000991 (him); Disabled/Enabled: 0
+    8  Set Character Backread State  Entity ID: 1000991 (him); Removed: 1
+
+== m10_00_00_00 event 11005900
+    0  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 9317
+    2  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  Change Character Enable State  Entity ID: 1000900; Disabled/Enabled: 0
+    4  Set Character Animation State  Entity ID: 1000900; Disabled/Enabled: 0
+    5  Set Character Backread State  Entity ID: 1000900; Removed: 1
+    6  Change Character Enable State  Entity ID: 1000901 (him); Disabled/Enabled: 0
+    7  Set Character Animation State  Entity ID: 1000901 (him); Disabled/Enabled: 0
+    8  Set Character Backread State  Entity ID: 1000901 (him); Removed: 1
+    9  END Unconditionally  Execution End Type: 0
+   10  Label 0  
+   11  Change Character Enable State  Entity ID: 1000954; Disabled/Enabled: 0
+   12  (De)activate Object  Target Object Entity ID: 1001954; State: 0
+   13  Set Event Flag  Event Flag ID: 11000809; Flag State: 0
+   14  Set Character AI State  Entity ID: 1000900; Disabled/Enabled: 0
+   15  Set Character HP Bar Display  Entity ID: 1000900; Disabled/Enabled: 0
+   16  Change Character Enable State  Entity ID: 1000901 (him); Disabled/Enabled: 0
+   17  Set Character Animation State  Entity ID: 1000901 (him); Disabled/Enabled: 0
+   18  Set Character AI State  Entity ID: 1000901 (him); Disabled/Enabled: 0
+   19  Set Character HP Bar Display  Entity ID: 1000901 (him); Disabled/Enabled: 0
+   20  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000900; SpEffect ID: 201000 イベント制御_ボスBGM停止; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   21  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 1000900; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+   22  IF Character Has Event Message  Result Condition Group: -1; Target Entity ID: 1000900; Event Message ID: 50; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   23  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   24  Set Event Flag  Event Flag ID: 11000900; Flag State: 1
+   25  IF Character Dead/Alive  Result Condition Group: -2; Target Entity ID: 1000900; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+   26  IF Character Has Event Message  Result Condition Group: -2; Target Entity ID: 1000900; Event Message ID: 50; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   27  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
+   28  Handle Boss Defeat  Entity ID: 1000900
+   29  Award Achievement  Achievement ID: 27
+   30  Set Event Flag  Event Flag ID: 9317; Flag State: 1
+   31  Set Event Flag  Event Flag ID: 6817; Flag State: 1
+   32  Set Area CameraSetParam SubID  CameraSetParam SubID: -1
+   33  Set Event Flag  Event Flag ID: 11000809; Flag State: 1
+
+== m10_00_00_00 event 11005912
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9317
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1000900; Event Message ID: 20; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set SpEffect  Entity ID: 1000900; SpEffect ID: 200051 行動パターン変化1
+    4  WAIT Fixed Time (Frames)  Time (Frames): 1
+    5  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1000900; SpEffect ID: 3506022 【NTC】忍軍の長_攻撃中ワープ(特殊); Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  Set Character Animation State  Entity ID: 1000900; Disabled/Enabled: 0
+    7  Set SpEffect  Entity ID: 1000900; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+    8  Shoot Bullet  Bullet Team Entity ID: 1000900; Bullet Producer Entity ID: 1000900; Dummypoly ID: 220; Behavior ID: 250600990; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    9  Set Lock On Point  Entity ID: 1000900; Lock On Dummypoly ID: 220; Desired State: 0
+   10  Change Character Enable State  Entity ID: 1000901 (him); Disabled/Enabled: 1
+   11  Set Character AI State  Entity ID: 1000901 (him); Disabled/Enabled: 1
+   12  Set Event Flag  Event Flag ID: 11005934; Flag State: 1
+   13  WAIT Fixed Time (Frames)  Time (Frames): 1
+   14  Warp Character and Copy Floor  Entity ID: 1000901 (him); Warp Type: 2; Warp Destination Entity ID: 1000900; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000900
+   15  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   16  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   17  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   18  Set Network Update Rate  Entity ID: 1000901 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   19  WAIT Fixed Time (Frames)  Time (Frames): 10
+   20  Request Character AI Command  Entity ID: 1000901 (him); Command ID: 10; Slot Number: 0
+   21  WAIT Fixed Time (Frames)  Time (Frames): 5
+   22  Set Event Flag  Event Flag ID: 11005902; Flag State: 1
+
+== m10_00_00_00 event 11005922
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9317
+    2  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1000900; SpEffect ID: 3506050 【NTC】忍軍の長_不死解除; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+    4  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+    5  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    6  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+    7  Change Character Enable State  Entity ID: 1000901 (him); Disabled/Enabled: 0
+    8  Set Character Animation State  Entity ID: 1000901 (him); Disabled/Enabled: 0
+
+== m10_00_00_00 event 11005923
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9317
+    2  IF In/Outside Area  Result Condition Group: 0; Desired State: 0; Target Entity ID: 1000901 (him); Area Entity ID: 1002800; Number of Target Characters: 1
+    3  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+    4  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    5  Warp Character and Copy Floor  Entity ID: 1000901 (him); Warp Type: 2; Warp Destination Entity ID: 1000900; Dummypoly ID: 210; Entity ID to Copy Floor From: 1000900
+    6  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+    7  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    8  END Unconditionally  Execution End Type: 1
+
+== m10_00_00_00 event 11005930
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9317
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000900; SpEffect ID: 3506020 【NTC】忍軍の長_被ダメ後ワープ離脱; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000900; SpEffect ID: 3506021 【NTC】忍軍の長_攻撃中ワープ; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    5  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000901 (him); SpEffect ID: 200004 AI状態_発見/戦闘; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 11005934
+    7  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000900; SpEffect ID: 3506080 【NTC】忍軍の長_行動判定_HUアニメ中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    8  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    9  Set SpEffect  Entity ID: 1000900; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   10  Shoot Bullet  Bullet Team Entity ID: 1000900; Bullet Producer Entity ID: 1000900; Dummypoly ID: 220; Behavior ID: 250600990; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   11  Set Lock On Point  Entity ID: 1000900; Lock On Dummypoly ID: 220; Desired State: 0
+   12  Set Character Animation State  Entity ID: 1000900; Disabled/Enabled: 0
+   13  Request Character AI Re-plan  Entity ID: 1000900
+   14  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+   15  Request Character AI Command  Entity ID: 1000901 (him); Command ID: 10; Slot Number: 0
+   16  WAIT Fixed Time (Seconds)  Time (Seconds): 0.16
+   17  Set Event Flag  Event Flag ID: 11005934; Flag State: 1
+   18  WAIT Random Time (Seconds)  Min Time (Seconds): 20; Max Time (Seconds): 30
+   19  END Unconditionally  Execution End Type: 1
+
+== m10_00_00_00 event 11005931
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9317
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000901 (him); SpEffect ID: 3507000 【NTC】長の梟_位置入れ替え忍術_空中; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000901 (him); SpEffect ID: 3507001 【NTC】長の梟_位置入れ替え忍術_地上; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    5  IF Condition Group  Result Condition Group: -2; Desired Condition Group State: 1; Target Condition Group: 1
+    6  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1000901 (him); SpEffect ID: 3507002 【NTC】長の梟_位置入れ替え忍術_確定発動; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 2; Desired Condition Group State: 1; Target Condition Group: -2
+    8  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11005934
+    9  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+   10  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   11  Request Character AI Command  Entity ID: 1000901 (him); Command ID: -1; Slot Number: 0
+   12  WAIT Fixed Time (Frames)  Time (Frames): 3
+   13  Shoot Bullet  Bullet Team Entity ID: 1000901 (him); Bullet Producer Entity ID: 1000901 (him); Dummypoly ID: 10; Behavior ID: 250700100; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   14  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   15  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   16  Set Character Animation State  Entity ID: 1000900; Disabled/Enabled: 1
+   17  Warp Character and Copy Floor  Entity ID: 1000900; Warp Type: 2; Warp Destination Entity ID: 1000901 (him); Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   18  Clear SpEffect  Entity ID: 1000900; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   19  Force Animation Playback  Entity ID: 1000900; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   20  Set Lock On Point  Entity ID: 1000900; Lock On Dummypoly ID: 220; Desired State: 1
+   21  Set Lock On Point  Entity ID: 1000901 (him); Lock On Dummypoly ID: 220; Desired State: 0
+   22  WAIT Fixed Time (Frames)  Time (Frames): 1
+   23  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 1; Target Entity ID: 1000901 (him); SpEffect ID: 3507000 【NTC】長の梟_位置入れ替え忍術_空中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   24  Force Animation Playback  Entity ID: 1000900; Animation ID: 3035; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   25  Set Event Flag  Event Flag ID: 11005934; Flag State: 0
+   26  END Unconditionally  Execution End Type: 1
+
+== m10_00_00_00 event 11005935
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9317
+    2  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11005902
+    3  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000900; SpEffect ID: 3506050 【NTC】忍軍の長_不死解除; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000901 (him); SpEffect ID: 200004 AI状態_発見/戦闘; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 11005934
+    6  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000900; SpEffect ID: 3506080 【NTC】忍軍の長_行動判定_HUアニメ中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    8  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+    9  WAIT Fixed Time (Frames)  Time (Frames): 1
+   10  Warp Character and Copy Floor  Entity ID: 1000901 (him); Warp Type: 2; Warp Destination Entity ID: 1000900; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000900
+   11  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   12  Request Character AI Command  Entity ID: 1000901 (him); Command ID: 30; Slot Number: 0
+   13  WAIT Fixed Time (Frames)  Time (Frames): 1
+   14  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   15  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   16  END Unconditionally  Execution End Type: 1
+
+== m10_00_00_00 event 11005936
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9317
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000900; SpEffect ID: 5033 ロジック判定用 汎用効果14; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9317
+    4  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    5  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11005902
+    6  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    7  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1000900; SpEffect ID: 5033 ロジック判定用 汎用効果14; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  IF Event Flag  Result Condition Group: -2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9317
+    9  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
+   10  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9317
+   11  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   12  WAIT Fixed Time (Seconds)  Time (Seconds): 0.3
+   13  Shoot Bullet  Bullet Team Entity ID: 1000901 (him); Bullet Producer Entity ID: 1000901 (him); Dummypoly ID: 10; Behavior ID: 250700100; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   14  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+   15  Warp Character and Copy Floor  Entity ID: 1000901 (him); Warp Type: 2; Warp Destination Entity ID: 1000900; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000900
+   16  Request Character AI Command  Entity ID: 1000901 (him); Command ID: 20; Slot Number: 1
+   17  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 3032; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+   18  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1000901 (him); Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   19  Request Character AI Command  Entity ID: 1000901 (him); Command ID: -1; Slot Number: 1
+   20  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   21  END Unconditionally  Execution End Type: 1
+
+== m10_00_50_60 event 11005900
+    0  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 9339
+    2  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  Change Character Enable State  Entity ID: 1000900; Disabled/Enabled: 0
+    4  Set Character Animation State  Entity ID: 1000900; Disabled/Enabled: 0
+    5  Set Character Backread State  Entity ID: 1000900; Removed: 1
+    6  Change Character Enable State  Entity ID: 1000901 (him); Disabled/Enabled: 0
+    7  Set Character Animation State  Entity ID: 1000901 (him); Disabled/Enabled: 0
+    8  Set Character Backread State  Entity ID: 1000901 (him); Removed: 1
+    9  END Unconditionally  Execution End Type: 0
+   10  Label 0  
+   11  Change Character Enable State  Entity ID: 1000954; Disabled/Enabled: 0
+   12  (De)activate Object  Target Object Entity ID: 1001954; State: 0
+   13  Set Event Flag  Event Flag ID: 11000809; Flag State: 0
+   14  Set Character AI State  Entity ID: 1000900; Disabled/Enabled: 0
+   15  Set Character HP Bar Display  Entity ID: 1000900; Disabled/Enabled: 0
+   16  Change Character Enable State  Entity ID: 1000901 (him); Disabled/Enabled: 0
+   17  Set Character Animation State  Entity ID: 1000901 (him); Disabled/Enabled: 0
+   18  Set Character AI State  Entity ID: 1000901 (him); Disabled/Enabled: 0
+   19  Set Character HP Bar Display  Entity ID: 1000901 (him); Disabled/Enabled: 0
+   20  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000900; SpEffect ID: 201000 イベント制御_ボスBGM停止; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   21  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 1000900; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+   22  IF Character Has Event Message  Result Condition Group: -1; Target Entity ID: 1000900; Event Message ID: 50; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   23  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   24  Set Event Flag  Event Flag ID: 11000900; Flag State: 1
+   25  IF Character Dead/Alive  Result Condition Group: -2; Target Entity ID: 1000900; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+   26  IF Character Has Event Message  Result Condition Group: -2; Target Entity ID: 1000900; Event Message ID: 50; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   27  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
+   28  Display Banner  Banner Type: 1
+   29  Set Event Flag  Event Flag ID: 11000900; Flag State: 1
+   30  Set Area CameraSetParam SubID  CameraSetParam SubID: -1
+   31  Set Event Flag  Event Flag ID: 11000809; Flag State: 1
+   32  Set Event Flag  Event Flag ID: 9339; Flag State: 1
+
+== m10_00_50_60 event 11005912
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9339
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1000900; Event Message ID: 20; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set SpEffect  Entity ID: 1000900; SpEffect ID: 200051 行動パターン変化1
+    4  WAIT Fixed Time (Frames)  Time (Frames): 1
+    5  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1000900; SpEffect ID: 3506022 【NTC】忍軍の長_攻撃中ワープ(特殊); Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  Set Character Animation State  Entity ID: 1000900; Disabled/Enabled: 0
+    7  Set SpEffect  Entity ID: 1000900; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+    8  Shoot Bullet  Bullet Team Entity ID: 1000900; Bullet Producer Entity ID: 1000900; Dummypoly ID: 220; Behavior ID: 250600990; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    9  Set Lock On Point  Entity ID: 1000900; Lock On Dummypoly ID: 220; Desired State: 0
+   10  Change Character Enable State  Entity ID: 1000901 (him); Disabled/Enabled: 1
+   11  Set Character AI State  Entity ID: 1000901 (him); Disabled/Enabled: 1
+   12  Set Event Flag  Event Flag ID: 11005934; Flag State: 1
+   13  WAIT Fixed Time (Frames)  Time (Frames): 1
+   14  Warp Character and Copy Floor  Entity ID: 1000901 (him); Warp Type: 2; Warp Destination Entity ID: 1000900; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000900
+   15  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   16  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   17  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   18  Set Network Update Rate  Entity ID: 1000901 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   19  WAIT Fixed Time (Frames)  Time (Frames): 10
+   20  Request Character AI Command  Entity ID: 1000901 (him); Command ID: 10; Slot Number: 0
+   21  WAIT Fixed Time (Frames)  Time (Frames): 5
+   22  Set Event Flag  Event Flag ID: 11005902; Flag State: 1
+
+== m10_00_50_60 event 11005922
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9339
+    2  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1000900; SpEffect ID: 3506050 【NTC】忍軍の長_不死解除; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+    4  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+    5  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    6  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+    7  Change Character Enable State  Entity ID: 1000901 (him); Disabled/Enabled: 0
+    8  Set Character Animation State  Entity ID: 1000901 (him); Disabled/Enabled: 0
+
+== m10_00_50_60 event 11005923
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9339
+    2  IF In/Outside Area  Result Condition Group: 0; Desired State: 0; Target Entity ID: 1000901 (him); Area Entity ID: 1002800; Number of Target Characters: 1
+    3  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+    4  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    5  Warp Character and Copy Floor  Entity ID: 1000901 (him); Warp Type: 2; Warp Destination Entity ID: 1000900; Dummypoly ID: 210; Entity ID to Copy Floor From: 1000900
+    6  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+    7  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    8  END Unconditionally  Execution End Type: 1
+
+== m10_00_50_60 event 11005930
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9339
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000900; SpEffect ID: 3506020 【NTC】忍軍の長_被ダメ後ワープ離脱; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000900; SpEffect ID: 3506021 【NTC】忍軍の長_攻撃中ワープ; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    5  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000901 (him); SpEffect ID: 200004 AI状態_発見/戦闘; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 11005934
+    7  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000900; SpEffect ID: 3506080 【NTC】忍軍の長_行動判定_HUアニメ中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    8  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    9  Set SpEffect  Entity ID: 1000900; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   10  Shoot Bullet  Bullet Team Entity ID: 1000900; Bullet Producer Entity ID: 1000900; Dummypoly ID: 220; Behavior ID: 250600990; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   11  Set Lock On Point  Entity ID: 1000900; Lock On Dummypoly ID: 220; Desired State: 0
+   12  Set Character Animation State  Entity ID: 1000900; Disabled/Enabled: 0
+   13  Request Character AI Re-plan  Entity ID: 1000900
+   14  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+   15  Request Character AI Command  Entity ID: 1000901 (him); Command ID: 10; Slot Number: 0
+   16  WAIT Fixed Time (Seconds)  Time (Seconds): 0.16
+   17  Set Event Flag  Event Flag ID: 11005934; Flag State: 1
+   18  WAIT Random Time (Seconds)  Min Time (Seconds): 20; Max Time (Seconds): 30
+   19  END Unconditionally  Execution End Type: 1
+
+== m10_00_50_60 event 11005931
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9339
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000901 (him); SpEffect ID: 3507000 【NTC】長の梟_位置入れ替え忍術_空中; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000901 (him); SpEffect ID: 3507001 【NTC】長の梟_位置入れ替え忍術_地上; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    5  IF Condition Group  Result Condition Group: -2; Desired Condition Group State: 1; Target Condition Group: 1
+    6  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1000901 (him); SpEffect ID: 3507002 【NTC】長の梟_位置入れ替え忍術_確定発動; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 2; Desired Condition Group State: 1; Target Condition Group: -2
+    8  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11005934
+    9  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+   10  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   11  Request Character AI Command  Entity ID: 1000901 (him); Command ID: -1; Slot Number: 0
+   12  WAIT Fixed Time (Frames)  Time (Frames): 3
+   13  Shoot Bullet  Bullet Team Entity ID: 1000901 (him); Bullet Producer Entity ID: 1000901 (him); Dummypoly ID: 10; Behavior ID: 250700100; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   14  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   15  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   16  Set Character Animation State  Entity ID: 1000900; Disabled/Enabled: 1
+   17  Warp Character and Copy Floor  Entity ID: 1000900; Warp Type: 2; Warp Destination Entity ID: 1000901 (him); Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   18  Clear SpEffect  Entity ID: 1000900; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   19  Force Animation Playback  Entity ID: 1000900; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   20  Set Lock On Point  Entity ID: 1000900; Lock On Dummypoly ID: 220; Desired State: 1
+   21  Set Lock On Point  Entity ID: 1000901 (him); Lock On Dummypoly ID: 220; Desired State: 0
+   22  WAIT Fixed Time (Frames)  Time (Frames): 1
+   23  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 1; Target Entity ID: 1000901 (him); SpEffect ID: 3507000 【NTC】長の梟_位置入れ替え忍術_空中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   24  Force Animation Playback  Entity ID: 1000900; Animation ID: 3035; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   25  Set Event Flag  Event Flag ID: 11005934; Flag State: 0
+   26  END Unconditionally  Execution End Type: 1
+
+== m10_00_50_60 event 11005935
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9339
+    2  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11005902
+    3  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000900; SpEffect ID: 3506050 【NTC】忍軍の長_不死解除; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000901 (him); SpEffect ID: 200004 AI状態_発見/戦闘; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 11005934
+    6  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000900; SpEffect ID: 3506080 【NTC】忍軍の長_行動判定_HUアニメ中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    8  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+    9  WAIT Fixed Time (Frames)  Time (Frames): 1
+   10  Warp Character and Copy Floor  Entity ID: 1000901 (him); Warp Type: 2; Warp Destination Entity ID: 1000900; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000900
+   11  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   12  Request Character AI Command  Entity ID: 1000901 (him); Command ID: 30; Slot Number: 0
+   13  WAIT Fixed Time (Frames)  Time (Frames): 1
+   14  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   15  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   16  END Unconditionally  Execution End Type: 1
+
+== m10_00_50_60 event 11005936
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9339
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000900; SpEffect ID: 5033 ロジック判定用 汎用効果14; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9339
+    4  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    5  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11005902
+    6  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    7  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1000900; SpEffect ID: 5033 ロジック判定用 汎用効果14; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  IF Event Flag  Result Condition Group: -2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9339
+    9  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
+   10  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9339
+   11  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   12  WAIT Fixed Time (Seconds)  Time (Seconds): 0.3
+   13  Shoot Bullet  Bullet Team Entity ID: 1000901 (him); Bullet Producer Entity ID: 1000901 (him); Dummypoly ID: 10; Behavior ID: 250700100; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   14  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+   15  Warp Character and Copy Floor  Entity ID: 1000901 (him); Warp Type: 2; Warp Destination Entity ID: 1000900; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000900
+   16  Request Character AI Command  Entity ID: 1000901 (him); Command ID: 20; Slot Number: 1
+   17  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 3032; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+   18  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1000901 (him); Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   19  Request Character AI Command  Entity ID: 1000901 (him); Command ID: -1; Slot Number: 1
+   20  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   21  END Unconditionally  Execution End Type: 1
+
+== m10_00_50_61 event 11005900
+    0  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 9346
+    2  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  Change Character Enable State  Entity ID: 1000990; Disabled/Enabled: 0
+    4  Set Character Animation State  Entity ID: 1000990; Disabled/Enabled: 0
+    5  Set Character Backread State  Entity ID: 1000990; Removed: 1
+    6  Change Character Enable State  Entity ID: 1000991 (him); Disabled/Enabled: 0
+    7  Set Character Animation State  Entity ID: 1000991 (him); Disabled/Enabled: 0
+    8  Set Character Backread State  Entity ID: 1000991 (him); Removed: 1
+    9  END Unconditionally  Execution End Type: 0
+   10  Label 0  
+   11  Change Character Enable State  Entity ID: 1000954; Disabled/Enabled: 0
+   12  (De)activate Object  Target Object Entity ID: 1001954; State: 0
+   13  Set Event Flag  Event Flag ID: 11000809; Flag State: 0
+   14  Set Character AI State  Entity ID: 1000990; Disabled/Enabled: 0
+   15  Set Character HP Bar Display  Entity ID: 1000990; Disabled/Enabled: 0
+   16  Change Character Enable State  Entity ID: 1000991 (him); Disabled/Enabled: 0
+   17  Set Character Animation State  Entity ID: 1000991 (him); Disabled/Enabled: 0
+   18  Set Character AI State  Entity ID: 1000991 (him); Disabled/Enabled: 0
+   19  Set Character HP Bar Display  Entity ID: 1000991 (him); Disabled/Enabled: 0
+   20  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000990; SpEffect ID: 201000 イベント制御_ボスBGM停止; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   21  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 1000990; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+   22  IF Character Has Event Message  Result Condition Group: -1; Target Entity ID: 1000990; Event Message ID: 50; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   23  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   24  Set Event Flag  Event Flag ID: 11000990; Flag State: 1
+   25  IF Character Dead/Alive  Result Condition Group: -2; Target Entity ID: 1000990; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+   26  IF Character Has Event Message  Result Condition Group: -2; Target Entity ID: 1000990; Event Message ID: 50; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   27  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
+   28  Handle Boss Defeat and Display Banner  Entity ID: 1000990; Banner Type: 1
+   29  Set Event Flag  Event Flag ID: 11000990; Flag State: 1
+   30  Set Area CameraSetParam SubID  CameraSetParam SubID: -1
+   31  Set Event Flag  Event Flag ID: 11000809; Flag State: 1
+   32  GOTO IF Event Flag  Label: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 2340
+   33  IF Elapsed Seconds  Result Condition Group: 0; Target Time (Seconds): 6.5
+   34  Display Banner  Banner Type: 4
+   35  IF Elapsed Seconds  Result Condition Group: 0; Target Time (Seconds): 6.5
+   36  IF Player Has/Doesn't Have Item  Result Condition Group: 3; Item Type: 3; Item ID: 12610; Desired Possession State: 1
+   37  GOTO IF Condition Group State (Uncompiled)  Label: 2; Desired Condition Group State: 1; Target Condition Group: 3
+   38  Award Item Lot  Item Lot ID: 5850
+   39  Label 2  
+   40  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+   41  UNKNOWN 2003[95]  
+   42  END Unconditionally  Execution End Type: 0
+   43  Label 1  
+   44  Set Event Flag  Event Flag ID: 9717; Flag State: 1
+   45  Set Event Flag  Event Flag ID: 9346; Flag State: 1
+   46  END Unconditionally  Execution End Type: 0
+
+== m10_00_50_61 event 11005912
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9346
+    2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1000990; Event Message ID: 20; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set SpEffect  Entity ID: 1000990; SpEffect ID: 200051 行動パターン変化1
+    4  WAIT Fixed Time (Frames)  Time (Frames): 1
+    5  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1000990; SpEffect ID: 3506022 【NTC】忍軍の長_攻撃中ワープ(特殊); Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  Set Character Animation State  Entity ID: 1000990; Disabled/Enabled: 0
+    7  Set SpEffect  Entity ID: 1000990; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+    8  Shoot Bullet  Bullet Team Entity ID: 1000990; Bullet Producer Entity ID: 1000990; Dummypoly ID: 220; Behavior ID: 250600990; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    9  Set Lock On Point  Entity ID: 1000990; Lock On Dummypoly ID: 220; Desired State: 0
+   10  Change Character Enable State  Entity ID: 1000991 (him); Disabled/Enabled: 1
+   11  Set Character AI State  Entity ID: 1000991 (him); Disabled/Enabled: 1
+   12  Set Event Flag  Event Flag ID: 11005934; Flag State: 1
+   13  WAIT Fixed Time (Frames)  Time (Frames): 1
+   14  Warp Character and Copy Floor  Entity ID: 1000991 (him); Warp Type: 2; Warp Destination Entity ID: 1000990; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000990
+   15  Set SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   16  Clear SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   17  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   18  Set Network Update Rate  Entity ID: 1000991 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   19  WAIT Fixed Time (Frames)  Time (Frames): 10
+   20  Request Character AI Command  Entity ID: 1000991 (him); Command ID: 10; Slot Number: 0
+   21  WAIT Fixed Time (Frames)  Time (Frames): 5
+   22  Set Event Flag  Event Flag ID: 11005902; Flag State: 1
+
+== m10_00_50_61 event 11005922
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9346
+    2  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1000990; SpEffect ID: 3506050 【NTC】忍軍の長_不死解除; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  Set SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+    4  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+    5  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    6  Clear SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+    7  Change Character Enable State  Entity ID: 1000991 (him); Disabled/Enabled: 0
+    8  Set Character Animation State  Entity ID: 1000991 (him); Disabled/Enabled: 0
+
+== m10_00_50_61 event 11005923
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9346
+    2  IF In/Outside Area  Result Condition Group: 0; Desired State: 0; Target Entity ID: 1000991 (him); Area Entity ID: 1002800; Number of Target Characters: 1
+    3  Set SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+    4  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    5  Warp Character and Copy Floor  Entity ID: 1000991 (him); Warp Type: 2; Warp Destination Entity ID: 1000990; Dummypoly ID: 210; Entity ID to Copy Floor From: 1000990
+    6  Clear SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+    7  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    8  END Unconditionally  Execution End Type: 1
+
+== m10_00_50_61 event 11005930
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9346
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000990; SpEffect ID: 3506020 【NTC】忍軍の長_被ダメ後ワープ離脱; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000990; SpEffect ID: 3506021 【NTC】忍軍の長_攻撃中ワープ; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    5  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000991 (him); SpEffect ID: 200004 AI状態_発見/戦闘; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 11005934
+    7  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000990; SpEffect ID: 3506080 【NTC】忍軍の長_行動判定_HUアニメ中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    8  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    9  Set SpEffect  Entity ID: 1000990; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   10  Shoot Bullet  Bullet Team Entity ID: 1000990; Bullet Producer Entity ID: 1000990; Dummypoly ID: 220; Behavior ID: 250600990; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   11  Set Lock On Point  Entity ID: 1000990; Lock On Dummypoly ID: 220; Desired State: 0
+   12  Set Character Animation State  Entity ID: 1000990; Disabled/Enabled: 0
+   13  Request Character AI Re-plan  Entity ID: 1000990
+   14  WAIT Fixed Time (Seconds)  Time (Seconds): 0.33
+   15  Request Character AI Command  Entity ID: 1000991 (him); Command ID: 10; Slot Number: 0
+   16  WAIT Fixed Time (Seconds)  Time (Seconds): 0.16
+   17  Set Event Flag  Event Flag ID: 11005934; Flag State: 1
+   18  WAIT Random Time (Seconds)  Min Time (Seconds): 20; Max Time (Seconds): 30
+   19  END Unconditionally  Execution End Type: 1
+
+== m10_00_50_61 event 11005931
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9346
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000991 (him); SpEffect ID: 3507000 【NTC】長の梟_位置入れ替え忍術_空中; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000991 (him); SpEffect ID: 3507001 【NTC】長の梟_位置入れ替え忍術_地上; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    5  IF Condition Group  Result Condition Group: -2; Desired Condition Group State: 1; Target Condition Group: 1
+    6  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1000991 (him); SpEffect ID: 3507002 【NTC】長の梟_位置入れ替え忍術_確定発動; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 2; Desired Condition Group State: 1; Target Condition Group: -2
+    8  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11005934
+    9  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+   10  Set SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   11  Request Character AI Command  Entity ID: 1000991 (him); Command ID: -1; Slot Number: 0
+   12  WAIT Fixed Time (Frames)  Time (Frames): 3
+   13  Shoot Bullet  Bullet Team Entity ID: 1000991 (him); Bullet Producer Entity ID: 1000991 (him); Dummypoly ID: 10; Behavior ID: 250700100; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   14  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   15  Clear SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   16  Set Character Animation State  Entity ID: 1000990; Disabled/Enabled: 1
+   17  Warp Character and Copy Floor  Entity ID: 1000990; Warp Type: 2; Warp Destination Entity ID: 1000991 (him); Dummypoly ID: -1; Entity ID to Copy Floor From: 0
+   18  Clear SpEffect  Entity ID: 1000990; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   19  Force Animation Playback  Entity ID: 1000990; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   20  Set Lock On Point  Entity ID: 1000990; Lock On Dummypoly ID: 220; Desired State: 1
+   21  Set Lock On Point  Entity ID: 1000991 (him); Lock On Dummypoly ID: 220; Desired State: 0
+   22  WAIT Fixed Time (Frames)  Time (Frames): 1
+   23  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 1; Target Entity ID: 1000991 (him); SpEffect ID: 3507000 【NTC】長の梟_位置入れ替え忍術_空中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   24  Force Animation Playback  Entity ID: 1000990; Animation ID: 3035; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   25  Set Event Flag  Event Flag ID: 11005934; Flag State: 0
+   26  END Unconditionally  Execution End Type: 1
+
+== m10_00_50_61 event 11005935
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9346
+    2  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11005902
+    3  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000990; SpEffect ID: 3506050 【NTC】忍軍の長_不死解除; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000991 (him); SpEffect ID: 200004 AI状態_発見/戦闘; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 11005934
+    6  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1000990; SpEffect ID: 3506080 【NTC】忍軍の長_行動判定_HUアニメ中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    8  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+    9  WAIT Fixed Time (Frames)  Time (Frames): 1
+   10  Warp Character and Copy Floor  Entity ID: 1000991 (him); Warp Type: 2; Warp Destination Entity ID: 1000990; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000990
+   11  Set SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   12  Request Character AI Command  Entity ID: 1000991 (him); Command ID: 30; Slot Number: 0
+   13  WAIT Fixed Time (Frames)  Time (Frames): 1
+   14  Clear SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
+   15  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   16  END Unconditionally  Execution End Type: 1
+
+== m10_00_50_61 event 11005936
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
+    1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9346
+    2  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1000990; SpEffect ID: 5033 ロジック判定用 汎用効果14; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9346
+    4  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    5  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11005902
+    6  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    7  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1000990; SpEffect ID: 5033 ロジック判定用 汎用効果14; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  IF Event Flag  Result Condition Group: -2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9346
+    9  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
+   10  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9346
+   11  Clear SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   12  WAIT Fixed Time (Seconds)  Time (Seconds): 0.3
+   13  Shoot Bullet  Bullet Team Entity ID: 1000991 (him); Bullet Producer Entity ID: 1000991 (him); Dummypoly ID: 10; Behavior ID: 250700100; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   14  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+   15  Warp Character and Copy Floor  Entity ID: 1000991 (him); Warp Type: 2; Warp Destination Entity ID: 1000990; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000990
+   16  Request Character AI Command  Entity ID: 1000991 (him); Command ID: 20; Slot Number: 1
+   17  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 3032; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+   18  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1000991 (him); Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   19  Request Character AI Command  Entity ID: 1000991 (him); Command ID: -1; Slot Number: 1
+   20  Set SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
+   21  END Unconditionally  Execution End Type: 1
