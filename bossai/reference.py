@@ -732,7 +732,7 @@ def write(out, pairs, anims, title, constants, runs, radii=None):
         "work as written.",
         "",
         "An animation marked like `a3001 (≤3.3 m, in front)` is an attack with more to come after it: it only "
-        "goes on if, as the attack ends, you are within that distance and in front of him. Otherwise the act "
+        "goes on if it hit you or, as it ends, you are within that distance and in front of him. Otherwise the act "
         "ends there and he picks again. The distance is what the script writes with his collision radius "
         "(NpcParam `hitRadius`) already subtracted, the way it does (`3.8 - ai:GetMapHitRadius(TARGET_SELF)`); "
         "`r` stays where his rows disagree on it. "

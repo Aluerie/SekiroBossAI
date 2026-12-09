@@ -59,7 +59,8 @@
     if (!cond) return shown;
     const words = cond.split(" / ").map(alt => alt.split(", ").map(part => part
       .replace(/^≤/, "within ").replace(/^in front$/, "in front of him")).join(" and ")).join(", or ");
-    const title = `The move only goes on past ${id} if, as ${id} ends, you are ${words}; otherwise he picks a new move.`;
+    const title = `The move only goes on past ${id} if ${id} hit you or, as it ends, you are ${words}; `
+      + "otherwise he picks a new move.";
     return `${shown}<span class="ba-cond" title="${esc(title)}">${esc(cond.replace(/(, )?in front/g, (_, sep) => (sep ? " · front" : "front")))}</span>`;
   });
 
