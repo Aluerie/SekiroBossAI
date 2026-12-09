@@ -1,6 +1,7 @@
 {
  "boss": "O'Rin of the Water",
  "chr": "c7000",
+ "scripts": {"": "c7000/700000"},
  "acts": {
   "A1": {
    "n": "Dance combo",

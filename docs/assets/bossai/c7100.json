@@ -1,6 +1,7 @@
 {
  "boss": "Genichiro Ashina",
  "chr": "c7100",
+ "scripts": {"": "c7100/710000", "S": "c7110/711000"},
  "acts": {
   "A1": {
    "n": "Combo → four cuts or a thrust",

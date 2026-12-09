@@ -308,6 +308,22 @@ class Reference:
         """Animations a function plays, following calls to other functions of the script."""
         return [aid for aid, _ in self.steps_of(name)]
 
+    def combos(self):
+        """{act function: {"a3001": "≤3.3 m, in front"}}: per act, the checks that keep it going, keyed by
+        animation as the chart cards write it (a3001, without the a100_ group). Two branches that check the same
+        animation differently are joined with " / "."""
+        out = {}
+        for name, _, _ in self.s.funcs:
+            if not re.fullmatch(r"(Act|Kengeki)\d+", name):
+                continue
+            conds = defaultdict(list)
+            for aid, cond in self.steps_of(name):
+                if cond and cond not in conds[f"a{aid}"]:
+                    conds[f"a{aid}"].append(cond)
+            if conds:
+                out[name] = {a: " / ".join(c) for a, c in conds.items()}
+        return out
+
     def step_label(self, step):
         aid, cond = step
         return f"{self.label(aid)} ({cond})" if cond else self.label(aid)
@@ -724,8 +740,12 @@ def write(out, pairs, anims, title, constants, runs, radii=None):
         "",
     ]
     scripts = [Script(p) for p in fight_scripts(out, pairs)]
+    combos = {}
     for s in scripts:
-        body += Reference(s, anims, glossary, sp_names, radius(s)).render()
+        ref = Reference(s, anims, glossary, sp_names, radius(s))
+        body += ref.render()
+        if ref.acts:
+            combos[s.stem.split("_")[0]] = ref.combos()
     for group in slot_groups(scripts, pairs, runs):
         body += Slots(group, glossary, constants).render()
     body += [END]
@@ -742,3 +762,4 @@ def write(out, pairs, anims, title, constants, runs, radii=None):
     else:
         text = text.rstrip("\n") + "\n\n" + "\n".join(body) + "\n"
     readme.write_bytes(text.encode("utf-8"))
+    return combos

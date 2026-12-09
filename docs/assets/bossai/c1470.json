@@ -1,6 +1,7 @@
 {
  "boss": "Lone Shadows",
  "chr": "c1470",
+ "scripts": {"": "c1470/147000"},
  "acts": {
   "A1": {
    "n": "Double slash",

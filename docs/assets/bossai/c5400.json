@@ -1,6 +1,7 @@
 {
  "boss": "Isshin, the Sword Saint",
  "chr": "c5400",
+ "scripts": {"": "c5400/540000", "S": "c5400/540010"},
  "prefixes": [{"p": "S", "group": 100}],
  "acts": {
   "A1": {

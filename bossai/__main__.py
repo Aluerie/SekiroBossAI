@@ -264,6 +264,14 @@ def write_names(anims, rows, chr_id):
     path.write_bytes((json.dumps(out, indent=1, ensure_ascii=False) + "\n").encode("utf-8"))
 
 
+def write_combos(combos, chr_id):
+    """docs/assets/bossai/cXXXX.combos.json: {battle script id: {act function: {animation: check}}}, the range and
+    angle checks that keep each act's combo going, for the chart cards (a chart's "scripts" says which script
+    its cards come from)."""
+    path = CHARTS / f"{chr_id}.combos.json"
+    path.write_bytes((json.dumps(combos, indent=1, ensure_ascii=False) + "\n").encode("utf-8"))
+
+
 def starting_speffects(npcs):
     """{NpcParam id: [SpEffect ids]}: the SpEffects each row gives the character from the start."""
     rows = param("NpcParam")
@@ -443,7 +451,8 @@ def main():
     write_events(npcs, {entity for _, entity, _, _ in placed} - {0}, out)
     runs = entity_thinks(placed)
     radii = hit_radii(placed, runs, npcs)
-    reference.write(out, pairs, anims, chr_name(chr_id) or chr_id, ai_constants(), ai_runs(runs), radii)
+    combos = reference.write(out, pairs, anims, chr_name(chr_id) or chr_id, ai_constants(), ai_runs(runs), radii)
+    write_combos(combos, chr_id)
     print(f"Wrote {out}")
 
 

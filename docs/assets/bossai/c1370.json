@@ -1,6 +1,7 @@
 {
  "boss": "Blazing Bull and Sakura Bull",
  "chr": "c1370",
+ "scripts": {"": "c1370/137000"},
  "acts": {
   "A1": {
    "n": "Charge",

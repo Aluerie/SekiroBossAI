@@ -1,6 +1,7 @@
 {
  "boss": "Armored Warrior",
  "chr": "c1130",
+ "scripts": {"": "c1130/113000"},
  "acts": {
   "A1": {
    "n": "High swing → swings or Mikiri thrust",

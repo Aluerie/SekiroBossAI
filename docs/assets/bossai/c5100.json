@@ -1,6 +1,7 @@
 {
  "boss": "Guardian Ape, Headless Ape and the Brown ape",
  "chr": "c5100",
+ "scripts": {"": "c5100/510000", "B": "c5100/510001", "S": "c5100/510010"},
  "prefixes": [{"p": "B", "npc": [51000010]}, {"p": "S", "npc": [51000100], "group": 100}],
  "acts": {
   "A1": {

@@ -1,6 +1,7 @@
 {
  "boss": "Isshin Ashina",
  "chr": "c5430",
+ "scripts": {"": "c5430/543000"},
  "acts": {
   "A1": {
    "n": "Three-hit combo",

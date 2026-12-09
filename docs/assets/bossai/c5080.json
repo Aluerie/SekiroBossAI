@@ -1,6 +1,7 @@
 {
  "boss": "Gyoubu Oniwa",
  "chr": "c5080",
+ "scripts": {"": "c5080/508000"},
  "acts": {
   "A1": {
    "n": "Two sweeps",

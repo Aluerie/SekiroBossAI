@@ -1,0 +1,105 @@
+{
+ "711300": {
+  "Act01": {
+   "a3000": "≤3 m, in front",
+   "a3001": "≤2.9 m, in front / ≤3.5 m, in front",
+   "a3002": "≤2.9 m, in front",
+   "a3010": "≤5 m, in front"
+  },
+  "Act04": {
+   "a3000": "≤3 m, in front",
+   "a3001": "≤2.9 m, in front / ≤3.5 m, in front",
+   "a3002": "≤2.9 m, in front",
+   "a3010": "≤5 m, in front"
+  },
+  "Act09": {
+   "a3040": "≤4 m, in front",
+   "a3041": "in front"
+  },
+  "Act12": {
+   "a3037": "≤6 m, in front"
+  },
+  "Act13": {
+   "a3012": "≤20 m, in front"
+  },
+  "Act15": {
+   "a3014": "≤6.5 m, in front"
+  },
+  "Act30": {
+   "a3008": "in front"
+  },
+  "Act31": {
+   "a3003": "in front"
+  },
+  "Act33": {
+   "a3014": "≤6.5 m, in front",
+   "a3015": "in front"
+  },
+  "Act34": {
+   "a3007": "in front"
+  },
+  "Act35": {
+   "a3040": "in front"
+  },
+  "Act36": {
+   "a3040": "≤9 m, in front"
+  },
+  "Act37": {
+   "a3040": "in front"
+  },
+  "Act41": {
+   "a3003": "in front",
+   "a3045": "in front"
+  },
+  "Act42": {
+   "a3014": "in front"
+  },
+  "Act43": {
+   "a3036": "in front"
+  },
+  "Act44": {
+   "a3008": "in front"
+  },
+  "Act45": {
+   "a3008": "in front"
+  },
+  "Act46": {
+   "a3018": "in front",
+   "a3035": "in front"
+  },
+  "Act48": {
+   "a3013": "≤6.5 m, in front"
+  },
+  "Kengeki09": {
+   "a3018": "in front"
+  },
+  "Kengeki12": {
+   "a3018": "in front",
+   "a3035": "in front"
+  },
+  "Kengeki15": {
+   "a3031": "in front",
+   "a3019": "in front"
+  },
+  "Kengeki22": {
+   "a3018": "in front"
+  },
+  "Kengeki32": {
+   "a3018": "in front"
+  },
+  "Kengeki33": {
+   "a3018": "in front",
+   "a3019": "≤7.3 m, in front"
+  },
+  "Kengeki34": {
+   "a3037": "≤6 m, in front"
+  },
+  "Kengeki38": {
+   "a3030": "in front"
+  },
+  "Kengeki39": {
+   "a3034": "in front",
+   "a3036": "in front"
+  }
+ }
+}

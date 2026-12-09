@@ -50,10 +50,30 @@
   // Animation ids on a card show what the game files call their hits (cXXXX.names.json, written by
   // `python -m bossai`): on hover, or on a tap, which spells the name out after the id.
   const ANIM_ID = /\b(a\d{3}_\d{4,5}|a\d{4,5})\b/g;
-  const animIds = (data, text) => esc(text).replace(ANIM_ID, id => {
+  // With conds ({a3001: "≤3.3 m, in front"}), an animation the act's combo only goes on past under a check gets
+  // that check after it.
+  const animIds = (data, text, conds) => esc(text).replace(ANIM_ID, id => {
     const name = data.names && data.names[id];
-    return name ? `<span class="ba-aid" tabindex="0" title="${esc(name)}" data-n="${esc(name)}">${id}</span>` : id;
+    const shown = name ? `<span class="ba-aid" tabindex="0" title="${esc(name)}" data-n="${esc(name)}">${id}</span>` : id;
+    const cond = conds && conds[id];
+    if (!cond) return shown;
+    const words = cond.split(" / ").map(alt => alt.split(", ").map(part => part
+      .replace(/^≤/, "within ").replace(/^in front$/, "in front of him")).join(" and ")).join(", or ");
+    const title = `The move only goes on past ${id} if, as ${id} ends, you are ${words}; otherwise he picks a new move.`;
+    return `${shown}<span class="ba-cond" title="${esc(title)}">${esc(cond.replace(/(, )?in front/g, (_, sep) => (sep ? " · front" : "front")))}</span>`;
   });
+
+  // The range checks of a card's act (cXXXX.combos.json, written by `python -m bossai`): the chart's "scripts"
+  // names the script each card prefix comes from, e.g. {"": "c5400/540000", "S": "c5400/540010"}.
+  function combosOf(data, key) {
+    const m = /^([SB]?)([AK])(\d+)$/.exec(key);
+    const src = m && data.scripts && data.scripts[m[1]];
+    if (!src) return null;
+    const [chr, script] = src.split("/");
+    const fn = (m[2] === "A" ? "Act" : "Kengeki") + m[3].padStart(2, "0");
+    const all = data.combos && data.combos[chr];
+    return (all && all[script] && all[script][fn]) || null;
+  }
 
   function card(data, item, max) {
     const o = Object.assign({}, data.acts[item.a], item);
@@ -70,7 +90,7 @@
       meta = `<div class="ba-meta">${extra}</div>`;
     }
     return `<div class="${cls}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => TAG[x]).join("")}</div>`
-      + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m)}</span>${o.cd ? `<span class="ba-an">cooldown ${cooldown(o.cd)}</span>` : ""}${clipButton(data, item.a)}</div>`
+      + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m, combosOf(data, item.a))}</span>${o.cd ? `<span class="ba-an">cooldown ${cooldown(o.cd)}</span>` : ""}${clipButton(data, item.a)}</div>`
       + `<p class="ba-d">${animIds(data, o.d)}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
   }
 
@@ -183,7 +203,12 @@
         fetch(BASE + boss + ".json").then(r => r.json()),
         optional(".clips.json"),
         optional(".names.json"),
-      ]).then(([data, media, names]) => Object.assign(data, {media, names}));
+      ]).then(([data, media, names]) => {
+        // Range checks come from each model the chart's scripts belong to (a chart can borrow another's script).
+        const chrs = [...new Set(Object.values(data.scripts || {}).map(s => s.split("/")[0]))];
+        return Promise.all(chrs.map(c => fetch(BASE + c + ".combos.json").then(r => (r.ok ? r.json() : null)).catch(() => null)))
+          .then(found => Object.assign(data, {media, names, combos: Object.fromEntries(chrs.map((c, i) => [c, found[i]]))}));
+      });
       let data;
       try {
         data = await cache[boss];

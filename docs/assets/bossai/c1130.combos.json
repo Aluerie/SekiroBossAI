@@ -1,0 +1,40 @@
+{
+ "113000": {
+  "Act01": {
+   "a3000": "in front",
+   "a3001": "in front"
+  },
+  "Act02": {
+   "a3004": "in front",
+   "a3005": "in front"
+  },
+  "Act06": {
+   "a3011": "in front"
+  },
+  "Act08": {
+   "a3092": "in front"
+  },
+  "Act30": {
+   "a3011": "in front"
+  },
+  "Act40": {
+   "a3000": "in front",
+   "a3001": "in front",
+   "a3004": "in front",
+   "a3005": "in front"
+  },
+  "Kengeki02": {
+   "a3006": "in front"
+  },
+  "Kengeki03": {
+   "a3060": "in front"
+  },
+  "Kengeki04": {
+   "a3065": "in front",
+   "a3005": "in front"
+  },
+  "Kengeki05": {
+   "a3006": "in front"
+  }
+ }
+}

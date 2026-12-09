@@ -439,6 +439,11 @@ a[href*="fandom.com"] {
 /* An animation id with the game files' name for its hits: hover shows it, a tap spells it out. */
 .bossai .ba-aid { text-decoration: underline dotted; text-underline-offset: 2px; cursor: help; }
 .bossai .ba-aid.ba-open::after { content: " (" attr(data-n) ")"; font-style: italic; }
+/* The range check after an animation: the move only goes on past it when you are that close (and in front). */
+.bossai .ba-cond {
+  margin-left: 3px; padding: 0 4px; border: 1px solid var(--ba-cardS); border-radius: 4px;
+  font-size: 0.58rem; white-space: nowrap; cursor: help;
+}
 .bossai .ba-tag { font-size: 0.6rem; font-weight: 800; border-radius: 4px; padding: 0 6px; color: #111; }
 .bossai .ba-t-peril { background: var(--ba-red); color: #fff; }
 .bossai .ba-t-p2 { background: var(--ba-blue); }
