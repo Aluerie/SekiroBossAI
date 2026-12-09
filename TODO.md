@@ -22,6 +22,17 @@ Enshin → Juzou 1 and Longswordsman → Seven Spears 1 share the miniboss start
 - [ ] In game, stand where each fight starts and set a Position split there in SoulSplitter (Edit Splits → Settings → `start: juzou_1` / `start: spears_1`). Note the coordinates.
 - [ ] Add a position column to `routing/data/roster.csv` and let `route.py` write Position splits for start flags that would misfire.
 
+## 🧮 Routing items
+
+Teach `routing/route.py` the item supply, so a route that runs out of Confetti or Gachiin's Sugar pays for the pick-ups or the backtracking.
+
+- [ ] Confetti: 2 per Headless, 2 per Shichimen, none for O'Rin (her barrier only slows HP damage, and she dies to posture). Never on Demon of Hatred, who has no barrier. Supply: pick-ups, and the merchant after True Monk at 300 each.
+- [ ] Gachiin's Sugar needed: Elite 1 stealth deathblow (with both stealth skills), Gun Fort (1–2), Shirahagi's gunner, Mibu nightjars in the evening (2 spots), Juzou 2, Seven Spears 2, Yashariku, Shigekichi.
+- [ ] Gachiin's Sugar to save time: Ogre deathblow, Middle Hirata Skip for Enshin (can fail and need a retry), Matsumoto, Front Dojo skip before Genichiro and again for Owl, Folding Screen Monkeys, Shirafuji's first phase, the way to Shizu without Lake Skip. Measure how many seconds each saves.
+- [ ] Gachiin's Sugar unsure: Tokujiro, Masanaga 1 (the dogs), Seven Spears 1.
+- [ ] Gachiin's Spiritfall after killing Gachiin replaces the pick-ups, which may make Gachiin the best Headless to choose.
+- [ ] Check the walking lines in `routing/data/lines.csv` and the guessed walks in it (Ogre → Gyoubu 120 s, Tenzen → Gyoubu 90 s), and the order inside Mibu.
+
 ## 🤝 CONTRIBUTING.md
 
 Write a solid `CONTRIBUTING.md` so other people can help:
