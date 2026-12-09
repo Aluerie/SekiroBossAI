@@ -28,6 +28,12 @@ SLOT = r"(\d+|[A-Za-z_]\w*)"
 NUM_SET = re.compile(rf"(?:\b\w+:SetNumber|:TimingSetNumber)\({SLOT}, ")
 NUM_GET = re.compile(rf"\b\w+:GetNumber\({SLOT}\)")
 TIM_SET = re.compile(rf"(?:\b\w+:SetTimer|:TimingSetTimer)\({SLOT}, ")
+TIMER_SET = re.compile(rf"(?:\b\w+:SetTimer|:TimingSetTimer)\({SLOT}, ([\d.]+)")
+# A block that runs while a timer is still going: what it zeroes is locked until the timer ends.
+TIMER_LOCK = re.compile(
+    rf"^\s*if (?:not \w+:IsFinishTimer\({SLOT}\)|\w+:IsFinishTimer\({SLOT}\) == false)(?: or .*)? then\s*$"
+)
+WEIGHT_ANY = re.compile(r"probabilities\[(\d+)\] = (?!SetCoolTime)(.+?)\s*$")
 TIM_GET = re.compile(rf"\b\w+:(?:IsFinishTimer|GetTimer)\({SLOT}\)")
 CONST = re.compile(r"^(?:local )?([A-Za-z_]\w*) = (-?\d+)\s*$")
 HAS = re.compile(r"ai:HasSpecialEffectId\((TARGET_\w+), (\d+)\)")
@@ -307,9 +313,63 @@ class Reference:
         return f"{self.label(aid)} ({cond})" if cond else self.label(aid)
 
     def players(self, aid):
-        """The act functions that play an animation, in script order."""
-        acts = (name for name, _, _ in self.s.funcs if re.fullmatch(r"(Act|Kengeki)\d+", name))
-        return [name for name in acts if aid in self.anims_of(name)]
+        """The functions that play an animation, in script order: acts (following their calls) and any other
+        function that plays it itself, such as an Interrupt. An act nothing registers or calls doesn't count."""
+        used = {fn for table in self.acts.values() for fn in table.values()}
+        used |= {m[1] for _, m in self.s.find(CALL)}
+        out = []
+        for name, _, _ in self.s.funcs:
+            act = re.fullmatch(r"(Act|Kengeki)\d+", name)
+            if act and name not in used:
+                continue
+            if aid in (self.anims_of(name) if act else self.own_anims(name)):
+                out.append(name)
+        return out
+
+    def timer_locks(self, name):
+        """{act index: [(timer slot, line)]} for every weight a running timer sets to 0 in a function."""
+        body = self.s.body(name)
+        out = defaultdict(list)
+        for k, (n, line) in enumerate(body):
+            m = TIMER_LOCK.match(line)
+            if not m:
+                continue
+            for _, inner in body[k + 1 :]:
+                if inner.strip() and indent(inner) <= indent(line):
+                    break
+                z = re.match(r"\s*probabilities\[(\d+)\] = 0\s*$", inner)
+                if z:
+                    out[int(z[1])].append((m[1] or m[2], n))
+        return out
+
+    def alone(self, name, n, i):
+        """Whether the weight set on line n is the only one in its roll: no other act gets a weight on any line
+        that can run together with it. Sibling branches of each if around it can't, everything else might."""
+        body = self.s.body(name)
+        pos = next(k for k, (ln, _) in enumerate(body) if ln == n)
+        excluded = set()
+        k, depth = pos, indent(body[pos][1])
+        while True:
+            # The header of the block holding line k: the nearest line above it that is less indented.
+            h = next((j for j in range(k - 1, -1, -1) if body[j][1].strip() and indent(body[j][1]) < depth), None)
+            if h is None:
+                break
+            head, level = body[h][1].strip(), indent(body[h][1])
+            if re.match(r"(if|elseif|else)\b", head):
+                start = h
+                while not re.match(r"if\b", body[start][1].strip()):
+                    start = next(j for j in range(start - 1, -1, -1) if indent(body[j][1]) == level)
+                end = next(
+                    j for j in range(h + 1, len(body)) if indent(body[j][1]) == level and body[j][1].strip() == "end"
+                )
+                branch_end = next(j for j in range(h + 1, len(body)) if indent(body[j][1]) == level)
+                excluded |= {body[j][0] for j in range(start, end + 1) if not h <= j < branch_end}
+            k, depth = h, level
+        for ln, line in body:
+            m = WEIGHT_ANY.search(line)
+            if m and ln not in excluded and int(m[1]) != i and m[2] != "0":
+                return False
+        return True
 
     def pick_group(self):
         """The animation group the script plays: the one holding the most of the animation ids it names
@@ -342,9 +402,15 @@ class Reference:
     def act_table(self, reg, table):
         s = self.s
         weights, zeroed, cool = defaultdict(list), defaultdict(list), defaultdict(list)
+        weight_lines = defaultdict(list)  # index -> [(line, value as written)]
         for n, m in s.find(WEIGHT, reg):
             i, v = int(m[1]), m[2]
             (zeroed if v == "0" else weights)[i].append(f"{v} (L{n})")
+            weight_lines[i].append((n, v))
+        locks = self.timer_locks(reg)
+        timer_sets = defaultdict(list)
+        for n, m in s.find(TIMER_SET):
+            timer_sets[m[1]].append(f"{m[2]} s in {s.owner(n)}")
         for n, m in s.find(COOL, reg):
             cool[int(m[1])].append((n, m))
         calls = defaultdict(list)
@@ -382,12 +448,22 @@ class Reference:
                     notes.append(
                         f"also cools down after {self.label(aid)} ({cell(f'`{f}`' for f in others)})"
                         if others
-                        else f"cooldown is on {self.label(aid)}, which no act plays"
+                        # Movement goals play walk, run and step animations (a5xxx) without naming them.
+                        else f"cooldown is on {self.label(aid)}, which no subgoal plays (movement may)"
+                        if aid % 10000 >= 5000
+                        else f"cooldown is on {self.label(aid)}, which the script never plays"
                     )
                 if int(m[4]) != i:
                     slip = f"cooldown reads probabilities[{m[4]}]"
                     notes.append(f"**{slip}, so its weight is replaced**" if weights[i] else slip)
             cd = "; ".join(cds)
+            for t, n in locks.get(i, []):
+                notes.append(f"hard while timer {t} runs (L{n}; {cell(timer_sets.get(t, ['never set']))})")
+            if any(m[5].strip() == "1" for _, m in cool[i]):
+                alone = [n for n, v in weight_lines[i] if v != "0" and self.alone(reg, n, i)]
+                if alone:
+                    where = cell(f"L{n}" for n in alone)
+                    notes.append(f"alone in its roll at {where}, so its soft cooldown can't hold it back there")
             if zeroed[i]:
                 notes.append("set to 0 at " + cell(z.split("(")[1].rstrip(")") for z in zeroed[i]))
             lines = f"{span[0]}–{span[1]}" if span else ""

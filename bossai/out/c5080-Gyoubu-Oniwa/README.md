@@ -63,7 +63,7 @@ Plays animation group `a000_`.
 |---|---|---|---|---|---|---|
 | 1 | `Act01` | 223–244 | a3000 | 50 (L101) | a3000, 5 s, soft (L148) |  |
 | 2 | `Act02` | 245–254 | a3070 | 100 (L102) | a3070, 5 s, soft (L149) |  |
-| 3 | `Act03` | 255–274 | a3024 (≤3.5 m), a3082 (≤3 m), a3083 (≤5 m), a3084 | 60 (L77), 5 (L83) | a3024, 5 s, soft (L150) |  |
+| 3 | `Act03` | 255–274 | a3024 (≤3.5 m), a3082 (≤3 m), a3083 (≤5 m), a3084 | 60 (L77), 5 (L83) | a3024, 5 s, soft (L150) | alone in its roll at L83, so its soft cooldown can't hold it back there |
 | 4 | `Act04` | 275–290 | a3003 | 100 (L118), 100 (L129) |  |  |
 | 5 | `Act05` | 291–308 | a3004 |  |  | never weighted, never called |
 | 6 | `Act06` | 309–337 | a3030, a3032, a3033 |  |  | never weighted, never called |
@@ -75,7 +75,7 @@ Plays animation group `a000_`.
 | 13 | `Act13` | 452–455 | a3089 | 50 (L110), 100 (L126) | a3089, 20 s, soft (L156) |  |
 | 14 | `Act14` | 456–489 | a3030, a3032, a3033, a3015, a3016, a3017 |  | a3015, 20 s, soft (L157) | never weighted, never called |
 | 15 | `Act15` | 490–507 | a3018 |  |  | never weighted, never called |
-| 16 | `Act16` | 508–514 | a3001 | 100 (L127) | a3023, 5 s, soft (L158) | cooldown is on a3023, which no act plays |
+| 16 | `Act16` | 508–514 | a3001 | 100 (L127) | a3023, 5 s, soft (L158) | cooldown is on a3023, which the script never plays |
 | 17 | `Act17` | 515–536 | a3030, a3005 |  |  | never weighted; called from Interrupt L1033 |
 | 18 | `Act18` | 537–546 | a3024 |  | a3025, 5 s, soft (L159) | never weighted; called from Interrupt L1041; also cools down after a3025 (`Kengeki12`) |
 | 19 | `Act19` | 547–555 | a3026 |  | a3026, 3 s, soft (L160) | never weighted, never called |
@@ -84,17 +84,17 @@ Plays animation group `a000_`.
 | 22 | `Act22` | 574–583 | a3030 | 100 (L55) |  |  |
 | 23 | `Act23` | 889–922 |  |  |  | never weighted, never called |
 | 24 | `Act24` | 923–943 | a5211 |  |  | never weighted, never called |
-| 25 | `Act25` | 944–967 | a3041, a3042, a3015, a3016, a3021, a3017 | 120 (L79) | a5010, 45 s, soft (L161) | cooldown is on a5010, which no act plays; set to 0 at L76, L136 |
+| 25 | `Act25` | 944–967 | a3041, a3042, a3015, a3016, a3021, a3017 | 120 (L79) | a5010, 45 s, soft (L161) | cooldown is on a5010, which no subgoal plays (movement may); hard while timer 10 runs (L135; 75 s in Interrupt); set to 0 at L76, L136 |
 | 26 | `Act26` | 968–973 |  |  |  | never weighted, never called |
 | 27 | `Act27` | 974–1001 |  |  |  | never weighted, never called |
 | 28 | `Act28` | 1002–1017 |  | 100 (L60) |  |  |
-| 30 | `Act30` | 584–616 | a3032, a3033, a3014, a3030 | 100 (L63), 100 (L65), 40 (L70), 1 (L85), 1 (L95), 50 (L115), 50 (L122) | a5010, 5 s, soft (L162) | cooldown is on a5010, which no act plays |
+| 30 | `Act30` | 584–616 | a3032, a3033, a3014, a3030 | 100 (L63), 100 (L65), 40 (L70), 1 (L85), 1 (L95), 50 (L115), 50 (L122) | a5010, 5 s, soft (L162) | cooldown is on a5010, which no subgoal plays (movement may); alone in its roll at L63, so its soft cooldown can't hold it back there |
 | 31 | `Act31` | 617–631 | a3030, a3032, a3033 | 60 (L72) | a3032, 15 s, soft (L163); a3033, 15 s, soft (L164) |  |
 | 32 | `Act32` | 632–638 | a3031 | 100 (L58) |  |  |
 | 33 | `Act33` | 639–653 | a3030, a3032, a3033 | 100 (L66), 5 (L86), 5 (L96), 20 (L116), 20 (L123), 20 (L133) |  |  |
 | 34 | `Act34` | 654–685 | a3030, a3040 | 100 (L53) |  |  |
 | 35 | `Act35` | 686–694 | a3029, a3066 | 50 (L103) | a3029, 8 s, soft (L165) |  |
-| 36 | `Act36` | 695–709 | a3064, a3032, a3033 |  | a3064, 20 s, soft (L166) | never weighted, never called; set to 0 at L139 |
+| 36 | `Act36` | 695–709 | a3064, a3032, a3033 |  | a3064, 20 s, soft (L166) | never weighted, never called; hard while timer 3 runs (L138; 25 s in Act32, 25 s in Interrupt); set to 0 at L139 |
 | 37 | `Act37` | 710–719 | a3082, a3083, a3084 | 150 (L104) | a3084, `ai:GetRandam_Int(8, 20)` s, soft (L167) |  |
 | 38 | `Act38` | 720–728 | a3085, a3045 |  |  | never weighted, never called |
 | 39 | `Act39` | 729–735 |  |  |  | never weighted, never called |
@@ -115,14 +115,14 @@ Plays animation group `a000_`.
 |---|---|---|---|---|---|---|
 | 1 | `Kengeki01` | 1267–1272 | a3060 |  | a3060, 10 s, soft (L1206) | never weighted, never called |
 | 2 | `Kengeki02` | 1273–1278 | a3061 |  | a3061, 10 s, soft (L1207) | never weighted, never called |
-| 3 | `Kengeki03` | 1279–1285 | a3070 | 100 (L1178), 100 (L1186) | a3062, 30 s, soft (L1208) | cooldown is on a3062, which no act plays |
+| 3 | `Kengeki03` | 1279–1285 | a3070 | 100 (L1178), 100 (L1186) | a3062, 30 s, soft (L1208) | cooldown is on a3062, which the script never plays |
 | 4 | `Kengeki04` | 1286–1291 | a3063 |  | a3063, 10 s, soft (L1209) | never weighted, never called |
-| 5 | `Kengeki05` | 1292–1297 | a3004 |  | a3065, 10 s, soft (L1210) | never weighted, never called; cooldown is on a3065, which no act plays |
+| 5 | `Kengeki05` | 1292–1297 | a3004 |  | a3065, 10 s, soft (L1210) | never weighted, never called; cooldown is on a3065, which the script never plays |
 | 6 | `Kengeki06` | 1298–1303 | a3066 |  | a3066, 10 s, soft (L1211) | never weighted, never called |
 | 7 | `Kengeki07` | 1304–1309 | a3067 |  | a3067, 10 s, soft (L1212) | never weighted, never called |
 | 8 | `Kengeki08` | 1310–1319 | a3068, a3046 |  | a3068, 10 s, soft (L1213) | never weighted, never called |
 | 9 | `Kengeki09` | 1320–1326 | a3050 |  | a3050, 40 s, soft (L1214) | never weighted, never called |
-| 10 | `Kengeki10` | 1327–1338 | a3064 | 200 (L1194) | a3006, 40 s, soft (L1215) | also cools down after a3006 (`Act07`) |
+| 10 | `Kengeki10` | 1327–1338 | a3064 | 200 (L1194) | a3006, 40 s, soft (L1215) | cooldown is on a3006, which the script never plays; alone in its roll at L1194, so its soft cooldown can't hold it back there |
 | 11 | `Kengeki11` | 1339–1345 | a3069, a3000 |  | a3069, 10 s, soft (L1216) | never weighted, never called |
 | 12 | `Kengeki12` | 1346–1351 | a3025 |  | a3025, 10 s, soft (L1217) | never weighted, never called |
 | 13 | `Kengeki13` | 1352–1357 | a3070 |  | a3070, 30 s, soft (L1218) | never weighted, never called |

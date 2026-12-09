@@ -72,14 +72,14 @@ Plays animation group `a000_`.
 | # | Function | Lines | Animations | Weights | Cooldown | Notes |
 |---|---|---|---|---|---|---|
 | 1 | `Act01` | 221–250 | a3000 (≤3 m, in front), a3001 (≤2.9 m, in front), a3002 (≤2.9 m, in front), a3003, a3001 (≤3.5 m, in front), a3010 (≤5 m, in front), a3025 | 1 (L46), 1 (L49), 5 (L76), 5 (L85), 5 (L118) | a3000, 15 s, soft (L159) |  |
-| 2 | `Act02` | 251–266 | a3004 | 10 (L86), 5 (L119) | a3004, 15 s, soft (L160) | set to 0 at L109 |
-| 3 | `Act03` | 267–286 | a3005 | 5 (L87), 5 (L121) | a3005, 15 s, soft (L161) | set to 0 at L105 |
+| 2 | `Act02` | 251–266 | a3004 | 10 (L86), 5 (L119) | a3004, 15 s, soft (L160) | hard while timer 1 runs (L108; 10 s in Kengeki30, 10 s in Kengeki31); set to 0 at L109 |
+| 3 | `Act03` | 267–286 | a3005 | 5 (L87), 5 (L121) | a3005, 15 s, soft (L161) | hard while timer 0 runs (L104; 7 s in Act03, 5 s in Act06); set to 0 at L105 |
 | 4 | | | |  | | a cooldown for a number no act has |
 | 5 | `Act05` | 287–302 | a3007 |  | a3007, 15 s, soft (L163) | never weighted, never called |
 | 6 | `Act06` | 303–319 | a3016 | 5 (L68), 5 (L77), 1 (L106) | a3016, 15 s, soft (L164) | set to 0 at L60 |
 | 7 | `Act07` | 320–335 | a3020 |  | a3020, 15 s, soft (L165) | never weighted, never called |
 | 8 | `Act08` | 336–351 | a3021 |  | a3021, 15 s, soft (L166) | never weighted, never called |
-| 9 | `Act09` | 352–374 | a3040 (≤4 m, in front), a3041 (in front), a3086, a3067 | 30 (L71), 15 (L78), 300 (L91) | a3092, 15 s, soft (L167) | cooldown is on a3092, which no act plays; set to 0 at L120, L136, L141 |
+| 9 | `Act09` | 352–374 | a3040 (≤4 m, in front), a3041 (in front), a3086, a3067 | 30 (L71), 15 (L78), 300 (L91) | a3092, 15 s, soft (L167) | also cools down after a3092 (`Interrupt`); hard while timer 8 runs (L135; 15 s in Act15, 15 s in Act40, 15 s in Act41, 15 s in Act48, 8 s in Kengeki22, 15 s in Kengeki22); hard while timer 6 runs (L140; 20 s in Act09, 50 s in Interrupt, 50 s in Kengeki40); set to 0 at L120, L136, L141 |
 | 10 | `Act10` | 375–391 | a3006 | 10 (L69), 30 (L122) | a3006, 15 s, soft (L168) |  |
 | 11 | `Act11` | 392–403 | a3021 |  | a3037, 15 s, soft (L169) | never weighted, never called; also cools down after a3037 (`Act12`, `Kengeki34`) |
 | 12 | `Act12` | 404–416 | a3037 (≤6 m, in front), a3021 |  |  | never weighted, never called |
@@ -87,14 +87,14 @@ Plays animation group `a000_`.
 | 14 | | | |  | | a cooldown for a number no act has |
 | 15 | `Act15` | 425–446 | a3014 (≤6.5 m, in front), a3087, a3015 | 5 (L61), 75 (L65), 75 (L73) | a3014, 8 s, soft (L171) | set to 0 at L123 |
 | 16 | `Act16` | 447–464 | a3022 |  |  | never weighted, never called |
-| 17 | `Act17` | 465–471 | a3039 | 30 (L88) | a3039, 15 s, soft (L172) | set to 0 at L115, L131 |
-| 18 | `Act18` | 472–487 | a3043 | 30 (L62), 30 (L70), 30 (L79), 1000000000000 (L98) | a3042, 15 s, soft (L173) | also cools down after a3042 (`Act19`, `Kengeki45`); set to 0 at L116, L132 |
-| 19 | `Act19` | 488–504 | a3042 | 20 (L80), 30 (L89), 30 (L127) | a3043, 15 s, soft (L174) | also cools down after a3043 (`Act18`, `Kengeki09`, `Kengeki32`, `Kengeki47`); set to 0 at L133 |
+| 17 | `Act17` | 465–471 | a3039 | 30 (L88) | a3039, 15 s, soft (L172) | hard while timer 4 runs (L130; 15 s in Act13, 15 s in Act17, 15 s in Act18, 15 s in Act19, 10 s in Kengeki46, 10 s in Kengeki47); set to 0 at L115, L131 |
+| 18 | `Act18` | 472–487 | a3043 | 30 (L62), 30 (L70), 30 (L79), 1000000000000 (L98) | a3042, 15 s, soft (L173) | also cools down after a3042 (`Act19`, `Kengeki45`); hard while timer 4 runs (L130; 15 s in Act13, 15 s in Act17, 15 s in Act18, 15 s in Act19, 10 s in Kengeki46, 10 s in Kengeki47); set to 0 at L116, L132 |
+| 19 | `Act19` | 488–504 | a3042 | 20 (L80), 30 (L89), 30 (L127) | a3043, 15 s, soft (L174) | also cools down after a3043 (`Act18`, `Kengeki09`, `Kengeki32`); hard while timer 4 runs (L130; 15 s in Act13, 15 s in Act17, 15 s in Act18, 15 s in Act19, 10 s in Kengeki46, 10 s in Kengeki47); set to 0 at L133 |
 | 20 | `Act20` | 505–520 | a3008 | 30000 (L48), 30 (L58), 30 (L63) | a3008, 15 s, soft (L175) | set to 0 at L117 |
 | 21 | `Act21` | 539–546 |  | 1 (L37), 100 (L40), 10 (L53) |  |  |
 | 22 | `Act22` | 547–567 | a5202, a5203 | 100 (L54) |  | set to 0 at L144 |
 | 23 | `Act23` | 568–599 |  | 6000 (L101) |  | set to 0 at L147, L156 |
-| 24 | `Act24` | 600–617 | a5201 |  |  | never weighted, never called; set to 0 at L112, L150, L157 |
+| 24 | `Act24` | 600–617 | a5201 |  |  | never weighted, never called; hard while timer 3 runs (L111; 10 s in Act10, 30 s in Act24, 6 s in Damaged, 30 s in Kengeki02); set to 0 at L112, L150, L157 |
 | 25 | `Act25` | 618–630 |  |  |  | never weighted, never called; set to 0 at L153 |
 | 26 | `Act26` | 631–636 |  |  |  | never weighted, never called |
 | 27 | `Act27` | 637–653 |  | 100 (L56) |  |  |
@@ -102,8 +102,8 @@ Plays animation group `a000_`.
 | 30 | `Act30` | 690–706 | a3008 (in front), a3009 |  |  | never weighted, never called |
 | 31 | `Act31` | 521–538 | a3003 (in front), a3045 |  |  | never weighted, never called |
 | 34 | `Act34` | 672–689 | a3007 (in front), a3011 |  | a3007, 15 s, soft (L176) | never weighted, never called |
-| 40 | `Act40` | 707–722 | a3085 | 100000 (L45) | a3085, 15 s, soft (L177) | set to 0 at L137 |
-| 41 | `Act41` | 723–741 | a3003 (in front), a3045 (in front), a3085 | 75 (L82), 75 (L94) | a3003, 8 s, soft (L178) | set to 0 at L124, L138 |
+| 40 | `Act40` | 707–722 | a3085 | 100000 (L45) | a3085, 15 s, soft (L177) | hard while timer 8 runs (L135; 15 s in Act15, 15 s in Act40, 15 s in Act41, 15 s in Act48, 8 s in Kengeki22, 15 s in Kengeki22); set to 0 at L137 |
+| 41 | `Act41` | 723–741 | a3003 (in front), a3045 (in front), a3085 | 75 (L82), 75 (L94) | a3003, 8 s, soft (L178) | hard while timer 8 runs (L135; 15 s in Act15, 15 s in Act40, 15 s in Act41, 15 s in Act48, 8 s in Kengeki22, 15 s in Kengeki22); set to 0 at L124, L138 |
 | 42 | `Act42` | 742–759 | a3014 (in front), a3085 |  |  | never weighted, never called |
 | 43 | `Act43` | 760–777 | a3036 (in front), a3085 |  |  | never weighted, never called |
 | 44 | `Act44` | 778–795 | a3008 (in front), a3085 |  |  | never weighted, never called |
@@ -126,7 +126,7 @@ Plays animation group `a000_`.
 | 13 | `Kengeki13` | 1298–1302 | a3075 |  | a3075, 8 s, soft (L1208) | never weighted, never called |
 | 14 | `Kengeki14` | 1303–1307 | a3076 | 50 (L1109), 50 (L1144), 50 (L1174) | a3076, 8 s, soft (L1209) |  |
 | 15 | `Kengeki15` | 1308–1333 | a3031 (in front), a3019 (in front), a3029, a3036 | 30 (L1082), 10 (L1133), 10 (L1161) | a3031, 15 s, soft (L1210) | set to 0 at L1059 |
-| 17 | `Kengeki17` | 1334–1338 | a3076 | 100 (L1114) | a3071, 8 s, soft (L1211) | cooldown is on a3071, which no act plays |
+| 17 | `Kengeki17` | 1334–1338 | a3076 | 100 (L1114) | a3071, 8 s, soft (L1211) | cooldown is on a3071, which the script never plays |
 | 18 | `Kengeki18` | 1339–1343 | a3004 |  | a3004, 8 s, soft (L1212) | never weighted, never called |
 | 20 | `Kengeki20` | 1344–1367 | a5202 (in front), a3007 | 10 (L1056), 10 (L1079), 20 (L1126), 50 (L1140), 20 (L1155), 50 (L1169) | a5202, 15 s, soft (L1213) | set to 0 at L1181 |
 | 21 | `Kengeki21` | 1368–1372 | a3010 |  |  | never weighted, never called |
@@ -141,12 +141,12 @@ Plays animation group `a000_`.
 | 37 | `Kengeki37` |  |  |  |  | `Kengeki37` is not defined, never weighted |
 | 38 | `Kengeki38` | 1432–1447 | a3030 (in front), a3067, a3025, a3032 | 5 (L1058), 5 (L1081), 50 (L1115), 50 (L1119), 30 (L1128), 30 (L1156) | a3030, 8 s, soft (L1221) |  |
 | 39 | `Kengeki39` | 1448–1458 | a3034 (in front), a3036 (in front), a3015 | 10 (L1132), 10 (L1160) | a3034, 15 s, soft (L1222) |  |
-| 40 | `Kengeki40` | 1459–1464 | a3028 | 50 (L1200) | a3028, 15 s, soft (L1223) | set to 0 at L1198 |
+| 40 | `Kengeki40` | 1459–1464 | a3028 | 50 (L1200) | a3028, 15 s, soft (L1223) | hard while timer 6 runs (L1197; 20 s in Act09, 50 s in Interrupt, 50 s in Kengeki40); set to 0 at L1198 |
 | 41 | `Kengeki41` | 1465–1469 | a3020 |  | a3020, 15 s, soft (L1224) | never weighted, never called |
 | 43 | `Kengeki43` | 1470–1475 | a3062 | 10 (L1129), 10 (L1158) | a3062, 15 s, soft (L1225) |  |
 | 44 | `Kengeki44` | 1476–1481 | a3067 | 10 (L1130), 10 (L1159) | a3067, 15 s, soft (L1226) |  |
-| 45 | `Kengeki45` | 1482–1487 | a3042 | 60 (L1052), 60 (L1075) | a3032, 15 s, soft (L1227) | also cools down after a3032 (`Kengeki38`); set to 0 at L1184, L1190 |
-| 46 | `Kengeki46` | 1488–1501 | a3039 | 60 (L1053), 60 (L1060), 60 (L1076), 60 (L1083), 60 (L1131), 60 (L1162), 100 (L1170) | a3039, 15 s, soft (L1228) | set to 0 at L1185, L1191 |
+| 45 | `Kengeki45` | 1482–1487 | a3042 | 60 (L1052), 60 (L1075) | a3032, 15 s, soft (L1227) | also cools down after a3032 (`Kengeki38`); hard while timer 4 runs (L1183; 15 s in Act13, 15 s in Act17, 15 s in Act18, 15 s in Act19, 10 s in Kengeki46, 10 s in Kengeki47); set to 0 at L1184, L1190 |
+| 46 | `Kengeki46` | 1488–1501 | a3039 | 60 (L1053), 60 (L1060), 60 (L1076), 60 (L1083), 60 (L1131), 60 (L1162), 100 (L1170) | a3039, 15 s, soft (L1228) | hard while timer 4 runs (L1183; 15 s in Act13, 15 s in Act17, 15 s in Act18, 15 s in Act19, 10 s in Kengeki46, 10 s in Kengeki47); set to 0 at L1185, L1191 |
 | 50 | `NoAction` | 1507–1510 |  | 1 (L1051), 1 (L1074), 10 (L1122), 100 (L1146), 10 (L1151), 100 (L1176) |  |  |
 
 #### 📡 Signals from animations

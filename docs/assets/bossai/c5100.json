@@ -29,7 +29,7 @@
   "A6": {
    "n": "a3018 (no hit)",
    "m": "a3018",
-   "cd": "30 s",
+   "cd": "hard 30 s",
    "d": "No hitbox in its timeline; 10.1 s long. From 1.23 to 2.90 s you can grapple to the sword in his neck (3510050). Not below 60% HP, and not within 30 s of the last a3018."
   },
   "A7": {
@@ -93,6 +93,7 @@
   "A36": {
    "n": "Side spin \u2192 drumming",
    "m": "a5202 / a5203, then a3022 / a3023",
+   "cd": "hard 25 s after it, A29, A30, A33 or A34; 3 s after A42",
    "d": "Spins to a side with room, then drums forward at you (a3022) if you're 10 m+ away and a coin flip says so, otherwise drums back (a3023). Two small hits at 0.53 s (48 each). Then no A36 or A42 for 25 s."
   },
   "A39": {
@@ -104,6 +105,7 @@
   "A42": {
    "n": "Side spin",
    "m": "a5202 / a5203",
+   "cd": "hard 25 s after it, A29, A30, A33 or A34; 3 s after A42",
    "mv": 1,
    "d": "Spins away to a side with room. Then no A36 or A42 for 3 s."
   },
@@ -198,7 +200,7 @@
   "SA9": {
    "n": "Writhing",
    "m": "a3015",
-   "cd": "8 s",
+   "cd": "8 s; also after SK6",
    "t": [
     "rc"
    ],
@@ -340,7 +342,7 @@
   "SK6": {
    "n": "Writhing",
    "m": "a3066",
-   "cd": "8 s",
+   "cd": "8 s; also after SA9, SA40",
    "t": [
     "k",
     "rc"

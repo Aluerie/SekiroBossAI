@@ -44,7 +44,7 @@
    "n": "Right sweep → perilous thrust",
    "m": "a3013 → a3003",
    "d": "A right sweep (0.70 s), then A light cut (0.30 s), then a perilous thrust at 1.43 s.",
-   "cd": "15 s",
+   "cd": "15 s; also after K9",
    "t": [
     "peril",
     "rc"
@@ -78,6 +78,7 @@
   "A22": {
    "n": "Side-step back",
    "m": "a5202 / a5203",
+   "cd": "hard 8 s after it, 30 s after A30",
    "d": "Steps back diagonally, away from the side you are on. His next action is A23.",
    "mv": 1
   },
@@ -106,7 +107,7 @@
    "n": "Right sweep",
    "m": "a3070",
    "d": "A sweep straight out of his weak deflect (0.43 s).",
-   "cd": "8 s",
+   "cd": "8 s after K9 (set on a3071), not after itself",
    "t": [
     "k",
     "rc"
@@ -267,7 +268,7 @@
    "n": "Body slash → strong iai",
    "m": "a3009 → a3044",
    "d": "The body slash, then a strong horizontal iai (2.27 s).",
-   "cd": "12 s, and off for 30 s after A2",
+   "cd": "12 s; hard 30 s after A2, 15 s after K5 or K30",
    "t": [
     "k"
    ]
@@ -276,7 +277,7 @@
    "n": "Helmet splitter",
    "m": "a3011",
    "d": "A heavy overhead (1.50 s, 112 damage) with follow-ups (see interrupts).",
-   "cd": "12 s, and off for 30 s after A2",
+   "cd": "12 s; hard 30 s after A2, 15 s after K5 or K30",
    "t": [
     "k",
     "rc"
@@ -372,7 +373,7 @@
    "n": "Sword and spear",
    "m": "a3013 → a3009 or a3021",
    "d": "A cut (0.77 s) and a spear blow (1.43 s), then the jumping spear strike (65%) or the spear rush with the perilous thrust (35%).",
-   "cd": "20 s",
+   "cd": "20 s; hard 7 s after the a3013 interrupt",
    "t": [
     "rc"
    ]
@@ -409,7 +410,7 @@
    "n": "Pistol volley",
    "m": "a3023",
    "d": "Runs to 13.5 m and fires four shots (0.83–1.53 s).",
-   "cd": "20 s after any pistol volley"
+   "cd": "hard 20 s after any pistol volley"
   },
   "SA21": {
    "n": "Turn",
@@ -468,7 +469,7 @@
    "n": "Slash → rush",
    "m": "a3002 → a3010",
    "d": "Walks to 4.5 m; a slash, then two quick hits.",
-   "cd": "15 s",
+   "cd": "15 s after SA1 or SA16 (set on a3000), not after itself",
    "t": [
     "k",
     "rc"
@@ -478,7 +479,7 @@
    "n": "Slash → spear blow",
    "m": "a3001 → a3003",
    "d": "A slash, then a spear blow (128 damage).",
-   "cd": "15 s",
+   "cd": "15 s after SA9 (set on a3012), not after itself",
    "t": [
     "k",
     "rc"
@@ -517,7 +518,7 @@
    "n": "Iai",
    "m": "a3031",
    "d": "A big iai cut at 2.37 s.",
-   "cd": "30 s",
+   "cd": "hard 30 s after it or SK11, 60 s after SA14",
    "t": [
     "k"
    ]
@@ -535,7 +536,7 @@
    "n": "Iai",
    "m": "a3032",
    "d": "A big iai cut at 2.37 s.",
-   "cd": "30 s",
+   "cd": "hard 30 s after it or SK8, 60 s after SA14",
    "t": [
     "k"
    ]

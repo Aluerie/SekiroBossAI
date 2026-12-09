@@ -56,7 +56,7 @@ Plays animation group `a000_`.
 
 | # | Function | Lines | Animations | Weights | Cooldown | Notes |
 |---|---|---|---|---|---|---|
-| 1 | `Act01` | 170–195 | a3000 (≤3.8 m, in front), a3001 (≤4.2 m, in front), a3002 | 150 (L42), 150 (L45), 100 (L61), 200 (L87), 100 (L98), 150 (L105) | a3000, 6 s, soft (L129) | set to 0 at L78 |
+| 1 | `Act01` | 170–195 | a3000 (≤3.8 m, in front), a3001 (≤4.2 m, in front), a3002 | 150 (L42), 150 (L45), 100 (L61), 200 (L87), 100 (L98), 150 (L105) | a3000, 6 s, soft (L129) | alone in its roll at L61, so its soft cooldown can't hold it back there; set to 0 at L78 |
 | 2 | `Act02` | 196–219 | a3034 | 200 (L75), 200 (L79) |  | set to 0 at L121 |
 | 3 | `Act03` | 220–239 | a3012, a3014 |  | a3011, 6 s, soft (L130) | never weighted, never called; also cools down after a3011 (`Act08`, `Act41`, `Kengeki01`, `Kengeki16`); set to 0 at L80, L88, L99, L106 |
 | 4 | `Act04` | 240–256 | a3003 (≤4.4 m, in front), a3004 | 200 (L89), 100 (L100), 100 (L107) | a3003, 6 s, soft (L131) | set to 0 at L81 |
@@ -64,7 +64,7 @@ Plays animation group `a000_`.
 | 6 | `Act06` |  |  |  | a3007, 10 s, soft (L133) | `Act06` is not defined, never weighted |
 | 7 | `Act07` | 257–277 | a5200, a3009 | 100 (L90) | a3009, 5 s, soft (L134) | set to 0 at L82, L101, L108 |
 | 8 | `Act08` | 278–305 | a3015 (≤2.3 m, in front), a3016 (≤2.3 m, in front), a3011, a3013 |  | a3015, 6 s, soft (L135); a3016, 6 s, soft (L136) | never weighted, never called; set to 0 at L83 |
-| 9 | `Act09` | 306–331 | a5213 (≤6.9 m, in front), a3017, a5212 (≤6.9 m, in front), a3009 | 100 (L72), 100 (L102), 150 (L109) | a3017, 10 s, soft (L137) | set to 0 at L84, L91, L113, L127 |
+| 9 | `Act09` | 306–331 | a5213 (≤6.9 m, in front), a3017, a5212 (≤6.9 m, in front), a3009 | 100 (L72), 100 (L102), 150 (L109) | a3017, 10 s, soft (L137) | hard while timer 0 runs (L126; 8 s in Act02, 8 s in Act29); set to 0 at L84, L91, L113, L127 |
 | 10 | `Act10` | 332–340 | a5212 (≤6.9 m, in front), a3009 | 100 (L103), 100 (L110) | a3009, 6 s, soft (L138) |  |
 | 21 | `Act21` | 341–346 |  | 1 (L28), 100 (L31), 100 (L65), 100 (L67), 100 (L69), 1 (L71) |  |  |
 | 22 | `Act22` |  |  |  |  | `Act22` is not defined, never weighted |
@@ -94,7 +94,7 @@ Plays animation group `a000_`.
 | 4 | `Kengeki04` | 797–801 | a3083 |  |  | never weighted, never called |
 | 5 | `Kengeki05` | 802–806 | a3087 |  |  | never weighted, never called |
 | 6 | `Kengeki06` | 807–811 | a3066 | 100 (L734) | a3066, 3 s, soft (L746) |  |
-| 7 | `Kengeki07` | 812–816 | a3062 | 100 (L728) | a3063, 3 s, soft (L747) | cooldown is on a3063, which no act plays |
+| 7 | `Kengeki07` | 812–816 | a3062 | 100 (L728) | a3063, 3 s, soft (L747) | cooldown is on a3063, which the script never plays |
 | 8 | `Kengeki08` |  |  |  |  | `Kengeki08` is not defined, never weighted |
 | 15 | `Kengeki15` | 817–827 | a5201, a3017 (in front), a3014 (≤2.6 m, in front), a3061 (≤2.6 m, in front), a3067 (≤2.6 m, in front), a3013 |  |  | never weighted, never called |
 | 16 | `Kengeki16` | 828–836 | a3061 (≤2.6 m, in front), a3019 (≤2.6 m, in front), a3012 (≤2.6 m, in front), a3067 (≤2.6 m, in front), a3011 |  |  | never weighted, never called |

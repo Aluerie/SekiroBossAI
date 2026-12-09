@@ -60,7 +60,7 @@ Plays animation group `a000_`.
 | 8 | `Act08` | 158–172 | a3011, a3010, a3006, a3040 | 100 (L28), 100 (L34) | a3006, 10 s, soft (L63) | set to 0 at L40, L46 |
 | 9 | `Act09` | 173–187 | a3011, a3010, a3007, a3040 | 100 (L29), 100 (L35) | a3007, 10 s, soft (L64) | set to 0 at L41, L47 |
 | 10 | `Act10` | 188–208 | a3040, a3046 | 500 (L51), 100 (L53) |  |  |
-| 11 | `Act11` | 209–216 | a3020, a3040 | 100 (L24) | a3020, 10 s, soft (L65) |  |
+| 11 | `Act11` | 209–216 | a3020, a3040 | 100 (L24) | a3020, 10 s, soft (L65) | alone in its roll at L24, so its soft cooldown can't hold it back there |
 | 12 | `Act12` | 217–231 | a3011, a3010, a3021, a3040 | 200 (L36), 200 (L42) | a3021, 10 s, soft (L66) | set to 0 at L30, L48 |
 | 13 | `Act13` | 232–239 | a3022, a3040 |  | a3022, 10 s, soft (L67) | never weighted, never called |
 | 14 | `Act14` | 240–247 | a3024, a3040 |  |  | never weighted, never called |
@@ -123,7 +123,7 @@ Plays animation group `a000_`.
 | 8 | `Act08` | 159–173 | a3011, a3010, a3006, a3040 | 100 (L28), 100 (L34) | a3006, 10 s, soft (L63) | set to 0 at L40, L46 |
 | 9 | `Act09` | 174–188 | a3011, a3010, a3007, a3040 | 100 (L29), 100 (L35) | a3007, 10 s, soft (L64) | set to 0 at L41, L47 |
 | 10 | `Act10` | 189–209 | a3040, a3046 | 500 (L51), 100 (L53) |  |  |
-| 11 | `Act11` | 210–217 | a3020, a3040 | 100 (L24) | a3020, 10 s, soft (L65) |  |
+| 11 | `Act11` | 210–217 | a3020, a3040 | 100 (L24) | a3020, 10 s, soft (L65) | alone in its roll at L24, so its soft cooldown can't hold it back there |
 | 12 | `Act12` | 218–232 | a3011, a3010, a3021, a3040 | 200 (L36), 200 (L42) | a3021, 10 s, soft (L66) | set to 0 at L30, L48 |
 | 13 | `Act13` | 233–240 | a3022, a3040 |  | a3022, 10 s, soft (L67) | never weighted, never called |
 | 14 | `Act14` | 241–248 | a3024, a3040 |  |  | never weighted, never called |

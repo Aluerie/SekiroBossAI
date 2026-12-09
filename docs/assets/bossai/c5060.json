@@ -15,7 +15,7 @@
   "A3": {
    "n": "Zigzag → low dive → charged downswing",
    "m": "a3023 / a3021 → a3024 → a3027",
-   "cd": "10 s",
+   "cd": "10 s; also after A17",
    "t": [
     "peril"
    ],
@@ -24,7 +24,7 @@
   "A4": {
    "n": "Front kick",
    "m": "a3005",
-   "cd": "4 s",
+   "cd": "4 s; 8 s after the a3006 / a3007 interrupts",
    "d": "Runs to 2.8 m. A kick at 0.47 s (1 damage, 30 posture). If it hits you, he follows up (see interrupts)."
   },
   "A6": {
@@ -36,7 +36,7 @@
   "A7": {
    "n": "Firecracker",
    "m": "a3010",
-   "cd": "15 s",
+   "cd": "15 s; also after K3",
    "d": "Firecrackers at 0.63 s (no damage). Not in his distance rolls: he only throws it when he takes a breather up close."
   },
   "A8": {
@@ -57,13 +57,13 @@
   "A10": {
    "n": "Firecracker → shuriken dash slash",
    "m": "a3010 → a3018",
-   "cd": "15 s",
+   "cd": "15 s; also after K3",
    "d": "Runs to 4.8 m. Firecrackers (0.63 s), then a shuriken (0.67 s) and a dashing multi-hit slash (1.13–1.43 s, 144, knockdown)."
   },
   "A11": {
    "n": "Zigzag → shuriken → jump slash / dash slash",
    "m": "a3021 → a3025 → a3003 / a3018",
-   "cd": "10 s",
+   "cd": "10 s; also after A1, A3, A17",
    "d": "A zigzag dash, a shuriken (0.80 s), then 60% the jumping forward-roll slash (a3003, 144), 40% the shuriken dash slash (a3018, 144)."
   },
   "A12": {
@@ -132,6 +132,7 @@
   "A30": {
    "n": "Side backstep",
    "m": "a5202 / a5203",
+   "cd": "5 s",
    "mv": 1,
    "d": "A backstep to the side. a5202 makes his next pick A11 (6.5 m+) or A3."
   },
@@ -262,7 +263,7 @@
   "K12": {
    "n": "Front kick",
    "m": "a3005",
-   "cd": "4 s",
+   "cd": "4 s; 8 s after the a3006 / a3007 interrupts",
    "t": [
     "k"
    ],
@@ -414,7 +415,7 @@
   "SA4": {
    "n": "Front kick",
    "m": "a3005",
-   "cd": "4 s",
+   "cd": "4 s; 12 s after the a3030 / a3007 interrupts",
    "d": "Walks to 2.8 m. A kick at 0.47 s (1 damage, 30 posture). If it hits you, he follows up (see interrupts). Not within 12 s of a3007 or the poison balls."
   },
   "SA6": {
@@ -434,18 +435,19 @@
   "SA9": {
    "n": "Curving rush → healing-block throw",
    "m": "a3015 → a3032 / a3063",
-   "cd": "5 s",
+   "cd": "5 s; also after SA11",
    "d": "Walks to 9 m. A rush slash curving left (0.83 s, 112), then he throws the healing-block powder (a3032, 0.63 s). If you are already blocked from healing, two quick cuts instead (a3063)."
   },
   "SA11": {
    "n": "Healing-block throw",
    "m": "a3031",
-   "cd": "5 s",
+   "cd": "5 s; also after SA9",
    "d": "Runs to about 5 m and throws the powder (0.63 s) that blocks your healing. Not while it's on you."
   },
   "SA14": {
    "n": "Posture recovery",
    "m": "a3045",
+   "cd": "30 s",
    "d": "For 3.27 s his hit reactions are swapped for 'recovering posture' ones (SpEffect 3506002). Only below 75% of his SP, once every 30 s."
   },
   "SA21": {
@@ -558,7 +560,7 @@
   "SK12": {
    "n": "Front kick",
    "m": "a3005",
-   "cd": "4 s",
+   "cd": "4 s; 12 s after the a3030 / a3007 interrupts",
    "t": [
     "k"
    ],

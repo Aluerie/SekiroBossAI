@@ -116,12 +116,14 @@
   "A24": {
    "n": "Backstep",
    "m": "a5201 (×2)",
+   "cd": "hard 10 s after it, A19, A20 or K41; 5–6 s after A25, A32, A40 or a hit; 3 s after K13",
    "mv": 1,
    "d": "One backstep, or two (half the time, with 6 m of room)."
   },
   "A25": {
    "n": "Back away",
    "m": "walk",
+   "cd": "hard 10 s after it, A19, A20 or K41; 5–6 s after A25, A32, A40 or a hit; 3 s after K13",
    "mv": 1,
    "d": "Walks back to 5–7 m from you for 2–4 s."
   },
@@ -151,13 +153,13 @@
   "A33": {
    "n": "Poison-hand combo",
    "m": "a3027 → a3028 → a3029",
-   "cd": "8 s",
+   "cd": "8 s; also after a3026 (A1, A4, A35)",
    "d": "Poison-hand strike (1.37 s), another if you are within 4.8 m (a3028, 0.53 s), then two knifehand strikes (a3029, 0.90 s and 1.20 s). 48 damage each, plus poison."
   },
   "A35": {
    "n": "Slash → poison-hand combo",
    "m": "a3026 → a3028 → a3029",
-   "cd": "8 s",
+   "cd": "8 s; also after A33",
    "d": "Like A33, but opens with a slash into the strike (a3026)."
   },
   "A37": {
@@ -185,13 +187,13 @@
   "A43": {
    "n": "Eats a candy",
    "m": "a5201 ×2 → a3045",
-   "cd": "8 s",
+   "cd": "hard 8 s",
    "d": "Two backsteps if you are within 3 m, then eats a candy (1.10 s): for the rest of the fight he deals ×1.3 damage and ×1.5 posture damage, but it costs him 20% of his HP."
   },
   "K2": {
    "n": "Roundhouse kick",
    "m": "a3058",
-   "cd": "3 s",
+   "cd": "3 s; also after A11",
    "t": [
     "k",
     "rc"
@@ -261,6 +263,7 @@
   "K11": {
    "n": "Upward kick → thrust kick",
    "m": "a3062 → a3008",
+   "cd": "2 s",
    "t": [
     "k",
     "peril",
@@ -335,6 +338,7 @@
   "K24": {
    "n": "Backstep",
    "m": "a5201 (×2)",
+   "cd": "hard 10 s after it, A19, A20 or K41; 5–6 s after A25, A32, A40 or a hit; 3 s after K13",
    "mv": 1,
    "t": [
     "k"

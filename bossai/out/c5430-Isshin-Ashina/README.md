@@ -70,7 +70,7 @@ Plays animation group `a000_`.
 | # | Function | Lines | Animations | Weights | Cooldown | Notes |
 |---|---|---|---|---|---|---|
 | 1 | `Act01` | 237–259 | a3000 (≤2.3 m, in front), a3001 (≤3.3 m, in front), a3002 | 1 (L98), 1 (L102), 100 (L112), 100 (L129) | a3000, 15 s, soft (L164) |  |
-| 2 | `Act02` | 260–276 | a3006 | 100 (L103) | a3006, 15 s, soft (L165); a3007, 15 s, soft (L166) | also cools down after a3007 (`Act05`, `Kengeki04`); set to 0 at L146 |
+| 2 | `Act02` | 260–276 | a3006 | 100 (L103) | a3006, 15 s, soft (L165); a3007, 15 s, soft (L166) | also cools down after a3007 (`Act05`, `Interrupt`, `Kengeki04`); set to 0 at L146 |
 | 3 | `Act03` | 277–302 | a3030, a3031, a3037 |  | a3037, 15 s, soft (L167) | never weighted, never called |
 | 4 | `Act04` | 303–323 | a3083 (≤5.5 m, in front), a3041 | 1 (L99), 100 (L113), 50 (L130) | a3083, 15 s, soft (L168) |  |
 | 5 | `Act05` | 324–327 | a3007 |  | a3007, 8 s, soft (L169) | never weighted, never called |
@@ -102,7 +102,7 @@ Plays animation group `a000_`.
 | 31 | `Act31` | 653–682 |  | 100 (L65) | a405012, 20 s, soft (L183) |  |
 | 32 | | | |  | | a cooldown for a number no act has |
 | 39 | `Act39` | 709–736 | a5201 |  |  | never weighted, never called |
-| 41 | `Act41` | 743–757 | a3084 | 200 (L106), 300 (L116) | a3104, 45 s, soft (L185) | also cools down after a3104 (`Act43`); set to 0 at L147 |
+| 41 | `Act41` | 743–757 | a3084 | 200 (L106), 300 (L116) | a3104, 45 s, soft (L185) | also cools down after a3104 (`Act43`, `Interrupt`); set to 0 at L147 |
 | 42 | `Act42` | 758–765 | a3032 | 100 (L54), 100 (L108), 100 (L121) | a3032, 30 s, soft (L186) |  |
 | 43 | `Act43` | 766–780 | a3104 |  |  | never weighted, never called |
 | 44 | `Act44` | 781–796 | a5201, a3034 (in front), a3035 | 100 (L109), 300 (L122), 300 (L136) | a3035, 15 s, soft (L187) |  |
@@ -135,7 +135,7 @@ Plays animation group `a000_`.
 | 17 | `Kengeki17` |  |  |  | a3009, 8 s, soft (L1209) | `Kengeki17` is not defined, never weighted |
 | 18 | `Kengeki18` |  |  |  |  | `Kengeki18` is not defined, never weighted |
 | 19 | `Kengeki19` |  |  |  |  | `Kengeki19` is not defined, never weighted |
-| 20 | `Kengeki20` | 1338–1342 | a3009 | 200 (L1116), 200 (L1137), 200 (L1150) | a5201, 15 s, soft (L1210) | also cools down after a5201 (`Act39`, `Act44`, `Kengeki08`, `Kengeki42`); set to 0 at L1181 |
+| 20 | `Kengeki20` | 1338–1342 | a3009 | 200 (L1116), 200 (L1137), 200 (L1150) | a5201, 15 s, soft (L1210) | also cools down after a5201 (`Act39`, `Act44`, `Parry`, `Kengeki08`, `Kengeki42`); set to 0 at L1181 |
 | 21 | `Kengeki21` |  |  |  | a3050, 15 s, soft (L1211) | `Kengeki21` is not defined, never weighted |
 | 22 | `Kengeki22` |  |  |  | a3044, 15 s, soft (L1212) | `Kengeki22` is not defined, never weighted; set to 0 at L1189 |
 | 23 | `Kengeki23` |  |  |  |  | `Kengeki23` is not defined, never weighted |

@@ -61,18 +61,18 @@ Plays animation group `a000_`.
 | 1 | `Act01` | 269–301 | a3000 (≤3.5 m, in front), a3001 (≤2.3 m, in front), a3013 (≤5.3 m, in front), a3017, a3001 (≤5.1 m, in front), a3023, a3024 | 300 (L120), 400 (L140) | a3000, 5 s, soft (L176) | set to 0 at L88, L104 |
 | 2 | `Act02` | 302–323 | a3004 (≤5.8 m, in front), a3048 |  |  | never weighted, never called |
 | 3 | `Act03` | 324–342 | a3023 (≤9.3 m, in front), a3021 (≤9.3 m, in front), a3024 (≤5.8 m, in front), a3027 | 100 (L76), 250 (L121), 200 (L141) | a3020, 10 s, soft (L177); a3021, 10 s, soft (L178); a3022, 10 s, soft (L179); a3023, 10 s, soft (L180) | also cools down after a3020 (`Act17`, `Act32`); also cools down after a3022 (`Act32`); set to 0 at L89, L105 |
-| 4 | `Act04` | 343–362 | a3005 | 100 (L122), 100 (L142) | a3005, 4 s, soft (L181); a3006, 8 s, soft (L182); a3007, 8 s, soft (L183) | cooldown is on a3006, which no act plays; cooldown is on a3007, which no act plays; set to 0 at L90, L106 |
+| 4 | `Act04` | 343–362 | a3005 | 100 (L122), 100 (L142) | a3005, 4 s, soft (L181); a3006, 8 s, soft (L182); a3007, 8 s, soft (L183) | also cools down after a3006 (`Interrupt`); also cools down after a3007 (`Interrupt`); set to 0 at L90, L106 |
 | 5 | `Act05` | 363–383 | a3008 (≤5.3 m, in front), a3017 |  |  | never weighted, never called |
 | 6 | `Act06` | 384–407 | a3009 (in front), a3014 (≤8.3 m, in front), a3003 (≤5.5 m, in front), a3048 | 100 (L91), 100 (L107) | a3003, 15 s, soft (L184) | set to 0 at L123, L143 |
 | 7 | `Act07` | 408–437 | a3010 | 100 (L82) | a3010, 15 s, soft (L185); a3064, 15 s, soft (L186) | also cools down after a3064 (`Kengeki03`) |
-| 8 | `Act08` | 438–469 | a3011 (≤5.3 m, in front), a3016 (≤3.5 m, in front), a3001 (≤2.3 m, in front), a3013 (≤5.3 m, in front), a3017, a3024 | 200 (L92), 200 (L108) | a3011, 10 s, soft (L187); a3012, 10 s, soft (L188) | cooldown is on a3012, which no act plays; set to 0 at L124, L144 |
+| 8 | `Act08` | 438–469 | a3011 (≤5.3 m, in front), a3016 (≤3.5 m, in front), a3001 (≤2.3 m, in front), a3013 (≤5.3 m, in front), a3017, a3024 | 200 (L92), 200 (L108) | a3011, 10 s, soft (L187); a3012, 10 s, soft (L188) | cooldown is on a3012, which the script never plays; set to 0 at L124, L144 |
 | 9 | `Act09` | 470–498 | a3015 (in front), a3000 (≤2.3 m, in front), a3068 (≤5.3 m, in front), a3017 (in front), a3016, a3024 | 150 (L93), 150 (L109) | a3015, 10 s, soft (L189) | set to 0 at L125, L145 |
 | 10 | `Act10` | 499–519 | a3010 (≤10.3 m, in front), a3018 | 100 (L126), 100 (L146) | a3010, 15 s, soft (L190); a3064, 15 s, soft (L191) | also cools down after a3064 (`Kengeki03`); set to 0 at L94, L110 |
 | 11 | `Act11` | 520–540 | a3021 (in front), a3025 (≤10 m, in front), a3003, a3018 | 100 (L74), 100 (L95), 100 (L111) | a3020, 10 s, soft (L192); a3021, 10 s, soft (L193); a3022, 10 s, soft (L194); a3023, 10 s, soft (L195) | also cools down after a3020 (`Act17`, `Act32`); also cools down after a3022 (`Act32`); also cools down after a3023 (`Act01`, `Act03`, `Act16`, `Act32`, `Act33`); set to 0 at L127, L147 |
 | 12 | `Act12` | 541–560 | a3018 | 300 (L96), 250 (L112) | a3018, 10 s, soft (L196) | set to 0 at L128, L148 |
 | 13 | `Act13` | 561–580 | a3026 |  |  | never weighted, never called |
 | 14 | `Act14` | 581–601 | a3010 (in front), a3048 |  |  | never weighted, never called |
-| 15 | `Act15` | 602–624 | a3011 (≤5.3 m, in front), a3016 (≤5 m, in front), a3004 (≤5.8 m, in front), a3027 | 200 (L97), 200 (L113) | a3011, 10 s, soft (L197); a3012, 10 s, soft (L198) | cooldown is on a3012, which no act plays; set to 0 at L129, L149 |
+| 15 | `Act15` | 602–624 | a3011 (≤5.3 m, in front), a3016 (≤5 m, in front), a3004 (≤5.8 m, in front), a3027 | 200 (L97), 200 (L113) | a3011, 10 s, soft (L197); a3012, 10 s, soft (L198) | cooldown is on a3012, which the script never plays; set to 0 at L129, L149 |
 | 16 | `Act16` | 625–653 | a3008 (in front), a3023, a3024 (≤4.1 m, in front), a3000 (≤3.5 m, in front), a3001 (≤5.1 m, in front), a3002, a3027 |  |  | never weighted, never called |
 | 17 | `Act17` | 654–683 | a3010 (≤14.3 m, in front), a3033, a3020 (in front), a3021 (in front) | 300 (L98), 300 (L114), 100 (L130) | a3033, 16 s, soft (L199) | set to 0 at L150 |
 | 18 | `Act18` | 684–699 | a5201 (≤5.3 m, in front), a3045 |  | a3018, 25 s, soft (L200) | never weighted, never called; also cools down after a3018 (`Act10`, `Act11`, `Act12`); set to 0 at L174 |
@@ -87,7 +87,7 @@ Plays animation group `a000_`.
 | 27 | `Act27` | 874–905 |  |  |  | never weighted, never called |
 | 28 | `Act28` | 906–932 |  | 100 (L45) |  |  |
 | 29 | `Act29` | 933–955 | a3011 (≤5.3 m, in front), a3016 (≤5 m, in front), a3004 (≤5.8 m, in front), a3048 |  |  | never weighted, never called |
-| 30 | `Act30` | 956–985 | a5202 | 1 (L61), 100 (L65), 100 (L69), 300 (L131), 250 (L151), 1 (L168) | a5202, 5 s, soft (L205); a5203, 5 s, soft (L206) | cooldown is on a5203, which no act plays; set to 0 at L99, L115 |
+| 30 | `Act30` | 956–985 | a5202 | 1 (L61), 100 (L65), 100 (L69), 300 (L131), 250 (L151), 1 (L168) | a5202, 5 s, soft (L205); a5203, 5 s, soft (L206) | cooldown is on a5203, which no subgoal plays (movement may); set to 0 at L99, L115 |
 | 31 | `Act31` | 986–1016 |  | 1 (L62), 50 (L66), 1 (L70), 100 (L100), 100 (L116), 1 (L165) | a405012, 3 s, soft (L207); a405013, 3 s, soft (L208) | set to 0 at L132, L152 |
 | 32 | `Act32` | 1017–1036 | a3022 (in front), a3023 (≤9.3 m, in front), a3021 (in front), a3020 (in front), a3048 | 200 (L117), 200 (L133) | a3048, 10 s, soft (L209) |  |
 | 33 | `Act33` | 1037–1072 | a3000 (≤3.5 m, in front), a3001 (≤2.3 m, in front), a3013 (≤5.3 m, in front), a3017 (in front), a3048, a3001 (≤5.1 m, in front), a3023 (≤5.1 m, in front), a3024 (in front) |  |  | never weighted, never called |
@@ -123,7 +123,7 @@ Plays animation group `a000_`.
 | 8 | `Kengeki08` | 1737–1741 | a3090 | 200 (L1609) |  |  |
 | 9 | `Kengeki09` | 1742–1746 | a3091 | 100 (L1610) |  |  |
 | 11 | `Kengeki11` | 1747–1751 | a3026 | 100 (L1617) |  |  |
-| 12 | `Kengeki12` | 1752–1756 | a3005 | 300 (L1618), 200 (L1626), 150 (L1630) | a3005, 4 s, soft (L1673); a3006, 8 s, soft (L1674); a3007, 8 s, soft (L1675) | cooldown is on a3006, which no act plays; cooldown is on a3007, which no act plays |
+| 12 | `Kengeki12` | 1752–1756 | a3005 | 300 (L1618), 200 (L1626), 150 (L1630) | a3005, 4 s, soft (L1673); a3006, 8 s, soft (L1674); a3007, 8 s, soft (L1675) | also cools down after a3006 (`Interrupt`); also cools down after a3007 (`Interrupt`) |
 | 13 | `Kengeki13` | 1757–1761 | a3024 | 250 (L1646) | a3024, 5 s, soft (L1676) |  |
 | 15 | `Act04` | 343–362 | a3005 |  |  | never weighted, never called |
 | 16 | `Act07` | 408–437 | a3010 |  |  | never weighted, never called |

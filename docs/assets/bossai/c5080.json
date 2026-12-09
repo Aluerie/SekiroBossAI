@@ -83,7 +83,7 @@
   "A16": {
    "n": "Downward slash",
    "m": "a3001",
-   "cd": "5 s",
+   "cd": "none (its 5 s is set on a3023, which he doesn't have)",
    "t": [
     "rc"
    ],
@@ -210,7 +210,7 @@
   "K10": {
    "n": "Right-turn sweeping charge",
    "m": "a3064",
-   "cd": "40 s",
+   "cd": "none (its 40 s is set on a3006, which only an unused act plays)",
    "t": [
     "k"
    ],

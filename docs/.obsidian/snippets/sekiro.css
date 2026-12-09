@@ -435,7 +435,7 @@ a[href*="fandom.com"] {
 .bossai .ba-nm { font-weight: 700; }
 .bossai .ba-an { color: var(--ba-soft); font-size: 0.65rem; }
 /* A hard cooldown takes the move out of the roll; a soft one (every other) only drops it to weight 1. */
-.bossai .ba-an.ba-hard { color: var(--ba-red); font-weight: 700; }
+.bossai .ba-hard { color: var(--ba-red); font-weight: 700; }
 /* An animation id with the game files' name for its hits: hover shows it, a tap spells it out. */
 .bossai .ba-aid { text-decoration: underline dotted; text-underline-offset: 2px; cursor: help; }
 .bossai .ba-aid.ba-open::after { content: " (" attr(data-n) ")"; font-style: italic; }

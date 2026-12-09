@@ -62,10 +62,10 @@ Plays animation group `a000_`.
 |---|---|---|---|---|---|---|
 | 1 | `Act01` | 135–165 | a3000 (in front), a3001 (in front), a3002, a3003 | 100 (L66), 100 (L73), 100 (L79), 50 (L85) | a3000, 20 s, soft (L107) | set to 0 at L52, L59 |
 | 2 | `Act02` | 166–188 | a3004 (in front), a3005 (in front), a3003 | 100 (L67), 100 (L74), 100 (L80), 50 (L86) | a3004, 20 s, soft (L108) | set to 0 at L53, L60 |
-| 3 | `Act03` | 189–203 | a3007 | 100 (L50), 100 (L54), 100 (L61), 100 (L68), 100 (L75) | a3007, 20 s, soft (L109) | set to 0 at L81, L87 |
+| 3 | `Act03` | 189–203 | a3007 | 100 (L50), 100 (L54), 100 (L61), 100 (L68), 100 (L75) | a3007, 20 s, soft (L109) | alone in its roll at L50, so its soft cooldown can't hold it back there; set to 0 at L81, L87 |
 | 4 | `Act04` | 204–217 | a3008 | 100 (L82), 100 (L88) | a3008, 20 s, soft (L110) | set to 0 at L55, L62, L69, L76 |
 | 5 | `Act05` | 218–238 | a3009 | 100 (L56), 200 (L63), 100 (L77) | a3009, 20 s, soft (L111) | set to 0 at L70, L89 |
-| 6 | `Act06` | 239–247 | a3011 (in front), a3013 | 100 (L83), 200 (L90) | a3011, 20 s, soft (L112) | set to 0 at L57, L64, L71, L93 |
+| 6 | `Act06` | 239–247 | a3011 (in front), a3013 | 100 (L83), 200 (L90) | a3011, 20 s, soft (L112) | hard while timer 0 runs (L92; 5 s in Act06, 5 s in Kengeki05); set to 0 at L57, L64, L71, L93 |
 | 7 | `Act07` | 248–255 | a3094 | 100 (L36) |  |  |
 | 8 | `Act08` | 256–263 | a3092 (in front), a3095 |  |  | never weighted, never called |
 | 9 | `Act09` | 264–270 | a3093 |  |  | never weighted, never called |
@@ -85,9 +85,9 @@ Plays animation group `a000_`.
 |---|---|---|---|---|---|---|
 | 1 | `Kengeki01` | 515–526 | a3090, a3094 |  |  | never weighted, never called |
 | 2 | `Kengeki02` | 527–532 | a3006 (in front), a3013 |  |  | never weighted, never called |
-| 3 | `Kengeki03` | 533–539 | a3060 (in front), a3003 | 100 (L481), 100 (L484) | a3060, 15 s, soft (L499) |  |
-| 4 | `Kengeki04` | 540–546 | a3065 (in front), a3005 (in front), a3003 | 100 (L490), 100 (L493) | a3065, 20 s, soft (L500) |  |
-| 5 | `Kengeki05` | 547–556 | a3006 (in front), a3013 | 100 (L482), 100 (L491) | a3006, 8 s, soft (L501) | set to 0 at L497 |
+| 3 | `Kengeki03` | 533–539 | a3060 (in front), a3003 | 100 (L481), 100 (L484) | a3060, 15 s, soft (L499) | alone in its roll at L484, so its soft cooldown can't hold it back there |
+| 4 | `Kengeki04` | 540–546 | a3065 (in front), a3005 (in front), a3003 | 100 (L490), 100 (L493) | a3065, 20 s, soft (L500) | alone in its roll at L493, so its soft cooldown can't hold it back there |
+| 5 | `Kengeki05` | 547–556 | a3006 (in front), a3013 | 100 (L482), 100 (L491) | a3006, 8 s, soft (L501) | hard while timer 0 runs (L496; 5 s in Act06, 5 s in Kengeki05); set to 0 at L497 |
 | 6 | `Kengeki06` |  |  |  |  | `Kengeki06` is not defined, never weighted |
 | 7 | `Kengeki07` |  |  |  |  | `Kengeki07` is not defined, never weighted |
 | 8 | `Kengeki08` |  |  |  |  | `Kengeki08` is not defined, never weighted |

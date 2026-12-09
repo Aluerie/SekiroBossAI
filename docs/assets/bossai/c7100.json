@@ -16,7 +16,7 @@
    "n": "Two body cuts",
    "m": "a3004",
    "d": "Right-to-left body cuts at 0.80 s and 1.20 s; the second recoils.",
-   "cd": "15 s; off for 10 s after K30/K31",
+   "cd": "15 s; hard 10 s after K30 or K31",
    "t": [
     "rc"
    ]
@@ -25,7 +25,7 @@
    "n": "Drawing body slash",
    "m": "a3005",
    "d": "A drawing body slash at 0.93 s, 96 damage; recoils. For 7 s after it, A3 is off and A6 drops to weight 1.",
-   "cd": "15 s",
+   "cd": "15 s; hard 7 s after it, 5 s after A6",
    "t": [
     "rc"
    ]
@@ -43,7 +43,7 @@
    "n": "Rush",
    "m": "a3040 → a3041",
    "d": "Four light cuts (1.97, 2.30, 2.80, 3.17 s), then two more (0.17, 0.47 s) and a finisher at 1.27 s (96 damage, recoils). On his last bar, with you 4.1 m+ away when the rush reaches 3.27 s, he breaks off into an arrow (a3017) instead.",
-   "cd": "30 s after it (its 15 s cooldown is set on a3092, which it doesn't play)",
+   "cd": "hard 30 s after it, 50 s after K40 or the a3092 counter-rush",
    "t": [
     "rc"
    ]
@@ -105,6 +105,7 @@
   "A24": {
    "n": "Backstep (→ arrow volley)",
    "m": "a5201 (→ a3044)",
+   "cd": "hard 30 s after it or K2, 10 s after A10, 6 s after a hit",
    "d": "Jumps back. On the rooftops, once he has lost 30% of his posture, four arrows follow (0.60, 0.83, 1.10, 1.57 s). His next action is A23. Off for 30 s after it.",
    "mv": 1
   },
@@ -289,7 +290,7 @@
    "n": "Seven-hit rush",
    "m": "a3028",
    "d": "Six light cuts from 1.97 s to 3.77 s, then a finisher at 4.57 s (96 damage, recoils). Then 50 s before he can rush again.",
-   "cd": "50 s",
+   "cd": "hard 50 s after it or the a3092 counter-rush, 30 s after A9",
    "t": [
     "k",
     "rc"
@@ -320,7 +321,7 @@
    "n": "Two body cuts",
    "m": "a3004",
    "d": "Body cuts at 0.80 s and 1.20 s (80 damage each); the second recoils.",
-   "cd": "15 s; off for 10 s after SK30/SK31",
+   "cd": "15 s; hard 10 s after SK30 or SK31",
    "t": [
     "rc"
    ]
@@ -329,7 +330,7 @@
    "n": "Drawing body slash",
    "m": "a3005",
    "d": "A drawing body slash at 0.93 s (80 damage); recoils. For 7 s after it, SA3 is off and SA6 drops to weight 1.",
-   "cd": "15 s",
+   "cd": "15 s; hard 7 s after it, 5 s after SA6",
    "t": [
     "rc"
    ]
@@ -347,7 +348,7 @@
    "n": "Rush → low sweep or Mortal Blade",
    "m": "a3040 → a3041 → a3067 / a3086",
    "d": "Four cuts (1.97–3.13 s), two more and a finisher (1.27 s, 128 damage). Then on the rooftops a perilous low sweep (a3067, 1.07 s). Before Isshin, a Mortal Blade cut instead (a3086, 1.60 s). At 3.30 s into the rush he may break off: see the interrupts.",
-   "cd": "20 s after it; 15 s after any Mortal Blade",
+   "cd": "hard 20 s after it, 50 s after SK40 or the a3092 counter-rush, 15 s after any Mortal Blade",
    "t": [
     "peril",
     "rc"
@@ -435,13 +436,13 @@
    "n": "Mortal Blade",
    "m": "a3085 (→ a3086)",
    "d": "Draws the Mortal Blade and cuts at 1.90 s (32 + 128 magic). Half the time, with you within 6.5 m at 2.17 s, a second cut follows (a3086, 1.60 s). Before Isshin only.",
-   "cd": "15 s"
+   "cd": "hard 15 s after any Mortal Blade"
   },
   "SA41": {
    "n": "Slash → kick → Mortal Blade",
    "m": "a3003 → a3045 → a3085",
    "d": "A slash (0.80 s), a roundhouse kick (0.47 s), then the Mortal Blade cut (1.90 s, 32 + 128 magic). Before Isshin only.",
-   "cd": "8 s; 15 s after any Mortal Blade"
+   "cd": "8 s; hard 15 s after any Mortal Blade"
   },
   "SA48": {
    "n": "Predictive arrow → dive slash or Mortal Blade",
@@ -603,7 +604,7 @@
    "n": "Seven-hit rush",
    "m": "a3028",
    "d": "Six cuts from 1.97 s to 3.77 s (64 damage each), then a finisher (128 damage, recoils). Then 50 s before he can rush again.",
-   "cd": "50 s",
+   "cd": "hard 50 s after it or the a3092 counter-rush, 20 s after SA9",
    "t": [
     "k",
     "rc"
@@ -633,7 +634,7 @@
    "n": "Lightning jump slash",
    "m": "a3042",
    "d": "The lightning jump slash (1.67 s) from further out. Resets his Kengeki count.",
-   "cd": "15 s (set on a3032)",
+   "cd": "15 s (set on a3032); hard 10–15 s after any lightning move",
    "t": [
     "k",
     "peril"
@@ -643,7 +644,7 @@
    "n": "Lightning arrow",
    "m": "a3039",
    "d": "The lightning arrow (1.87 s). No lightning Kengeki for 10 s after it.",
-   "cd": "15 s",
+   "cd": "15 s; hard 10–15 s after any lightning move",
    "t": [
     "k",
     "peril"

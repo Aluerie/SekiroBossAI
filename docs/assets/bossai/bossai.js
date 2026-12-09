@@ -7,6 +7,8 @@
   const BASE = new URL(".", document.currentScript.src).href;
   const cache = {};
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+  // A card's cooldown text, "15 s; hard 10 s after K30": the parts that say hard (the move can't be picked) in red.
+  const cooldown = cd => cd.split("; ").map(p => /\bhard\b/.test(p) ? `<span class="ba-hard">${esc(p)}</span>` : esc(p)).join("; ");
   const TAG = {
     peril: '<span class="ba-tag ba-t-peril">Perilous</span>',
     p2: '<span class="ba-tag ba-t-p2">2nd bar</span>',
@@ -68,7 +70,7 @@
       meta = `<div class="ba-meta">${extra}</div>`;
     }
     return `<div class="${cls}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => TAG[x]).join("")}</div>`
-      + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m)}</span>${o.cd ? `<span class="ba-an${/\bhard\b/.test(o.cd) ? " ba-hard" : ""}">cooldown ${esc(o.cd)}</span>` : ""}${clipButton(data, item.a)}</div>`
+      + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m)}</span>${o.cd ? `<span class="ba-an">cooldown ${cooldown(o.cd)}</span>` : ""}${clipButton(data, item.a)}</div>`
       + `<p class="ba-d">${animIds(data, o.d)}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
   }
 

@@ -19,7 +19,7 @@ How the Armored Warrior picks his next move, read from his decompiled AI script 
 - **His Kengeki doesn't stop his normal choice.** Every other boss's script returns after a Kengeki answer; his forgets to. So after each deflect exchange he also picks a normal move and queues it after the answer. Picking A6 this way starts its 5 s cooldown even when the shove never comes, which is why K5 (the shove answer) is so rare.
 - **He never deflects you.** His script calls `self.Parry` and `self.Damaged` without defining them.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll.
+Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
 
 - Red border, <span class="c-red">Perilous</span>: perilous attack.
 - Blue card, <span class="c-orange">Kengeki</span>: counters after a deflect.

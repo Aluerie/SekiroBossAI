@@ -18,7 +18,7 @@ How [[Owl|Great Shinobi Owl]] at the top of Ashina Castle picks his moves, read 
 - **Smoke bomb.** On his second bar his favourite Kengeki answer is a smoke bomb (SK8, weight 800 to 1500), but only once every 25 s.
 - **Unlike Father, he has no bird and no attack-counter breathers.** His counter only matters after a deflect.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll.
+Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
 
 - Red border, <span class="c-red">Perilous</span>: perilous attack.
 - <span class="c-blue">2nd bar</span>: second health bar only.

@@ -15,7 +15,7 @@ How [[Sword Saint Isshin|Isshin, the Sword Saint]] picks his next move, read fro
 - `540000_battle.lua` for his first bar: sword only. It is also the base of [[Fire Isshin AI|Fire Isshin's AI]].
 - `540010_battle.lua` for his last two bars: spear, pistol, and lightning on the last one. His phase change (A40) sets an animation offset (SpEffect 200031), and the map's event script waits for it and swaps his AI. From then on every animation number refers to his second set (`a100_` in the game files): a3007 is the jumping spear strike there, not the Tsubame-gaeshi it is on his first bar. Acts of this script are numbered SA and SK here.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll. The double light wave SA45 has a hard cooldown (red on its card): it drops out of the roll.
+Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
 
 - Red border, <span class="c-red">Perilous</span>: perilous attack.
 - Blue card, <span class="c-orange">Kengeki</span>: his counters after a deflect.

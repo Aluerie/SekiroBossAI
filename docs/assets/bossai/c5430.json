@@ -15,7 +15,7 @@
    "n": "Tsubame-gaeshi",
    "m": "a3006",
    "d": "Walks to 8 m, then: A long iai stance, then two cuts at 3.13 s and 3.43 s (Tsubame-gaeshi, 燕返し); the second recoils.",
-   "cd": "15 s",
+   "cd": "15 s; also after K4",
    "t": [
     "rc"
    ]
@@ -52,7 +52,7 @@
    "n": "Right sweep → perilous thrust",
    "m": "a3013 → a3003",
    "d": "A right sweep (0.70 s), then A light cut (0.30 s), then a perilous thrust at 1.43 s.",
-   "cd": "15 s",
+   "cd": "15 s; also after K9",
    "t": [
     "peril",
     "rc"
@@ -168,7 +168,7 @@
    "n": "Right sweep",
    "m": "a3070",
    "d": "A sweep straight out of his weak deflect (0.43 s).",
-   "cd": "8 s",
+   "cd": "8 s after K9 (set on a3071), not after itself",
    "t": [
     "k",
     "rc"
@@ -248,7 +248,7 @@
    "n": "Body slash",
    "m": "a3009",
    "d": "A drawing body slash (1.00 s, 112 damage), with follow-ups (see interrupts).",
-   "cd": "none",
+   "cd": "15 s after a backstep (a5201: A44, K8, K42), not after itself",
    "t": [
     "k"
    ]

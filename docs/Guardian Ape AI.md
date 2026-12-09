@@ -21,7 +21,7 @@ How the [[Ape|Guardian Ape]] (Sunken Valley) picks his moves, read from his deco
 - **Firecrackers.** The first one only arms his counter; from the second on, he slams you out of the flinch (a3031) if you're in front of him.
 - **Some moves are never picked.** His first-bar script still has a branch for a partner ape and another for behaviour pattern 0 (SpEffect 200050). He has neither, and his dung scatter (a3028, A15), a3029 (A19) and circling (A43) are only weighted there. A perilous leap into the passing grab (a3008, A3) isn't weighted anywhere.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll. The screams SA6 and SK11 have hard cooldowns (red on their cards): those drop out of the roll.
+Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
 
 - Red border, <span class="c-red">Perilous</span>: perilous attack.
 - Blue card, <span class="c-orange">Kengeki</span>: counters after a deflect.

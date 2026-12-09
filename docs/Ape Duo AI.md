@@ -16,7 +16,7 @@ How the [[Duo Ape (P2)|Headless Ape and the Brown ape]] (Ashina Depths) fight to
 - **The Brown ape** (the game calls her the bride, 嫁猿; NpcParam 51000010: 1600 HP, 480 posture) runs `510001_battle.lua`. It's a copy of the Guardian Ape's first-bar script with the same moves and act numbers (BA here), but a new, much shorter choice: most of her attacks are answers to his moves.
 - **They give each other orders.** Many of his moves send a "bride command" SpEffect (嫁猿命令用, 3510900 to 3510905) at a set moment, and her interrupts answer it. Two of her moves send commands back, which make him hold back and then attack again.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll.
+Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
 
 - Teal card: movement, no attack.
 

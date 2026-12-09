@@ -46,7 +46,7 @@
   "A6": {
    "n": "Shove → overhead",
    "m": "a3011 → a3013",
-   "cd": "20 s",
+   "cd": "20 s; hard 5 s after it or K5",
    "t": [
     "rc"
    ],
@@ -104,7 +104,7 @@
   "K5": {
    "n": "Shove → overhead",
    "m": "a3006 → a3013",
-   "cd": "8 s",
+   "cd": "8 s; hard 5 s after it or A6",
    "t": [
     "k",
     "rc"

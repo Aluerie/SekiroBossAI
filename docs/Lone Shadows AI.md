@@ -37,7 +37,7 @@ The map's event scripts set up each fight around the AI:
 - **Ordering a dog first** (A19 as a first action) is for an ordinary Lone Shadow with a hound at Ashina Castle, during the invasion, not for the bosses.
 - The four bosses only get "surround" or "watch" roles if their think row allows it: Vilehand and his partner don't, so for them the group rung never fires.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll.
+Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
 
 - Red border, <span class="c-red">Perilous</span>: perilous attack.
 - Blue card, <span class="c-orange">Kengeki</span>: his counters after a deflect.
