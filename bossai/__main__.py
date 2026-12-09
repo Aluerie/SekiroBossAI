@@ -226,7 +226,7 @@ def write_timeline(anims, rows, scripts_text, out):
             "",
             "Animation ids in the AI scripts that this character does not have: " + " ".join(map(str, missing)),
         ]
-    (out / "timeline.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (out / "timeline.txt").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
 def attack_name(en, jp):
@@ -343,7 +343,7 @@ def write_events(npcs, entities, out):
             lines += ["", f"== {map_name} event {event}"]
         for n, (name, args) in enumerate(found[map_name, event, template, params]):
             lines.append(f"  {n:3}  {name}  " + "; ".join(f"{k}: {value(k, v)}" for k, v in args.items()))
-    (out / "events.txt").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (out / "events.txt").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
 def write_speffects(anims, scripts_text, npcs, out):
@@ -358,7 +358,9 @@ def write_speffects(anims, scripts_text, npcs, out):
         for i in sorted(ids)
         if i in rows
     ]
-    (out / "speffects.txt").write_text("id\tjapanese\tenglish\n" + "\n".join(lines) + "\n", encoding="utf-8")
+    (out / "speffects.txt").write_text(
+        "id\tjapanese\tenglish\n" + "\n".join(lines) + "\n", encoding="utf-8", newline="\n"
+    )
 
 
 def has_animations(chr_id):
