@@ -1,6 +1,7 @@
 """Write the generated reference part of an out/cXXXX/README.md: per fight script, its landmarks, acts, signals,
 number and timer slots and SpEffect checks, with line numbers. Plain meanings come from glossary.csv."""
 
+import ast
 import csv
 import html
 import re
@@ -117,6 +118,34 @@ def call_args(line, i):
     return [*args, line[start:].strip()]
 
 
+def arith(text, r):
+    """The value of a sum like "3.8-r+2", with r his collision radius, rounded to centimetres; None if the text
+    holds anything else, or r if the radius is unknown."""
+    try:
+        tree = ast.parse(text, mode="eval").body
+    except SyntaxError:
+        return None
+
+    def ev(node):
+        match node:
+            case ast.Constant(value=float() | int() as v) if not isinstance(v, bool):
+                return v
+            case ast.Name(id="r") if r is not None:
+                return r
+            case ast.UnaryOp(op=ast.USub(), operand=a):
+                return -ev(a)
+            case ast.BinOp(left=a, op=ast.Add(), right=b):
+                return ev(a) + ev(b)
+            case ast.BinOp(left=a, op=ast.Sub(), right=b):
+                return ev(a) - ev(b)
+        raise ValueError(text)
+
+    try:
+        return round(ev(tree), 2)
+    except ValueError:
+        return None
+
+
 def indent(line):
     return len(line) - len(line.lstrip())
 
@@ -162,8 +191,9 @@ class Script:
 class Reference:
     """Collects what one script does and renders it as Markdown."""
 
-    def __init__(self, script, anims, glossary, sp_names):
+    def __init__(self, script, anims, glossary, sp_names, radius=None):
         self.s, self.anims, self.g, self.sp_names = script, anims, glossary, sp_names
+        self.radius = radius  # his collision radius, when every enemy that runs the script has the same one
         self.acts = {}  # registering function -> {index: act function}
         for n, m in script.find(REGIST):
             self.acts.setdefault(script.owner(n), {})[int(m[1])] = m[2]
@@ -219,7 +249,8 @@ class Reference:
             # 9999, or 999 - r: no range check either way.
             lead = re.match(r"\d+(?:\.\d+)?", dist)
             if not (lead and float(lead[0]) >= NO_RANGE):
-                parts.append("≤" + re.sub(r"\s*([-+])\s*", r"\1", dist))
+                value = arith(dist, self.radius)
+                parts.append(f"≤{value:g} m" if value is not None else "≤" + re.sub(r"\s*([-+])\s*", r"\1", dist))
         angle = ATTACK_GOALS[goal]
         if angle is None:
             angle = self.expr(name, args[7], n).strip("`") if len(args) > 7 else "0"
@@ -582,9 +613,16 @@ def fight_scripts(out, pairs):
     return battles + logics
 
 
-def write(out, pairs, anims, title, constants, runs):
+def write(out, pairs, anims, title, constants, runs, radii=None):
     """Write or refresh the generated part of out/README.md, keeping the hand-written text around it. constants
-    are the shared ai_define.lua ones, {name: number}; runs, per placed enemy, the (battle, logic) pairs it runs."""
+    are the shared ai_define.lua ones, {name: number}; runs, per placed enemy, the (battle, logic) pairs it runs;
+    radii, {battle script id: {his collision radius}}, with the key None for scripts no placed enemy runs."""
+    radii = radii or {}
+
+    def radius(s):
+        found = radii.get(int(s.stem.split("_")[0])) or radii.get(None) or set()
+        return next(iter(found)) if len(found) == 1 else None
+
     glossary = load_glossary()
     en, jp = names("SpEffectParam"), names("SpEffectParam", "Japanese")
     sp_names = {}
@@ -601,15 +639,17 @@ def write(out, pairs, anims, title, constants, runs):
         "add a line there to explain a SpEffect or slot for every boss. **Bold** marks something that can't "
         "work as written.",
         "",
-        "An animation marked like `a3001 (≤3.8-r, in front)` is an attack with more to come after it: it only "
-        "goes on if, as the attack ends, you are within that distance (`r` is his collision radius, which the "
-        "script subtracts) and in front of him. Otherwise the act ends there and he picks again. "
+        "An animation marked like `a3001 (≤3.3 m, in front)` is an attack with more to come after it: it only "
+        "goes on if, as the attack ends, you are within that distance and in front of him. Otherwise the act "
+        "ends there and he picks again. The distance is what the script writes with his collision radius "
+        "(NpcParam `hitRadius`) already subtracted, the way it does (`3.8 - ai:GetMapHitRadius(TARGET_SELF)`); "
+        "`r` stays where his rows disagree on it. "
         'See "Combos that stop early" in `bossai/README.md`.',
         "",
     ]
     scripts = [Script(p) for p in fight_scripts(out, pairs)]
     for s in scripts:
-        body += Reference(s, anims, glossary, sp_names).render()
+        body += Reference(s, anims, glossary, sp_names, radius(s)).render()
     for group in slot_groups(scripts, pairs, runs):
         body += Slots(group, glossary, constants).render()
     body += [END]

@@ -117,7 +117,7 @@ What `CommonAttack` does with them comes from [ERAiAPI](https://eladidu.github.i
 - `ComboRepeat`/`ComboFinal` cut the previous attack short at its combo-cancel window (a TAE event), so "as the attack ends" is that moment, not the end of the animation.
 - `:SetFailedEndOption(AI_GOAL_FAILED_END_OPT__PARENT_NEXT_SUB_GOAL)` on a subgoal turns a failure into "go on to the next one".
 
-The reference's act table writes these checks after the animation: `a3001 (≤3.8-r, in front)`. It shows them only where a later subgoal can still play.
+The reference's act table writes these checks after the animation: `a3001 (≤3.3 m, in front)`. It shows them only where a later subgoal can still play. The distance has his collision radius already subtracted: `ai:GetMapHitRadius(TARGET_SELF)` reads NpcParam `hitRadius` (対マップあたりの半径), taken from the rows of the enemies that run the script.
 
 The same site documents most `ai:`/`goal:` functions (`AiFunc`, `GoalFunc`) and the `INTERUPT_*` types `Goal.Interrupt` branches on. Sekiro-only functions such as `GetNinsatsuNum` and `GetSpRate` are not on it.
 

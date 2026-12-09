@@ -284,9 +284,9 @@ def map_events(entities):
     }
 
 
-def ai_runs(placed):
-    """[{(battle, logic)}]: per placed enemy, the script pairs of every think row it runs: the one the map gives it
-    and the ones its map events switch it to (Set Character AI ID). One enemy's scripts share its AI's slots."""
+def entity_thinks(placed):
+    """{entity: {think row}}: per placed enemy, every think row it runs: the one the map gives it and the ones its
+    map events switch it to (Set Character AI ID)."""
     runs = {}
     for _, entity, think, _ in placed:
         if entity:
@@ -295,8 +295,33 @@ def ai_runs(placed):
         for name, args in steps:
             if name == "Set Character AI ID" and args.get("Entity ID") in runs:
                 runs[args["Entity ID"]].add(args["AI ID"])
+    return runs
+
+
+def ai_runs(runs):
+    """[{(battle, logic)}]: per placed enemy, the script pairs of its think rows. One enemy's scripts share its
+    AI's slots."""
     thinks = param("NpcThinkParam")
     return [{(thinks[t]["battleGoalID"], thinks[t]["logicId"]) for t in rows if t in thinks} for rows in runs.values()]
+
+
+def hit_radii(placed, runs, npcs):
+    """{battle script id: {radius}}: the collision radius of the enemies that run each battle script, which
+    ai:GetMapHitRadius(TARGET_SELF) reads (NpcParam hitRadius, 対マップあたりの半径). A script no placed enemy
+    runs gets the radii of all the character's rows, under the key None."""
+    thinks, rows = param("NpcThinkParam"), param("NpcParam")
+
+    def radius(npc):
+        return round(rows[npc]["hitRadius"], 2)
+
+    out = {None: {radius(i) for i in npcs if i in rows}}
+    for _, entity, think, npc in placed:
+        if npc not in rows:
+            continue
+        for t in runs.get(entity) or {think}:
+            if t in thinks:
+                out.setdefault(thinks[t]["battleGoalID"], set()).add(radius(npc))
+    return out
 
 
 def write_events(npcs, entities, out):
@@ -416,7 +441,9 @@ def main():
     write_names(anims, rows, chr_id)
     write_speffects(anims, scripts_text, npcs, out)
     write_events(npcs, {entity for _, entity, _, _ in placed} - {0}, out)
-    reference.write(out, pairs, anims, chr_name(chr_id) or chr_id, ai_constants(), ai_runs(placed))
+    runs = entity_thinks(placed)
+    radii = hit_radii(placed, runs, npcs)
+    reference.write(out, pairs, anims, chr_name(chr_id) or chr_id, ai_constants(), ai_runs(runs), radii)
     print(f"Wrote {out}")
 
 
