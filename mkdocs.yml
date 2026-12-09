@@ -16,6 +16,7 @@ draft_docs: |
 
 hooks:
   - website/hooks/obsidian.py
+  - website/hooks/clips.py
 
 extra_css:
   - assets/sekiro.css

@@ -44,7 +44,7 @@ uv sync
 uv run mkdocs serve
 ```
 
-Then open <http://127.0.0.1:8000>. The page reloads on every save, and drafts are visible here.
+Then open <http://127.0.0.1:8000>. The page reloads on every save, and drafts are visible here. Boss move clips play from the local SekiroClips folder, so new ones show up before they are pushed.
 
 ## 📥 Importing from Google Docs
 

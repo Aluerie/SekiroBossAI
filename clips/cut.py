@@ -12,6 +12,7 @@ from dataclasses import asdict, dataclass, field
 from datetime import datetime
 from pathlib import Path
 
+from gamedata.names import chr_folder
 from gamedata.paths import ANIMATION_LOGS, CLIPS, RECORDINGS
 
 CHARTS = Path(__file__).parent.parent / "docs" / "assets" / "bossai"
@@ -30,6 +31,11 @@ class Row:
     act: int  # the act it last chose
     kengeki: int  # the Kengeki act it last chose
     animation: int  # 3082, or 100003082 for animation 3082 of group a100
+    # The first row of a target (a new lock-on, a new log, or after a loading screen): the animation was already
+    # playing, so it didn't start at this time.
+    new_target: bool = False
+    # The chart's card prefix for the script that chose this act: "" (A37), "S" (SA37) or "B" (BA37). See prefix().
+    prefix: str = ""
 
     @property
     def chr_id(self):
@@ -38,6 +44,11 @@ class Row:
     @property
     def number(self):
         return self.animation % 1000000
+
+    @property
+    def group(self):
+        """The animation group: 0 for a3082, 100 for a100_3082."""
+        return self.animation // 1000000
 
     @property
     def is_reaction(self):
@@ -73,28 +84,46 @@ def read_logs():
     rows = []
     for log in sorted(ANIMATION_LOGS.glob("*.csv")):
         with open(log, encoding="utf-8", newline="") as f:
+            prev_npc = None
             for r in csv.DictReader(f):
-                npc = r["npc_id"] if "npc_id" in r else r["character_id"]  # early logs: character_id
-                rows.append(
-                    Row(float(r["unix_ms"]), int(npc), int(r["act"]), int(r["kengeki_act"]), int(r["animation"]))
-                )
+                npc = int(r["npc_id"] if "npc_id" in r else r["character_id"])  # early logs: character_id
+                # Logs from before the new_target column: a new target is a new enemy.
+                new = r["new_target"] == "1" if "new_target" in r else npc != prev_npc
+                prev_npc = npc
+                row = Row(float(r["unix_ms"]), npc, int(r["act"]), int(r["kengeki_act"]), int(r["animation"]), new)
+                rows.append(row)
     return rows
 
 
-def chart_cards(chr_id):
+def read_chart(chr_id):
+    path = CHARTS / f"{chr_id}.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+
+
+def chart_cards(chart):
     """{card key: its animation numbers in order} from the boss's chart, e.g. {"A37": [3082, 3083, 3084]}; None
     without one."""
-    path = CHARTS / f"{chr_id}.json"
-    if not path.exists():
+    if chart is None:
         return None
-    acts = json.loads(path.read_text(encoding="utf-8"))["acts"]
-    return {key: [int(n) for n in re.findall(r"a(?:\d{3}_)?(\d{4,5})", act["m"])] for key, act in acts.items()}
+    return {key: [int(n) for n in re.findall(r"a(?:\d{3}_)?(\d{4,5})", act["m"])] for key, act in chart["acts"].items()}
+
+
+def prefix(row, chart):
+    """The card prefix of the script that chose the row's act, from the chart's "prefixes": the first rule whose
+    NpcParam ids (`npc`) or animation group (`group`) match. A second script numbers its acts from 1 again, so its
+    SA1 and the first script's A1 are different moves."""
+    for rule in (chart or {}).get("prefixes", ()):
+        if row.npc in rule.get("npc", ()) or row.group == rule.get("group"):
+            return rule["p"]
+    return ""
 
 
 def animation_takes(rows, cards):
     """Every logged animation that a chart shows (or, without a chart, every attack: a3000 to a4999). It lasts until
     the next animation that replaces it."""
     for i, row in enumerate(rows):
+        if row.new_target:  # caught mid-animation
+            continue
         card = cards[row.chr_id]
         wanted = any(row.number in c for c in card.values()) if card is not None else 3000 <= row.number < 5000
         if not wanted:
@@ -112,21 +141,27 @@ def act_takes(rows, cards):
 
     An act starts when the log's act or Kengeki act changes. A forced act repeats with the same number, so an
     animation coming round again starts a new take. An animation that isn't on the act's card (a stagger, say)
-    ends it early."""
+    ends it early. An act already going when the enemy became the target is left out: its start wasn't seen."""
     current: Take | None = None
     seen: list[int] = []  # animations of the current take so far
     prev = None
+    joined = False  # the enemy became the target in the middle of this act
     for row in rows:
-        if row.is_layer:
+        if row.is_layer and not row.new_target:
             continue
         card = cards[row.chr_id] or {}
         same_enemy = prev is not None and prev.npc == row.npc
         new_kengeki = same_enemy and row.kengeki != prev.kengeki and row.kengeki != 0
-        new_act = not same_enemy or row.act != prev.act
+        new_act = not same_enemy or row.act != prev.act or row.prefix != prev.prefix
         prev = row
         # The take goes on while the act stays the same and the animation is the card's next one.
         same_act = not new_kengeki and not new_act
-        if current is not None and same_act and row.number in card.get(current.key, ()) and row.number not in seen:
+        act_key = f"{row.prefix}A{row.act}"
+        # Until the act changes, or its first animation plays again (a forced act repeating).
+        first = (card.get(act_key) or [None])[0]
+        joined = row.new_target or (joined and same_act and row.number != first)
+        goes_on = current is not None and same_act and not row.new_target
+        if goes_on and row.number in card.get(current.key, ()) and row.number not in seen:
             seen.append(row.number)
             continue
         if current:
@@ -137,10 +172,12 @@ def act_takes(rows, cards):
             current.interrupted = row.is_reaction and bool(card_order) and seen[-1] != card_order[-1]
             yield current
             current = None
+        if joined:
+            continue
         # A Kengeki answer, or the act; after a Kengeki answer the act's own animations take over again.
-        key = f"K{row.kengeki}" if new_kengeki else f"A{row.act}"
+        key = f"{row.prefix}K{row.kengeki}" if new_kengeki else act_key
         if row.number not in card.get(key, ()):
-            key = f"A{row.act}" if row.number in card.get(f"A{row.act}", ()) else None
+            key = act_key if row.number in card.get(act_key, ()) else None
         if key:
             current, seen = Take("act", row.chr_id, key, row.t, row.t, row.act), [row.number]
     if current:
@@ -151,8 +188,10 @@ def act_takes(rows, cards):
 
 def all_takes():
     rows = read_logs()
-    cards = {r.chr_id: None for r in rows}
-    cards = {chr_id: chart_cards(chr_id) for chr_id in cards}
+    charts = {chr_id: read_chart(chr_id) for chr_id in {r.chr_id for r in rows}}
+    cards = {chr_id: chart_cards(chart) for chr_id, chart in charts.items()}
+    for row in rows:
+        row.prefix = prefix(row, charts[row.chr_id])
     for take in [*animation_takes(rows, cards), *act_takes(rows, cards)]:
         limit = take.start_ms + LONGEST[take.kind] * 1000
         take.capped = take.end_ms >= limit
@@ -200,7 +239,7 @@ def cut_one(take, video, clip):
 def load_ledger(chr_id):
     """{"A37/<time>.mp4": take} for every take ever cut for the boss. A take listed here whose clip is gone was
     deleted on purpose, and isn't cut again."""
-    path = CLIPS / chr_id / "takes.json"
+    path = CLIPS / chr_folder(chr_id) / "takes.json"
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
 
@@ -210,13 +249,23 @@ def save_json(path, data):
         json.dump(data, f, indent=1)
 
 
+def has_chart(chr_id):
+    return (CHARTS / f"{chr_id}.json").exists()
+
+
 def cut(chr_filter=None, redo=False):
-    """Cut every take into CLIPS/<boss>/<a3082 or A37>/<time>.mp4, then pick a take per card."""
+    """Cut every take into CLIPS/c5080-Gyoubu-Oniwa/<a3082 or A37>/<time>.mp4, then pick a take per card.
+
+    Without chr_filter, only enemies with a chart are cut: a playthrough's log has every enemy ever locked on."""
     videos = recordings()
     ledgers = {}
     made, skipped = {"animation": 0, "act": 0}, 0
+    no_chart = set()
     for take in all_takes():
         if chr_filter and take.chr_id != chr_filter:
+            continue
+        if not chr_filter and not has_chart(take.chr_id):
+            no_chart.add(take.chr_id)
             continue
         video = next((v for v in videos if v[0] <= take.start_ms - BEFORE * 1000 and take.end_ms <= v[1]), None)
         if not video:
@@ -225,7 +274,7 @@ def cut(chr_filter=None, redo=False):
         ledger = ledgers.setdefault(take.chr_id, load_ledger(take.chr_id))
         stamp = datetime.fromtimestamp(take.start_ms / 1000).strftime("%Y%m%d-%H%M%S-%f")[:-3]
         name = f"{take.key}/" + (f"{stamp}_act{take.act:02d}.mp4" if take.kind == "animation" else f"{stamp}.mp4")
-        clip = CLIPS / take.chr_id / name
+        clip = CLIPS / chr_folder(take.chr_id) / name
         known = name in ledger or clip.exists()  # clips cut before the ledger existed count as known too
         ledger[name] = asdict(take)
         if known and not redo:
@@ -235,11 +284,18 @@ def cut(chr_filter=None, redo=False):
         made[take.kind] += 1
         print(f"{take.chr_id} {name} ({(take.end_ms - take.start_ms) / 1000:.1f} s)")
     for chr_id, ledger in ledgers.items():
-        save_json(CLIPS / chr_id / "takes.json", ledger)
+        save_json(CLIPS / chr_folder(chr_id) / "takes.json", ledger)
         pick(chr_id)
     print(f"Cut {made['animation']} animation clips and {made['act']} act clips into {CLIPS}.")
     if skipped:
         print(f"{skipped} logged takes had no recording.")
+    if no_chart:
+        print(f"Left out enemies with no chart (name one to cut it anyway): {', '.join(sorted(no_chart))}.")
+
+
+def bosses(file):
+    """Every boss with a chart and this file (takes.json, picks.json) in its clips folder."""
+    return sorted(p.stem for p in CHARTS.glob("c????.json") if (CLIPS / chr_folder(p.stem) / file).exists())
 
 
 def score(take):
@@ -247,16 +303,26 @@ def score(take):
     return (not take["interrupted"], not take["capped"], len(set(take["animations"])), take["start_ms"])
 
 
-def pick(chr_id):
-    """Write CLIPS/<boss>/picks.json: {card or animation: its best take still on disk}. Delete a take's clip to
-    drop it; the next best is picked."""
-    ledger = load_ledger(chr_id)
+def pick(chr_id, keys=(), everything=False):
+    """Write CLIPS/c5080-Gyoubu-Oniwa/picks.json: {card or animation: a take still on disk}.
+
+    A card keeps the take it has, so new recordings don't change picks already made. A card gets its best take
+    when it has none yet, when its picked clip was deleted, when it is one of `keys` (A37, a3082), or when
+    `everything` is set."""
+    folder = CLIPS / chr_folder(chr_id)
+    old = json.loads((folder / "picks.json").read_text(encoding="utf-8")) if (folder / "picks.json").exists() else {}
     best = {}
-    for name, take in ledger.items():
-        if (CLIPS / chr_id / name).exists() and (take["key"] not in best or score(take) > score(best[take["key"]][1])):
+    for name, take in load_ledger(chr_id).items():
+        if (folder / name).exists() and (take["key"] not in best or score(take) > score(best[take["key"]][1])):
             best[take["key"]] = (name, take)
-    picks = {key: name for key, (name, _) in sorted(best.items())}
-    save_json(CLIPS / chr_id / "picks.json", picks)
+    picks, changed = {}, []
+    for key, (name, _) in sorted(best.items()):
+        keep = not everything and key not in keys and key in old and (folder / old[key]).exists()
+        picks[key] = old[key] if keep else name
+        if picks[key] != old.get(key):
+            changed.append(key)
+    save_json(folder / "picks.json", picks)
     acts = sum(1 for k in picks if not k.startswith("a"))
-    print(f"{chr_id}: picked a take for {acts} acts and {len(picks) - acts} animations.")
+    print(f"{chr_id}: {acts} acts and {len(picks) - acts} animations have a take.", end=" ")
+    print(f"New picks: {', '.join(changed)}." if changed else "No pick changed.")
     return picks
