@@ -1,0 +1,64 @@
+id	japanese	english
+1000	武器魔法強化1	Weapon magic enhancement 1
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3020	リジェネ_発動 + 「続治（小）」	Pellet - VFX
+3021	リジェネ_効果：HPリジェネ（小）	Pellet - Effect
+3040	エリクサー_発動 + 「治（大）」 + 効果：HP/体幹回復	Divine Grass - Heal
+3041	エリクサー_効果：状態異常回復	Divine Grass - All Status Cure
+3042	エリクサー_効果：病毒耐性回復	Divine Grass - Remove Poison Buildup
+3043	エリクサー_効果：病毒スリップダメージ消去	Divine Grass
+3044	エリクサー_効果：炎上耐性回復	Divine Grass - Remove Burn Buildup
+3045	エリクサー_効果：発狂耐性回復	Divine Grass - Remove Terror Buildup
+3046	エリクサー_「癒（大）」	Divine Grass - VFX
+5020	ロジック判定用 汎用効果1	General Purpose for Logic
+5021	ロジック判定用 汎用効果2	General Purpose for Logic
+5022	ロジック判定用 汎用効果3	General Purpose for Logic
+5025	ロジック判定用 汎用効果6	General Purpose for Logic
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5027	ロジック判定用 汎用効果8	General Purpose for Logic
+5028	ロジック判定用 汎用効果9	General Purpose for Logic
+5029	ロジック判定用 汎用効果10	General Purpose for Logic
+5033	ロジック判定用 汎用効果14	General Purpose for Logic
+5034	ロジック判定用 汎用効果15	General Purpose for Logic
+5035	ロジック判定用 汎用効果16	General Purpose for Logic
+5036	ロジック判定用 汎用効果17	General Purpose for Logic
+5039	ロジック判定用 汎用効果20	General Purpose for Logic
+5301	常駐ダメージアニメ変化【汎用/全て無効(加算アニメ再生)】	Resident damage animation change [general purpose / all invalid (additional animation playback)]
+5360	SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】	Damage animation change at SA [No animation (additional animation playback)]
+5500	※旧仕様　【NTC】クリティカル表現VFX_汎用	* Old specification [NTC] Critical expression VFX_ general purpose
+5910	【Behavior】着地モーションを出さない	[Behavior] No landing motion
+6080	【Behavior】リアクション保証時間中につき崩れない	[Behavior] It does not collapse during the reaction guarantee time
+9495	感電_帯電エンチャント【強雷_人魚竜】	Electric shock_charged enchantment [strong thunder_mermaid dragon]
+90011	毒＆炎上無効　（炎上出血）	Poison &amp; flaming invalid (flaming bleeding)
+106110	ストームジャンプ1段目中	In the first stage of Storm Jump
+106111	ストームジャンプ2段目中	In the second stage of Storm Jump
+110010	復活の術_死んだふり効果	Resurrection Technique_Pretending Dead Effect
+110060	死亡判定	Death judgment
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+201000	イベント制御_ボスBGM停止	Event control_Boss BGM stop
+205060	ロジック判定用_音に対してリアクションしない_永続	For logic judgment_Do not react to sound_Permanent
+205080	ロジック判定用_状態遷移しない_永続	For logic judgment_No state transition_Permanent
+205090	ロジック判定用_仮死状態で忘れない_永続	For logic judgment_Remember in asphyxia_Permanent
+221002	パリィ割り込みランクC	Parry interrupt rank C
+230630	敵回し_無効（常駐）	Enemy turn_invalid (resident)
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241200	【共通AI分岐】ボス	[Common AI branch] Boss
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+400100	被ダメージ時ビヘイビアからの旋回無効（寿命無限）	Invalid turning from behavior when damaged (life is infinite)
+3520000	【NTC】人魚竜_嵐エンチャントSFX	[NTC] Mermaid Dragon_Storm Enchantment SFX
+3520001	【NTC】人魚竜_嵐エンチャントSFX削除	[NTC] Mermaid Dragon_Storm Enchantment SFX Deleted
+3520010	【NTC】人魚竜_連続攻撃中断	[NTC] Mermaid Dragon_Continuous attack interruption
+3520011	【NTC】人魚竜_崩れ中判定	[NTC] Mermaid Dragon_Collapse Judgment
+3520012	【NTC】人魚竜_嵐エンチャント中	[NTC] Mermaid Dragon_Storm Enchantment
+3520013	【NTC】人魚竜_PC吹き飛ばし割り込みタイミング	[NTC] Mermaid Dragon_PC Blow-off interrupt timing
+3520014	【NTC】人魚竜_広範囲攻撃タイミング	[NTC] Mermaid Dragon_Wide Range Attack Timing
+3520031	【NTC】人魚竜_カメラ変更_ストームジャンプ頂点付近	[NTC] Mermaid Dragon_Camera Change_Storm Jump Near the apex
+3520032	【NTC】人魚竜_カメラ変更_雷返し吹き飛ばし中	[NTC] Mermaid Dragon_Camera Change_Thunderback Blowing away
+3520040	【NTC】人魚竜_土台周りの嵐SFX	[NTC] Mermaid Dragon_Storm SFX around the base
+3520050	【NTC】人魚竜_手にワイヤー可能_乗れる_手の平	[NTC] Mermaid Dragon _ Wire in your hand _ Ride _ Palm
+3520051	【NTC】人魚竜_手にワイヤー可能_乗れる_手の甲	[NTC] Mermaid Dragon_Wireable in hand_Riding_Back of hand
+3520080	【NTC】人魚竜_被ダメージ_右手・胴	[NTC] Mermaid Dragon_Damage_Right Hand / Torso
+3520081	【NTC】人魚竜_被ダメージ_頭	[NTC] Mermaid Dragon_Damage_Head

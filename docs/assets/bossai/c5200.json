@@ -1,0 +1,549 @@
+{
+ "boss": "Divine Dragon",
+ "chr": "c5200",
+ "scripts": {
+  "": "c5200/520000"
+ },
+ "acts": {
+  "A3": {
+   "n": "Slam → low sweeps ×2",
+   "m": "a3000 → a3029 → a3029",
+   "cd": "15 s",
+   "d": "A slam with a vertical sword wave (1.77 s), then twice a low sweep left and right (1.87 s) with a vertical sword wave."
+  },
+  "A5": {
+   "n": "Gale",
+   "m": "a3006",
+   "cd": "40 s",
+   "d": "A strong wind at 3.00 s that blows you back."
+  },
+  "A6": {
+   "n": "Crush → shove",
+   "m": "a3007 → a3008",
+   "cd": "30 s",
+   "d": "Crushes down (0.83 s), then shoves you away (1.13 s)."
+  },
+  "A8": {
+   "n": "Figure-eight slashes",
+   "m": "a3035",
+   "cd": "30 s",
+   "d": "Two slashes (2.40 s, 3.47 s), each with a diagonal sword wave."
+  },
+  "A9": {
+   "n": "Low sweep → low sweeps",
+   "m": "a3036 → a3037",
+   "cd": "30 s",
+   "t": [
+    "peril"
+   ],
+   "d": "A perilous low sweep with a horizontal sword wave (2.90 s), then a low sweep left and right (1.73 s)."
+  },
+  "A11": {
+   "n": "Rising diagonal slash",
+   "m": "a3014 (→ a3025)",
+   "cd": "30 s",
+   "d": "A rising diagonal slash with a sword wave (2.13 s); in the main phase it goes on into a slam and a bite (0.53 s)."
+  },
+  "A12": {
+   "n": "Diagonal slash",
+   "m": "a3013 (→ a3024)",
+   "d": "A diagonal slash with a sword wave (2.03 s); in the main phase it goes on into a slam and a bite (1.20 s)."
+  },
+  "A13": {
+   "n": "Low sweep → low sweeps",
+   "m": "a3011 → a3012",
+   "d": "A low sweep (2.90 s), then a low sweep left and right (1.73 s)."
+  },
+  "A14": {
+   "n": "Rushing bites",
+   "m": "a3003",
+   "cd": "15 s",
+   "d": "Rushes forward biting (0.43 s to 4.20 s), with lightning around you from 3.73 s."
+  },
+  "A18": {
+   "n": "Storm → rising wind",
+   "m": "a3038 ×3 → a3039",
+   "d": "Holds the storm three times (3.5 s each), then a rising wind (2.00 s) and, at 2.23 s, a wide attack from a map event, unless you are in a Storm Jump."
+  },
+  "A26": {
+   "n": "Wait",
+   "m": "wait",
+   "mv": 1,
+   "d": "Waits half a second."
+  },
+  "A35": {
+   "n": "Low sweeps → slam",
+   "m": "a3011 → a3012 → a3027",
+   "cd": "30 s",
+   "d": "A low sweep (2.90 s), a low sweep left and right (1.73 s), then a slam with a vertical sword wave (1.77 s)."
+  },
+  "A40": {
+   "n": "Slam ×4",
+   "m": "a3040 → a3049 ×3",
+   "cd": "10 s",
+   "d": "Four slams, each with a vertical sword wave (2.00 s, then 0.93 s each)."
+  },
+  "A41": {
+   "n": "Low sweep → low sweeps",
+   "m": "a3041 → a3042",
+   "cd": "10 s",
+   "t": [
+    "peril"
+   ],
+   "d": "A perilous low sweep with a horizontal sword wave (1.57 s), then a low sweep left and right (1.33 s)."
+  },
+  "A43": {
+   "n": "Diagonal slash",
+   "m": "a3044",
+   "cd": "10 s",
+   "d": "A diagonal slash with a sword wave at 1.20 s."
+  },
+  "A44": {
+   "n": "Rising diagonal slash",
+   "m": "a3045",
+   "cd": "10 s",
+   "d": "A rising diagonal slash with a sword wave at 1.30 s."
+  },
+  "A47": {
+   "n": "Double strike → four strikes → storm",
+   "m": "a3046 → a3047 → a3034",
+   "t": [
+    "peril"
+   ],
+   "d": "A perilous double strike (3.57 s, 4.73 s), four strikes with sword waves (1.27 s to 4.27 s), then he holds the storm (a3034, from 1.90 s), which makes his next pick A18."
+  },
+  "a3017": {
+   "n": "Right sweep → neck attack",
+   "m": "a3017",
+   "d": "A right sweep into a neck attack (0.83 s)."
+  },
+  "a3018": {
+   "n": "Left sweep → neck attack",
+   "m": "a3018",
+   "d": "A left sweep into a neck attack (0.30 s)."
+  },
+  "a3032": {
+   "n": "Neck attack",
+   "m": "a3032",
+   "d": "Turns the camera to the top of your Storm Jump; a left sweep into a neck attack at 5.23 s."
+  },
+  "a3039": {
+   "n": "Rising wind",
+   "m": "a3039",
+   "d": "A rising wind at 2.00 s; the wide attack at 2.23 s is skipped while you are in a Storm Jump."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Holding the storm? (the end of A47)",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A18",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A26",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Which phase?",
+     "kids": [
+      [
+       "main (from the start)",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "his first pick here",
+          {
+           "pick": [
+            {
+             "a": "A5",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "charged with his lightning",
+          {
+           "pick": [
+            {
+             "a": "A5",
+             "w": 10000,
+             "also": "in every roll of this branch"
+            },
+            {
+             "a": "A11",
+             "w": 100,
+             "m": "a3014 → a3025"
+            },
+            {
+             "a": "A12",
+             "w": 100,
+             "m": "a3013 → a3024"
+            }
+           ]
+          }
+         ],
+         [
+          "≥ 70 m",
+          {
+           "pick": [
+            {
+             "a": "A5",
+             "w": 10000,
+             "also": "in every roll of this branch"
+            },
+            {
+             "a": "A3",
+             "w": 100
+            },
+            {
+             "a": "A9",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "≥ 10.5 m above him",
+          {
+           "pick": [
+            {
+             "a": "A5",
+             "w": 10000,
+             "also": "in every roll of this branch"
+            },
+            {
+             "a": "A3",
+             "w": 100
+            },
+            {
+             "a": "A8",
+             "w": 200
+            }
+           ]
+          }
+         ],
+         [
+          "7.5–10.5 m above",
+          {
+           "pick": [
+            {
+             "a": "A5",
+             "w": 10000,
+             "also": "in every roll of this branch"
+            },
+            {
+             "a": "A13",
+             "w": 100
+            },
+            {
+             "a": "A11",
+             "w": 100,
+             "m": "a3014 → a3025"
+            },
+            {
+             "a": "A14",
+             "w": 50
+            },
+            {
+             "a": "A35",
+             "w": 50
+            }
+           ]
+          }
+         ],
+         [
+          "4.5–7.5 m above",
+          {
+           "pick": [
+            {
+             "a": "A5",
+             "w": 10000,
+             "also": "in every roll of this branch"
+            },
+            {
+             "a": "A13",
+             "w": 100
+            },
+            {
+             "a": "A12",
+             "w": 100,
+             "m": "a3013 → a3024"
+            },
+            {
+             "a": "A14",
+             "w": 50
+            },
+            {
+             "a": "A35",
+             "w": 50
+            }
+           ]
+          }
+         ],
+         [
+          "≤ 35 m",
+          {
+           "pick": [
+            {
+             "a": "A5",
+             "w": 10000,
+             "also": "in every roll of this branch"
+            },
+            {
+             "a": "A6",
+             "w": 1000
+            }
+           ]
+          }
+         ],
+         [
+          "35–70 m",
+          {
+           "pick": [
+            {
+             "a": "A5",
+             "w": 10000,
+             "also": "in every roll of this branch"
+            },
+            {
+             "a": "A3",
+             "w": 100
+            },
+            {
+             "a": "A9",
+             "w": 100
+            },
+            {
+             "a": "A14",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "after the storm at 30% HP",
+       {
+        "if": "Where are you?",
+        "kids": [
+         [
+          "his first pick here",
+          {
+           "pick": [
+            {
+             "a": "A5",
+             "w": 100,
+             "d": "Starts the 30 s timer of A47."
+            }
+           ]
+          }
+         ],
+         [
+          "≤ 30 m",
+          {
+           "pick": [
+            {
+             "a": "A5",
+             "w": 100
+            },
+            {
+             "a": "A6",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "30 s since the last A47",
+          {
+           "pick": [
+            {
+             "a": "A47",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "30–36 m",
+          {
+           "pick": [
+            {
+             "a": "A40",
+             "w": 100
+            },
+            {
+             "a": "A41",
+             "w": 100
+            },
+            {
+             "a": "A43",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "36–50 m",
+          {
+           "pick": [
+            {
+             "a": "A40",
+             "w": 100
+            },
+            {
+             "a": "A41",
+             "w": 100
+            },
+            {
+             "a": "A44",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "> 50 m",
+          {
+           "pick": [
+            {
+             "a": "A40",
+             "w": 100
+            },
+            {
+             "a": "A41",
+             "w": 100
+            },
+            {
+             "a": "A43",
+             "w": 100
+            },
+            {
+             "a": "A44",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You in a Storm Jump?",
+      "kids": [
+       [
+        "first stage",
+        {
+         "pick": [
+          {
+           "a": "a3039"
+          }
+         ]
+        }
+       ],
+       [
+        "second stage",
+        {
+         "pick": [
+          {
+           "a": "a3032"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Low sweeps (a3012, a3029, a3037) at 2.63 s, you 15–35 m away?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3017"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Slam (a3027) at 1.97 s, you within 30 m?",
+      "kids": [
+       [
+        "40%",
+        {
+         "pick": [
+          {
+           "a": "a3018"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You come within 15 m in front of him, or into area 2502301?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He drops the action and picks again"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}
