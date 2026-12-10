@@ -455,7 +455,10 @@ class Reference:
             for n, m in cool[i]:
                 aid = self.resolve(reg, m[2], n)
                 to = m[5].strip()
-                kind = {"0": "hard", "1": "soft"}.get(to, f"weight {self.expr(reg, to, n)}")
+                # A last argument above 1 raises the weight instead: a boost after that animation, not a cooldown.
+                boost = to.isdigit() and int(to) > 1
+                weight = f"{'boost to ' if boost else ''}weight {self.expr(reg, to, n)}"
+                kind = {"0": "hard", "1": "soft"}.get(to, weight)
                 cds.append(f"{self.label(aid) if aid else m[2]}, {self.expr(reg, m[3].strip(), n)} s, {kind} (L{n})")
                 if aid and anims and aid not in anims:
                     # Often deliberate: the act also waits after another act's move. Only a cooldown on an
@@ -467,6 +470,8 @@ class Reference:
                         # Movement goals play walk, run and step animations (a5xxx) without naming them.
                         else f"cooldown is on {self.label(aid)}, which no subgoal plays (movement may)"
                         if aid % 10000 >= 5000
+                        else f"boost after {self.label(aid)}, which the script never plays (the behaviour may)"
+                        if boost
                         else f"cooldown is on {self.label(aid)}, which the script never plays"
                     )
                 if int(m[4]) != i:

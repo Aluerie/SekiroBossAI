@@ -1,0 +1,1581 @@
+{
+ "boss": "Lady Butterfly",
+ "chr": "c5090",
+ "scripts": {
+  "": "c5090/509000"
+ },
+ "acts": {
+  "A1": {
+   "n": "Needle-and-kick rush",
+   "m": "a5201 → a3021",
+   "cd": "15 s; boost to 400 for 5 s after a3222",
+   "t": [
+    "peril",
+    "p2"
+   ],
+   "d": "Backsteps if there is room, then seven needle and kick hits (0.83 s to 3.67 s) and a perilous low sweep at 4.97 s (warning at 4.07 s, 96 damage, can't be blocked or deflected). On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+  },
+  "A2": {
+   "n": "Somersault onto the wires → needles",
+   "m": "a3022 → a3025 / a3026 / a3027 → a3200",
+   "cd": "10 s",
+   "d": "Runs in, a somersault kick at 0.87 s that carries her up onto the wires, a move along them, then a spread of needles at 0.77 s into a3200."
+  },
+  "A3": {
+   "n": "Combo A",
+   "m": "a3000 → a3001 → a3002 → a3003",
+   "cd": "13 s",
+   "t": [
+    "rc"
+   ],
+   "d": "A slash (0.77 s), two roundhouse kicks (0.37 s, 0.70 s), a rising slash (0.73 s), then a lunging slash off the wire (0.93 s into a3003, 64 damage). The second kick and the lunge recoil. On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+  },
+  "A4": {
+   "n": "Combo B",
+   "m": "a3004 → a3005 → a3006 → a3007",
+   "cd": "13 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Runs in to 3 m: a sweep (1.17 s), a slash (0.23 s), a heel drop (0.67 s, 80 damage) and a strong slash (1.60 s, 80 damage). The heel drop and the last slash recoil. On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+  },
+  "A5": {
+   "n": "Onto the wires → dive → spin kick",
+   "m": "a3024 → a3230 → a3011 → a3012",
+   "cd": "13 s; also after A15, A16",
+   "t": [
+    "rc"
+   ],
+   "d": "Leaps up onto the wires, dives down at you, then a sweep (0.30 s) and a charged spin kick (0.23 s into a3012, 80 damage) that recoils. On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+  },
+  "A6": {
+   "n": "Backstep needle throw",
+   "m": "a3017",
+   "d": "Hops back throwing needles at 0.53 s. On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+  },
+  "A7": {
+   "n": "Illusion",
+   "m": "a3018",
+   "cd": "10 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Casts her illusion at 0.60 s. A map event then brings out eight phantoms, and brings each back 4 to 5 s after you kill it, for as long as the illusion lasts."
+  },
+  "A8": {
+   "n": "Butterfly change",
+   "m": "a3019 / a3020 → a3210",
+   "cd": "10 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Ends the illusion: at 1.27 s (0.93 s from the wires, a3020, then she jumps off with a3210) her phantoms turn into butterflies that fly at you (a bullet that lives 12 s)."
+  },
+  "A9": {
+   "n": "Perilous low slash → somersault",
+   "m": "a3013 → a3015 → a3200 / a3014",
+   "cd": "10 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Runs to 7 m, then a perilous slash low through you: warning at 0.00 s, hit at 0.93 s, 192 damage, can't be blocked or deflected. Then, half the time, a somersault up onto the wires (0.40 s) and needles from there; otherwise a plain somersault kick (0.47 s)."
+  },
+  "A10": {
+   "n": "Combo C",
+   "m": "a3008 → a3009 → a3010",
+   "cd": "10 s; boost to 300 for 3 s after a3222",
+   "t": [
+    "rc"
+   ],
+   "d": "Two roundhouse kicks (0.77 s, 1.10 s), two sweeps (0.40 s, 0.77 s), then two needle throws as she leaps onto the wires (0.83 s, 1.27 s). The second kick and the second sweep recoil. On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+  },
+  "A11": {
+   "n": "Backstep → illusion",
+   "m": "a5201 → a3018",
+   "t": [
+    "p2"
+   ],
+   "d": "Backsteps if there is room, then casts the illusion (A7)."
+  },
+  "A12": {
+   "n": "Spread needles",
+   "m": "a3016",
+   "cd": "10 s",
+   "d": "Throws a spread of needles at 1.00 s and 1.07 s. On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+  },
+  "A14": {
+   "n": "Backstep → butterfly change",
+   "m": "a5201 → a3019",
+   "t": [
+    "p2"
+   ],
+   "d": "Backsteps if there is room, then ends the illusion (A8)."
+  },
+  "A15": {
+   "n": "Onto the wires → needles",
+   "m": "a3024 → a3025 / a3026 / a3027 → a3200",
+   "cd": "10 s; also after A5, A16",
+   "d": "Leaps up onto the wires, moves along them (one of three, at random), then throws a spread of needles."
+  },
+  "A16": {
+   "n": "Wire drop throw",
+   "m": "a3024 → a3240",
+   "cd": "15–20 s (random)",
+   "t": [
+    "peril"
+   ],
+   "d": "Leaps up onto the wires, then drops onto you: warning at 0.00 s, grab from 0.97 s to 1.70 s, then a throw for 208 damage. Not while you dash, nor within 0.8 s of her taking damage."
+  },
+  "A18": {
+   "n": "Needle → lunging slash",
+   "m": "a3033",
+   "cd": "10 s; boost to 500 for 3 s after a3222",
+   "t": [
+    "rc"
+   ],
+   "d": "Throws a needle (0.53 s), then lunges with a slash (1.40 s, 96 damage) that recoils."
+  },
+  "A19": {
+   "n": "Zigzag wire leaps",
+   "m": "a3032",
+   "cd": "10 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Zigzags forward along the wires throwing four needles (1.60 s to 2.10 s), then two hits at 2.97 s and 3.30 s (112 damage); the last recoils. On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+  },
+  "A20": {
+   "n": "Approach",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks to 9 m from you."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A22": {
+   "n": "Sidestep",
+   "m": "a5202 / a5203",
+   "cd": "5 s",
+   "mv": 1,
+   "d": "A step to one side; needs 2 m of room."
+  },
+  "A23": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you for 2 s; needs 1 m of room to a side. For 5 s after, its weight is 1."
+  },
+  "A24": {
+   "n": "Backstep",
+   "m": "a5201",
+   "mv": 1,
+   "d": "Steps back; needs 2 m of room behind her."
+  },
+  "A25": {
+   "n": "Back away",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks backwards for 1 s; needs 2 m of room behind her."
+  },
+  "A28": {
+   "n": "Stay near you",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you within 3 m; further away, walks to 3 m (or 8 m from more than 8 m)."
+  },
+  "A30": {
+   "n": "Along the wires",
+   "m": "a3034 / a3035, then a3026 / a3027",
+   "mv": 1,
+   "d": "Moves along the wires: a long move (a3034 or a3035, 5.3 s) the first time, a short one the next. If you come within 8 m meanwhile, she dives at you (interrupts)."
+  },
+  "A32": {
+   "n": "Onto the wires",
+   "m": "a3030",
+   "cd": "hard 15 s after A32",
+   "mv": 1,
+   "d": "Jumps up onto the wires."
+  },
+  "A37": {
+   "n": "Wire stomp",
+   "m": "a3023",
+   "cd": "20 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Hooks a foot over the wire and stomps down at 2.10 s, 96 damage; recoils."
+  },
+  "A38": {
+   "n": "Drop from the Buddha",
+   "m": "a100_3290",
+   "t": [
+    "p2"
+   ],
+   "mv": 1,
+   "d": "Her second-bar entrance: jumps down from the Buddha statue."
+  },
+  "A41": {
+   "n": "Leap up",
+   "m": "a3210",
+   "mv": 1,
+   "d": "Leaps up."
+  },
+  "A42": {
+   "n": "Leap back",
+   "m": "a3220",
+   "mv": 1,
+   "d": "Leaps back, away from you."
+  },
+  "A43": {
+   "n": "Needles from the wires",
+   "m": "a3200",
+   "cd": "20 s; also 5 s after a3030",
+   "d": "From the wires, throws a spread of needles (0.77 s) as she comes down. For 10 s after, A3, A4, A18 and A37 join her rolls."
+  },
+  "A45": {
+   "n": "Roundhouse kick",
+   "m": "a3061",
+   "t": [
+    "rc"
+   ],
+   "d": "A roundhouse kick at 0.57 s, 80 damage; recoils."
+  },
+  "K1": {
+   "n": "Backstep needle throw",
+   "m": "a3017",
+   "cd": "5 s",
+   "t": [
+    "k"
+   ],
+   "d": "Hops back throwing needles at 0.53 s."
+  },
+  "K2": {
+   "n": "Roundhouse kick",
+   "m": "a3061",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A roundhouse kick at 0.57 s, 80 damage. Adds 3 to her special-recoil count."
+  },
+  "K3": {
+   "n": "Spinning back kick",
+   "m": "a3066",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A spinning back kick at 0.57 s, 80 damage. Adds 3 to her special-recoil count."
+  },
+  "K4": {
+   "n": "Perilous low slash",
+   "m": "a3060",
+   "cd": "5 s",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Kicks off and slashes low through you: warning at 0.00 s, hit at 0.93 s, 192 damage, can't be blocked or deflected."
+  },
+  "K5": {
+   "n": "Three-hit combo",
+   "m": "a3065",
+   "cd": "5 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "Hits at 0.77 s, 1.17 s and 1.57 s; the last (96 damage) recoils."
+  },
+  "K6": {
+   "n": "Onto the wires → needle lunge",
+   "m": "a3030 → a3220 → a3033",
+   "cd": "3 s",
+   "t": [
+    "k"
+   ],
+   "d": "Jumps up onto the wires, leaps back, then a needle and a lunging slash (1.40 s into a3033)."
+  },
+  "K9": {
+   "n": "Backstep → wire stomp",
+   "m": "a5201 → a3023",
+   "cd": "8 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "Steps back, then the wire stomp (2.10 s, 96 damage)."
+  },
+  "K10": {
+   "n": "Back kick → combo B",
+   "m": "a3066 → a3005 → a3006 → a3007",
+   "cd": "10 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A spinning back kick (0.57 s), then the end of combo B: a slash, the heel drop and the strong slash."
+  },
+  "a3240": {
+   "n": "Wire drop throw",
+   "m": "a3240",
+   "t": [
+    "peril"
+   ],
+   "d": "Drops onto you from the wires: warning at 0.00 s, grab from 0.97 s to 1.70 s, 208 damage."
+  },
+  "a3200": {
+   "n": "Needles from the wires",
+   "m": "a3200",
+   "d": "A spread of needles at 0.77 s as she comes down."
+  },
+  "a3230": {
+   "n": "Dive",
+   "m": "a3230",
+   "d": "Dives down from the wires at you."
+  },
+  "a3220": {
+   "n": "Leap back",
+   "m": "a3220",
+   "mv": 1,
+   "d": "Leaps back, away from you."
+  },
+  "a3210": {
+   "n": "Leap off",
+   "m": "a3210",
+   "mv": 1,
+   "d": "Leaps off the wires."
+  },
+  "a3250": {
+   "n": "Leap away",
+   "m": "a3250",
+   "mv": 1,
+   "d": "Leaps away."
+  },
+  "a3022": {
+   "n": "Somersault onto the wires",
+   "m": "a3022",
+   "d": "A somersault kick at 0.87 s that carries her up onto the wires."
+  },
+  "a3008": {
+   "n": "Combo C",
+   "m": "a3008 → a3009 → a3010",
+   "t": [
+    "rc"
+   ],
+   "d": "Two roundhouse kicks, two sweeps, then two needle throws as she leaps onto the wires."
+  },
+  "a3032": {
+   "n": "Zigzag wire leaps",
+   "m": "a3032",
+   "t": [
+    "rc"
+   ],
+   "d": "Zigzags forward along the wires throwing needles, then two hits at 2.97 s and 3.30 s."
+  },
+  "a5201": {
+   "n": "Backstep",
+   "m": "a5201",
+   "mv": 1,
+   "d": "Steps back, then picks again."
+  },
+  "a3100": {
+   "n": "Block",
+   "m": "a3100",
+   "mv": 1,
+   "d": "Blocks the shuriken."
+  },
+  "a3102": {
+   "n": "Block on the wires",
+   "m": "a3102",
+   "mv": 1,
+   "d": "Blocks the shuriken from the wires."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "She picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect state?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#kengeki\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Second-bar entrance? (on the Buddha)",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A38"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Just after a8502 / a8503?",
+     "kids": [
+      [
+       "5 m+",
+       {
+        "pick": [
+         {
+          "a": "A41"
+         }
+        ]
+       }
+      ],
+      [
+       "< 5 m, something in the way toward you",
+       {
+        "pick": [
+         {
+          "a": "A42"
+         }
+        ]
+       }
+      ],
+      [
+       "< 5 m, otherwise",
+       {
+        "pick": [
+         {
+          "a": "A41"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead?",
+     "kids": [
+      [
+       "in front of her",
+       {
+        "pick": [
+         {
+          "a": "A28"
+         }
+        ]
+       }
+      ],
+      [
+       "elsewhere",
+       {
+        "pick": [
+         {
+          "a": "A21"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You just resurrected?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "A backstep, a sidestep or a wait (shared <code>Common_ActivateAct</code>)"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind her?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A24",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You posture-broken?",
+     "kids": [
+      [
+       "8 m+",
+       {
+        "pick": [
+         {
+          "a": "A19"
+         }
+        ]
+       }
+      ],
+      [
+       "6–8 m",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 200
+         },
+         {
+          "a": "A37",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "4–6 m",
+       {
+        "pick": [
+         {
+          "a": "A16"
+         }
+        ]
+       }
+      ],
+      [
+       "≤ 4 m",
+       {
+        "pick": [
+         {
+          "a": "A4",
+          "w": 200
+         },
+         {
+          "a": "A1",
+          "w": 150
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "20+ attack points since her last strafe?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A23"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Second bar, illusion on 20 s+, no event command?",
+     "kids": [
+      [
+       "on the wires",
+       {
+        "pick": [
+         {
+          "a": "A8",
+          "d": "Ends the illusion from the wires (a3020), then jumps off (a3210).",
+          "m": "a3020 → a3210"
+         }
+        ]
+       }
+      ],
+      [
+       "7 m+",
+       {
+        "pick": [
+         {
+          "a": "A8",
+          "m": "a3019"
+         }
+        ]
+       }
+      ],
+      [
+       "< 7 m",
+       {
+        "pick": [
+         {
+          "a": "A14"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Second bar, first illusion not cast yet?",
+     "kids": [
+      [
+       "7 m+",
+       {
+        "pick": [
+         {
+          "a": "A7"
+         }
+        ]
+       }
+      ],
+      [
+       "< 7 m",
+       {
+        "pick": [
+         {
+          "a": "A11"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Second bar, illusion off, HP ≤ 60% or SP ≤ 80%, 60 s since the last change?",
+     "kids": [
+      [
+       "7 m+",
+       {
+        "pick": [
+         {
+          "a": "A7"
+         }
+        ]
+       }
+      ],
+      [
+       "< 7 m",
+       {
+        "pick": [
+         {
+          "a": "A11"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Her wire dive just landed? (a3232)",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "m": "a3011 → a3012",
+          "d": "Straight into the sweep (0.30 s) and the charged spin kick (0.23 s into a3012, 80 damage)."
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Butterfly change just happened?",
+     "kids": [
+      [
+       "15 m+",
+       {
+        "pick": [
+         {
+          "a": "A20"
+         }
+        ]
+       }
+      ],
+      [
+       "10–15 m",
+       {
+        "pick": [
+         {
+          "a": "A23",
+          "w": 100
+         },
+         {
+          "a": "A22",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "3–10 m",
+       {
+        "pick": [
+         {
+          "a": "A25",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "≤ 3 m",
+       {
+        "pick": [
+         {
+          "a": "A25",
+          "w": 10
+         },
+         {
+          "a": "A21",
+          "w": 1
+         },
+         {
+          "a": "A24",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Illusion on? (phantoms out)",
+     "kids": [
+      [
+       "on the wires",
+       {
+        "pick": [
+         {
+          "a": "A43",
+          "w": 200,
+          "only": "5 m or more away"
+         },
+         {
+          "a": "A30",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 300
+         },
+         {
+          "a": "A12",
+          "w": 100
+         },
+         {
+          "a": "A23",
+          "w": 100
+         },
+         {
+          "a": "A22",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "3–10 m",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 500
+         },
+         {
+          "a": "A19",
+          "w": 100
+         },
+         {
+          "a": "A23",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 1
+         },
+         {
+          "a": "A25",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "≤ 3 m",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 300
+         },
+         {
+          "a": "A24",
+          "w": 200
+         },
+         {
+          "a": "A25",
+          "w": 100
+         },
+         {
+          "a": "A3",
+          "w": 50
+         },
+         {
+          "a": "A4",
+          "w": 50
+         },
+         {
+          "a": "A10",
+          "w": 50
+         },
+         {
+          "a": "A1",
+          "w": 30
+         },
+         {
+          "a": "A21",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "3+ combos since her last wire move?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "A20"
+         }
+        ]
+       }
+      ],
+      [
+       "≤ 10 m",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 100
+         },
+         {
+          "a": "A5",
+          "w": 100
+         },
+         {
+          "a": "A15",
+          "w": 100
+         },
+         {
+          "a": "A37",
+          "w": 100,
+          "only": "you aren't dashing"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "7 m+",
+       {
+        "pick": [
+         {
+          "a": "A23",
+          "w": 450
+         },
+         {
+          "a": "A3",
+          "w": 100
+         },
+         {
+          "a": "A9",
+          "w": 100,
+          "also": "×10 (1000) while you dash"
+         },
+         {
+          "a": "A12",
+          "w": 100
+         },
+         {
+          "a": "A18",
+          "w": 100
+         },
+         {
+          "a": "A19",
+          "w": 100,
+          "also": "×10 (1000) while you dash"
+         }
+        ]
+       }
+      ],
+      [
+       "5–7 m",
+       {
+        "pick": [
+         {
+          "a": "A9",
+          "w": 500,
+          "only": "you are dashing"
+         },
+         {
+          "a": "A1",
+          "w": 150
+         },
+         {
+          "a": "A3",
+          "w": 150
+         },
+         {
+          "a": "A4",
+          "w": 150
+         },
+         {
+          "a": "A5",
+          "w": 150
+         },
+         {
+          "a": "A16",
+          "w": 150
+         },
+         {
+          "a": "A23",
+          "w": 150
+         },
+         {
+          "a": "A12",
+          "w": 100
+         },
+         {
+          "a": "A19",
+          "w": 100,
+          "also": "×10 (1000) while you dash"
+         },
+         {
+          "a": "A24",
+          "w": 100,
+          "only": "not within 15 s of A32"
+         }
+        ]
+       }
+      ],
+      [
+       "3–5 m",
+       {
+        "pick": [
+         {
+          "a": "A9",
+          "w": 300,
+          "only": "you are dashing"
+         },
+         {
+          "a": "A1",
+          "w": 150
+         },
+         {
+          "a": "A3",
+          "w": 150
+         },
+         {
+          "a": "A4",
+          "w": 150
+         },
+         {
+          "a": "A16",
+          "w": 150
+         },
+         {
+          "a": "A5",
+          "w": 1
+         },
+         {
+          "a": "A23",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "≤ 3 m",
+       {
+        "pick": [
+         {
+          "a": "A45",
+          "w": 600,
+          "only": "you use Nightjar Slash"
+         },
+         {
+          "a": "A6",
+          "w": 400,
+          "only": "you use Nightjar Slash"
+         },
+         {
+          "a": "A3",
+          "w": 200
+         },
+         {
+          "a": "A4",
+          "w": 200
+         },
+         {
+          "a": "A10",
+          "w": 200
+         },
+         {
+          "a": "A1",
+          "w": 150
+         },
+         {
+          "a": "A16",
+          "w": 100
+         },
+         {
+          "a": "A5",
+          "w": 1
+         },
+         {
+          "a": "A23",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "kengeki": {
+   "start": "A deflect, either way",
+   "ladder": [
+    {
+     "if": "Strong special recoil to her right? (a8602)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Count at 5?",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "K4",
+             "d": "Kicks off and slashes low through you: warning at 0.00 s, hit at 0.93 s, 192 damage. The count goes back to 0."
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "if": "Distance?",
+           "kids": [
+            [
+             "4 m+ or touching",
+             {
+              "note": "No Kengeki: back to the normal choice"
+             }
+            ],
+            [
+             "otherwise",
+             {
+              "pick": [
+               {
+                "a": "K2",
+                "w": 100,
+                "also": "the other half (weight 100): no Kengeki"
+               }
+              ]
+             }
+            ]
+           ],
+           "ken": true
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "Strong special recoil to her left? (a8603)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Count at 5?",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "K5"
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "if": "Distance?",
+           "kids": [
+            [
+             "4 m+",
+             {
+              "note": "No Kengeki: back to the normal choice"
+             }
+            ],
+            [
+             "touching",
+             {
+              "pick": [
+               {
+                "a": "K3"
+               }
+              ]
+             }
+            ],
+            [
+             "otherwise",
+             {
+              "pick": [
+               {
+                "a": "K3",
+                "w": 100,
+                "also": "the other half (weight 100): no Kengeki"
+               }
+              ]
+             }
+            ]
+           ],
+           "ken": true
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "Normal recoil? (a8600 / a8601)",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "No Kengeki: back to the normal choice"
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "She deflected you, right? (a8401)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance and room?",
+        "kids": [
+         [
+          "4 m+",
+          {
+           "note": "No Kengeki: back to the normal choice"
+          }
+         ],
+         [
+          "< 4 m, no room behind her",
+          {
+           "pick": [
+            {
+             "a": "K10",
+             "w": 80
+            },
+            {
+             "a": "K6",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "< 4 m",
+          {
+           "pick": [
+            {
+             "a": "K10",
+             "w": 100
+            },
+            {
+             "a": "K1",
+             "w": 15
+            },
+            {
+             "a": "K9",
+             "w": 15
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "She deflected you, left? (a8400)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance and room?",
+        "kids": [
+         [
+          "4 m+",
+          {
+           "note": "No Kengeki: back to the normal choice"
+          }
+         ],
+         [
+          "< 4 m, no room behind her",
+          {
+           "pick": [
+            {
+             "a": "K10",
+             "w": 60
+            },
+            {
+             "a": "K6",
+             "w": 40
+            }
+           ]
+          }
+         ],
+         [
+          "< 4 m",
+          {
+           "pick": [
+            {
+             "a": "K10",
+             "w": 60
+            },
+            {
+             "a": "K1",
+             "w": 40
+            },
+            {
+             "a": "K9",
+             "w": 20
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "She blocked you? (a8500 / a8501)",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "No Kengeki: back to the normal choice"
+       }
+      ]
+     ],
+     "ken": true
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "A wire leap ends (a3010, a3015, a3022)?",
+      "kids": [
+       [
+        "you knocked down, ≤ 10 m",
+        {
+         "pick": [
+          {
+           "a": "a3240"
+          }
+         ]
+        }
+       ],
+       [
+        "5 m+",
+        {
+         "pick": [
+          {
+           "a": "a3200"
+          }
+         ]
+        }
+       ],
+       [
+        "2–5 m",
+        {
+         "pick": [
+          {
+           "a": "a3230"
+          }
+         ]
+        }
+       ],
+       [
+        "< 2 m",
+        {
+         "pick": [
+          {
+           "a": "a3220"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "a8502 / a8503 starts?",
+      "kids": [
+       [
+        "5 m+",
+        {
+         "pick": [
+          {
+           "a": "a3200"
+          }
+         ]
+        }
+       ],
+       [
+        "2–5 m",
+        {
+         "pick": [
+          {
+           "a": "a3230"
+          }
+         ]
+        }
+       ],
+       [
+        "< 2 m",
+        {
+         "pick": [
+          {
+           "a": "a3220"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You come within 8 m while she moves on the wires (A30)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3230",
+           "m": "a3230 → a3011 → a3012",
+           "d": "Dives at you, then the sweep and the charged spin kick. For 10 s after, A3, A4, A18 and A37 join her rolls."
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You come within 4 m right after her butterfly change?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a5201"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Her butterflies hit you while she is on the wires?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3210"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You use an item? (at most once per 10 s)",
+      "kids": [
+       [
+        "≤ 1.6 m",
+        {
+         "pick": [
+          {
+           "a": "a3022"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 6 m",
+        {
+         "pick": [
+          {
+           "a": "a3008"
+          }
+         ]
+        }
+       ],
+       [
+        "6 m+",
+        {
+         "pick": [
+          {
+           "a": "a3032"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "She takes damage in the air or on the wires?",
+      "kids": [
+       [
+        "≤ 3 m",
+        {
+         "pick": [
+          {
+           "a": "a3220"
+          }
+         ]
+        }
+       ],
+       [
+        "3 m+",
+        {
+         "pick": [
+          {
+           "a": "a3250"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Your shuriken comes at her, from in front?",
+      "kids": [
+       [
+        "on the ground",
+        {
+         "pick": [
+          {
+           "a": "a3100"
+          }
+         ]
+        }
+       ],
+       [
+        "in the air or on the wires",
+        {
+         "pick": [
+          {
+           "a": "a3102"
+          }
+         ]
+        }
+       ],
+       [
+        "mid-attack in the air",
+        {
+         "note": "No reaction: it hits"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

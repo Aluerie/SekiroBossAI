@@ -1,0 +1,116 @@
+id	japanese	english
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3020	リジェネ_発動 + 「続治（小）」	Pellet - VFX
+3021	リジェネ_効果：HPリジェネ（小）	Pellet - Effect
+3060	おはぎ_発動 + 「続治」（大）	Sweet Rice Ball - VFX
+3061	おはぎ_効果：HPリジェネ（大）	Sweet Rice Ball - Heal
+3065	おはぎ（惜別）_発動 + 「続治」（大）	Sweet Rice Ball 2 - VFX
+3200	病毒回復_発動 + 「癒」 + 効果：状態回復	Antidote Powder - VFX
+3210	炎上回復_発動 + 「癒」 + 効果：状態回復	Dousing Powder - VFX
+3220	発狂回復_発動 + 「癒」 + 効果：状態回復	Pacifying Agent - VFX
+3222	発狂回復_効果：耐性UP	Pacifying Agent - Resistance Boost
+3230	雷ダメージ軽減_発動 + 「耐雷」	Eel Liver - VFX
+3240	老化回復_発動 + 「若返」 + 状態回復	Cure Enfeeble VFX
+3290	自殺	Bite Down
+3531	幻術解除	Release illusion
+5020	ロジック判定用 汎用効果1	General Purpose for Logic
+5027	ロジック判定用 汎用効果8	General Purpose for Logic
+5028	ロジック判定用 汎用効果9	General Purpose for Logic
+5029	ロジック判定用 汎用効果10	General Purpose for Logic
+5030	ロジック判定用 汎用効果11	General Purpose for Logic
+5031	ロジック判定用 汎用効果12	General Purpose for Logic
+5032	ロジック判定用 汎用効果13	General Purpose for Logic
+5033	ロジック判定用 汎用効果14	General Purpose for Logic
+5038	ロジック判定用 汎用効果19	General Purpose for Logic
+5039	ロジック判定用 汎用効果20	General Purpose for Logic
+5201	戦闘バランス調整テスト_HP75%～50%で体幹性能DOWN	Combat balance adjustment test_HP 75% -50% core performance DOWN
+5202	戦闘バランス調整テスト_HP50%～25%で体幹性能DOWN	Combat balance adjustment test_HP 50% -25% core performance DOWN
+5203	戦闘バランス調整テスト_HP25%～0%で体幹性能DOWN	Combat balance adjustment test _HP 25% to 0%, core performance DOWN
+5314	常駐ダメージアニメ変化【お蝶】	Resident damage animation change [butterfly]
+5322	ダメージアニメ変化【お蝶_攻撃予兆中】（瞬間）	Damage animation change [Butterfly_attack sign] (moment)
+5323	ダメージアニメ変化【お蝶_下段攻撃中】（瞬間）	Damage animation change [Butterfly_Lower attack] (moment)
+5324	ダメージアニメ変化【お蝶_空中】（瞬間）	Damage animation change [Butterfly_Aerial] (moment)
+5358	ダメージアニメ変化【大・吹っ飛びのみ】(瞬間)	Damage animation change [Large / Blow-off only] (moment)
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5450	エネミー特殊待機中：イベント処理用	Enemy special standby: For event processing
+5501	※旧仕様　【NTC】クリティカル表現VFX_手裏剣	* Old specification [NTC] Critical expression VFX_ Shuriken
+5900	【Behavior】空中ダメージ/崩れ/死亡アニメを再生する	[Behavior] Play aerial damage / collapse / death animation
+5910	【Behavior】着地モーションを出さない	[Behavior] No landing motion
+5920	【Behavior】落下防止アシストを無効化する	[Behavior] Disable fall prevention assist
+6060	【Behavior】ジャンプ前判定	[Behavior] Judgment before jump
+6080	【Behavior】リアクション保証時間中につき崩れない	[Behavior] It does not collapse during the reaction guarantee time
+8001	リフレッシュ_体幹全快	Refreshing _ full core
+30000	【会話】アニメ状態判定用00	[Conversation] 00 for animation status judgment
+30001	【会話】アニメ状態判定用01	[Conversation] 01 for animation status judgment
+30002	【会話】アニメ状態判定用02	[Conversation] For animation status judgment 02
+30003	【会話】アニメ状態判定用03	[Conversation] For animation status judgment 03
+30004	【会話】アニメ状態判定用04	[Conversation] For animation status judgment 04
+30100	【会話】EzStateで死亡として扱う判定用	[Conversation] For judgment to be treated as dead in EzState
+104022	クリティカル記号SFX_リアクション系_女毒	Critical VFX - O'Rin Poison
+107710	義手忍具_敵回し_敵回されリアクション	Divine Abduction - AI Sound
+109031	プレイヤーダウン中/追討ち受付	Player Down / Revenge Reception
+109900	ダッシュ中_敵AI参照	Dashing_Refer to Enemy AI
+109970	敵AI参照_突き	Enemy AI reference_Push
+109980	敵AI参照_ガード/ジャスガ不可攻撃	Enemy AI reference_Guard / Jasuga non-attack
+110010	復活の術_死んだふり効果	Resurrection Technique_Pretending Dead Effect
+110015	復活の術_HP半分回復	Resurrection Technique_HP Half Recovery
+110060	死亡判定	Death judgment
+110125	PC崩れ中判定	Judgment during PC collapse
+110450	敵AI参照_見えない居合連撃1	Enemy AI reference_Invisible Iai continuous attack 1
+110500	敵AI参照_溜め忍び刺し	Enemy AI reference _ Accumulation sneak stab
+110501	敵AI参照_忍び刺し	Enemy AI reference_Sneak stab
+110623	敵AI参照_寄鷹斬りに対する専用対処命令	Enemy AI reference_Dedicated response command for Yoritaka slash
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200030	アニメIDオフセット[0]00_000000	Anime ID offset [0] 00_000000
+200031	アニメIDオフセット[1]00_000000	Anime ID offset [1] 00_000000
+200051	行動パターン変化1	Behavior pattern change 1
+200060	行動パターン変化/武器on	Behavior pattern change / weapon on
+200061	行動パターン変化/武器off	Behavior pattern change / weapon off
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+200200	AI割り込み判定_右に弾かれた_強	AI interrupt judgment_played to the right_strong
+200201	AI割り込み判定_左に弾かれた_強	AI interrupt judgment_played to the left_strong
+200205	AI割り込み判定_右に弾かれた_弱	AI interrupt judgment_played to the right_weak
+200206	AI割り込み判定_左に弾かれた_弱	AI interrupt judgment_played to the left_weak
+200210	AI割り込み判定_右に弾いた_強	AI interrupt judgment_played to the right_strong
+200211	AI割り込み判定_左に弾いた_強	AI interrupt judgment_played to the left_strong
+200215	AI割り込み判定_右に弾いた_弱	AI interrupt judgment_played to the right_weak
+200216	AI割り込み判定_左に弾いた_弱	AI interrupt judgment_played to the left_weak
+200220	敵のジャストガード_弾き防御力強化	Enemy Just Guard_Playing Defense Strengthening
+200225	AI割り込み判定_右に弾いた_弱_特殊	AI interrupt judgment_played to the right_weak_special
+200226	AI割り込み判定_左に弾いた_弱_特殊	AI interrupt judgment_played to the left_weak_special
+200227	AI割り込み判定_右に弾いた_強_特殊	AI interrupt judgment_played to the right_strong_special
+200228	AI割り込み判定_左に弾いた_強_特殊	AI interrupt judgment_played to the left_strong_special
+200230	特殊弾きアニメ再生	Special playing animation playback
+200231	特殊弾きアニメ2再生	Special playing animation 2 playback
+200250	AI割り込み判定_弱弾きカウント	AI interrupt judgment_weak play count
+201000	イベント制御_ボスBGM停止	Event control_Boss BGM stop
+205060	ロジック判定用_音に対してリアクションしない_永続	For logic judgment_Do not react to sound_Permanent
+205080	ロジック判定用_状態遷移しない_永続	For logic judgment_No state transition_Permanent
+205090	ロジック判定用_仮死状態で忘れない_永続	For logic judgment_Remember in asphyxia_Permanent
+220010	敵リアクション再生_めくらまし（血煙）	Enemy reaction playback _ blinding (blood smoke)
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+221000	パリィ割り込みランクA	Parry interrupt rank A
+230610	敵回し_敵回しVFX_橙_小	Enemy turn _ Enemy turn VFX_Orange_Small
+230615	敵回し_敵回しVFX_金_小	Enemy Turn_Enemy Turn VFX_Gold_Small
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241200	【共通AI分岐】ボス	[Common AI branch] Boss
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+385000	チュートリアル発生検出_トドメ忍殺	Tutorial Occurrence Detection_Todome Shinobi Killing
+400110	被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）	Make sure to turn from the behavior when damaged (life is infinite)
+400200	クリティカル_姿勢が低いときジャンプ蹴りが有効	Jump kick is effective when critical _ posture is low
+400240	クリティカル_飛び跳ねているとき軽射/対空が有効	Critical_Light fire / anti-aircraft is effective when jumping
+3509010	【NTC】お蝶_不死解除	[NTC] Butterfly _ Immortality release
+3509020	【NTC】お蝶_幻覚への命令	[NTC] Butterfly_command to hallucinations
+3509030	【NTC】お蝶_幻覚への命令解除	[NTC] Butterflies _ Release orders for hallucinations
+3509040	【NTC】お蝶_幻影召喚判定用	[NTC] Butterfly_For phantom summon judgment
+3509060	【NTC】お蝶_幻術霧_ON	[NTC] Butterfly_Phantom Fog_ON
+3509070	【NTC】お蝶_蝶々変化	Lady Butterfly - Release Illusion
+3509080	【NTC】お蝶_カメラ切替_ラッシュ中	[NTC] Butterfly_Camera switching_Rushing
+3509100	【NTC】お蝶_HU後トドメ忍殺時	[NTC] Butterflies _ HU After Todome Shinobi
+3509110	【NTC】お蝶_HU後トドメ忍殺受付時	[NTC] At the time of reception of Todome Shinobi after Butterfly_HU
+3509200	【NTC】お蝶_HU後弾丸発動用	[NTC] Butterfly_HU for bullet activation
+3509210	【NTC】お蝶_HU後大仏上透明化	[NTC] Butterfly_HU After the Great Buddha transparent
