@@ -1,0 +1,524 @@
+Stats (NpcParam: hp, stamina = posture, staminaRecoverBaseVel = posture regeneration, hitRadius):
+  50050000: HP 9999, posture 999, regenerates 1000/s, radius 0.7 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  50058000: HP 9999, posture 999, regenerates 1000/s, radius 0.7 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+
+Starting SpEffects (NpcParam spEffectID0-31):
+  50050000:
+    200032 アニメIDオフセット[2]00_000000
+    200004 AI状態_発見/戦闘
+    221000 パリィ割り込みランクA
+    200081 忍殺時体液タイプ_幻影
+    6023 【Behavior】幻術解除反応アニメを再生する
+    400000 投げ無効状態（寿命無限）
+    90011 毒＆炎上無効　（炎上出血）
+    5303 常駐ダメージアニメ変化【汎用/中・吹っ飛び(小)のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    230630 敵回し_無効（常駐）
+    241900 【共通AI分岐】基本アニメ無し
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  50058000:
+    200032 アニメIDオフセット[2]00_000000
+    200004 AI状態_発見/戦闘
+    221000 パリィ割り込みランクA
+    200080 忍殺時体液タイプ_通常
+    6023 【Behavior】幻術解除反応アニメを再生する
+    400000 投げ無効状態（寿命無限）
+    90011 毒＆炎上無効　（炎上出血）
+    5303 常駐ダメージアニメ変化【汎用/中・吹っ飛び(小)のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    230630 敵回し_無効（常駐）
+    241900 【共通AI分岐】基本アニメ無し
+    3500599 【NTC】AI判定_E3版幻影
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+
+Map events that name him (entity 2500851, 2500853, 2500854), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m25_00_00_00 event 12505950
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 2500850; SpEffect ID: 201000 イベント制御_ボスBGM停止; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 2500850; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    4  Set Event Flag  Event Flag ID: 12500950; Flag State: 1
+    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    6  WAIT Fixed Time (Seconds)  Time (Seconds): 6.7
+    7  Handle Boss Defeat and Display Banner  Entity ID: 2500850; Banner Type: 5
+    8  Award Achievement  Achievement ID: 28
+    9  Set Event Flag  Event Flag ID: 9309; Flag State: 1
+   10  Set Event Flag  Event Flag ID: 6809; Flag State: 1
+   11  Change Character Enable State  Entity ID: 2500850; Disabled/Enabled: 0
+   12  Set Character Animation State  Entity ID: 2500850; Disabled/Enabled: 0
+   13  Force Character Death  Entity ID: 2500850; Should Receive Souls: 0
+   14  Change Character Enable State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+   15  Set Character Animation State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+   16  Force Character Death  Entity ID: 2500851 (him); Should Receive Souls: 0
+   17  Change Character Enable State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   18  Set Character Animation State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   19  Force Character Death  Entity ID: 2500853 (him); Should Receive Souls: 0
+   20  Change Character Enable State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   21  Set Character Animation State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   22  Force Character Death  Entity ID: 2500854 (him); Should Receive Souls: 0
+   23  Set Area Gparam Sub ID  Area ID: 25; Block ID: 0; Gparam Sub ID: 0; Change Time (s): 6
+   24  Set Area CameraSetParam SubID  CameraSetParam SubID: -1
+
+== m25_00_00_00 event 12505960
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  Change Character Enable State  Entity ID: 2500850; Disabled/Enabled: 0
+    2  Set Character Animation State  Entity ID: 2500850; Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 2500850; Should Receive Souls: 0
+    4  Change Character Enable State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+    5  Set Character Animation State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+    6  Force Character Death  Entity ID: 2500851 (him); Should Receive Souls: 0
+    7  Change Character Enable State  Entity ID: 2500852; Disabled/Enabled: 0
+    8  Set Character Animation State  Entity ID: 2500852; Disabled/Enabled: 0
+    9  Force Character Death  Entity ID: 2500852; Should Receive Souls: 0
+   10  Change Character Enable State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   11  Set Character Animation State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   12  Force Character Death  Entity ID: 2500853 (him); Should Receive Souls: 0
+   13  Change Character Enable State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   14  Set Character Animation State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   15  Force Character Death  Entity ID: 2500854 (him); Should Receive Souls: 0
+   16  END Unconditionally  Execution End Type: 0
+   17  Label 0  
+   18  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502850; Number of Target Characters: 1
+   19  Force Animation Playback  Entity ID: 2500850; Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   20  Set Character AI State  Entity ID: 2500850; Disabled/Enabled: 1
+   21  Set Area CameraSetParam SubID  CameraSetParam SubID: 550
+   22  WAIT Fixed Time (Frames)  Time (Frames): 1
+   23  Force Character Target  Targeter Entity ID: 2500850; Targeted Entity ID: 10000
+   24  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   25  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 2500850; Slot Number: 0; Name ID: 905000
+   26  Set Event Flag  Event Flag ID: 12505951; Flag State: 1
+
+== m25_00_00_00 event 12505961
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target Number of Health Bars: 2; Number of Target Characters: 1
+    2  Set Event Flag  Event Flag ID: 12505952; Flag State: 1
+    3  Request Character AI Command  Entity ID: 2500850; Command ID: 1; Slot Number: 0
+    4  Request Character AI Re-plan  Entity ID: 2500850
+    5  Change Character Enable State  Entity ID: 2500851 (him); Disabled/Enabled: 1
+    6  Set Character Animation State  Entity ID: 2500851 (him); Disabled/Enabled: 1
+    7  Change Character Enable State  Entity ID: 2500853 (him); Disabled/Enabled: 1
+    8  Set Character Animation State  Entity ID: 2500853 (him); Disabled/Enabled: 1
+    9  Change Character Enable State  Entity ID: 2500854 (him); Disabled/Enabled: 1
+   10  Set Character Animation State  Entity ID: 2500854 (him); Disabled/Enabled: 1
+
+== m25_00_00_00 event 12505983
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 2500850; SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  IF Elapsed Seconds  Result Condition Group: 2; Target Time (Seconds): 20
+    4  IF Character Has Event Message  Result Condition Group: 2; Target Entity ID: 2500854 (him); Event Message ID: 70; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Character Has SpEffect  Result Condition Group: 3; Target Entity ID: 2500850; SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    6  IF In/Outside Area  Result Condition Group: 4; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502854; Number of Target Characters: 1
+    7  IF Character Has Event Message  Result Condition Group: 4; Target Entity ID: 2500854 (him); Event Message ID: 70; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 2
+    9  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 3
+   10  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 4
+   11  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   12  SKIP IF Condition Group State (Compiled)  Number Of Skipped Lines: 2; Desired Condition Group State: 1; Target Condition Group: 4
+   13  SKIP IF Condition Group State (Compiled)  Number Of Skipped Lines: 1; Desired Condition Group State: 1; Target Condition Group: 2
+   14  END Unconditionally  Execution End Type: 1
+   15  Set SpEffect  Entity ID: 2500850; SpEffect ID: 5020 ロジック判定用 汎用効果1
+   16  Request Character AI Re-plan  Entity ID: 2500850
+   17  Request Character AI Command  Entity ID: 2500851 (him); Command ID: 0; Slot Number: 1
+   18  Request Character AI Re-plan  Entity ID: 2500851 (him)
+   19  Request Character AI Command  Entity ID: 2500853 (him); Command ID: 0; Slot Number: 1
+   20  Request Character AI Re-plan  Entity ID: 2500853 (him)
+   21  Request Character AI Command  Entity ID: 2500854 (him); Command ID: 0; Slot Number: 1
+   22  Request Character AI Re-plan  Entity ID: 2500854 (him)
+   23  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 2500850; Event Message ID: 60; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   24  Clear SpEffect  Entity ID: 2500850; SpEffect ID: 5020 ロジック判定用 汎用効果1
+   25  Request Character AI Re-plan  Entity ID: 2500850
+   26  END Unconditionally  Execution End Type: 1
+
+== m25_00_00_00 event 12505990
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  Set Map Ceremony  Area ID: 25; Block ID: 0; Ceremony ID: 10
+    2  Force Animation Playback  Entity ID: 2500850; Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    3  Set Character AI State  Entity ID: 2500850; Disabled/Enabled: 0
+    4  Set Network Update Rate  Entity ID: 2500850; Use Fixed Frequency: 1; Update Frequency: 0
+    5  Set Character Immortality  Entity ID: 2500850; Disabled/Enabled: 1
+    6  Change Character Enable State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+    7  Set Character Animation State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+    8  Set Network Update Rate  Entity ID: 2500851 (him); Use Fixed Frequency: 1; Update Frequency: 0
+    9  Set Character Immortality  Entity ID: 2500851 (him); Disabled/Enabled: 1
+   10  Change Character Enable State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   11  Set Character Animation State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   12  Set Network Update Rate  Entity ID: 2500853 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   13  Set Character Immortality  Entity ID: 2500853 (him); Disabled/Enabled: 1
+   14  Change Character Enable State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   15  Set Character Animation State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   16  Set Network Update Rate  Entity ID: 2500854 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   17  Set Character Immortality  Entity ID: 2500854 (him); Disabled/Enabled: 1
+   18  Set Character HP Bar Display  Entity ID: 2500851 (him); Disabled/Enabled: 0
+   19  Set Character HP Bar Display  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   20  Set Character HP Bar Display  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   21  Change Character Enable State  Entity ID: 2500852; Disabled/Enabled: 0
+   22  Set Character Animation State  Entity ID: 2500852; Disabled/Enabled: 0
+   23  Set Character Immortality  Entity ID: 2500852; Disabled/Enabled: 1
+
+== m25_00_50_00 event 12505950
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9337
+    1  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 2500850; SpEffect ID: 201000 イベント制御_ボスBGM停止; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 2500850; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    4  Set Event Flag  Event Flag ID: 12500950; Flag State: 1
+    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    6  WAIT Fixed Time (Seconds)  Time (Seconds): 6.7
+    7  Handle Boss Defeat and Display Banner  Entity ID: 2500850; Banner Type: 5
+    8  Set Event Flag  Event Flag ID: 9337; Flag State: 1
+    9  Change Character Enable State  Entity ID: 2500850; Disabled/Enabled: 0
+   10  Set Character Animation State  Entity ID: 2500850; Disabled/Enabled: 0
+   11  Force Character Death  Entity ID: 2500850; Should Receive Souls: 0
+   12  Change Character Enable State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+   13  Set Character Animation State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+   14  Force Character Death  Entity ID: 2500851 (him); Should Receive Souls: 0
+   15  Change Character Enable State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   16  Set Character Animation State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   17  Force Character Death  Entity ID: 2500853 (him); Should Receive Souls: 0
+   18  Change Character Enable State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   19  Set Character Animation State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   20  Force Character Death  Entity ID: 2500854 (him); Should Receive Souls: 0
+   21  Set Area Gparam Sub ID  Area ID: 25; Block ID: 0; Gparam Sub ID: 0; Change Time (s): 6
+   22  Set Area CameraSetParam SubID  CameraSetParam SubID: -1
+
+== m25_00_50_00 event 12505960
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  Change Character Enable State  Entity ID: 2500850; Disabled/Enabled: 0
+    2  Set Character Animation State  Entity ID: 2500850; Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 2500850; Should Receive Souls: 0
+    4  Change Character Enable State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+    5  Set Character Animation State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+    6  Force Character Death  Entity ID: 2500851 (him); Should Receive Souls: 0
+    7  Change Character Enable State  Entity ID: 2500852; Disabled/Enabled: 0
+    8  Set Character Animation State  Entity ID: 2500852; Disabled/Enabled: 0
+    9  Force Character Death  Entity ID: 2500852; Should Receive Souls: 0
+   10  Change Character Enable State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   11  Set Character Animation State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   12  Force Character Death  Entity ID: 2500853 (him); Should Receive Souls: 0
+   13  Change Character Enable State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   14  Set Character Animation State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   15  Force Character Death  Entity ID: 2500854 (him); Should Receive Souls: 0
+   16  END Unconditionally  Execution End Type: 0
+   17  Label 0  
+   18  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502850; Number of Target Characters: 1
+   19  Force Animation Playback  Entity ID: 2500850; Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   20  Set Character AI State  Entity ID: 2500850; Disabled/Enabled: 1
+   21  WAIT Fixed Time (Frames)  Time (Frames): 3
+   22  Set Area CameraSetParam SubID  CameraSetParam SubID: 550
+   23  WAIT Fixed Time (Frames)  Time (Frames): 1
+   24  Force Character Target  Targeter Entity ID: 2500850; Targeted Entity ID: 10000
+   25  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   26  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 2500850; Slot Number: 0; Name ID: 905000
+   27  Set Event Flag  Event Flag ID: 12505951; Flag State: 1
+
+== m25_00_50_00 event 12505961
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target Number of Health Bars: 2; Number of Target Characters: 1
+    2  Set Event Flag  Event Flag ID: 12505952; Flag State: 1
+    3  Request Character AI Command  Entity ID: 2500850; Command ID: 1; Slot Number: 0
+    4  Request Character AI Re-plan  Entity ID: 2500850
+    5  Change Character Enable State  Entity ID: 2500851 (him); Disabled/Enabled: 1
+    6  Set Character Animation State  Entity ID: 2500851 (him); Disabled/Enabled: 1
+    7  Change Character Enable State  Entity ID: 2500853 (him); Disabled/Enabled: 1
+    8  Set Character Animation State  Entity ID: 2500853 (him); Disabled/Enabled: 1
+    9  Change Character Enable State  Entity ID: 2500854 (him); Disabled/Enabled: 1
+   10  Set Character Animation State  Entity ID: 2500854 (him); Disabled/Enabled: 1
+
+== m25_00_50_00 event 12505983
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 2500850; SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  IF Elapsed Seconds  Result Condition Group: 2; Target Time (Seconds): 20
+    4  IF Character Has Event Message  Result Condition Group: 2; Target Entity ID: 2500854 (him); Event Message ID: 70; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Character Has SpEffect  Result Condition Group: 3; Target Entity ID: 2500850; SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    6  IF In/Outside Area  Result Condition Group: 4; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502854; Number of Target Characters: 1
+    7  IF Character Has Event Message  Result Condition Group: 4; Target Entity ID: 2500854 (him); Event Message ID: 70; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 2
+    9  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 3
+   10  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 4
+   11  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   12  SKIP IF Condition Group State (Compiled)  Number Of Skipped Lines: 2; Desired Condition Group State: 1; Target Condition Group: 4
+   13  SKIP IF Condition Group State (Compiled)  Number Of Skipped Lines: 1; Desired Condition Group State: 1; Target Condition Group: 2
+   14  END Unconditionally  Execution End Type: 1
+   15  Set SpEffect  Entity ID: 2500850; SpEffect ID: 5020 ロジック判定用 汎用効果1
+   16  Request Character AI Re-plan  Entity ID: 2500850
+   17  Request Character AI Command  Entity ID: 2500851 (him); Command ID: 0; Slot Number: 1
+   18  Request Character AI Re-plan  Entity ID: 2500851 (him)
+   19  Request Character AI Command  Entity ID: 2500853 (him); Command ID: 0; Slot Number: 1
+   20  Request Character AI Re-plan  Entity ID: 2500853 (him)
+   21  Request Character AI Command  Entity ID: 2500854 (him); Command ID: 0; Slot Number: 1
+   22  Request Character AI Re-plan  Entity ID: 2500854 (him)
+   23  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 2500850; Event Message ID: 60; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   24  Clear SpEffect  Entity ID: 2500850; SpEffect ID: 5020 ロジック判定用 汎用効果1
+   25  Request Character AI Re-plan  Entity ID: 2500850
+   26  END Unconditionally  Execution End Type: 1
+
+== m25_00_50_00 event 12505990
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  Set Map Ceremony  Area ID: 25; Block ID: 0; Ceremony ID: 10
+    2  Force Animation Playback  Entity ID: 2500850; Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    3  Set Character AI State  Entity ID: 2500850; Disabled/Enabled: 0
+    4  Set Network Update Rate  Entity ID: 2500850; Use Fixed Frequency: 1; Update Frequency: 0
+    5  Set Character Immortality  Entity ID: 2500850; Disabled/Enabled: 1
+    6  Change Character Enable State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+    7  Set Character Animation State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+    8  Set Network Update Rate  Entity ID: 2500851 (him); Use Fixed Frequency: 1; Update Frequency: 0
+    9  Set Character Immortality  Entity ID: 2500851 (him); Disabled/Enabled: 1
+   10  Change Character Enable State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   11  Set Character Animation State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   12  Set Network Update Rate  Entity ID: 2500853 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   13  Set Character Immortality  Entity ID: 2500853 (him); Disabled/Enabled: 1
+   14  Change Character Enable State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   15  Set Character Animation State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   16  Set Network Update Rate  Entity ID: 2500854 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   17  Set Character Immortality  Entity ID: 2500854 (him); Disabled/Enabled: 1
+   18  Set Character HP Bar Display  Entity ID: 2500851 (him); Disabled/Enabled: 0
+   19  Set Character HP Bar Display  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   20  Set Character HP Bar Display  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   21  Change Character Enable State  Entity ID: 2500852; Disabled/Enabled: 0
+   22  Set Character Animation State  Entity ID: 2500852; Disabled/Enabled: 0
+   23  Set Character Immortality  Entity ID: 2500852; Disabled/Enabled: 1
+
+== m25_00_52_00 event 12505950
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 2500850; SpEffect ID: 201000 イベント制御_ボスBGM停止; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 2500850; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    4  Set Event Flag  Event Flag ID: 12500950; Flag State: 1
+    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    6  WAIT Fixed Time (Seconds)  Time (Seconds): 6.7
+    7  Handle Boss Defeat and Display Banner  Entity ID: 2500850; Banner Type: 5
+    8  Award Achievement  Achievement ID: 28
+    9  Set Event Flag  Event Flag ID: 9309; Flag State: 1
+   10  Set Event Flag  Event Flag ID: 6809; Flag State: 1
+   11  Change Character Enable State  Entity ID: 2500850; Disabled/Enabled: 0
+   12  Set Character Animation State  Entity ID: 2500850; Disabled/Enabled: 0
+   13  Force Character Death  Entity ID: 2500850; Should Receive Souls: 0
+   14  Change Character Enable State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+   15  Set Character Animation State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+   16  Force Character Death  Entity ID: 2500851 (him); Should Receive Souls: 0
+   17  Change Character Enable State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   18  Set Character Animation State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   19  Force Character Death  Entity ID: 2500853 (him); Should Receive Souls: 0
+   20  Change Character Enable State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   21  Set Character Animation State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   22  Force Character Death  Entity ID: 2500854 (him); Should Receive Souls: 0
+   23  Set Area Gparam Sub ID  Area ID: 25; Block ID: 0; Gparam Sub ID: 0; Change Time (s): 6
+   24  Set Area CameraSetParam SubID  CameraSetParam SubID: -1
+
+== m25_00_52_00 event 12505960
+    0  GOTO IF Event Flag  Label: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  Change Character Enable State  Entity ID: 2500850; Disabled/Enabled: 0
+    2  Set Character Animation State  Entity ID: 2500850; Disabled/Enabled: 0
+    3  Force Character Death  Entity ID: 2500850; Should Receive Souls: 0
+    4  Change Character Enable State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+    5  Set Character Animation State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+    6  Force Character Death  Entity ID: 2500851 (him); Should Receive Souls: 0
+    7  Change Character Enable State  Entity ID: 2500852; Disabled/Enabled: 0
+    8  Set Character Animation State  Entity ID: 2500852; Disabled/Enabled: 0
+    9  Force Character Death  Entity ID: 2500852; Should Receive Souls: 0
+   10  Change Character Enable State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   11  Set Character Animation State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   12  Force Character Death  Entity ID: 2500853 (him); Should Receive Souls: 0
+   13  Change Character Enable State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   14  Set Character Animation State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   15  Force Character Death  Entity ID: 2500854 (him); Should Receive Souls: 0
+   16  END Unconditionally  Execution End Type: 0
+   17  Label 0  
+   18  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502850; Number of Target Characters: 1
+   19  Force Animation Playback  Entity ID: 2500850; Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   20  Set Character AI State  Entity ID: 2500850; Disabled/Enabled: 1
+   21  Set Area CameraSetParam SubID  CameraSetParam SubID: 550
+   22  WAIT Fixed Time (Frames)  Time (Frames): 1
+   23  Force Character Target  Targeter Entity ID: 2500850; Targeted Entity ID: 10000
+   24  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   25  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 2500850; Slot Number: 0; Name ID: 905000
+   26  Set Event Flag  Event Flag ID: 12505951; Flag State: 1
+
+== m25_00_52_00 event 12505961
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target Number of Health Bars: 2; Number of Target Characters: 1
+    2  Set Event Flag  Event Flag ID: 12505952; Flag State: 1
+    3  Request Character AI Command  Entity ID: 2500850; Command ID: 1; Slot Number: 0
+    4  Request Character AI Re-plan  Entity ID: 2500850
+    5  Change Character Enable State  Entity ID: 2500851 (him); Disabled/Enabled: 1
+    6  Set Character Animation State  Entity ID: 2500851 (him); Disabled/Enabled: 1
+    7  Change Character Enable State  Entity ID: 2500853 (him); Disabled/Enabled: 1
+    8  Set Character Animation State  Entity ID: 2500853 (him); Disabled/Enabled: 1
+    9  Change Character Enable State  Entity ID: 2500854 (him); Disabled/Enabled: 1
+   10  Set Character Animation State  Entity ID: 2500854 (him); Disabled/Enabled: 1
+
+== m25_00_52_00 event 12505983
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 2500850; SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  IF Elapsed Seconds  Result Condition Group: 2; Target Time (Seconds): 20
+    4  IF Character Has Event Message  Result Condition Group: 2; Target Entity ID: 2500854 (him); Event Message ID: 70; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Character Has SpEffect  Result Condition Group: 3; Target Entity ID: 2500850; SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    6  IF In/Outside Area  Result Condition Group: 4; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502854; Number of Target Characters: 1
+    7  IF Character Has Event Message  Result Condition Group: 4; Target Entity ID: 2500854 (him); Event Message ID: 70; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 2
+    9  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 3
+   10  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 4
+   11  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+   12  SKIP IF Condition Group State (Compiled)  Number Of Skipped Lines: 2; Desired Condition Group State: 1; Target Condition Group: 4
+   13  SKIP IF Condition Group State (Compiled)  Number Of Skipped Lines: 1; Desired Condition Group State: 1; Target Condition Group: 2
+   14  END Unconditionally  Execution End Type: 1
+   15  Set SpEffect  Entity ID: 2500850; SpEffect ID: 5020 ロジック判定用 汎用効果1
+   16  Request Character AI Re-plan  Entity ID: 2500850
+   17  Request Character AI Command  Entity ID: 2500851 (him); Command ID: 0; Slot Number: 1
+   18  Request Character AI Re-plan  Entity ID: 2500851 (him)
+   19  Request Character AI Command  Entity ID: 2500853 (him); Command ID: 0; Slot Number: 1
+   20  Request Character AI Re-plan  Entity ID: 2500853 (him)
+   21  Request Character AI Command  Entity ID: 2500854 (him); Command ID: 0; Slot Number: 1
+   22  Request Character AI Re-plan  Entity ID: 2500854 (him)
+   23  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 2500850; Event Message ID: 60; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   24  Clear SpEffect  Entity ID: 2500850; SpEffect ID: 5020 ロジック判定用 汎用効果1
+   25  Request Character AI Re-plan  Entity ID: 2500850
+   26  END Unconditionally  Execution End Type: 1
+
+== m25_00_52_00 event 12505990
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  Set Map Ceremony  Area ID: 25; Block ID: 0; Ceremony ID: 10
+    2  Force Animation Playback  Entity ID: 2500850; Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    3  Set Character AI State  Entity ID: 2500850; Disabled/Enabled: 0
+    4  Set Network Update Rate  Entity ID: 2500850; Use Fixed Frequency: 1; Update Frequency: 0
+    5  Set Character Immortality  Entity ID: 2500850; Disabled/Enabled: 1
+    6  Change Character Enable State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+    7  Set Character Animation State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+    8  Set Network Update Rate  Entity ID: 2500851 (him); Use Fixed Frequency: 1; Update Frequency: 0
+    9  Set Character Immortality  Entity ID: 2500851 (him); Disabled/Enabled: 1
+   10  Change Character Enable State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   11  Set Character Animation State  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   12  Set Network Update Rate  Entity ID: 2500853 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   13  Set Character Immortality  Entity ID: 2500853 (him); Disabled/Enabled: 1
+   14  Change Character Enable State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   15  Set Character Animation State  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   16  Set Network Update Rate  Entity ID: 2500854 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   17  Set Character Immortality  Entity ID: 2500854 (him); Disabled/Enabled: 1
+   18  Set Character HP Bar Display  Entity ID: 2500851 (him); Disabled/Enabled: 0
+   19  Set Character HP Bar Display  Entity ID: 2500853 (him); Disabled/Enabled: 0
+   20  Set Character HP Bar Display  Entity ID: 2500854 (him); Disabled/Enabled: 0
+   21  Change Character Enable State  Entity ID: 2500852; Disabled/Enabled: 0
+   22  Set Character Animation State  Entity ID: 2500852; Disabled/Enabled: 0
+   23  Set Character Immortality  Entity ID: 2500852; Disabled/Enabled: 1
+
+== common_func template 12505970, started by:
+     m25_00_00_00 event 12505999, given 2500851 1065353216 10 2502860 2502860 2502861 2502861 2502862 2502862 2502863 2502863 2502864 2502864 2502865 2502865
+     m25_00_00_00 event 12505999, given 2500853 1073741824 20 2502861 2502862 2502860 2502862 2502860 2502861 2502864 2502865 2502863 2502865 2502863 2502864
+     m25_00_00_00 event 12505999, given 2500854 1080033280 30 2502862 2502861 2502862 2502860 2502861 2502860 2502865 2502864 2502865 2502863 2502864 2502863
+     m25_00_50_00 event 12505999, given 2500851 1065353216 10 2502860 2502860 2502861 2502861 2502862 0 0 0 0 0 0
+     m25_00_50_00 event 12505999, given 2500853 1073741824 20 2502861 2502862 2502860 2502862 2502860 0 0 0 0 0 0
+     m25_00_50_00 event 12505999, given 2500854 1080033280 30 2502862 2502861 2502862 2502860 2502861 0 0 0 0 0 0
+     m25_00_52_00 event 12505999, given 2500851 1065353216 10 2502860 2502860 2502861 2502861 2502862 2502862 2502863 2502863 2502864 2502864 2502865 2502865
+     m25_00_52_00 event 12505999, given 2500853 1073741824 20 2502861 2502862 2502860 2502862 2502860 2502861 2502864 2502865 2502863 2502865 2502863 2502864
+     m25_00_52_00 event 12505999, given 2500854 1080033280 30 2502862 2502861 2502862 2502860 2502861 2502860 2502865 2502864 2502865 2502863 2502864 2502863
+   as run by the first of them:
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
+    1  Request Character AI Command  Entity ID: 2500851 (him); Command ID: 0; Slot Number: 1
+    2  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 2500850; SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    4  IF Character Has Event Message  Result Condition Group: 11; Target Entity ID: 2500850; Event Message ID: 50; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  SKIP IF Condition Group State (Uncompiled)  Number Of Skipped Lines: 1; Desired Condition Group State: 0; Target Condition Group: 11
+    6  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    7  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    8  IF Character Has SpEffect  Result Condition Group: 2; Target Entity ID: 2500850; SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    9  SKIP IF Condition Group State (Uncompiled)  Number Of Skipped Lines: 1; Desired Condition Group State: 1; Target Condition Group: 2
+   10  END Unconditionally  Execution End Type: 1
+   11  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502856; Number of Target Characters: 1
+   12  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502858; Number of Target Characters: 1
+   13  GOTO IF Condition Group State (Uncompiled)  Label: 1; Desired Condition Group State: 1; Target Condition Group: -1
+   14  IF In/Outside Area  Result Condition Group: -2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502857; Number of Target Characters: 1
+   15  IF In/Outside Area  Result Condition Group: 3; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 2502857; Number of Target Characters: 1
+   16  IF In/Outside Area  Result Condition Group: 3; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 2502858; Number of Target Characters: 1
+   17  IF In/Outside Area  Result Condition Group: 3; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 2502859; Number of Target Characters: 1
+   18  IF Condition Group  Result Condition Group: -2; Desired Condition Group State: 1; Target Condition Group: 3
+   19  GOTO IF Condition Group State (Uncompiled)  Label: 2; Desired Condition Group State: 1; Target Condition Group: -2
+   20  Label 1  
+   21  SKIP IF Event Flag  Number Of Skipped Lines: 5; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505973
+   22  SKIP IF Event Flag  Number Of Skipped Lines: 6; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505974
+   23  SKIP IF Event Flag  Number Of Skipped Lines: 7; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505975
+   24  SKIP IF Event Flag  Number Of Skipped Lines: 8; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505976
+   25  SKIP IF Event Flag  Number Of Skipped Lines: 9; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505977
+   26  SKIP IF Event Flag  Number Of Skipped Lines: 10; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505978
+   27  Issue Short Warp Request  Entity ID: 2500851 (him); Warp Type: 1; Warp Destination Entity ID: 2502860; Dummypoly ID: -1
+   28  GOTO Unconditionally  Label: 10
+   29  Issue Short Warp Request  Entity ID: 2500851 (him); Warp Type: 1; Warp Destination Entity ID: 2502860; Dummypoly ID: -1
+   30  GOTO Unconditionally  Label: 10
+   31  Issue Short Warp Request  Entity ID: 2500851 (him); Warp Type: 1; Warp Destination Entity ID: 2502861; Dummypoly ID: -1
+   32  GOTO Unconditionally  Label: 10
+   33  Issue Short Warp Request  Entity ID: 2500851 (him); Warp Type: 1; Warp Destination Entity ID: 2502861; Dummypoly ID: -1
+   34  GOTO Unconditionally  Label: 10
+   35  Issue Short Warp Request  Entity ID: 2500851 (him); Warp Type: 1; Warp Destination Entity ID: 2502862; Dummypoly ID: -1
+   36  GOTO Unconditionally  Label: 10
+   37  Issue Short Warp Request  Entity ID: 2500851 (him); Warp Type: 1; Warp Destination Entity ID: 2502862; Dummypoly ID: -1
+   38  GOTO Unconditionally  Label: 10
+   39  Label 2  
+   40  SKIP IF Event Flag  Number Of Skipped Lines: 5; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505973
+   41  SKIP IF Event Flag  Number Of Skipped Lines: 6; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505974
+   42  SKIP IF Event Flag  Number Of Skipped Lines: 7; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505975
+   43  SKIP IF Event Flag  Number Of Skipped Lines: 8; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505976
+   44  SKIP IF Event Flag  Number Of Skipped Lines: 9; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505977
+   45  SKIP IF Event Flag  Number Of Skipped Lines: 10; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505978
+   46  Issue Short Warp Request  Entity ID: 2500851 (him); Warp Type: 1; Warp Destination Entity ID: 2502863; Dummypoly ID: -1
+   47  GOTO Unconditionally  Label: 10
+   48  Issue Short Warp Request  Entity ID: 2500851 (him); Warp Type: 1; Warp Destination Entity ID: 2502863; Dummypoly ID: -1
+   49  GOTO Unconditionally  Label: 10
+   50  Issue Short Warp Request  Entity ID: 2500851 (him); Warp Type: 1; Warp Destination Entity ID: 2502864; Dummypoly ID: -1
+   51  GOTO Unconditionally  Label: 10
+   52  Issue Short Warp Request  Entity ID: 2500851 (him); Warp Type: 1; Warp Destination Entity ID: 2502864; Dummypoly ID: -1
+   53  GOTO Unconditionally  Label: 10
+   54  Issue Short Warp Request  Entity ID: 2500851 (him); Warp Type: 1; Warp Destination Entity ID: 2502865; Dummypoly ID: -1
+   55  GOTO Unconditionally  Label: 10
+   56  Issue Short Warp Request  Entity ID: 2500851 (him); Warp Type: 1; Warp Destination Entity ID: 2502865; Dummypoly ID: -1
+   57  GOTO Unconditionally  Label: 10
+   58  Label 10  
+   59  WAIT Fixed Time (Frames)  Time (Frames): 1
+   60  Request Character AI Command  Entity ID: 2500851 (him); Command ID: 10; Slot Number: 1
+   61  Request Character AI Command  Entity ID: 2500851 (him); Command ID: 10; Slot Number: 0
+   62  Request Character AI Re-plan  Entity ID: 2500851 (him)
+   63  IF Character Has Event Message  Result Condition Group: -3; Target Entity ID: 2500851 (him); Event Message ID: 70; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   64  IF Character Has SpEffect  Result Condition Group: -3; Target Entity ID: 2500850; SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   65  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -3
+   66  Request Character AI Command  Entity ID: 2500851 (him); Command ID: 0; Slot Number: 1
+   67  Request Character AI Re-plan  Entity ID: 2500851 (him)
+   68  IF Character Has Event Message  Result Condition Group: -4; Target Entity ID: 2500854 (him); Event Message ID: 70; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   69  IF Character Has SpEffect  Result Condition Group: -4; Target Entity ID: 2500850; SpEffect ID: 5031 ロジック判定用 汎用効果12; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   70  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -4
+   71  Batch Set Event Flags  Event Flag ID Start: 12505973; Event Flag ID End: 12505978; Flag State: 0
+   72  Randomly Set Event Flag In Range  Event Flag ID Min: 12505973; Event Flag ID Max: 12505978; Flag State: 1
+   73  END Unconditionally  Execution End Type: 1
+
+== common_func template 12505984, started by:
+     m25_00_00_00 event 12505999, given 2500851
+     m25_00_00_00 event 12505999, given 2500853
+     m25_00_00_00 event 12505999, given 2500854
+     m25_00_50_00 event 12505999, given 2500851
+     m25_00_50_00 event 12505999, given 2500853
+     m25_00_50_00 event 12505999, given 2500854
+     m25_00_52_00 event 12505999, given 2500851
+     m25_00_52_00 event 12505999, given 2500853
+     m25_00_52_00 event 12505999, given 2500854
+   as run by the first of them:
+    0  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 2500851 (him); SpEffect ID: 5032 ロジック判定用 汎用効果13; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    1  Set SpEffect  Entity ID: 2500851 (him); SpEffect ID: 3500500 【NTC】破戒僧の幻影_非戦闘中透明化
+    2  Set Character Animation State  Entity ID: 2500851 (him); Disabled/Enabled: 0
+    3  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 2500851 (him); SpEffect ID: 5032 ロジック判定用 汎用効果13; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  Clear SpEffect  Entity ID: 2500851 (him); SpEffect ID: 3500500 【NTC】破戒僧の幻影_非戦闘中透明化
+    5  Set Character Animation State  Entity ID: 2500851 (him); Disabled/Enabled: 1
+    6  END Unconditionally  Execution End Type: 1

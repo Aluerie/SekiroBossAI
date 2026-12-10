@@ -1,0 +1,71 @@
+id	japanese	english
+3021	リジェネ_効果：HPリジェネ（小）	Pellet - Effect
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5027	ロジック判定用 汎用効果8	General Purpose for Logic
+5028	ロジック判定用 汎用効果9	General Purpose for Logic
+5029	ロジック判定用 汎用効果10	General Purpose for Logic
+5031	ロジック判定用 汎用効果12	General Purpose for Logic
+5032	ロジック判定用 汎用効果13	General Purpose for Logic
+5033	ロジック判定用 汎用効果14	General Purpose for Logic
+5034	ロジック判定用 汎用効果15	General Purpose for Logic
+5036	ロジック判定用 汎用効果17	General Purpose for Logic
+5037	ロジック判定用 汎用効果18	General Purpose for Logic
+5038	ロジック判定用 汎用効果19	General Purpose for Logic
+5303	常駐ダメージアニメ変化【汎用/中・吹っ飛び(小)のみ】	Resident damage animation change [general purpose / medium / blow-off (small) only]
+5350	ダメージアニメ変化【全て無効】（瞬間）	Damage animation change [All invalid] (moment)
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5360	SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】	Damage animation change at SA [No animation (additional animation playback)]
+5450	エネミー特殊待機中：イベント処理用	Enemy special standby: For event processing
+5910	【Behavior】着地モーションを出さない	[Behavior] No landing motion
+6023	【Behavior】幻術解除反応アニメを再生する	[Behavior] Play the illusion release reaction animation
+6080	【Behavior】リアクション保証時間中につき崩れない	[Behavior] It does not collapse during the reaction guarantee time
+8002	リフレッシュ_状態異常回復全て	Refresh_Abnormal state recovery All
+8300	目眩ましリアクション中	During dizziness reaction
+90011	毒＆炎上無効　（炎上出血）	Poison &amp; flaming invalid (flaming bleeding)
+104022	クリティカル記号SFX_リアクション系_女毒	Critical VFX - O'Rin Poison
+110015	復活の術_HP半分回復	Resurrection Technique_HP Half Recovery
+110060	死亡判定	Death judgment
+200002	AI状態_戦闘警戒	AI status_combat alert
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200031	アニメIDオフセット[1]00_000000	Anime ID offset [1] 00_000000
+200032	アニメIDオフセット[2]00_000000	Anime ID offset [2] 00_000000
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+200081	忍殺時体液タイプ_幻影	Blood Type During Deathblow - Illusion
+200200	AI割り込み判定_右に弾かれた_強	AI interrupt judgment_played to the right_strong
+200201	AI割り込み判定_左に弾かれた_強	AI interrupt judgment_played to the left_strong
+200205	AI割り込み判定_右に弾かれた_弱	AI interrupt judgment_played to the right_weak
+200206	AI割り込み判定_左に弾かれた_弱	AI interrupt judgment_played to the left_weak
+200210	AI割り込み判定_右に弾いた_強	AI interrupt judgment_played to the right_strong
+200211	AI割り込み判定_左に弾いた_強	AI interrupt judgment_played to the left_strong
+200215	AI割り込み判定_右に弾いた_弱	AI interrupt judgment_played to the right_weak
+200216	AI割り込み判定_左に弾いた_弱	AI interrupt judgment_played to the left_weak
+200220	敵のジャストガード_弾き防御力強化	Enemy Just Guard_Playing Defense Strengthening
+200250	AI割り込み判定_弱弾きカウント	AI interrupt judgment_weak play count
+201000	イベント制御_ボスBGM停止	Event control_Boss BGM stop
+205080	ロジック判定用_状態遷移しない_永続	For logic judgment_No state transition_Permanent
+205090	ロジック判定用_仮死状態で忘れない_永続	For logic judgment_Remember in asphyxia_Permanent
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+221000	パリィ割り込みランクA	Parry interrupt rank A
+230630	敵回し_無効（常駐）	Enemy turn_invalid (resident)
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241900	【共通AI分岐】基本アニメ無し	[Common AI branch] No basic animation
+275000	【NTC】HP・体幹総量変化_破戒僧_第二フェーズ(幻術使用)	[NTC] HP / Total amount of trunk change_Burning monk_Second phase (using illusion)
+275001	【NTC】HP・体幹総量変化_破戒僧_第三フェーズ(蟲)	[NTC] HP / Total amount of trunk change_Burning monk_Third phase (Mushi)
+300321	体幹ダメージ倍率0（瞬間）	Trunk damage multiplier 0 (instantaneous)
+300361	状態異常無効（瞬間）	Abnormal condition invalid (momentary)
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+400000	投げ無効状態（寿命無限）	Throw disabled state (lifetime infinite)
+400200	クリティカル_姿勢が低いときジャンプ蹴りが有効	Jump kick is effective when critical _ posture is low
+400240	クリティカル_飛び跳ねているとき軽射/対空が有効	Critical_Light fire / anti-aircraft is effective when jumping
+400400	チーム攻撃影響力0	Team attack influence 0
+500000	【NTC】敵汎用_ワイヤー可能（瞬間）	[NTC] Enemy general purpose_wire possible (instantaneous)
+3155530	【NTC】野盗_幻影_聴覚0倍、視界0倍	[NTC] Bandit_Phantom_Hearing 0x, Visibility 0x
+3500010	【NTC】破戒僧_忍殺時イベントアニメ遷移不可	[NTC] Haunting Monk_Shinobi event animation transition not possible
+3500030	【NTC】破戒僧_ダメージ倍率0	[NTC] Haunting Monk_Damage Magnification 0
+3500040	【NTC】破戒僧_ダメージアニメ差し替え_下段中ジャンプ蹴り有効	[NTC] Haunting Monk_Damage Anime Replacement_Lower Middle Jump Kick Effective
+3500051	【NTC】破戒僧_幻術解除_割り込み攻撃タイミング	[NTC] Haunting Monk_Phantom Release_Interrupt Attack Timing
+3500599	【NTC】AI判定_E3版幻影	[NTC] AI judgment_E3 version illusion

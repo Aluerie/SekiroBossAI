@@ -1,0 +1,1689 @@
+{
+ "boss": "Corrupted Monk",
+ "chr": "c5000",
+ "scripts": {
+  "": "c5000/500000"
+ },
+ "acts": {
+  "A1": {
+   "n": "Jump slash",
+   "m": "a3000",
+   "cd": "8 s",
+   "d": "Closes to about 12 m, then leaps in with a slash at 1.97 s, 144 damage."
+  },
+  "A2": {
+   "n": "Rushing rising slash",
+   "m": "a3001",
+   "cd": "8 s",
+   "d": "From far away (she closes to about 18 m first), rushes in with a rising slash at 3.30 s. If you come within 5 m during the rush, she cuts it short with a quicker rising slash into a slam (interrupts)."
+  },
+  "A3": {
+   "n": "Three-hit combo",
+   "m": "a3003 → a3004 / a3007 → a3005 / a3006 / a3008 / a3040",
+   "cd": "10 s",
+   "t": [
+    "peril",
+    "rc"
+   ],
+   "d": "Two slashes (1.20 s, then 0.70 s into a3004), then a random ending. Before the 3rd bar, half the time a slash that recoils (a3006, 0.97 s), half the time a perilous sweep (a3005: warning 0.07 s, hit 0.90 s, can't be blocked or deflected). On the 3rd bar, a quarter each: a3007 (a perilous second hit, 0.63 s) into a3008; a3004 into the centipede spray (a3040); a3007 into a3040; a3004 into a3005."
+  },
+  "A4": {
+   "n": "Slam",
+   "m": "a3009",
+   "cd": "8 s",
+   "t": [
+    "p3"
+   ],
+   "d": "Closes to about 5 m, then slams the naginata down at 0.93 s."
+  },
+  "A5": {
+   "n": "Perilous low sweep → rising slash",
+   "m": "a3010 → a3011",
+   "cd": "8 s",
+   "t": [
+    "peril",
+    "rc"
+   ],
+   "d": "A perilous sweep at your feet (warning 0.53 s, hit 1.37 s, 112 damage, can't be blocked or deflected), then a rising slash at 1.10 s that recoils."
+  },
+  "A6": {
+   "n": "Close rising slash",
+   "m": "a3012",
+   "cd": "8 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Up close, a rising slash at 1.17 s; recoils."
+  },
+  "A7": {
+   "n": "Downward slash → perilous sweep",
+   "m": "a3013 → a3014",
+   "cd": "8 s",
+   "t": [
+    "peril"
+   ],
+   "d": "A downward slash at 0.77 s, then a perilous sweep (warning 0.20 s, hit 1.10 s, can't be blocked or deflected)."
+  },
+  "A8": {
+   "n": "Perilous thrust",
+   "m": "a3015",
+   "cd": "8 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Closes to about 5 m, then a fast thrust: warning at 0.00 s, hit at 0.97 s, 112 damage. A thrust: it can't be blocked but can be deflected, and it carries the Mikiri dummy hit."
+  },
+  "A11": {
+   "n": "Upward thrust",
+   "m": "a3018",
+   "d": "Closes to about 6 m, then thrusts upward at 0.73 s."
+  },
+  "A13": {
+   "n": "Mid-range rising slash",
+   "m": "a3022",
+   "cd": "8 s",
+   "t": [
+    "rc"
+   ],
+   "d": "A rising slash from a few metres away at 1.13 s; recoils."
+  },
+  "A14": {
+   "n": "Spinning jump slash",
+   "m": "a3023 / a3038",
+   "cd": "8 s (after either)",
+   "d": "Closes to about 10 m, then a spinning jump slash at 1.33 s (160 damage). On the 3rd bar, the strengthened version (a3038) at 1.37 s."
+  },
+  "A16": {
+   "n": "Water hide",
+   "m": "a5210 / a5201 → a3032 → a3033 ×10 → a3034",
+   "t": [
+    "p2"
+   ],
+   "d": "Steps back first if you are within 5 m and there is floor behind her. She sinks (a3032); at 1.73 s she is hidden and a map event moves her to a set point 1.2 s later. While she waits (a3033), three decoys come up around you (about 2 s, 3 s and 4.5 s after she goes under), each attacks once, and they come again in waves for as long as she is hidden. She comes back up (a3034) at the third decoy's first swing after 20 s (any of its swings while you stand in area 2502854), or when her ten a3033 loops run out. Her next one is 70 s later (timer 0)."
+  },
+  "A17": {
+   "n": "Vertical jump slash",
+   "m": "a3024",
+   "d": "Jumps straight up and slashes down at 1.13 s."
+  },
+  "A18": {
+   "n": "Jumping spin slash",
+   "m": "a3025",
+   "d": "Jumps and spins with a horizontal slash, hitting from 1.40 s to 2.20 s."
+  },
+  "A19": {
+   "n": "Anti-air spinning jump slash",
+   "m": "a3026",
+   "d": "Closes to about 11 m, then a spinning jump slash aimed up at 1.17 s."
+  },
+  "A20": {
+   "n": "Rising dragon slash",
+   "m": "a3027",
+   "d": "Closes to about 10 m, then a leaping rising slash, hitting from 0.80 s to 1.33 s."
+  },
+  "A21": {
+   "n": "Leaping back sweep",
+   "m": "a3028",
+   "t": [
+    "rc"
+   ],
+   "d": "Two sweeps as she leaps back, at 0.73 s and 1.30 s; the second recoils."
+  },
+  "A22": {
+   "n": "Spinning slashes",
+   "m": "a3035 → a3036 ×2 → a3037",
+   "d": "Closes to about 5 m, then spins: hits at 1.67 s, 2.33 s and 2.90 s, two more spins (0.53 s into each a3036) and a last slash (0.47 s into a3037, 128 damage). Her next one is 50 s later (timer 2)."
+  },
+  "A24": {
+   "n": "Running low sweep",
+   "m": "a3039",
+   "cd": "8 s",
+   "t": [
+    "p3",
+    "peril"
+   ],
+   "d": "Runs in and sweeps low: warning 0.27 s, hit 1.17 s, 144 damage, can't be blocked or deflected."
+  },
+  "A26": {
+   "n": "Centipede spray",
+   "m": "a3040",
+   "cd": "10 s",
+   "t": [
+    "p3",
+    "peril"
+   ],
+   "d": "Warning at 0.00 s, then three bursts of centipedes from 0.83 s to 1.47 s (16 damage each, can't be blocked or deflected)."
+  },
+  "A27": {
+   "n": "Opener",
+   "m": "a3001 / a3023 / a3003 → a3004 → a3006",
+   "d": "Walks up to you, then by distance at the start: from 10 m the rushing rising slash (A2, with its 5 m cut-in), from 5 m the spinning jump slash (A14), closer the three-hit combo ending in a3006. Done once, when she reaches you."
+  },
+  "A30": {
+   "n": "Go around → three-hit combo",
+   "m": "walk → a3003 → …",
+   "t": [
+    "peril",
+    "rc"
+   ],
+   "d": "Follows a path to 1.2 m from you, then the three-hit combo (A3, with its random ending)."
+  },
+  "A31": {
+   "n": "Three-hit combo",
+   "m": "walk → a3003 → …",
+   "t": [
+    "peril",
+    "rc"
+   ],
+   "d": "Closes to about 5 m (or as far as she can get), then the three-hit combo (A3)."
+  },
+  "A39": {
+   "n": "Wait",
+   "m": "walk",
+   "mv": 1,
+   "d": "Keeps 5 to 8 m from you, circles, and most of the time waits a few seconds."
+  },
+  "A42": {
+   "n": "Sidestep",
+   "m": "a5202 / a5203",
+   "mv": 1,
+   "d": "A step to the side where there is floor."
+  },
+  "A43": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you for 2 to 2.5 s."
+  },
+  "K1": {
+   "n": "Right sweep",
+   "m": "a3050",
+   "cd": "12 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A sweep at 0.53 s; recoils."
+  },
+  "K2": {
+   "n": "Left sweep",
+   "m": "a3051",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A sweep at 0.50 s; recoils."
+  },
+  "K5": {
+   "n": "Left sweep",
+   "m": "a3055",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A sweep at 0.53 s; recoils."
+  },
+  "K6": {
+   "n": "Right sweep",
+   "m": "a3056",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A sweep at 0.57 s; recoils."
+  },
+  "K9": {
+   "n": "Right sweep",
+   "m": "a3060",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A sweep at 0.73 s; recoils."
+  },
+  "K10": {
+   "n": "Perilous thrust",
+   "m": "a3061",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Warning at 0.00 s, thrust at 0.77 s: can't be blocked, can be deflected, carries the Mikiri dummy hit."
+  },
+  "K11": {
+   "n": "Spinning retreat sweep",
+   "m": "a3062",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "Spins back with a sweep at 0.90 s; recoils."
+  },
+  "K12": {
+   "n": "Leaping back sweep",
+   "m": "a3063",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "Two sweeps as she leaps back, at 0.77 s and 1.30 s; the second recoils."
+  },
+  "K13": {
+   "n": "Shove → big slash",
+   "m": "a3064",
+   "cd": "12 s",
+   "t": [
+    "k"
+   ],
+   "d": "A shove at 0.87 s (1 damage), then a big slash at 2.27 s, 144 damage."
+  },
+  "K14": {
+   "n": "Left sweep",
+   "m": "a3065",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A sweep at 0.63 s; recoils."
+  },
+  "K15": {
+   "n": "Rising diagonal slash",
+   "m": "a3066",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A rising slash at 0.67 s; recoils."
+  },
+  "K16": {
+   "n": "Perilous spinning low sweep",
+   "m": "a3067",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Warning at 0.27 s, a spinning low sweep at 1.13 s that can't be blocked or deflected."
+  },
+  "K17": {
+   "n": "Three-hit blow-away",
+   "m": "a3068",
+   "t": [
+    "k",
+    "p3"
+   ],
+   "d": "Hits at 0.77 s, 1.47 s and 2.60 s; the last, 144 damage, knocks you away."
+  },
+  "K18": {
+   "n": "Rising slash → perilous low → slash",
+   "m": "a3069",
+   "t": [
+    "k",
+    "peril",
+    "rc"
+   ],
+   "d": "A rising slash at 1.17 s, a perilous low sweep at 2.37 s (warning 1.40 s, can't be blocked or deflected), then a slash at 3.13 s that recoils."
+  },
+  "K20": {
+   "n": "Left sweep",
+   "m": "a3071",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A sweep at 0.67 s; recoils."
+  },
+  "K21": {
+   "n": "Spinning rising slash",
+   "m": "a3072",
+   "cd": "12 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "Spins into a rising slash at 0.90 s; recoils."
+  },
+  "K24": {
+   "n": "Right sweep",
+   "m": "a3076",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A sweep at 0.73 s; recoils."
+  },
+  "K25": {
+   "n": "Spinning slam",
+   "m": "a3077",
+   "cd": "12 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "Spins and slams down at 0.90 s; recoils."
+  },
+  "K30": {
+   "n": "Centipede spray",
+   "m": "a3040",
+   "t": [
+    "k",
+    "p3",
+    "peril"
+   ],
+   "d": "Warning at 0.00 s, then three bursts of centipedes from 0.83 s to 1.47 s (can't be blocked or deflected)."
+  },
+  "a3021": {
+   "n": "Rushing slash → slam",
+   "m": "a3021 → a3002",
+   "d": "A quick rising slash at 0.37 s, then a slam at 1.77 s into a3002."
+  },
+  "a3034": {
+   "n": "Come up out of the water",
+   "m": "a3034",
+   "mv": 1,
+   "d": "Ends the water hide: she comes back up out of the water."
+  },
+  "a5201": {
+   "n": "Backstep",
+   "m": "a5201",
+   "mv": 1,
+   "d": "Steps back."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "She picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect or block?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#kengeki\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A39"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You just resurrected?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "A backstep, a sidestep or a wait (shared <code>Common_ActivateAct</code>)"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You in area 2502853, 2502868, 2512853 or 9622850?",
+     "kids": [
+      [
+       "in 2502868",
+       {
+        "pick": [
+         {
+          "a": "A43",
+          "w": 200
+         },
+         {
+          "a": "A17",
+          "w": 100
+         },
+         {
+          "a": "A19",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "5.8 m+",
+       {
+        "pick": [
+         {
+          "a": "A19",
+          "w": 300
+         },
+         {
+          "a": "A43",
+          "w": 300
+         }
+        ]
+       }
+      ],
+      [
+       "< 5.8 m",
+       {
+        "pick": [
+         {
+          "a": "A43",
+          "w": 600
+         },
+         {
+          "a": "A17",
+          "w": 300
+         },
+         {
+          "a": "A18",
+          "w": 300
+         },
+         {
+          "a": "A11",
+          "w": 100,
+          "only": "not the 3rd bar"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You in area 1502810? (Mibu Village)",
+     "kids": [
+      [
+       "6 m+",
+       {
+        "pick": [
+         {
+          "a": "A19",
+          "w": 300
+         },
+         {
+          "a": "A43",
+          "w": 300
+         }
+        ]
+       }
+      ],
+      [
+       "4–6 m",
+       {
+        "pick": [
+         {
+          "a": "A43",
+          "w": 600
+         },
+         {
+          "a": "A17",
+          "w": 300
+         },
+         {
+          "a": "A18",
+          "w": 300
+         }
+        ]
+       }
+      ],
+      [
+       "< 4 m",
+       {
+        "pick": [
+         {
+          "a": "A43",
+          "w": 400
+         },
+         {
+          "a": "A11",
+          "w": 300
+         },
+         {
+          "a": "A17",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You in area 2502854, 2512854 or 9622851?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "w": 200
+         },
+         {
+          "a": "A43",
+          "w": 150
+         },
+         {
+          "a": "A3",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Second bar, water hide not used in the last 70 s?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A16"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Last bar, spinning slashes not used in the last 50 s?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A22"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Opener not done yet?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A27"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You in area 2502869?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A17",
+          "w": 300
+         },
+         {
+          "a": "A31",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "No floor on the straight line to you, but a path?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A30"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You posture-broken?",
+     "kids": [
+      [
+       "3rd bar",
+       {
+        "pick": [
+         {
+          "a": "A4"
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "note": "Nothing: A4 is the only move in this roll, and it is zeroed before the 3rd bar"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Distance?",
+     "kids": [
+      [
+       "10 m+",
+       {
+        "pick": [
+         {
+          "a": "A24",
+          "w": 300,
+          "also": "×1.5 (450) while you dash"
+         },
+         {
+          "a": "A2",
+          "w": 200
+         },
+         {
+          "a": "A14",
+          "w": 200
+         },
+         {
+          "a": "A1",
+          "w": 100,
+          "only": "not the 3rd bar",
+          "also": "×1.5 (150) while you dash"
+         },
+         {
+          "a": "A43",
+          "w": 150,
+          "only": "you dash"
+         }
+        ]
+       }
+      ],
+      [
+       "7–10 m",
+       {
+        "pick": [
+         {
+          "a": "A14",
+          "w": 300
+         },
+         {
+          "a": "A24",
+          "w": 200,
+          "also": "×1.5 (300) while you dash"
+         },
+         {
+          "a": "A1",
+          "w": 150,
+          "only": "not the 3rd bar",
+          "also": "×1.5 (225) while you dash"
+         },
+         {
+          "a": "A8",
+          "w": 100,
+          "only": "not the 3rd bar"
+         },
+         {
+          "a": "A43",
+          "w": 150,
+          "only": "you dash"
+         }
+        ]
+       }
+      ],
+      [
+       "5–7 m",
+       {
+        "pick": [
+         {
+          "a": "A3",
+          "w": 200,
+          "also": "×0.5 (100) while you dash"
+         },
+         {
+          "a": "A4",
+          "w": 200
+         },
+         {
+          "a": "A5",
+          "w": 100,
+          "only": "not the 3rd bar",
+          "also": "×10 while you guard; ×1.5 while you dash"
+         },
+         {
+          "a": "A8",
+          "w": 100,
+          "only": "not the 3rd bar"
+         },
+         {
+          "a": "A1",
+          "w": 50,
+          "only": "not the 3rd bar",
+          "also": "×1.5 (75) while you dash"
+         },
+         {
+          "a": "A43",
+          "w": 150,
+          "only": "you dash"
+         }
+        ]
+       }
+      ],
+      [
+       "3–5 m",
+       {
+        "pick": [
+         {
+          "a": "A42",
+          "w": 400,
+          "only": "no floor 2 m to one side of her, not the 3rd bar"
+         },
+         {
+          "a": "A3",
+          "w": 150,
+          "also": "×0.5 (75) while you dash"
+         },
+         {
+          "a": "A4",
+          "w": 150
+         },
+         {
+          "a": "A5",
+          "w": 100,
+          "only": "not the 3rd bar",
+          "also": "×10 while you guard; ×1.5 while you dash"
+         },
+         {
+          "a": "A13",
+          "w": 100
+         },
+         {
+          "a": "A26",
+          "w": 50
+         },
+         {
+          "a": "A43",
+          "w": 150,
+          "only": "you dash"
+         }
+        ]
+       }
+      ],
+      [
+       "1–3 m",
+       {
+        "pick": [
+         {
+          "a": "A42",
+          "w": 400,
+          "only": "no floor 2 m to one side of her, not the 3rd bar"
+         },
+         {
+          "a": "A5",
+          "w": 150,
+          "only": "not the 3rd bar",
+          "also": "×10 while you guard; ×1.5 while you dash"
+         },
+         {
+          "a": "A3",
+          "w": 100,
+          "also": "×0.5 (50) while you dash"
+         },
+         {
+          "a": "A4",
+          "w": 100
+         },
+         {
+          "a": "A13",
+          "w": 100
+         },
+         {
+          "a": "A26",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 50,
+          "only": "not the 3rd bar"
+         },
+         {
+          "a": "A43",
+          "w": 150,
+          "only": "you dash"
+         }
+        ]
+       }
+      ],
+      [
+       "≤ 1 m",
+       {
+        "pick": [
+         {
+          "a": "A42",
+          "w": 400,
+          "only": "no floor 2 m to one side of her, not the 3rd bar"
+         },
+         {
+          "a": "A6",
+          "w": 150,
+          "only": "not the 3rd bar"
+         },
+         {
+          "a": "A7",
+          "w": 150,
+          "only": "not the 3rd bar"
+         },
+         {
+          "a": "A21",
+          "w": 100,
+          "only": "not the 3rd bar"
+         },
+         {
+          "a": "A26",
+          "w": 100
+         },
+         {
+          "a": "A3",
+          "w": 50,
+          "also": "×0.5 (25) while you dash"
+         },
+         {
+          "a": "A4",
+          "w": 50
+         },
+         {
+          "a": "A5",
+          "w": 20,
+          "only": "not the 3rd bar",
+          "also": "×10 while you guard; ×1.5 while you dash"
+         },
+         {
+          "a": "A43",
+          "w": 150,
+          "only": "you dash"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "kengeki": {
+   "start": "A deflect or a block, either way",
+   "ladder": [
+    {
+     "if": "Her posture broken?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "No Kengeki: back to the normal choice"
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "You deflected her, recoil to her right? (a8600)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "10 m+ or touching",
+          {
+           "note": "No Kengeki: back to the normal choice"
+          }
+         ],
+         [
+          "otherwise",
+          {
+           "if": "Counters in this string below a roll of 1–3?",
+           "kids": [
+            [
+             "yes (always the first time)",
+             {
+              "if": "Switch?",
+              "kids": [
+               [
+                "off",
+                {
+                 "pick": [
+                  {
+                   "a": "K14"
+                  }
+                 ]
+                }
+               ],
+               [
+                "on",
+                {
+                 "pick": [
+                  {
+                   "a": "K15"
+                  }
+                 ]
+                }
+               ]
+              ],
+              "ken": true
+             }
+            ],
+            [
+             "no: the count goes back to 0",
+             {
+              "if": "Big counter",
+              "kids": [
+               [
+                "3rd bar",
+                {
+                 "pick": [
+                  {
+                   "a": "K17",
+                   "w": 80
+                  },
+                  {
+                   "a": "K18",
+                   "w": 20
+                  }
+                 ]
+                }
+               ],
+               [
+                "floor 6 m behind her",
+                {
+                 "pick": [
+                  {
+                   "a": "K16",
+                   "w": 60
+                  },
+                  {
+                   "a": "K18",
+                   "w": 40
+                  }
+                 ]
+                }
+               ],
+               [
+                "otherwise",
+                {
+                 "pick": [
+                  {
+                   "a": "K18"
+                  }
+                 ]
+                }
+               ]
+              ],
+              "ken": true
+             }
+            ]
+           ],
+           "ken": true
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "You deflected her, recoil to her left? (a8601)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "10 m+ or touching",
+          {
+           "note": "No Kengeki: back to the normal choice"
+          }
+         ],
+         [
+          "otherwise",
+          {
+           "if": "Counters in this string below a roll of 1–3?",
+           "kids": [
+            [
+             "yes (always the first time)",
+             {
+              "if": "Switch?",
+              "kids": [
+               [
+                "off",
+                {
+                 "pick": [
+                  {
+                   "a": "K9"
+                  }
+                 ]
+                }
+               ],
+               [
+                "on",
+                {
+                 "pick": [
+                  {
+                   "a": "K10"
+                  }
+                 ]
+                }
+               ]
+              ],
+              "ken": true
+             }
+            ],
+            [
+             "no: the count goes back to 0",
+             {
+              "if": "Big counter",
+              "kids": [
+               [
+                "3rd bar, < 2.5 m, floor 6 m behind her",
+                {
+                 "pick": [
+                  {
+                   "a": "K30",
+                   "w": 50
+                  },
+                  {
+                   "a": "K12",
+                   "w": 20
+                  },
+                  {
+                   "a": "K13",
+                   "w": 15
+                  },
+                  {
+                   "a": "K11",
+                   "w": 15
+                  }
+                 ]
+                }
+               ],
+               [
+                "3rd bar",
+                {
+                 "pick": [
+                  {
+                   "a": "K30",
+                   "w": 70
+                  },
+                  {
+                   "a": "K13",
+                   "w": 15
+                  },
+                  {
+                   "a": "K11",
+                   "w": 15
+                  }
+                 ]
+                }
+               ],
+               [
+                "< 2.5 m, floor 6 m behind her",
+                {
+                 "pick": [
+                  {
+                   "a": "K13",
+                   "w": 40
+                  },
+                  {
+                   "a": "K11",
+                   "w": 40
+                  },
+                  {
+                   "a": "K12",
+                   "w": 20
+                  }
+                 ]
+                }
+               ],
+               [
+                "otherwise",
+                {
+                 "pick": [
+                  {
+                   "a": "K13",
+                   "w": 50
+                  },
+                  {
+                   "a": "K11",
+                   "w": 50
+                  }
+                 ]
+                }
+               ]
+              ],
+              "ken": true
+             }
+            ]
+           ],
+           "ken": true
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "You deflected her, light recoil to her right? (a8700)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "10 m+ or touching",
+          {
+           "note": "No Kengeki: back to the normal choice"
+          }
+         ],
+         [
+          "otherwise",
+          {
+           "if": "Switch?",
+           "kids": [
+            [
+             "off",
+             {
+              "pick": [
+               {
+                "a": "K1",
+                "w": 100
+               },
+               {
+                "a": "K30",
+                "w": 100,
+                "only": "3rd bar"
+               }
+              ]
+             }
+            ],
+            [
+             "on",
+             {
+              "pick": [
+               {
+                "a": "K2",
+                "w": 100
+               },
+               {
+                "a": "K30",
+                "w": 100,
+                "only": "3rd bar"
+               }
+              ]
+             }
+            ]
+           ],
+           "ken": true
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "You deflected her, light recoil to her left? (a8701)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "10 m+ or touching",
+          {
+           "note": "No Kengeki: back to the normal choice"
+          }
+         ],
+         [
+          "otherwise",
+          {
+           "if": "Switch?",
+           "kids": [
+            [
+             "off",
+             {
+              "pick": [
+               {
+                "a": "K5",
+                "w": 100
+               },
+               {
+                "a": "K30",
+                "w": 100,
+                "only": "3rd bar"
+               }
+              ]
+             }
+            ],
+            [
+             "on",
+             {
+              "pick": [
+               {
+                "a": "K6",
+                "w": 100
+               },
+               {
+                "a": "K30",
+                "w": 100,
+                "only": "3rd bar"
+               }
+              ]
+             }
+            ]
+           ],
+           "ken": true
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "She deflected you, right? (a8401)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "10 m+",
+          {
+           "note": "No Kengeki: back to the normal choice"
+          }
+         ],
+         [
+          "otherwise",
+          {
+           "pick": [
+            {
+             "a": "K13",
+             "w": 150
+            },
+            {
+             "a": "K21",
+             "w": 100
+            },
+            {
+             "a": "K30",
+             "w": 50,
+             "only": "3rd bar"
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "She deflected you, left? (a8400)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance?",
+        "kids": [
+         [
+          "10 m+",
+          {
+           "note": "No Kengeki: back to the normal choice"
+          }
+         ],
+         [
+          "otherwise",
+          {
+           "pick": [
+            {
+             "a": "K25",
+             "w": 100
+            },
+            {
+             "a": "K1",
+             "w": 100
+            },
+            {
+             "a": "K30",
+             "w": 50,
+             "only": "3rd bar"
+            }
+           ]
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "She blocked you, right? (a8501)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance, water hide?",
+        "kids": [
+         [
+          "a bar lost and 70 s since the water hide, 10 m+, or touching",
+          {
+           "note": "No Kengeki: back to the normal choice"
+          }
+         ],
+         [
+          "otherwise",
+          {
+           "if": "Counters in this string?",
+           "kids": [
+            [
+             "0 or 1",
+             {
+              "pick": [
+               {
+                "a": "K20",
+                "w": 200,
+                "also": "weight 100: no Kengeki"
+               }
+              ]
+             }
+            ],
+            [
+             "2: the count goes back to 0",
+             {
+              "pick": [
+               {
+                "a": "K21",
+                "w": 200,
+                "also": "weight 100: no Kengeki"
+               }
+              ]
+             }
+            ]
+           ],
+           "ken": true
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "She blocked you, left? (a8500)",
+     "kids": [
+      [
+       "yes",
+       {
+        "if": "Distance, water hide?",
+        "kids": [
+         [
+          "a bar lost and 70 s since the water hide, 10 m+, or touching",
+          {
+           "note": "No Kengeki: back to the normal choice"
+          }
+         ],
+         [
+          "otherwise",
+          {
+           "if": "Counters in this string?",
+           "kids": [
+            [
+             "0 or 1",
+             {
+              "pick": [
+               {
+                "a": "K24",
+                "w": 200,
+                "also": "weight 100: no Kengeki"
+               }
+              ]
+             }
+            ],
+            [
+             "2: the count goes back to 0",
+             {
+              "pick": [
+               {
+                "a": "K25",
+                "w": 200,
+                "also": "weight 100: no Kengeki"
+               }
+              ]
+             }
+            ]
+           ],
+           "ken": true
+          }
+         ]
+        ],
+        "ken": true
+       }
+      ]
+     ],
+     "ken": true
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You come within 5 m during her rushing slash (A2, or the opener from 10 m)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3021"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You attack her within reach?",
+      "kids": [
+       [
+        "before the 3rd bar",
+        {
+         "note": "She blocks or deflects by the shared rule (weight 50): see <code>bossai/README.md</code>"
+        }
+       ],
+       [
+        "3rd bar",
+        {
+         "note": "No guard from her script"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You are posture-broken?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "She drops the action and picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Water hide over? (the map event's signal, 5020)",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3034"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "1 s into her illusion-break reaction (a20150), after the third? (Illusion only)",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "A21",
+           "d": "She cuts the reaction short with the leaping back sweep: two sweeps at 0.73 s and 1.30 s."
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Your Finger Whistle?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "She drops the action and picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You use an item, while she isn't attacking? (at most once per 10 s)",
+      "kids": [
+       [
+        "≤ 3.3 m, before the 3rd bar",
+        {
+         "pick": [
+          {
+           "a": "A13"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 10.3 m, before the 3rd bar",
+        {
+         "pick": [
+          {
+           "a": "A14",
+           "m": "a3023"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 5.3 m, 3rd bar",
+        {
+         "pick": [
+          {
+           "a": "A4"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 13.8 m, 3rd bar",
+        {
+         "pick": [
+          {
+           "a": "A14",
+           "m": "a3038"
+          }
+         ]
+        }
+       ],
+       [
+        "further",
+        {
+         "note": "She picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "She takes damage?",
+      "kids": [
+       [
+        "a third of the time",
+        {
+         "pick": [
+          {
+           "a": "a5201"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

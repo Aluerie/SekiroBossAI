@@ -379,6 +379,7 @@ a[href*="fandom.com"] {
   --ba-red: #ff5b47;
   --ba-blue: #7ea6ea;
   --ba-gold: #e2b04a;
+  --ba-green: #8fcf7e;
   container: bossai / inline-size;
   position: relative;
   overflow-x: auto;
@@ -447,6 +448,7 @@ a[href*="fandom.com"] {
 .bossai .ba-tag { font-size: 0.6rem; font-weight: 800; border-radius: 4px; padding: 0 6px; color: #111; }
 .bossai .ba-t-peril { background: var(--ba-red); color: #fff; }
 .bossai .ba-t-p2 { background: var(--ba-blue); }
+.bossai .ba-t-p3 { background: var(--ba-green); }
 .bossai .ba-t-k { background: var(--ba-gold); }
 .bossai .ba-rc { color: var(--ba-gold); font-weight: 800; }
 .md-typeset .bossai .ba-d { margin: 3px 0 0; }
