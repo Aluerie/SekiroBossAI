@@ -1,0 +1,500 @@
+{
+ "boss": "Folding Screen Monkeys",
+ "chr": "c1260",
+ "scripts": {
+  "": "c1260/126000"
+ },
+ "acts": {
+  "A7": {
+   "n": "Pounce",
+   "m": "a3021",
+   "cd": "20 s",
+   "d": "Runs to about 8 m, then leaps at you with a slash at 1.30 s."
+  },
+  "A10": {
+   "n": "Hop",
+   "m": "a3015",
+   "cd": "5 s",
+   "mv": 1,
+   "d": "A quick hop."
+  },
+  "A11": {
+   "n": "Hop back",
+   "m": "a3016 / a3015",
+   "cd": "5 s",
+   "mv": 1,
+   "d": "Hops back, or in place (a3015) without 1.7 m of room behind it."
+  },
+  "A12": {
+   "n": "Hop left",
+   "m": "a3017 / a3015",
+   "cd": "5 s",
+   "mv": 1,
+   "d": "Hops to its left, or in place without 1.7 m of room."
+  },
+  "A13": {
+   "n": "Hop right",
+   "m": "a3018 / a3015",
+   "cd": "5 s",
+   "mv": 1,
+   "d": "Hops to its right, or in place without 1.7 m of room."
+  },
+  "A14": {
+   "n": "Long leaps left",
+   "m": "a3005 → a3010 (×2)",
+   "cd": "5 s",
+   "mv": 1,
+   "d": "Leaps off to its left, then once or (70%, with 12.5 m of room) twice more. Needs room to the left."
+  },
+  "A15": {
+   "n": "Long leaps right",
+   "m": "a3006 → a3011 (×2)",
+   "cd": "5 s",
+   "mv": 1,
+   "d": "Leaps off to its right, then once or (70%, with 12.5 m of room) twice more. Needs room to the right."
+  },
+  "A16": {
+   "n": "Stay near you",
+   "m": "walk / run",
+   "mv": 1,
+   "d": "If it can reach you: waits while within 10 m, else runs to 10 m from you. If it can't, it turns to face you, or waits when you are already in front of it."
+  },
+  "A17": {
+   "n": "Run to a hiding point",
+   "m": "run",
+   "mv": 1,
+   "d": "Looks up a point in a table by the room it is in and the room you are in (Seeing, Hearing and Speaking have some points of their own), and runs there. At the point it watches you while you are in front of it, else turns to you; after 7 s there without seeing you, it forgets you."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A22": {
+   "n": "Sidestep",
+   "m": "a5202 / a5203 / a5212 / a5213",
+   "mv": 1,
+   "d": "A step to the side, a long one (a521x) 60% of the time when there is 5 m of room."
+  },
+  "A23": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you for up to 3 s."
+  },
+  "A24": {
+   "n": "Backstep",
+   "m": "a5201 / a5211",
+   "mv": 1,
+   "d": "Steps back; a long leap back (a5211) 60% of the time within 4 m with 5 m of room."
+  },
+  "A26": {
+   "n": "Wait",
+   "m": "wait",
+   "mv": 1,
+   "d": "Waits half a second."
+  },
+  "A27": {
+   "n": "Keep its distance",
+   "m": "walk",
+   "mv": 1,
+   "d": "When it can't reach you: if you are 3 m or more above it, moves to where it can look up at you at 30°; else edges toward you. Then circles for 3 s."
+  },
+  "a20005": {
+   "n": "Spots you (Seeing)",
+   "m": "a20005",
+   "mv": 1,
+   "d": "Its reaction the first time it sees you."
+  },
+  "a20010": {
+   "n": "Hears you (Hearing)",
+   "m": "a20010",
+   "mv": 1,
+   "d": "Its reaction the first time it notices you."
+  },
+  "a20015": {
+   "n": "Howl (Speaking)",
+   "m": "a20015",
+   "mv": 1,
+   "d": "Howls (five scream bullets from 0.83 s to 3.57 s) and sends 5027 from 0.80 s to 11.13 s. A map event answers 5027 by giving the Seeing and Hearing monkeys all-round senses for 1 s, so they spot you wherever you are."
+  },
+  "a20013": {
+   "n": "Rest, ears covered (Hearing)",
+   "m": "a20013",
+   "mv": 1,
+   "d": "Its idle while it hasn't noticed you, in area 2002830, where its think row also makes it deaf."
+  },
+  "a20006": {
+   "n": "Rest (Seeing)",
+   "m": "a20006",
+   "mv": 1,
+   "d": "Its idle while it hasn't noticed you, in area 2002880, or 2002870 once flag 62000705 is set."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "A monkey picks a new action",
+   "ladder": [
+    {
+     "if": "Not alerted, in its resting spot?",
+     "kids": [
+      [
+       "Hearing",
+       {
+        "pick": [
+         {
+          "a": "a20013"
+         }
+        ]
+       }
+      ],
+      [
+       "Seeing",
+       {
+        "pick": [
+         {
+          "a": "a20006"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Just spotted you, the first time since it calmed down?",
+     "kids": [
+      [
+       "Seeing",
+       {
+        "pick": [
+         {
+          "a": "a20005"
+         }
+        ]
+       }
+      ],
+      [
+       "Hearing",
+       {
+        "pick": [
+         {
+          "a": "a20010"
+         }
+        ]
+       }
+      ],
+      [
+       "Speaking",
+       {
+        "pick": [
+         {
+          "a": "a20015"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Alerted, still looking for you? (Seeing, Hearing)",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "d": "Turns toward where it thinks you are."
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "The Invisible monkey, in combat?",
+     "kids": [
+      [
+       "you look at it, or stand in certain rooms",
+       {
+        "pick": [
+         {
+          "a": "A26"
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "A16"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "1 m or more from you?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A17"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead?",
+     "kids": [
+      [
+       "in front of it",
+       {
+        "pick": [
+         {
+          "a": "A26"
+         }
+        ]
+       }
+      ],
+      [
+       "elsewhere",
+       {
+        "pick": [
+         {
+          "a": "A21"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You just resurrected?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A24",
+          "w": 10000
+         },
+         {
+          "a": "A23",
+          "w": 100
+         },
+         {
+          "a": "A26",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You getting up after resurrecting?",
+     "kids": [
+      [
+       "80%",
+       {
+        "pick": [
+         {
+          "a": "A7",
+          "w": 100
+         },
+         {
+          "a": "A10",
+          "w": 100
+         },
+         {
+          "a": "A11",
+          "w": 100
+         },
+         {
+          "a": "A12",
+          "w": 100
+         },
+         {
+          "a": "A13",
+          "w": 100
+         },
+         {
+          "a": "A14",
+          "w": 100
+         },
+         {
+          "a": "A15",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "A23",
+          "d": "Circles you for 1 to 2 s, if it has room."
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "No path to you?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A7",
+          "w": 100
+         },
+         {
+          "a": "A27",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Given a crowd role by its team? (a spectator or a surrounder)",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Backs off to 6 m"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind it?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         },
+         {
+          "a": "A22",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Otherwise (within 1 m, in front)",
+     "kids": [
+      [
+       "",
+       {
+        "pick": [
+         {
+          "a": "A24",
+          "w": 1000,
+          "only": "2.6 m of room behind it"
+         },
+         {
+          "a": "A17",
+          "w": 100
+         },
+         {
+          "a": "A22",
+          "w": 10,
+          "only": "2.6 m of room to a side"
+         },
+         {
+          "a": "A23",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You come within 25 m in front of it, right after it first spotted you? (Seeing, Hearing, Speaking)",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "It picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A map event gives it 5026? (Seeing, in area 2002870 or 2002880 for 2 s)",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "It forgets you and picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You look at the Invisible monkey?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "It drops what it's doing and picks again (it waits)"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Reset by the map event? (3126000)",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "It forgets you and picks again"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

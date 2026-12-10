@@ -1,0 +1,14 @@
+judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflectable,on_deflect,grab,hits,speffects,note
+0,212504000,attack,Chigo Monkey_Jump Attack_Front,稚児猿_飛び掛かり攻撃_正面,48,12,1,Light Hit,yes,yes,flinch only,,player,3125000,
+10,212504010,attack,Chigo Monkey_Jump Attack_Left,稚児猿_飛び掛かり攻撃_左,48,12,1,Light Hit,yes,yes,recoil left,,player,,
+20,212504020,attack,Chigo Monkey_Jump Attack_Right,稚児猿_飛び掛かり攻撃_右,48,12,1,Light Hit,yes,yes,recoil right,,player,,
+30,212504030,attack,Child monkey_Jump and strong attack,稚児猿_飛び掛かり強攻撃,80,18,2,Light Hit,yes,yes,flinch only,,player,,
+40,212504040,attack,chigo monkey_scratch,稚児猿_引っ掻き,16,6,1,Light Hit,yes,yes,recoil right,,player,,
+41,212504041,attack,chigo monkey_scratch 2_1,稚児猿_引っ掻き2_1,16,6,1,Light Hit,yes,yes,recoil left,,player,,
+42,212504042,attack,chigo monkey_scratch 2_2,稚児猿_引っ掻き2_2,16,6,1,Light Hit,yes,yes,recoil right,,player,,
+50,212504050,attack,Chigo monkey_Left diagonally forward step,稚児猿_左斜め前ステップ,,,,,,,,,,,missing AtkParam row: never hits
+60,212504060,attack,Chigo Monkey_Slanting right front step,稚児猿_右斜め前ステップ,,,,,,,,,,,missing AtkParam row: never hits
+70,212504070,attack,Chigo Monkey_Normal Slash,稚児猿_通常斬撃,48,12,1,Slash,yes,yes,recoil right,,player,,
+80,212504080,attack,Chigo Monkey_Jump and Slash,稚児猿_飛び掛かり斬撃,80,18,2,Slash,yes,yes,flinch only,,player,,
+90,212504090,attack,Chigo Monkey_ Jumping Slash,稚児猿_飛び退き斬撃,48,12,1,Slash,yes,yes,recoil right,,player,,
+100,212504100,bullet,Chigo monkey_Saying monkey_Screaming like howling,ｃ1260_稚児猿_言う猿_遠吠えのように叫ぶ,0,0,0,Neutral,no,no,,,player,,

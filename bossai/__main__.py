@@ -439,9 +439,11 @@ def write_speffects(anims, scripts_text, npcs, out):
 
 
 def has_animations(chr_id):
-    """Whether the model's anibnd has animations of its own: Inner Isshin's c5403.tae is empty."""
+    """Whether the model's anibnd has animations of its own: Inner Isshin's c5403.tae is empty, and the Folding
+    Screen Monkeys' c1260.anibnd holds no TAE at all."""
     path = CHR / f"{chr_id}.anibnd.dcx"
-    return path.exists() and bool(read_tae(open_bnd(path)[f"{chr_id}.tae"]))
+    tae = open_bnd(path).get(f"{chr_id}.tae") if path.exists() else None
+    return bool(tae and read_tae(tae))
 
 
 def animation_source(chr_id, npcs, override):

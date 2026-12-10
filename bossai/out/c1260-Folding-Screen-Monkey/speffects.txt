@@ -1,0 +1,97 @@
+id	japanese	english
+1000	武器魔法強化1	Weapon magic enhancement 1
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3020	リジェネ_発動 + 「続治（小）」	Pellet - VFX
+3021	リジェネ_効果：HPリジェネ（小）	Pellet - Effect
+5020	ロジック判定用 汎用効果1	General Purpose for Logic
+5021	ロジック判定用 汎用効果2	General Purpose for Logic
+5022	ロジック判定用 汎用効果3	General Purpose for Logic
+5023	ロジック判定用 汎用効果4	General Purpose for Logic
+5024	ロジック判定用 汎用効果5	General Purpose for Logic
+5025	ロジック判定用 汎用効果6	General Purpose for Logic
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5027	ロジック判定用 汎用効果8	General Purpose for Logic
+5029	ロジック判定用 汎用効果10	General Purpose for Logic
+5039	ロジック判定用 汎用効果20	General Purpose for Logic
+5201	戦闘バランス調整テスト_HP75%～50%で体幹性能DOWN	Combat balance adjustment test_HP 75% -50% core performance DOWN
+5202	戦闘バランス調整テスト_HP50%～25%で体幹性能DOWN	Combat balance adjustment test_HP 50% -25% core performance DOWN
+5203	戦闘バランス調整テスト_HP25%～0%で体幹性能DOWN	Combat balance adjustment test _HP 25% to 0%, core performance DOWN
+5210	戦闘バランス調整テスト_ボス_不死解除	Combat balance adjustment test_boss_immortality release
+5211	戦闘バランス調整テスト_ボス_HP全快	Battle balance adjustment test_Boss_HP complete recovery
+5320	常駐ダメージアニメ変化【NTC標準】	Resident damage animation change [NTC standard]
+5358	ダメージアニメ変化【大・吹っ飛びのみ】(瞬間)	Damage animation change [Large / Blow-off only] (moment)
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5450	エネミー特殊待機中：イベント処理用	Enemy special standby: For event processing
+5501	※旧仕様　【NTC】クリティカル表現VFX_手裏剣	* Old specification [NTC] Critical expression VFX_ Shuriken
+5900	【Behavior】空中ダメージ/崩れ/死亡アニメを再生する	[Behavior] Play aerial damage / collapse / death animation
+5910	【Behavior】着地モーションを出さない	[Behavior] No landing motion
+5920	【Behavior】落下防止アシストを無効化する	[Behavior] Disable fall prevention assist
+6041	【Behavior】死亡_特殊アニメへ遷移させる_永続	[Behavior] Death_Transition to special animation_Permanent
+6060	【Behavior】ジャンプ前判定	[Behavior] Judgment before jump
+8300	目眩ましリアクション中	During dizziness reaction
+90011	毒＆炎上無効　（炎上出血）	Poison &amp; flaming invalid (flaming bleeding)
+90111	毒無効	Poison invalid
+104020	クリティカル記号SFX_リアクション系_爆竹	Critical VFX - Firecracker
+107710	義手忍具_敵回し_敵回されリアクション	Divine Abduction - AI Sound
+109012	しゃがみ中	Crouching
+109970	敵AI参照_突き	Enemy AI reference_Push
+110015	復活の術_HP半分回復	Resurrection Technique_HP Half Recovery
+110030	敵AI参照_忍殺中	Enemy AI reference_Shinobi
+110060	死亡判定	Death judgment
+118000	血煙忍殺タイプ指定_通常_赤血	Blood smoke shinobi type designation_normal_ red blood
+118200	傀儡忍殺タイプ指定_通常	Puppet ninja killing type designation_normal
+118400	付与忍殺タイプ指定_通常_赤血	Granted Ninja Type Designation_Normal_Red Blood
+200000	AI状態_通常	AI state_normal
+200001	AI状態_非戦闘警戒	AI state_non-combat vigilance
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200030	アニメIDオフセット[0]00_000000	Anime ID offset [0] 00_000000
+200034	アニメIDオフセット[4]00_000000	Anime ID offset [4] 00_000000
+200081	忍殺時体液タイプ_幻影	Blood Type During Deathblow - Illusion
+200200	AI割り込み判定_右に弾かれた_強	AI interrupt judgment_played to the right_strong
+200201	AI割り込み判定_左に弾かれた_強	AI interrupt judgment_played to the left_strong
+200205	AI割り込み判定_右に弾かれた_弱	AI interrupt judgment_played to the right_weak
+200206	AI割り込み判定_左に弾かれた_弱	AI interrupt judgment_played to the left_weak
+200210	AI割り込み判定_右に弾いた_強	AI interrupt judgment_played to the right_strong
+200211	AI割り込み判定_左に弾いた_強	AI interrupt judgment_played to the left_strong
+200215	AI割り込み判定_右に弾いた_弱	AI interrupt judgment_played to the right_weak
+200216	AI割り込み判定_左に弾いた_弱	AI interrupt judgment_played to the left_weak
+200220	敵のジャストガード_弾き防御力強化	Enemy Just Guard_Playing Defense Strengthening
+200250	AI割り込み判定_弱弾きカウント	AI interrupt judgment_weak play count
+205051	ロジック判定用_common_logicで何もしない_瞬間	Do nothing with _common_logic for logic judgment_moment
+205070	ロジック判定用_帰巣しない_永続	For logic judgment_Do not return _ Permanent
+220010	敵リアクション再生_めくらまし（血煙）	Enemy reaction playback _ blinding (blood smoke)
+220020	傀儡忍殺_効果中判定用	Puppet Shinobi _ For judgment during effect
+220400	発見UI非表示	Discover UI Hide
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+220621	汎用_復讐霊_死亡時死体透明化	General purpose_Revenge spirit_Transparency of corpse at death
+221002	パリィ割り込みランクC	Parry interrupt rank C
+230100	爆竹_特攻キャラ定義	Flag as Beast for Firecracker
+230610	敵回し_敵回しVFX_橙_小	Enemy turn _ Enemy turn VFX_Orange_Small
+230615	敵回し_敵回しVFX_金_小	Enemy Turn_Enemy Turn VFX_Gold_Small
+230630	敵回し_無効（常駐）	Enemy turn_invalid (resident)
+230631	敵回し_無効（特定タイミング）	Enemy turning_invalid (specific timing)
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241000	【共通AI分岐】雑魚_音反応/探すアニメ有り	[Common AI branch] Small fish_sound reaction / There is an animation to search
+300260	体幹回復_60/秒	Core recovery_60 / sec
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+400210	クリティカル_ガードしているとき刺突が有効	Puncture is effective when critical_guarding
+400240	クリティカル_飛び跳ねているとき軽射/対空が有効	Critical_Light fire / anti-aircraft is effective when jumping
+400245	クリティカル_飛び跳ねているとき軽射が有効_常時版（VFXのみ）	Critical _ Light fire is effective when jumping _ Always version (VFX only)
+400400	チーム攻撃影響力0	Team attack influence 0
+3115010	【NTC】イヌ_爆竹中	[NTC] Dog_Firecracker
+3125000	【NTC】夜叉猿の眷属_派生攻撃判定用	[NTC] Yasha Ape&#39;s genus _ for derivative attack judgment
+3125040	【NTC】夜叉猿の眷属_砂かけ	[NTC] Yasha Ape&#39;s genus _ sanding
+3125092	【NTC】夜叉猿の眷属 視覚聴覚0	[NTC] Yasha Ape&#39;s genus Visual and auditory 0
+3126000	【NTC】稚児猿 視覚聴覚0　【1秒】	[NTC] Chigo monkey Visual hearing 0 [1 second]
+3126001	【NTC】稚児猿 視覚聴覚0　【瞬間】	[NTC] Chigo Monkey Visual Hearing 0 [Moment]
+3126020	【NTC】稚児猿_幻影見た目_見る猿	[NTC] Chigo Monkey_Phantom Appearance_Seeing Monkey
+3126021	【NTC】稚児猿_幻影見た目_聞き猿	[NTC] Chigo Monkey_Phantom Appearance_Hearing Monkey
+3126022	【NTC】稚児猿_幻影見た目_言う猿	[NTC] Chigo monkey _ phantom appearance _ saying monkey
+3126030	【NTC】稚児猿_フットデカール有効化（見え猿以外にかける）	[NTC] Chigo Monkey_Foot Decal Enabled (Apply to other than visible monkeys)
+3126040	【NTC】稚児猿_見え猿姿隠し_フットSFX無	[NTC] Chigo Monkey _ Hidden Monkey _ Foot SFX None
+3126060	【ＮＴＣ】ジャンプ中ワープ禁止判定用	[NTC] For determining warp prohibition during jumping
+3126070	【ＮＴＣ】稚児猿_見え猿PCに接近しない	[NTC] Chigo Monkey_Visible Monkey Do not approach the PC
