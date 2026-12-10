@@ -17,10 +17,11 @@ The game's own names (health bars, `item.msgbnd.dcx` → `NPC名.fmg`; `gamedata
 
 ## ⏱️ Autosplits
 
-Enshin → Juzou 1 and Longswordsman → Seven Spears 1 share the miniboss start flag `9201` in the same area. The flag stays on after the first kill, so SoulSplitter v2 splits the next travel segment at once. Both start splits are manual for now.
+Start splits that would misfire are now Position splits around where the boss stands (`route.py`, `positions.csv`). Check them in the next run:
 
-- [ ] In game, stand where each fight starts and set a Position split there in SoulSplitter (Edit Splits → Settings → `start: juzou_1` / `start: spears_1`). Note the coordinates.
-- [ ] Add a position column to `routing/data/roster.csv` and let `route.py` write Position splits for start flags that would misfire.
+- [ ] Position boxes (8 m): Yamauchi, Tenzen, Juzou 1, Juzou 2, Shizu. Does each fire when the real fight starts, and not when you first see the boss? Tune `BOX` in `route.py`, or give a boss its own spot.
+- [ ] Flags never tested: Seven Spears `9202`, Yashariku `9204`, the deathblow kill flags of the memory bosses, and the Reflection flags.
+- [ ] Ako's kill split and Sword Saint Isshin's kill split stayed empty in the first All Bosses run, although their flags look right in the event scripts. Find out why.
 
 ## 🧮 Routing items
 
