@@ -555,11 +555,16 @@ class Reference:
                 rows.append(f"| {sid} | {who} | {read} | {esc(self.meaning(sid))} |")
                 continue
             snd = self.senders(sid)
-            who = (
-                cell(f"{self.label(a)}{'†' if unplayed(a) else ''} @{t:.2f}" for a, t in snd)
-                or f"no {self.group_name()} animation"
-            )
-            if uses[sid] and all(unplayed(a) for a, _ in snd):
+            other = [(a, t) for a, t in self.senders(sid, any_group=True) if a // 1000000 != self.group]
+            if snd:
+                who = cell(f"{self.label(a)}{'†' if unplayed(a) else ''} @{t:.2f}" for a, t in snd)
+            elif other:
+                # Another group's animations: rows whose SpEffects swap that group in (Lady Butterfly's second bar
+                # plays a100_) send it, so it isn't dead.
+                who = cell(f"a{a // 1000000:03d}_{a % 1000000} @{t:.2f}" for a, t in other)
+            else:
+                who = f"no {self.group_name()} animation"
+            if uses[sid] and not other and all(unplayed(a) for a, _ in snd):
                 who = f"**{who}**"
             read = cell(f"{h} L{n}" for n, h, _ in uses[sid]) or "observed only"
             rows.append(f"| {sid} | {who} | {read} | {esc(self.meaning(sid))} |")

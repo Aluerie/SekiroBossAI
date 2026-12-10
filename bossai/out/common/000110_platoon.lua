@@ -1,0 +1,19 @@
+function Platoon000110_Activate(ai)
+    ai:SetEnablePlatoonMove(true)
+    ai:SetFormationType(0, 2)
+    ai:SetFormationParam(0, 0, 0)
+    ai:SetFormationParam(1, 0, 0)
+    ai:SetFormationParam(2, 2, -1)
+    ai:SetFormationParam(3, 0, -3)
+    ai:SetFormationParam(4, 2, -4)
+    ai:SetFormationParam(5, 1, -7)
+    ai:SetBaseMoveRate(0, 1.5)
+end
+
+function Platoon000110_Deactivate(f2_arg0)
+end
+
+function Platoon000110_Update(ai)
+    Platoon_Common_Act(ai)
+end
+

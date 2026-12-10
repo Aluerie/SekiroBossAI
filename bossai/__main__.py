@@ -1,7 +1,8 @@
 """Extract what is needed to read an enemy's AI: decompiled Lua scripts, attack data and animation timelines.
 
 Usage: uv run python -m bossai c5080
-Writes bossai/out/c5080-Gyoubu-Oniwa/, and the generated reference part of its README.md. Some characters reuse another
+Writes bossai/out/c5080-Gyoubu-Oniwa/, and the generated reference part of its README.md. "common" instead of an id
+writes bossai/out/common/: the shared scripts every enemy's script calls into. Some characters reuse another
 model's animations (Isshin Ashina, c5430, plays the Sword Saint's c5400 ones): then the animations come from the
 model their BehaviorParam rows belong to, or from --anim. Paths to the game and tools are in gamedata/paths.py.
 """
@@ -80,6 +81,22 @@ def decompile(chr_num, npcs, placed, out):
                 subprocess.run([LUA_DECOMPILER, src, "-o", out / f"{stem}.lua"], check=True, capture_output=True)
                 print(f"{stem}.lua (from {where})")
     return sorted(goals), pairs
+
+
+def write_common():
+    """Decompile every shared script of aicommon.luabnd.dcx into out/common/: the helpers boss scripts call
+    (Common_ActivateAct, Common_Parry, SetCoolTime), the goals behind AddSubGoal and ai_define.lua's constants."""
+    out = OUT / "common"
+    out.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        for name, blob in sorted(open_bnd(SCRIPTS / "aicommon.luabnd.dcx").items()):
+            if not name.endswith(".lua"):  # aiCommon.luagnl and .luainfo list the goals; they aren't code
+                continue
+            src = Path(tmp) / Path(name).name
+            src.write_bytes(blob)
+            subprocess.run([LUA_DECOMPILER, src, "-o", out / src.name], check=True, capture_output=True)
+            print(src.name)
+    print(f"Wrote {out}")
 
 
 def ai_constants():
@@ -221,7 +238,8 @@ def write_timeline(anims, rows, scripts_text, out):
             else:
                 sid = e.args["SpEffectID"]
                 lines.append(f"    {span} SPFX {sid} {split_name(sp_names.get(sid, '?'))[1] or sp_names.get(sid, '?')}")
-    missing = sorted(n for n in used if 3000 <= n < 4000 and n not in anims)
+    # A later bar can play another group (a100_3290): an id missing from a000 but there is not missing.
+    missing = sorted(n for n in used if 3000 <= n < 4000 and n not in {a % 100000000 for a in anims})
     if missing:
         lines += [
             "",
@@ -333,6 +351,29 @@ def hit_radii(placed, runs, npcs):
     return out
 
 
+def stats(npcs):
+    """Lines with each NpcParam row's HP, posture, posture regeneration and collision radius, and how much slower
+    his posture regenerates below an HP share: SpEffects like 300600 (HP 80% or less) multiply the regeneration
+    rate, and they stack, so a boss with 300600-300602 regenerates at 0.6, 0.3 and 0.1 times the base."""
+    npc_param, effects = param("NpcParam"), param("SpEffectParam")
+    lines = ["Stats (NpcParam: hp, stamina = posture, staminaRecoverBaseVel = posture regeneration, hitRadius):"]
+    for npc, ids in starting_speffects(npcs).items():
+        row = npc_param[npc]
+        lines.append(
+            f"  {npc}: HP {row['hp']}, posture {row['stamina']}, regenerates {row['staminaRecoverBaseVel']}/s, "
+            f"radius {row['hitRadius']:g} m"
+        )
+        rate, steps = 1.0, []
+        for i in sorted(ids, key=lambda i: -effects.get(i, {}).get("conditionHp", -1)):
+            e = effects.get(i, {})
+            if e.get("conditionHp", -1) > 0 and e.get("staminaRecoverSpeedRate", 1) != 1:
+                rate *= e["staminaRecoverSpeedRate"]
+                steps.append(f"≤{e['conditionHp']:g}% HP ×{rate:.2g}")
+        if steps:
+            lines.append(f"    posture regeneration: {', '.join(steps)} (SpEffects multiply)")
+    return lines
+
+
 def write_events(npcs, entities, out):
     """events.txt: the SpEffects the character starts with, then every map event that names it, decoded. Map events
     do what the AI scripts can't see: HP thresholds, SpEffect swaps, AI swaps, leashes, health bars."""
@@ -350,7 +391,7 @@ def write_events(npcs, entities, out):
             return sp(v)
         return str(v)
 
-    lines = ["Starting SpEffects (NpcParam spEffectID0-31):"]
+    lines = [*stats(npcs), "", "Starting SpEffects (NpcParam spEffectID0-31):"]
     for npc, ids in starting_speffects(npcs).items():
         lines += [f"  {npc}:"] + [f"    {sp(i)}" for i in ids]
     lines += [
@@ -421,7 +462,10 @@ def animation_source(chr_id, npcs, override):
 @click.argument("character")
 @click.option("--anim", help="Character id whose animations to read, when it differs, e.g. c5400.")
 def main(character, anim):
-    """Extract one character, given as its id such as c5080 or 5080."""
+    """Extract one character, given as its id such as c5080 or 5080, or "common" for the shared scripts."""
+    if character.lower() == "common":
+        write_common()
+        return
     chr_id = character.lower() if character.lower().startswith("c") else f"c{character}"
     chr_num = int(chr_id[1:])
     # Which think row each placed enemy runs is set in the maps, not in NpcParam; scripts can branch on it.

@@ -36,9 +36,11 @@ The character id is the `cXXXX` of the model (Gyoubu is `c5080`). It writes `bos
 | `attacks.csv` | Every BehaviorParam row: Japanese name, damage (physical, plus any magic, fire, lightning or dark: `32 + 128 magic`), posture damage, damage type, whether it can be blocked or deflected, what happens on a perfect deflect, grabs |
 | `timeline.txt` | Every animation: hitboxes, bullets, SpEffects and event messages (`MSG`) with their timings. `*` marks the ones the scripts mention. An animation that copies another's events says so, e.g. `a3092 (events imported from a8603)`, and the events are listed under the source |
 | `speffects.txt` | Every SpEffect the scripts, the animations or his NpcParam rows mention, with its name |
-| `events.txt` | The SpEffects he starts with (NpcParam), then every map event that names him, decoded: what the AI script can't see |
+| `events.txt` | His HP, posture, posture regeneration (and how it slows at lower HP) and collision radius, the SpEffects he starts with (NpcParam), then every map event that names him, decoded: what the AI script can't see |
 
 A model with no NpcParam rows of its own is found through its placements: the NpcParam and think rows its map entities use. Inner Genichiro (`c7103`, `c7113`) is placed with Genichiro's rooftop rows and his own think rows.
+
+`uv run python -m bossai common` writes `out/common/`: the shared scripts (`aicommon.luabnd.dcx`) every enemy's script calls into, see "Shared helpers and event commands" below.
 
 `out/` is committed, so the scripts can be read without the game. Rerunning the command overwrites the generated files but never deletes anything; delete a file yourself when a change means it is no longer extracted.
 
@@ -135,6 +137,26 @@ The same site documents most `ai:`/`goal:` functions (`AiFunc`, `GoalFunc`) and 
 |---|---|
 | 200200 / 200201 | Recoiled right / left (from `a8600` / `a8601`) |
 | 200227 / 200228 | Strong special recoil right / left (`a8602` / `a8603`) |
+
+### 🛡️ Blocking and deflecting your attacks
+
+`Goal.Parry` (or `Common_Parry`, in `common_func_NTC.lua`) runs when you attack within his reach and in front of him (90°), at most every 0.1 s (`AI_TIMER_PARRY_INTERVAL`). It answers with one of two guard animations, which look the same: `a3100` blocks, and `a3101` deflects (it adds SpEffect 200220 for its first 0.4 s). Some bosses add their own (`a3102`, `a3103`) for special states. In order:
+
+- One Mind, and the attacks named by 110450, 110500 and 110501: no guard at all.
+- Your combo attacks (109990, `COMMON_SP_EFFECT_PC_ATTACK_RUSH`): blocked (`a3100`).
+- A thrust (109970): deflected. The common version reads his guard type, a starting SpEffect: 221000 always deflects, 221001 half the time, 221002 never.
+- Something he can't block (109980, fire): a backstep (`a5201`/`a5211`) if he has one.
+- Otherwise he **deflects if `rand(1..100) ≤ count × weight`**, else he blocks. The weight is the script's own argument, usually 50 (`self.Parry(ai, goal, 50, 0)`). The count, `Get_ConsecutiveGuardCount`, is his blocks in a row: each block (`a8500`/`a8501`, which send 200250) adds 1 (`table_ai_common.lua`), a gap of over 1 s (timer 13) starts it again at 1, and his deflect (200210/200211) sets it to 0. So with weight 50, the second hit of a string has a 50% chance to be deflected and the third is always deflected.
+
+The block animations also send 200215/200216, his weak deflect of you, and the deflects 200210/200211; both start Kengeki, so many bosses counter right after a block too.
+
+### 🧩 Shared helpers and event commands
+
+`python -m bossai common` decompiles the shared scripts into `out/common/` (`ai_define.lua` for the constants, `common_func_NTC.lua` for most helpers). Some that most scripts call:
+
+- `Common_ActivateAct(ai, goal, a, b)`, in the `Activate` ladder: true (and it queues its own action) when you are dead (110060: wait or turn), have just resurrected (110015: a backstep, a sidestep or a wait, once), or are in the moments after it (110031, 110032, 110030: circling). It's why bosses back off when you resurrect.
+- `Interupt_PC_Break`: you were posture-broken (110125). `Interupt_Use_Item`: you used an item; the two arguments are a timer and how long it locks the reaction.
+- `ai:GetEventRequest()` returns the command a map event sent with `Request Character AI Command` (in `events.txt`), or -1 when there is none. Lady Butterfly's second bar can't end her illusion while command 10 is set.
 
 `Goal.Interrupt` reacts during an action, mostly to SpEffects the TAE adds at a set moment: `5026` to `5039` are generic "logic judgment" signals. Find which animation adds one in `timeline.txt` to know when the branch can fire. `Goal.Damaged` runs when he takes damage.
 
