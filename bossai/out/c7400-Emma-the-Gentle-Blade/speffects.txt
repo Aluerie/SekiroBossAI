@@ -1,0 +1,90 @@
+id	japanese	english
+1000	武器魔法強化1	Weapon magic enhancement 1
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3020	リジェネ_発動 + 「続治（小）」	Pellet - VFX
+3021	リジェネ_効果：HPリジェネ（小）	Pellet - Effect
+3040	エリクサー_発動 + 「治（大）」 + 効果：HP/体幹回復	Divine Grass - Heal
+3060	おはぎ_発動 + 「続治」（大）	Sweet Rice Ball - VFX
+3061	おはぎ_効果：HPリジェネ（大）	Sweet Rice Ball - Heal
+3062	おはぎ_効果：体幹リジェネ（大）	Sweet Rice Ball - Posture Recovery
+3070	柿_発動 + 「続幹」（中）	Persimmon - VFX
+3075	柿（下男）_発動 + 「続幹」（大）	Taro Persimmon - VFX
+3080	稚児米_発動 + 「続治（中）」	Rice - VFX
+5025	ロジック判定用 汎用効果6	General Purpose for Logic
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5027	ロジック判定用 汎用効果8	General Purpose for Logic
+5028	ロジック判定用 汎用効果9	General Purpose for Logic
+5029	ロジック判定用 汎用効果10	General Purpose for Logic
+5030	ロジック判定用 汎用効果11	General Purpose for Logic
+5201	戦闘バランス調整テスト_HP75%～50%で体幹性能DOWN	Combat balance adjustment test_HP 75% -50% core performance DOWN
+5202	戦闘バランス調整テスト_HP50%～25%で体幹性能DOWN	Combat balance adjustment test_HP 50% -25% core performance DOWN
+5203	戦闘バランス調整テスト_HP25%～0%で体幹性能DOWN	Combat balance adjustment test _HP 25% to 0%, core performance DOWN
+5211	戦闘バランス調整テスト_ボス_HP全快	Battle balance adjustment test_Boss_HP complete recovery
+5320	常駐ダメージアニメ変化【NTC標準】	Resident damage animation change [NTC standard]
+5350	ダメージアニメ変化【全て無効】（瞬間）	Damage animation change [All invalid] (moment)
+5353	ダメージアニメ変化【極小・小・中・押し　無効】（瞬間）	Damage animation change [minimal / small / medium / push invalid] (moment)
+5356	ダメージアニメ変化【中以下無効】（瞬間）	Damage animation change [Invalid below medium] (moment)
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5910	【Behavior】着地モーションを出さない	[Behavior] No landing motion
+6010	【Behavior】炎上リアクション再生しない_瞬間	[Behavior] Burning reaction does not play _ moment
+6050	【Behavior】死亡_特殊_待機アニメへ遷移させる_瞬間	[Behavior] Death_Special_Transition to standby animation_Moment
+6051	【Behavior】死亡_特殊_待機アニメへ遷移させる_永続	[Behavior] Death_Special_Transition to standby animation_Permanent
+6080	【Behavior】リアクション保証時間中につき崩れない	[Behavior] It does not collapse during the reaction guarantee time
+30200	【会話】投げ無効/体幹ダメージ倍率0（永続）	[Conversation] Throw invalid / Trunk damage multiplier 0 (permanent)
+30201	【会話】ダメージ完全無効_無抵抗NPC用	[Conversation] Damage completely invalid_for non-resisting NPCs
+30600	【会話】会話開始時クイックターン	[Conversation] Quick turn at the start of conversation
+104022	クリティカル記号SFX_リアクション系_女毒	Critical VFX - O'Rin Poison
+109031	プレイヤーダウン中/追討ち受付	Player Down / Revenge Reception
+109970	敵AI参照_突き	Enemy AI reference_Push
+109980	敵AI参照_ガード/ジャスガ不可攻撃	Enemy AI reference_Guard / Jasuga non-attack
+110010	復活の術_死んだふり効果	Resurrection Technique_Pretending Dead Effect
+110015	復活の術_HP半分回復	Resurrection Technique_HP Half Recovery
+110060	死亡判定	Death judgment
+110111	PCジャンプ開始_位置取り_前	PC jump start_positioning_before
+110120	PCジャンプ開始_垂直	PC jump start_vertical
+110125	PC崩れ中判定	Judgment during PC collapse
+110450	敵AI参照_見えない居合連撃1	Enemy AI reference_Invisible Iai continuous attack 1
+110500	敵AI参照_溜め忍び刺し	Enemy AI reference _ Accumulation sneak stab
+110501	敵AI参照_忍び刺し	Enemy AI reference_Sneak stab
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200030	アニメIDオフセット[0]00_000000	Anime ID offset [0] 00_000000
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+200200	AI割り込み判定_右に弾かれた_強	AI interrupt judgment_played to the right_strong
+200201	AI割り込み判定_左に弾かれた_強	AI interrupt judgment_played to the left_strong
+200205	AI割り込み判定_右に弾かれた_弱	AI interrupt judgment_played to the right_weak
+200206	AI割り込み判定_左に弾かれた_弱	AI interrupt judgment_played to the left_weak
+200210	AI割り込み判定_右に弾いた_強	AI interrupt judgment_played to the right_strong
+200211	AI割り込み判定_左に弾いた_強	AI interrupt judgment_played to the left_strong
+200215	AI割り込み判定_右に弾いた_弱	AI interrupt judgment_played to the right_weak
+200216	AI割り込み判定_左に弾いた_弱	AI interrupt judgment_played to the left_weak
+200220	敵のジャストガード_弾き防御力強化	Enemy Just Guard_Playing Defense Strengthening
+200226	AI割り込み判定_左に弾いた_弱_特殊	AI interrupt judgment_played to the left_weak_special
+200230	特殊弾きアニメ再生	Special playing animation playback
+200250	AI割り込み判定_弱弾きカウント	AI interrupt judgment_weak play count
+205060	ロジック判定用_音に対してリアクションしない_永続	For logic judgment_Do not react to sound_Permanent
+205080	ロジック判定用_状態遷移しない_永続	For logic judgment_No state transition_Permanent
+205090	ロジック判定用_仮死状態で忘れない_永続	For logic judgment_Remember in asphyxia_Permanent
+220010	敵リアクション再生_めくらまし（血煙）	Enemy reaction playback _ blinding (blood smoke)
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+221000	パリィ割り込みランクA	Parry interrupt rank A
+221001	パリィ割り込みランクB	Parry interrupt rank B
+230610	敵回し_敵回しVFX_橙_小	Enemy turn _ Enemy turn VFX_Orange_Small
+230615	敵回し_敵回しVFX_金_小	Enemy Turn_Enemy Turn VFX_Gold_Small
+230630	敵回し_無効（常駐）	Enemy turn_invalid (resident)
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241200	【共通AI分岐】ボス	[Common AI branch] Boss
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300605	HP80%以下で体幹性能DOWN　（体幹エリート用）	Lower Posture Recovery When Below 80% HP
+300606	HP60%以下で体幹性能DOWN　（体幹エリート用）	Lower Posture Recovery When Below 60% HP
+300607	HP40%以下で体幹性能DOWN　（体幹エリート用）	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+400200	クリティカル_姿勢が低いときジャンプ蹴りが有効	Jump kick is effective when critical _ posture is low
+400210	クリティカル_ガードしているとき刺突が有効	Puncture is effective when critical_guarding
+3540020	【NTC】蘇った剣聖_歩行中特殊効果	[NTC] Revived Kensei_Special effects while walking
+3740000	【NTC】医聖の娘_押し込まれ弾き判定用	[NTC] Isei&#39;s daughter_for pushing and playing judgment
+3740010	【NTC】医聖の娘_幻影会話用	[NTC] Daughter of Isei_for phantom conversation
+3740020	【NTC】医聖の娘_会話用特殊効果（忍殺時）	[NTC] Daughter of Isei_Special effects for conversation (at the time of shinobi)
+3740030	【NTC】医聖の娘_会話用特殊効果（座り時）	[NTC] Daughter of Isei_Special effects for conversation (when sitting)

@@ -1,0 +1,48 @@
+judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflectable,on_deflect,grab,hits,speffects,note
+0,274000000,attack,Daughter of Medical Holy_Combo A-1 Right-handed sword,医聖の娘_コンボA-1　右袈裟斬り,80,18,2,Slash,yes,yes,recoil right,,player,,
+10,274000010,attack,Daughter of Medical Holy_Combo A-2 Swipe right,医聖の娘_コンボA-2　右になぎ払い,80,18,2,Slash,yes,yes,recoil left,,player,,
+20,274000020,attack,Daughter of Isei_Combo A-3 Slash up diagonally to the left,医聖の娘_コンボA-3　左斜め上への斬り上げ,144,42,2,Slash,yes,yes,recoil right,,player,,
+30,274000030,attack,Daughter of Medical Holy_Combo B-1 Swipe right,医聖の娘_コンボB-1　右になぎ払い,80,18,2,Slash,yes,yes,flinch only,,player,,
+31,274000031,attack,Daughter of Isei_Combo B-1 Slashing down from the right sword,医聖の娘_コンボB-1　右になぎ払いからの斬り下がり,80,18,2,Slash,yes,yes,recoil right,,player,,
+40,274000040,attack,Daughter of Isei_Combo B-2A Sword from the slash,医聖の娘_コンボB-2A　斬り下がりからの納刀,112,30,0,Slash,yes,yes,flinch only,,player,,
+50,274000050,attack,Daughter of Isei_Combo B-2B Thrust from the slash,医聖の娘_コンボB-2B　斬り下がりからの突き,144,42,4,Thrust,no,yes,recoil left,,player,104000,
+60,274000060,attack,Daughter of Isei_Combo B-2C Lower payment from slashing,医聖の娘_コンボB-2C　斬り下がりからの下段払い,144,42,2,Slash,no,no,flinch only,,player,,
+70,274000070,attack,Daughter of Isei_Iai Tsubame connected from the sword_First stage,医聖の娘_納刀から繋がる居合燕返し_初段,0 + 80 dark,18,3,Slash,yes,yes,flinch only,,player,,
+71,274000071,attack,Daughter of Isei_Iai Tsubame connected from the sword_Second stage,医聖の娘_納刀から繋がる居合燕返し_二段目,0 + 112 dark,30,3,Slash,yes,yes,recoil left,,player,,
+80,274000080,attack,Daughter of Isei_Anti-aircraft slashing,医聖の娘_対空斬り上げ,80,18,3,Slash,yes,yes,flinch only,,player,,
+100,274000100,attack,Daughter of Isei_Face,医聖の娘_面打ち,96,24,3,Slash,yes,yes,recoil right,,player,,
+110,274000110,attack,Daughter of Isei_Daughter,医聖の娘_抜き胴,112,30,2,Slash,yes,yes,flinch only,,player,,
+130,274000130,attack,Daughter of Isei_Jumping thrust,医聖の娘_跳躍突き,144,42,4,Thrust,no,yes,recoil left,,player,104000,
+150,274000150,attack,Daughter of Medical Holy_Slashing Flow_Left,医聖の娘_斬り流れ_左,96,24,2,Slash,yes,yes,recoil right,,player,,
+160,274000160,attack,Daughter of Medical Holy_Slashing Flow_Right,医聖の娘_斬り流れ_右,96,24,2,Slash,yes,yes,recoil left,,player,,
+220,274000220,attack,Daughter of Isei_Surrounding to the left_Lower Nagi,医聖の娘_左回り込み_下段なぎ,144,42,2,Slash,no,no,flinch only,,player,,
+230,274000230,attack,Daughter of Isei_Surrounding to the right_Iaido swallowing _First stage,医聖の娘_右回り込み_居合燕返し_初段,0 + 80 dark,18,3,Slash,yes,yes,flinch only,,player,,
+231,274000231,attack,Daughter of Isei_Right turn_Iai swallowback_Second stage,医聖の娘_右回り込み_居合燕返し_二段目,0 + 112 dark,30,3,Slash,yes,yes,recoil right,,player,,
+250,274000250,attack,Daughter of Isei_Aikido Throw_Start,医聖の娘_合気道投げ_始動,1,6,2,Light Hit,no,no,flinch only,grab start,player,,
+251,274000251,attack,Daughter of Isei_Aikido Throw_Body,医聖の娘_合気道投げ_本体,128,12,0,Light Hit,yes,yes,,grab hit,player,,
+260,274000260,attack,Daughter of Isei_Iai connected from Aikido throwing,医聖の娘_合気道投げから繋がる居合,96,36,4,Slash,yes,yes,flinch only,,player,,
+270,274000270,attack,Daughter of Isei_Slashing up the previous step,医聖の娘_前ステップ斬り上げ,96,24,3,Slash,yes,yes,recoil left,,player,,
+600,274000600,attack,Daughter of Isei_Right-handed Iaido swallowing-First stage,医聖の娘_右弾かれからの居合燕返し_初段,0 + 80 dark,18,3,Slash,yes,yes,flinch only,,player,,
+601,274000601,attack,Daughter of Isei_Iai Tsubame from being hit right_Second stage,医聖の娘_右弾かれからの居合燕返し_二段目,0 + 112 dark,30,3,Slash,yes,yes,recoil left,,player,,
+610,274000610,attack,Daughter of Isei_Ryumaki Sen from being hit right_First stage,医聖の娘_右弾かれからの龍巻閃_初段,80,18,2,Slash,yes,yes,flinch only,,player,,
+611,274000611,attack,Daughter of Isei_Ryumaki Sen from being hit right_Second stage,医聖の娘_右弾かれからの龍巻閃_二段目,64,18,1,Slash,yes,yes,flinch only,,player,,
+612,274000612,attack,Daughter of Isei_Ryumaki Sen from being hit right_Third stage,医聖の娘_右弾かれからの龍巻閃_三段目,64,18,2,Slash,yes,yes,flinch only,,player,,
+613,274000613,attack,Daughter of Isei_Ryumaki Sen from being hit right_4th stage,医聖の娘_右弾かれからの龍巻閃_四段目,112,30,4,Slash,yes,yes,recoil right,,player,,
+620,274000620,attack,Daughter of Isei_Right torso from being hit hard,医聖の娘_右強弾かれからの胴薙ぎ,80,18,2,Slash,yes,yes,recoil left,,player,,
+650,274000650,attack,Daughter of Medical Holy_Reverse Dragon Wind Flash from Left Flip,医聖の娘_左弾かれからの逆龍巻閃,96,24,3,Slash,yes,yes,recoil right,,player,,
+660,274000660,attack,Daughter of Isei_Lower row from being flipped to the left,医聖の娘_左弾かれからの下段なぎ,112,30,2,Slash,no,no,flinch only,,player,,
+670,274000670,attack,Daughter of Isei_Left slashing from a strong blow,医聖の娘_左強弾かれからの袈裟斬り,80,18,2,Slash,yes,yes,recoil right,,player,,
+680,274000680,attack,Daughter of Isei_Left slashing from being hit_Right 180 degrees,医聖の娘_左弾かれからの回り込み斬り_右180度,80,18,2,Slash,yes,yes,recoil right,,player,,
+700,274000700,attack,Daughter of Isei_Slashing from right-handed,医聖の娘_右弾きからの斬り上げ,80,18,2,Slash,yes,yes,recoil left,,player,,
+750,274000750,attack,Daughter of Isei_Double attack from left-handed_First stage,医聖の娘_左弾きからの二連撃_初段,80,18,2,Slash,yes,yes,flinch only,,player,,
+751,274000751,attack,Daughter of Isei_Second strike from left-handed_Second stage,医聖の娘_左弾きからの二連撃_二段目,80,18,2,Slash,yes,yes,recoil left,,player,,
+900,274000900,attack,Daughter of Medical Holy_Play / Guard,医聖の娘_弾き/ガード,0,0,0,Slash,yes,yes,,,player,,
+940,274000940,attack,Daughter of Medical Holy_Dummy,医聖の娘_見切られダミー,0,0,0,Thrust,no,no,,,player,,
+980,274000980,bullet,Daughter of Medical Holy_Dangerous Attack Predictive Bullet,医聖の娘_危険な攻撃予兆弾丸,0,0,0,Neutral,no,no,,,player,,perilous warning
+981,274000981,bullet,Daughter of Medical Holy_Dummy Bullet_Dangerous Attack Prediction_Push from Slash,医聖の娘_ダミー弾丸_危険な攻撃予兆_斬り下がりからの突き,0,0,0,Neutral,no,no,,,player,,perilous warning
+982,274000982,bullet,Daughter of Medical Holy_Dummy Bullet_Dangerous Attack Prediction_Lower Payment from Slashing,医聖の娘_ダミー弾丸_危険な攻撃予兆_斬り下がりからの下段払い,0,0,0,Neutral,no,no,,,player,,perilous warning
+983,274000983,bullet,Daughter of Medical Holy_Dummy Bullet_Dangerous Attack Prediction_Swallow,医聖の娘_ダミー弾丸_危険な攻撃予兆_燕返し,0,0,0,Neutral,no,no,,,player,,perilous warning
+984,274000984,bullet,Daughter of Medical Holy_Dummy Bullet_Dangerous Attack Prediction_Flying Technique,医聖の娘_ダミー弾丸_危険な攻撃予兆_飛び技,0,0,0,Neutral,no,no,,,player,,perilous warning
+985,274000985,bullet,Daughter of Medical Holy_Dummy Bullet_Dangerous Attack Prediction_Iai Connected from Repartitioning,医聖の娘_ダミー弾丸_危険な攻撃予兆_仕切り直しから繋がる居合,0,0,0,Neutral,no,no,,,player,,perilous warning
+986,274000986,bullet,Daughter of Isei_Dummy bullet_Dangerous attack sign_Swallow from right-handed,医聖の娘_ダミー弾丸_危険な攻撃予兆_右弾かれからの燕返し,0,0,0,Neutral,no,no,,,player,,perilous warning
+987,274000987,bullet,Daughter of Isei_Dummy bullet_Dangerous attack sign_Lower sword from left-handed,医聖の娘_ダミー弾丸_危険な攻撃予兆_左弾かれからの下段薙ぎ,0,0,0,Neutral,no,no,,,player,,perilous warning
