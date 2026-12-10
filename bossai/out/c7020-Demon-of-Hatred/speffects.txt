@@ -1,0 +1,95 @@
+id	japanese	english
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3040	エリクサー_発動 + 「治（大）」 + 効果：HP/体幹回復	Divine Grass - Heal
+3041	エリクサー_効果：状態異常回復	Divine Grass - All Status Cure
+3042	エリクサー_効果：病毒耐性回復	Divine Grass - Remove Poison Buildup
+3044	エリクサー_効果：炎上耐性回復	Divine Grass - Remove Burn Buildup
+3045	エリクサー_効果：発狂耐性回復	Divine Grass - Remove Terror Buildup
+3046	エリクサー_「癒（大）」	Divine Grass - VFX
+5020	ロジック判定用 汎用効果1	General Purpose for Logic
+5021	ロジック判定用 汎用効果2	General Purpose for Logic
+5022	ロジック判定用 汎用効果3	General Purpose for Logic
+5025	ロジック判定用 汎用効果6	General Purpose for Logic
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5027	ロジック判定用 汎用効果8	General Purpose for Logic
+5028	ロジック判定用 汎用効果9	General Purpose for Logic
+5029	ロジック判定用 汎用効果10	General Purpose for Logic
+5032	ロジック判定用 汎用効果13	General Purpose for Logic
+5033	ロジック判定用 汎用効果14	General Purpose for Logic
+5034	ロジック判定用 汎用効果15	General Purpose for Logic
+5035	ロジック判定用 汎用効果16	General Purpose for Logic
+5036	ロジック判定用 汎用効果17	General Purpose for Logic
+5037	ロジック判定用 汎用効果18	General Purpose for Logic
+5038	ロジック判定用 汎用効果19	General Purpose for Logic
+5039	ロジック判定用 汎用効果20	General Purpose for Logic
+5201	戦闘バランス調整テスト_HP75%～50%で体幹性能DOWN	Combat balance adjustment test_HP 75% -50% core performance DOWN
+5202	戦闘バランス調整テスト_HP50%～25%で体幹性能DOWN	Combat balance adjustment test_HP 50% -25% core performance DOWN
+5203	戦闘バランス調整テスト_HP25%～0%で体幹性能DOWN	Combat balance adjustment test _HP 25% to 0%, core performance DOWN
+5211	戦闘バランス調整テスト_ボス_HP全快	Battle balance adjustment test_Boss_HP complete recovery
+5305	常駐ダメージアニメ変化【汎用/中のみ】	Resident damage animation change [general purpose / medium only]
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5360	SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】	Damage animation change at SA [No animation (additional animation playback)]
+5910	【Behavior】着地モーションを出さない	[Behavior] No landing motion
+6080	【Behavior】リアクション保証時間中につき崩れない	[Behavior] It does not collapse during the reaction guarantee time
+30000	【会話】アニメ状態判定用00	[Conversation] 00 for animation status judgment
+30001	【会話】アニメ状態判定用01	[Conversation] 01 for animation status judgment
+30002	【会話】アニメ状態判定用02	[Conversation] For animation status judgment 02
+91011	炎上無効　（炎上＝出血）	Ineffective on fire (flaming = bleeding)
+104026	クリティカル記号SFX_リアクション系_指笛	Critical VFX - Finger Whistle
+107710	義手忍具_敵回し_敵回されリアクション	Divine Abduction - AI Sound
+107900	義手忍具_指笛_挑発効果	Prosthetic hand ninja _ finger whistle _ provocation effect
+109012	しゃがみ中	Crouching
+109250	ワイヤー隠密	Wire stealth
+109970	敵AI参照_突き	Enemy AI reference_Push
+110010	復活の術_死んだふり効果	Resurrection Technique_Pretending Dead Effect
+110015	復活の術_HP半分回復	Resurrection Technique_HP Half Recovery
+110060	死亡判定	Death judgment
+200000	AI状態_通常	AI state_normal
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200030	アニメIDオフセット[0]00_000000	Anime ID offset [0] 00_000000
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+200205	AI割り込み判定_右に弾かれた_弱	AI interrupt judgment_played to the right_weak
+200206	AI割り込み判定_左に弾かれた_弱	AI interrupt judgment_played to the left_weak
+200300	AI割り込み判定_右に弾かれた_特殊_強	AI interrupt judgment_played to the right_special_strong
+200301	AI割り込み判定_左に弾かれた_特殊_強	AI interrupt judgment_played to the left_special_strong
+201000	イベント制御_ボスBGM停止	Event control_Boss BGM stop
+205060	ロジック判定用_音に対してリアクションしない_永続	For logic judgment_Do not react to sound_Permanent
+205080	ロジック判定用_状態遷移しない_永続	For logic judgment_No state transition_Permanent
+205090	ロジック判定用_仮死状態で忘れない_永続	For logic judgment_Remember in asphyxia_Permanent
+220010	敵リアクション再生_めくらまし（血煙）	Enemy reaction playback _ blinding (blood smoke)
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+221002	パリィ割り込みランクC	Parry interrupt rank C
+230540	指笛LV3_短調_無効	Malcontent - Apparition Madness Invalid
+230541	指笛LV3_短調_キャンセルタイミング	Malcontent - Apparition Madness Cancel
+230612	敵回し_敵回しVFX_橙_大	Enemy turn _ Enemy turn VFX_Orange_Large
+230617	敵回し_敵回しVFX_金_大	Enemy turn _ Enemy turn VFX_ Fri _ Large
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241200	【共通AI分岐】ボス	[Common AI branch] Boss
+300321	体幹ダメージ倍率0（瞬間）	Trunk damage multiplier 0 (instantaneous)
+300331	HPダメージ倍率0（瞬間）	HP damage multiplier 0 (instantaneous)
+300341	SAダメージ倍率0（瞬間）	SA damage multiplier 0 (instantaneous)
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+400110	被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）	Make sure to turn from the behavior when damaged (life is infinite)
+3500030	【NTC】破戒僧_ダメージ倍率0	[NTC] Haunting Monk_Damage Magnification 0
+3702001	【NTC】仏師鬼　HU1　状態用	[NTC] Buddhist demon HU1 for state
+3702002	【NTC】仏師鬼　HU2　状態用	[NTC] Buddhist demon HU2 for state
+3702004	【NTC】仏師鬼　至近攻撃追撃監視	[NTC] Buddhist demon close-up attack pursuit monitoring
+3702005	【NTC】仏師鬼　忍殺二回目以降判定用	[NTC] For judgment after the second killing of the Buddhist demon Shinobi
+3702010	【NTC】仏師鬼　腕SFX_通常	[NTC] Buddhist demon arm SFX_normal
+3702011	【NTC】仏師鬼　腕SFX_強	[NTC] Buddhist demon arm SFX_strong
+3702030	【NTC】仏師鬼　右肩ワイヤー_自己中心爆発用	[NTC] Buddhist demon right shoulder wire _ for self-centered explosion
+3702031	【NTC】仏師鬼　右肩ワイヤー_ブレス用	[NTC] Buddhist demon right shoulder wire _ for breath
+3702040	【NTC】仏師鬼　リアクションからの攻撃判定用	[NTC] For attack judgment from Buddhist demon reaction
+3702041	【NTC】仏師鬼　ダメージリアクション中SAダメージ倍率アップ	[NTC] Increased SA damage multiplier during Buddhist demon damage reaction
+3702050	【NTC】仏師鬼　HU後状態	[NTC] State after Buddhist demon HU
+3702060	【NTC】仏師鬼　セルフ光源	[NTC] Buddhist demon self-light source
+3702070	【NTC】仏師鬼　大ジャンプ中判定用	[NTC] For judgment during the Buddhist demon big jump
+3702071	【NTC】仏師鬼　ジャンプ下段攻撃中判定用	[NTC] For judgment during the lower attack of the Buddhist demon jump
+3702072	【NTC】仏師鬼　伸び上がり中判定用	[NTC] Buddhist demon for judgment while growing
+3702080	【NTC】仏師鬼_足元付近判定用_右足	[NTC] Buddhist demon _ For judgment near the feet _ Right foot
+3702081	【NTC】仏師鬼_足元付近判定用_左足	[NTC] Buddhist demon _ For judgment near the feet _ Left foot
+3702085	【NTC】仏師鬼_足元付近判定用_PC側	[NTC] Buddhist demon _For determining the vicinity of your feet _ PC side

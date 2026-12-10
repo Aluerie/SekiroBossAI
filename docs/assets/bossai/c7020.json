@@ -1,0 +1,1936 @@
+{
+ "boss": "Demon of Hatred",
+ "chr": "c7020",
+ "scripts": {
+  "": "c7020/702000"
+ },
+ "acts": {
+  "A1": {
+   "n": "Claw → arm slams",
+   "m": "a3000 → a3001 → a3002 (→ a3092)",
+   "cd": "20 s",
+   "d": "Right-hand claw (0.77 s), flaming arm slam (1.70 s), right-hand slam and a flaming sweep left to right (0.63 s, 1.77 s). After the first bar a two-hit flaming slam (a3092, 0.63 s and 1.73 s) ends it. Adds 1 to the close-attack count."
+  },
+  "A2": {
+   "n": "Headbutt → double headbutt",
+   "m": "a3005 → a3006",
+   "cd": "15 s",
+   "d": "A headbutt at 1.03 s, then, if it hit or you are within 5.2 m in front, two more. Adds 1 to the close-attack count."
+  },
+  "A3": {
+   "n": "Leaping slam",
+   "m": "a3007",
+   "cd": "20 s",
+   "d": "A long jump onto you, landing with a right-hand slam and a shockwave at 2.00 s."
+  },
+  "A5": {
+   "n": "Flaming sweep → stomp → upswing",
+   "m": "a3010 → a3011",
+   "cd": "20 s",
+   "d": "Flaming sweep (0.83 s), right-arm sweep (2.07 s), stomp (2.93 s), then, if you are within 8.2 m in front, a flaming upswing (0.63 s). Within 3 m at 3.63 s he stops after the stomp."
+  },
+  "A6": {
+   "n": "Shove → flaming sweep",
+   "m": "a3015 → a3016",
+   "cd": "20 s",
+   "d": "A right-hand shove (0.93 s), then, if you are within 7.3 m in front, a flaming sweep right to left (1.90 s)."
+  },
+  "A8": {
+   "n": "Stomp",
+   "m": "a3019",
+   "cd": "25 s",
+   "d": "A single right-foot stomp at 1.40 s. Adds 1 to the close-attack count."
+  },
+  "A9": {
+   "n": "Lunging grab",
+   "m": "a3023",
+   "cd": "20 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Lunges and grabs at 0.80 s."
+  },
+  "A10": {
+   "n": "Cut-through sweep",
+   "m": "a3025",
+   "cd": "20 s",
+   "t": [
+    "peril"
+   ],
+   "d": "A perilous low sweep that carries him through and past you (1.30 s to 2.23 s). Sets the close-attack count to 1 and starts the 15 s lock. At 3.00 s it can chain into a follow-up (see the interrupts)."
+  },
+  "A11": {
+   "n": "Flaming sweeps ×3",
+   "m": "a3032 → a3033 → a3034",
+   "cd": "20 s",
+   "d": "Two wide flaming sweeps (1.20 s, 0.43 s) and a slam (1.40 s). On the first two bars he stops after the first sweep if you are within 6 m at 1.87 s, and after the second if you are within 10 m at 1.17 s; on the third bar he goes into the cut-through sweep there instead, once the lock is over."
+  },
+  "A12": {
+   "n": "Fire ring",
+   "m": "a3036",
+   "cd": "40 s",
+   "t": [
+    "peril",
+    "p3"
+   ],
+   "d": "Steps back first when you are within 3 m and there is 8 m of room. A perilous attack: three laps of flame around him (1.97 s, 3.07 s, 4.47 s) that leave burning ground, then a wall of fire (5.67 s). Starts a 20 s window in which he favours the lunging grab and the leaping slam from afar, and the cut-through sweep chains into the flaming one."
+  },
+  "A13": {
+   "n": "Flaming slam",
+   "m": "a3037",
+   "cd": "15 s",
+   "d": "A forward flaming arm slam at 1.70 s."
+  },
+  "A17": {
+   "n": "Jump → shockwaves",
+   "m": "a3047",
+   "cd": "15 s",
+   "d": "A big jump (1.67 s to 3.43 s), a landing shockwave at 3.40 s and a wider one at 4.53 s. Starts the 15 s lock."
+  },
+  "A19": {
+   "n": "Foot stomps",
+   "m": "a3046",
+   "cd": "30 s",
+   "d": "Left foot (0.80 s), right foot (1.80 s). Weighted only while you are by his feet. Adds 2 to the close-attack count."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A22": {
+   "n": "Sidestep",
+   "m": "a5202 / a5203",
+   "cd": "10 s",
+   "mv": 1,
+   "d": "A step to the side with 15 m of room."
+  },
+  "A23": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you for a moment."
+  },
+  "A24": {
+   "n": "Backstep",
+   "m": "a5201",
+   "cd": "20 s",
+   "mv": 1,
+   "d": "A step back."
+  },
+  "A26": {
+   "n": "Wait",
+   "m": "wait",
+   "mv": 1,
+   "d": "Waits half a second."
+  },
+  "A28": {
+   "n": "Keep his distance",
+   "m": "walk",
+   "mv": 1,
+   "d": "Backs off to 10 m when you are within 5 m, circles you up to 15 m, walks closer beyond."
+  },
+  "A29": {
+   "n": "Long backstep",
+   "m": "a5211",
+   "cd": "20 s",
+   "mv": 1,
+   "d": "A long leap back, with 15 m of room behind him. Sets the close-attack count to 1 and starts the 15 s lock."
+  },
+  "A31": {
+   "n": "Transformation",
+   "m": "a20001",
+   "t": [
+    "p2"
+   ],
+   "d": "After the first deathblow: he takes no damage for 10 s, his HP refills, and an explosion goes off around him at 5.73 s. From here he uses his second-bar moves."
+  },
+  "A32": {
+   "n": "Pre-fight pose",
+   "m": "a20010",
+   "d": "Before the fight (the map event's command 20): a 1.5 s animation toward a point the event sets, or a wait while it's still playing."
+  },
+  "A34": {
+   "n": "Upswing → slam → fire breath",
+   "m": "a3048",
+   "cd": "20 s",
+   "d": "A flaming upswing (0.77 s) and a slam (1.93 s), then a breath of fire at 2.13 s."
+  },
+  "A35": {
+   "n": "Fireball",
+   "m": "a3049",
+   "cd": "15 s",
+   "d": "Backs off to 23 m if you are within 21 m, then throws a fireball at 0.97 s. From 10 to 18 m a second one follows (a3039), and on the third bar, from 5 to 14 m, a three-hit shove (a3052)."
+  },
+  "A36": {
+   "n": "Jump → explosion",
+   "m": "a3044",
+   "cd": "30 s",
+   "t": [
+    "p3"
+   ],
+   "d": "A big jump (1.67 s to 3.43 s), an explosion around him on landing (3.47 s) and a wide shockwave (4.50 s). Sets the close-attack count to 1 and starts the 15 s lock."
+  },
+  "A37": {
+   "n": "Fire orbs",
+   "m": "a3042",
+   "cd": "30 s",
+   "d": "Walks to 35 m first if you are 40 m or more away, or steps back within 15 m. Then sends out fire orbs (from 0.17 s to 6.17 s)."
+  },
+  "A40": {
+   "n": "Stomp",
+   "m": "a3019",
+   "cd": "5 s",
+   "d": "As A8, before the fight."
+  },
+  "A41": {
+   "n": "Flaming sweeps",
+   "m": "a3032 (→ a3033 → a3034)",
+   "cd": "5 s",
+   "d": "As A11, before the fight; the second and third hits at most every 20 s."
+  },
+  "A43": {
+   "n": "Flaming sweep → upswing",
+   "m": "a3010 → a3011",
+   "cd": "5 s",
+   "d": "As A5, before the fight."
+  },
+  "A44": {
+   "n": "Foot stomps",
+   "m": "a3046",
+   "cd": "5 s",
+   "d": "As A19, before the fight."
+  },
+  "A45": {
+   "n": "Opener: three swipes",
+   "m": "a3056",
+   "d": "Steps back first if you are within 5 m and there is 15 m of room. Three swipes (0.43 s, 0.87 s, 2.43 s) with a flaming sweep on the last."
+  },
+  "a3011": {
+   "n": "Flaming upswing",
+   "m": "a3011",
+   "d": "A flaming upswing at 0.63 s."
+  },
+  "a3019": {
+   "n": "Stomp",
+   "m": "a3019",
+   "d": "A right-foot stomp at 1.40 s."
+  },
+  "a3025": {
+   "n": "Cut-through sweep",
+   "m": "a3025",
+   "t": [
+    "peril"
+   ],
+   "d": "A perilous low sweep that carries him past you (1.30 s). Starts the 15 s lock."
+  },
+  "a3026": {
+   "n": "Flaming cut-through sweep",
+   "m": "a3026",
+   "t": [
+    "peril"
+   ],
+   "d": "The flaming version of the cut-through sweep, at 1.03 s."
+  },
+  "a3039": {
+   "n": "Second fireball",
+   "m": "a3039",
+   "d": "Another fireball, at 0.13 s."
+  },
+  "a3048": {
+   "n": "Upswing → slam → fire breath",
+   "m": "a3048",
+   "d": "As A34."
+  },
+  "a3049": {
+   "n": "Fireball",
+   "m": "a3049",
+   "d": "A fireball at 0.97 s."
+  },
+  "a3052": {
+   "n": "Three-hit shove",
+   "m": "a3052",
+   "d": "Three right-hand shoves (0.53 s, 1.40 s, 2.40 s)."
+  },
+  "a5201": {
+   "n": "Backstep",
+   "m": "a5201",
+   "mv": 1,
+   "d": "A step back."
+  },
+  "a20003": {
+   "n": "Shrugs off the whistle",
+   "m": "a20003",
+   "d": "Cuts the Finger Whistle reaction short."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "note": "Kengeki first: every branch of his is “do nothing”, so he never counters (see below)"
+    },
+    {
+     "if": "You hanging from a wire, hidden?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A23",
+          "w": 50
+         },
+         {
+          "a": "A26",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Map event command 10? (before the fight)",
+     "kids": [
+      [
+       "≥ 9 m",
+       {
+        "pick": [
+         {
+          "a": "A41",
+          "w": 100
+         },
+         {
+          "a": "A43",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "< 9 m",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 100
+         },
+         {
+          "a": "A44",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Map event command 20? (before the fight)",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A32",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead?",
+     "kids": [
+      [
+       "in front of him",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 1
+         },
+         {
+          "a": "A28",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "elsewhere",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You just resurrected, or getting up after it?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The shared reaction: a backstep, a sidestep or a wait, then circling"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "No opener yet? (not on the first meeting, whose event skips it)",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A45",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "First bar lost, not transformed yet?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A31",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 1
+         },
+         {
+          "a": "A22",
+          "w": 500
+         },
+         {
+          "a": "A24",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Which bar?",
+     "kids": [
+      [
+       "first",
+       {
+        "if": "How far are you?",
+        "kids": [
+         [
+          "≥ 30 m",
+          {
+           "pick": [
+            {
+             "a": "A3",
+             "w": 300,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A11",
+             "w": 10
+            },
+            {
+             "a": "A13",
+             "w": 10
+            },
+            {
+             "a": "A35",
+             "w": 680
+            }
+           ]
+          }
+         ],
+         [
+          "25–30 m",
+          {
+           "pick": [
+            {
+             "a": "A3",
+             "w": 300,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A11",
+             "w": 100
+            },
+            {
+             "a": "A13",
+             "w": 50
+            },
+            {
+             "a": "A35",
+             "w": 550
+            }
+           ]
+          }
+         ],
+         [
+          "20–25 m",
+          {
+           "pick": [
+            {
+             "a": "A1",
+             "w": 30,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A3",
+             "w": 300,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A5",
+             "w": 20,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A6",
+             "w": 150,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A11",
+             "w": 300
+            },
+            {
+             "a": "A13",
+             "w": 200
+            }
+           ]
+          }
+         ],
+         [
+          "15–20 m",
+          {
+           "pick": [
+            {
+             "a": "A1",
+             "w": 20,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A3",
+             "w": 210,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A5",
+             "w": 20,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A6",
+             "w": 150,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A11",
+             "w": 300
+            },
+            {
+             "a": "A13",
+             "w": 200
+            }
+           ]
+          }
+         ],
+         [
+          "10–15 m",
+          {
+           "pick": [
+            {
+             "a": "A1",
+             "w": 20,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A3",
+             "w": 260,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A5",
+             "w": 20,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A6",
+             "w": 120,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A8",
+             "w": 130,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A11",
+             "w": 300
+            },
+            {
+             "a": "A13",
+             "w": 150
+            }
+           ]
+          }
+         ],
+         [
+          "5–10 m",
+          {
+           "pick": [
+            {
+             "a": "A1",
+             "w": 150
+            },
+            {
+             "a": "A5",
+             "w": 450
+            },
+            {
+             "a": "A6",
+             "w": 50
+            },
+            {
+             "a": "A8",
+             "w": 350
+            },
+            {
+             "a": "A24",
+             "w": 150
+            }
+           ]
+          }
+         ],
+         [
+          "3–5 m",
+          {
+           "pick": [
+            {
+             "a": "A19",
+             "w": 200,
+             "only": "you are by his feet"
+            },
+            {
+             "a": "A1",
+             "w": 30
+            },
+            {
+             "a": "A2",
+             "w": 310
+            },
+            {
+             "a": "A5",
+             "w": 30
+            },
+            {
+             "a": "A8",
+             "w": 30
+            },
+            {
+             "a": "A10",
+             "w": 200,
+             "also": "× close-attack count"
+            },
+            {
+             "a": "A22",
+             "w": 50
+            },
+            {
+             "a": "A24",
+             "w": 150
+            },
+            {
+             "a": "A29",
+             "w": 150,
+             "also": "× close-attack count"
+            }
+           ]
+          }
+         ],
+         [
+          "2–3 m",
+          {
+           "pick": [
+            {
+             "a": "A19",
+             "w": 200,
+             "only": "you are by his feet"
+            },
+            {
+             "a": "A2",
+             "w": 70
+            },
+            {
+             "a": "A8",
+             "w": 130
+            },
+            {
+             "a": "A10",
+             "w": 200,
+             "also": "× close-attack count"
+            },
+            {
+             "a": "A17",
+             "w": 200
+            },
+            {
+             "a": "A22",
+             "w": 100
+            },
+            {
+             "a": "A24",
+             "w": 200
+            },
+            {
+             "a": "A29",
+             "w": 150,
+             "also": "× close-attack count"
+            }
+           ]
+          }
+         ],
+         [
+          "< 2 m",
+          {
+           "pick": [
+            {
+             "a": "A19",
+             "w": 300,
+             "only": "you are by his feet"
+            },
+            {
+             "a": "A8",
+             "w": 150
+            },
+            {
+             "a": "A10",
+             "w": 250,
+             "also": "× close-attack count"
+            },
+            {
+             "a": "A17",
+             "w": 150
+            },
+            {
+             "a": "A22",
+             "w": 150
+            },
+            {
+             "a": "A24",
+             "w": 150
+            },
+            {
+             "a": "A29",
+             "w": 150,
+             "also": "× close-attack count"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "second",
+       {
+        "if": "Used his fire breath yet this bar?",
+        "kids": [
+         [
+          "no: ≥ 30 m",
+          {
+           "pick": [
+            {
+             "a": "A34",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "no: 15–30 m",
+          {
+           "pick": [
+            {
+             "a": "A24",
+             "w": 999
+            },
+            {
+             "a": "A34",
+             "w": 1
+            }
+           ]
+          }
+         ],
+         [
+          "no: < 15 m",
+          {
+           "pick": [
+            {
+             "a": "A10",
+             "w": 499
+            },
+            {
+             "a": "A22",
+             "w": 400
+            },
+            {
+             "a": "A24",
+             "w": 100
+            },
+            {
+             "a": "A29",
+             "w": 500
+            },
+            {
+             "a": "A34",
+             "w": 1
+            }
+           ]
+          }
+         ],
+         [
+          "≥ 35 m",
+          {
+           "pick": [
+            {
+             "a": "A11",
+             "w": 5
+            },
+            {
+             "a": "A13",
+             "w": 5
+            },
+            {
+             "a": "A34",
+             "w": 490
+            },
+            {
+             "a": "A35",
+             "w": 100
+            },
+            {
+             "a": "A37",
+             "w": 400
+            }
+           ]
+          }
+         ],
+         [
+          "30–35 m",
+          {
+           "pick": [
+            {
+             "a": "A11",
+             "w": 5
+            },
+            {
+             "a": "A13",
+             "w": 5
+            },
+            {
+             "a": "A34",
+             "w": 240
+            },
+            {
+             "a": "A35",
+             "w": 100
+            },
+            {
+             "a": "A37",
+             "w": 650
+            }
+           ]
+          }
+         ],
+         [
+          "25–30 m",
+          {
+           "pick": [
+            {
+             "a": "A11",
+             "w": 10
+            },
+            {
+             "a": "A13",
+             "w": 10
+            },
+            {
+             "a": "A34",
+             "w": 200
+            },
+            {
+             "a": "A35",
+             "w": 450
+            },
+            {
+             "a": "A37",
+             "w": 80
+            }
+           ]
+          }
+         ],
+         [
+          "20–25 m",
+          {
+           "pick": [
+            {
+             "a": "A1",
+             "w": 20,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A5",
+             "w": 20,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A6",
+             "w": 180,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A9",
+             "w": 350,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A11",
+             "w": 200
+            },
+            {
+             "a": "A13",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "15–20 m",
+          {
+           "pick": [
+            {
+             "a": "A1",
+             "w": 20,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A5",
+             "w": 20,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A6",
+             "w": 180,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A9",
+             "w": 230,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A11",
+             "w": 150
+            },
+            {
+             "a": "A13",
+             "w": 90
+            }
+           ]
+          }
+         ],
+         [
+          "10–15 m",
+          {
+           "pick": [
+            {
+             "a": "A1",
+             "w": 20,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A5",
+             "w": 20,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A6",
+             "w": 120,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A8",
+             "w": 130,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A9",
+             "w": 260,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A11",
+             "w": 300
+            },
+            {
+             "a": "A13",
+             "w": 150
+            }
+           ]
+          }
+         ],
+         [
+          "5–10 m",
+          {
+           "pick": [
+            {
+             "a": "A1",
+             "w": 50
+            },
+            {
+             "a": "A5",
+             "w": 500
+            },
+            {
+             "a": "A6",
+             "w": 50
+            },
+            {
+             "a": "A8",
+             "w": 400
+            },
+            {
+             "a": "A24",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "3–5 m",
+          {
+           "pick": [
+            {
+             "a": "A19",
+             "w": 200,
+             "only": "you are by his feet"
+            },
+            {
+             "a": "A1",
+             "w": 30
+            },
+            {
+             "a": "A2",
+             "w": 330
+            },
+            {
+             "a": "A5",
+             "w": 30
+            },
+            {
+             "a": "A8",
+             "w": 30
+            },
+            {
+             "a": "A10",
+             "w": 200,
+             "also": "× close-attack count"
+            },
+            {
+             "a": "A22",
+             "w": 30,
+             "also": "× close-attack count"
+            },
+            {
+             "a": "A24",
+             "w": 150
+            },
+            {
+             "a": "A29",
+             "w": 150,
+             "also": "× close-attack count"
+            }
+           ]
+          }
+         ],
+         [
+          "2–3 m",
+          {
+           "pick": [
+            {
+             "a": "A19",
+             "w": 200,
+             "only": "you are by his feet"
+            },
+            {
+             "a": "A2",
+             "w": 70
+            },
+            {
+             "a": "A8",
+             "w": 130
+            },
+            {
+             "a": "A10",
+             "w": 150,
+             "also": "× close-attack count"
+            },
+            {
+             "a": "A17",
+             "w": 150
+            },
+            {
+             "a": "A22",
+             "w": 50
+            },
+            {
+             "a": "A24",
+             "w": 100
+            },
+            {
+             "a": "A29",
+             "w": 150,
+             "also": "× close-attack count"
+            }
+           ]
+          }
+         ],
+         [
+          "< 2 m",
+          {
+           "pick": [
+            {
+             "a": "A19",
+             "w": 200,
+             "only": "you are by his feet"
+            },
+            {
+             "a": "A8",
+             "w": 200
+            },
+            {
+             "a": "A10",
+             "w": 200,
+             "also": "× close-attack count"
+            },
+            {
+             "a": "A17",
+             "w": 150
+            },
+            {
+             "a": "A22",
+             "w": 100
+            },
+            {
+             "a": "A24",
+             "w": 100
+            },
+            {
+             "a": "A29",
+             "w": 150,
+             "also": "× close-attack count"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "third",
+       {
+        "if": "Used the fire ring yet this bar?",
+        "kids": [
+         [
+          "no: ≥ 3 m",
+          {
+           "pick": [
+            {
+             "a": "A12",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "no: < 3 m",
+          {
+           "pick": [
+            {
+             "a": "A12",
+             "w": 50
+            },
+            {
+             "a": "A22",
+             "w": 1
+            },
+            {
+             "a": "A24",
+             "w": 150
+            }
+           ]
+          }
+         ],
+         [
+          "≥ 35 m",
+          {
+           "pick": [
+            {
+             "a": "A9",
+             "w": 300,
+             "only": "in the 20 s after the fire ring"
+            },
+            {
+             "a": "A3",
+             "w": 500,
+             "only": "in the 20 s after the fire ring"
+            },
+            {
+             "a": "A11",
+             "w": 5
+            },
+            {
+             "a": "A13",
+             "w": 5
+            },
+            {
+             "a": "A34",
+             "w": 240,
+             "only": "not in the 20 s after the fire ring"
+            },
+            {
+             "a": "A35",
+             "w": 250,
+             "only": "not in the 20 s after the fire ring"
+            },
+            {
+             "a": "A37",
+             "w": 500,
+             "only": "not in the 20 s after the fire ring"
+            }
+           ]
+          }
+         ],
+         [
+          "30–35 m",
+          {
+           "pick": [
+            {
+             "a": "A9",
+             "w": 500,
+             "only": "in the 20 s after the fire ring"
+            },
+            {
+             "a": "A3",
+             "w": 500,
+             "only": "in the 20 s after the fire ring"
+            },
+            {
+             "a": "A11",
+             "w": 5
+            },
+            {
+             "a": "A13",
+             "w": 5
+            },
+            {
+             "a": "A34",
+             "w": 240,
+             "only": "not in the 20 s after the fire ring"
+            },
+            {
+             "a": "A35",
+             "w": 350,
+             "only": "not in the 20 s after the fire ring"
+            },
+            {
+             "a": "A37",
+             "w": 400,
+             "only": "not in the 20 s after the fire ring"
+            }
+           ]
+          }
+         ],
+         [
+          "25–30 m",
+          {
+           "pick": [
+            {
+             "a": "A9",
+             "w": 500,
+             "only": "in the 20 s after the fire ring"
+            },
+            {
+             "a": "A3",
+             "w": 500,
+             "only": "in the 20 s after the fire ring"
+            },
+            {
+             "a": "A11",
+             "w": 60
+            },
+            {
+             "a": "A13",
+             "w": 60
+            },
+            {
+             "a": "A34",
+             "w": 250,
+             "only": "not in the 20 s after the fire ring"
+            },
+            {
+             "a": "A35",
+             "w": 430,
+             "only": "not in the 20 s after the fire ring"
+            },
+            {
+             "a": "A37",
+             "w": 200,
+             "only": "not in the 20 s after the fire ring"
+            }
+           ]
+          }
+         ],
+         [
+          "20–25 m",
+          {
+           "pick": [
+            {
+             "a": "A9",
+             "w": 250,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A9",
+             "w": 500,
+             "only": "in the 20 s after the fire ring and the lock is on"
+            },
+            {
+             "a": "A3",
+             "w": 500,
+             "only": "in the 20 s after the fire ring and the lock is on"
+            },
+            {
+             "a": "A11",
+             "w": 180
+            },
+            {
+             "a": "A13",
+             "w": 20
+            },
+            {
+             "a": "A35",
+             "w": 150,
+             "only": "not in the 20 s after the fire ring"
+            }
+           ]
+          }
+         ],
+         [
+          "15–20 m",
+          {
+           "pick": [
+            {
+             "a": "A1",
+             "w": 10,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A5",
+             "w": 10,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A6",
+             "w": 100,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A9",
+             "w": 180,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A11",
+             "w": 150
+            },
+            {
+             "a": "A12",
+             "w": 150
+            },
+            {
+             "a": "A13",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "10–15 m",
+          {
+           "pick": [
+            {
+             "a": "A1",
+             "w": 20,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A5",
+             "w": 20,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A6",
+             "w": 100,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A8",
+             "w": 100,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A9",
+             "w": 210,
+             "only": "15 s lock over"
+            },
+            {
+             "a": "A11",
+             "w": 100
+            },
+            {
+             "a": "A12",
+             "w": 180
+            },
+            {
+             "a": "A13",
+             "w": 20
+            }
+           ]
+          }
+         ],
+         [
+          "5–10 m",
+          {
+           "pick": [
+            {
+             "a": "A1",
+             "w": 160
+            },
+            {
+             "a": "A5",
+             "w": 190
+            },
+            {
+             "a": "A6",
+             "w": 10
+            },
+            {
+             "a": "A8",
+             "w": 140
+            },
+            {
+             "a": "A12",
+             "w": 200
+            },
+            {
+             "a": "A36",
+             "w": 200,
+             "only": "not in the 20 s after the fire ring"
+            },
+            {
+             "a": "A24",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "3–5 m",
+          {
+           "pick": [
+            {
+             "a": "A19",
+             "w": 100,
+             "only": "you are by his feet"
+            },
+            {
+             "a": "A1",
+             "w": 30
+            },
+            {
+             "a": "A2",
+             "w": 180
+            },
+            {
+             "a": "A5",
+             "w": 30
+            },
+            {
+             "a": "A8",
+             "w": 30
+            },
+            {
+             "a": "A10",
+             "w": 250,
+             "also": "× close-attack count"
+            },
+            {
+             "a": "A22",
+             "w": 30
+            },
+            {
+             "a": "A36",
+             "w": 150,
+             "only": "not in the 20 s after the fire ring",
+             "also": "× close-attack count"
+            },
+            {
+             "a": "A24",
+             "w": 50
+            },
+            {
+             "a": "A29",
+             "w": 150,
+             "only": "not in the 20 s after the fire ring",
+             "also": "× close-attack count"
+            }
+           ]
+          }
+         ],
+         [
+          "2–3 m",
+          {
+           "pick": [
+            {
+             "a": "A19",
+             "w": 100,
+             "only": "you are by his feet"
+            },
+            {
+             "a": "A2",
+             "w": 50
+            },
+            {
+             "a": "A8",
+             "w": 100
+            },
+            {
+             "a": "A10",
+             "w": 250,
+             "also": "× close-attack count"
+            },
+            {
+             "a": "A22",
+             "w": 50
+            },
+            {
+             "a": "A36",
+             "w": 150,
+             "only": "not in the 20 s after the fire ring",
+             "also": "× close-attack count"
+            },
+            {
+             "a": "A24",
+             "w": 50
+            },
+            {
+             "a": "A29",
+             "w": 150,
+             "only": "not in the 20 s after the fire ring",
+             "also": "× close-attack count"
+            }
+           ]
+          }
+         ],
+         [
+          "< 2 m",
+          {
+           "pick": [
+            {
+             "a": "A19",
+             "w": 100,
+             "only": "you are by his feet"
+            },
+            {
+             "a": "A8",
+             "w": 100
+            },
+            {
+             "a": "A10",
+             "w": 250,
+             "also": "× close-attack count"
+            },
+            {
+             "a": "A22",
+             "w": 50
+            },
+            {
+             "a": "A36",
+             "w": 300,
+             "only": "not in the 20 s after the fire ring",
+             "also": "× close-attack count"
+            },
+            {
+             "a": "A24",
+             "w": 100
+            },
+            {
+             "a": "A29",
+             "w": 150,
+             "only": "not in the 20 s after the fire ring",
+             "also": "× close-attack count"
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "Claw (a3000) at 1.40 s, you within 2 m?",
+      "kids": [
+       [
+        "80%",
+        {
+         "pick": [
+          {
+           "a": "a3011",
+           "d": "Swaps the rest of the combo for a flaming upswing at 0.63 s."
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "note": "He picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Flaming arm slam (a3001) at 2.50 s, you within 2.5 m, no such stomp in the last 20 s?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3019"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "note": "He picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Flaming upswing (a3011) at 2.00 s, you within 6 m?",
+      "kids": [
+       [
+        "first bar, or lock on",
+        {
+         "note": "He picks again"
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "pick": [
+          {
+           "a": "a3025"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "First flaming sweep (a3032) at 1.87 s within 6 m, or the second (a3033) at 1.17 s within 10 m?",
+      "kids": [
+       [
+        "third bar, lock over",
+        {
+         "pick": [
+          {
+           "a": "a3025"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "note": "He picks again, dropping the rest of the sweeps"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Cut-through sweep (a3025) at 3.00 s?",
+      "kids": [
+       [
+        "20 s after the fire ring, ≤ 45 m",
+        {
+         "pick": [
+          {
+           "a": "a3026"
+          }
+         ]
+        }
+       ],
+       [
+        "first bar, 19–23 m",
+        {
+         "pick": [
+          {
+           "a": "a3049"
+          }
+         ]
+        }
+       ],
+       [
+        "second bar, no fire breath yet",
+        {
+         "pick": [
+          {
+           "a": "a3048"
+          }
+         ]
+        }
+       ],
+       [
+        "third bar, ≤ 20 m",
+        {
+         "pick": [
+          {
+           "a": "a3026"
+          }
+         ]
+        }
+       ],
+       [
+        "second or third bar, 20–23 m",
+        {
+         "pick": [
+          {
+           "a": "a3049"
+          }
+         ]
+        }
+       ],
+       [
+        "second or third bar, > 23 m: 60%",
+        {
+         "pick": [
+          {
+           "a": "a3048"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "note": "He picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Fireball (a3049) at 2.80 s?",
+      "kids": [
+       [
+        "10–18 m",
+        {
+         "pick": [
+          {
+           "a": "a3039"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "note": "He picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Second fireball (a3039) at 0.67 s, third bar?",
+      "kids": [
+       [
+        "5–14 m",
+        {
+         "pick": [
+          {
+           "a": "a3052"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "note": "He picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Stomp of the flaming sweep (a3010) at 3.63 s within 3 m, or headbutt (a3005) at 1.30 s within 0.5 m?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He picks again, dropping the rest of the combo"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "He takes damage?",
+      "kids": [
+       [
+        "15 m of room behind him",
+        {
+         "pick": [
+          {
+           "a": "a5201"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Your Finger Whistle?",
+      "kids": [
+       [
+        "first two times",
+        {
+         "note": "He reacts to it in full"
+        }
+       ],
+       [
+        "third time on",
+        {
+         "pick": [
+          {
+           "a": "a20003"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Blinded by smoke?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He loses track of you"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Divine Abduction?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He picks again"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}
