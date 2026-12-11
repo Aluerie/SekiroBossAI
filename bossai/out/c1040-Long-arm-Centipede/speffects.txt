@@ -1,0 +1,45 @@
+id	japanese	english
+3021	リジェネ_効果：HPリジェネ（小）	Pellet - Effect
+5201	戦闘バランス調整テスト_HP75%～50%で体幹性能DOWN	Combat balance adjustment test_HP 75% -50% core performance DOWN
+5202	戦闘バランス調整テスト_HP50%～25%で体幹性能DOWN	Combat balance adjustment test_HP 50% -25% core performance DOWN
+5203	戦闘バランス調整テスト_HP25%～0%で体幹性能DOWN	Combat balance adjustment test _HP 25% to 0%, core performance DOWN
+5321	常駐ダメージアニメ変化【ムカデ大】	Resident damage animation change [Centipede large]
+5358	ダメージアニメ変化【大・吹っ飛びのみ】(瞬間)	Damage animation change [Large / Blow-off only] (moment)
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5390	ダメージアニメ変化【吹っ飛びのみ】(瞬間)	Damage animation change [Blow-off only] (moment)
+5920	【Behavior】落下防止アシストを無効化する	[Behavior] Disable fall prevention assist
+8002	リフレッシュ_状態異常回復全て	Refresh_Abnormal state recovery All
+8300	目眩ましリアクション中	During dizziness reaction
+104000	クリティカル記号SFX_敵攻撃用_刺突	Critical VFX - Thrust
+118060	血煙忍殺タイプ指定_放射_赤血	Blood smoke shinobi type designation_radiation_red blood
+118200	傀儡忍殺タイプ指定_通常	Puppet ninja killing type designation_normal
+118400	付与忍殺タイプ指定_通常_赤血	Granted Ninja Type Designation_Normal_Red Blood
+200000	AI状態_通常	AI state_normal
+200001	AI状態_非戦闘警戒	AI state_non-combat vigilance
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+200200	AI割り込み判定_右に弾かれた_強	AI interrupt judgment_played to the right_strong
+200201	AI割り込み判定_左に弾かれた_強	AI interrupt judgment_played to the left_strong
+200205	AI割り込み判定_右に弾かれた_弱	AI interrupt judgment_played to the right_weak
+200206	AI割り込み判定_左に弾かれた_弱	AI interrupt judgment_played to the left_weak
+200210	AI割り込み判定_右に弾いた_強	AI interrupt judgment_played to the right_strong
+200211	AI割り込み判定_左に弾いた_強	AI interrupt judgment_played to the left_strong
+200215	AI割り込み判定_右に弾いた_弱	AI interrupt judgment_played to the right_weak
+200216	AI割り込み判定_左に弾いた_弱	AI interrupt judgment_played to the left_weak
+200220	敵のジャストガード_弾き防御力強化	Enemy Just Guard_Playing Defense Strengthening
+200250	AI割り込み判定_弱弾きカウント	AI interrupt judgment_weak play count
+200500	マップ視界タイプ【常に良好】	Map visibility type [always good]
+220020	傀儡忍殺_効果中判定用	Puppet Shinobi _ For judgment during effect
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+221001	パリィ割り込みランクB	Parry interrupt rank B
+230611	敵回し_敵回しVFX_橙_中	Enemy turn _ Enemy turn VFX_Orange_Medium
+230616	敵回し_敵回しVFX_金_中	Enemy Turn_Enemy Turn VFX_Gold_Medium
+240000	【共通AI分岐】PCの復活の術を感知する	[Common AI branch] Detect the technique of PC revival
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241100	【共通AI分岐】中ボス_音反応/探すアニメ有り	[Common AI branch] Middle boss_sound reaction / There is an animation to search
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+400201	クリティカル_姿勢が低いときジャンプ蹴りが有効_ムカデ大	Critical _ Jump kick is effective when posture is low _ Centipede large

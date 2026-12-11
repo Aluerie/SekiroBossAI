@@ -1,0 +1,434 @@
+{
+ "boss": "Long-arm Centipede",
+ "chr": "c1040",
+ "scripts": {
+  "": "c1040/104000"
+ },
+ "acts": {
+  "A8": {
+   "n": "Flurry → low cross → flurry",
+   "m": "a3024 → a3029 → a3027",
+   "cd": "6 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Runs to about 4.2 m, then three strikes (a3024: 0.47 s, 0.80 s, 1.13 s), a perilous low cross (a3029, 1.00 s) and a3027: four more strikes (0.10 s, 0.43 s, 0.77 s) and a two-handed finish (1.47 s). Then backs off to 5 m, or circles you with no room behind. Only on his first bar."
+  },
+  "A11": {
+   "n": "Flurry",
+   "m": "a3030 → a3026 → a3027",
+   "cd": "6 s",
+   "d": "Runs to about 4.2 m, then three strikes (a3030: 1.27 s, 1.60 s, 1.97 s), three more (a3026: 0.17 s, 0.77 s, 1.10 s) and a3027: four more strikes (0.10 s, 0.43 s, 0.77 s) and a two-handed finish (1.47 s)."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A22": {
+   "n": "Sidestep",
+   "m": "a5202 / a5203",
+   "mv": 1,
+   "d": "A sidestep, toward the side you are on."
+  },
+  "A23": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you for 3 s. Not again for 20 s."
+  },
+  "A24": {
+   "n": "Backstep",
+   "m": "a5201",
+   "mv": 1,
+   "d": "A step back."
+  },
+  "A25": {
+   "n": "Back off",
+   "m": "walk",
+   "mv": 1,
+   "d": "Backs away to 5 m for 3–5 s."
+  },
+  "A27": {
+   "n": "Keep his distance",
+   "m": "walk",
+   "mv": 1,
+   "d": "When he can't reach you: moves to where he can look up at you, then circles you for 3 s."
+  },
+  "A45": {
+   "n": "Fire bombs",
+   "m": "a3016",
+   "d": "Scatters fire bombs at 1.90 s."
+  },
+  "A46": {
+   "n": "Fire bombs, twice",
+   "m": "a3021",
+   "d": "Scatters fire bombs twice (1.93 s, 2.43 s)."
+  },
+  "K3": {
+   "n": "Low cross",
+   "m": "a3055",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "A perilous low cross at 2.30 s."
+  },
+  "none": {
+   "n": "No counter",
+   "m": "—",
+   "mv": 1,
+   "d": "His normal choice runs."
+  },
+  "deflect": {
+   "n": "Deflect or block",
+   "m": "a3101 / a3100",
+   "mv": 1,
+   "d": "Deflects (a3101) with a chance of 50% × the number of your hits he blocked in a row, else blocks (a3100)."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect or block?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#kengeki\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead or resurrecting?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The shared reaction: waits or turns while you are dead; as you resurrect, a backstep, a sidestep or a wait, then circling"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You in map area 2002223 (Senpou Temple)?",
+     "kids": [
+      [
+       "≥ 5 m",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 20
+         },
+         {
+          "a": "A45",
+          "w": 100
+         },
+         {
+          "a": "A46",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A24",
+          "w": 20
+         },
+         {
+          "a": "A25",
+          "w": 20
+         },
+         {
+          "a": "A27",
+          "w": 20
+         },
+         {
+          "a": "A45",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Can't reach you with an attack?",
+     "kids": [
+      [
+       "no path",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 20
+         },
+         {
+          "a": "A45",
+          "w": 100
+         },
+         {
+          "a": "A46",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "you high above or below",
+       {
+        "pick": [
+         {
+          "a": "A8",
+          "w": 80,
+          "only": "on his first bar"
+         },
+         {
+          "a": "A11",
+          "w": 50
+         },
+         {
+          "a": "A23",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Given a crowd role by his team?",
+     "kids": [
+      [
+       "a spectator",
+       {
+        "note": "Backs off and watches"
+       }
+      ],
+      [
+       "a surrounder",
+       {
+        "note": "Surrounds you with the others"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him?",
+     "kids": [
+      [
+       "beyond 4 m",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 50
+         },
+         {
+          "a": "A22",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "within 4 m",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 50
+         },
+         {
+          "a": "A22",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Otherwise, at any distance",
+     "kids": [
+      [
+       "",
+       {
+        "pick": [
+         {
+          "a": "A8",
+          "w": 80,
+          "only": "on his first bar"
+         },
+         {
+          "a": "A11",
+          "w": 50
+         },
+         {
+          "a": "A23",
+          "w": 50
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "note": "No room: A22 needs 2 m at 45° to a side, A23 1 m to a side, A24 2 m behind, A25 1 m behind."
+    }
+   ]
+  },
+  "kengeki": {
+   "start": "A deflect, either way",
+   "ladder": [
+    {
+     "if": "You deflected him (a strong deflect), his posture not fully broken?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K3",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "Otherwise",
+     "kids": [
+      [
+       "",
+       {
+        "pick": [
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You attack him, in front within reach?",
+      "kids": [
+       [
+        "a rushing attack",
+        {
+         "note": "Blocks (a3100)"
+        }
+       ],
+       [
+        "a thrust",
+        {
+         "note": "He deflects (a3101) every time"
+        }
+       ],
+       [
+        "unblockable",
+        {
+         "pick": [
+          {
+           "a": "A24",
+           "also": "a backstep, a5201"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "pick": [
+          {
+           "a": "deflect"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You are knocked down?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "A23",
+           "also": "circles you for 3 s"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A projectile hits him?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "Blocks (a3100)"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You are posture-broken?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He drops the action and picks again"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,14 @@
+judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflectable,on_deflect,grab,hits,speffects,note
+0,210400000,attack,Centipede (Large) _ Rush _ Start _ Right hand,ムカデ（大）_ラッシュ_開始_右手,64,12,1,Slash,yes,yes,flinch only,,player,109035,
+1,210400001,attack,Centipede (Large) _ Rush _ Start _ Left hand,ムカデ（大）_ラッシュ_開始_左手,64,12,1,Slash,yes,yes,flinch only,,player,109035,
+10,210400010,attack,Centipede (Large) _ Rush _ Middle _ Right hand,ムカデ（大）_ラッシュ_中間_右手,48,12,1,Slash,yes,yes,flinch only,,player,109035,
+11,210400011,attack,Centipede (Large) _ Rush _ Middle _ Left hand,ムカデ（大）_ラッシュ_中間_左手,48,12,1,Slash,yes,yes,flinch only,,player,109035,
+20,210400020,attack,Centipede (Large) _Rush_End_Both hands A,ムカデ（大）_ラッシュ_終了_両手A,80,30,4,Slash,yes,yes,recoil left,,player,109035,
+21,210400021,attack,Centipede (Large) _Rush_End_Both hands B,ムカデ（大）_ラッシュ_終了_両手B,80,30,4,Slash,yes,yes,recoil right,,player,109035,
+100,210400100,attack,Mukade (Large) _Lower cross,ムカデ（大）_下段クロス,144,30,3,Slash,no,no,,,player,,
+210,210400210,bullet,Centipede (Large) _Burning ball sprinkling,ムカデ（大）_炮烙玉ばらまき,32,0,8,Neutral,yes,yes,,,nobody,,
+220,210400220,bullet,Centipede (Large) _Burning ball sprinkling 2 consecutive -1,ムカデ（大）_炮烙玉ばらまき2連-1,32,0,8,Neutral,yes,yes,,,nobody,,
+221,210400221,bullet,Centipede (Large) _Burning ball sprinkling 2 consecutive-2,ムカデ（大）_炮烙玉ばらまき2連-2,32,0,8,Neutral,yes,yes,,,nobody,,
+900,210400900,attack,Centipede (Large) _ Play,ムカデ（大）_弾く,0,0,0,Slash,yes,yes,,,player,,
+980,210400980,bullet,Centipede (Large) _ Dummy bullet _ Dangerous attack sign,ムカデ（大）_ダミー弾丸_危険な攻撃予兆,,,,,,,,,,,missing AtkParam row: never hits
+981,210400981,bullet,Centipede (Large) _ Dummy bullet _ Dangerous attack sign,ムカデ（大）_ダミー弾丸_危険な攻撃予兆,0,0,0,Neutral,no,no,,,player,,perilous warning
