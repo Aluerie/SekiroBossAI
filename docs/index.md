@@ -17,6 +17,7 @@ How Sekiro's bosses and minibosses pick their moves, read from the game's own fi
 - [[How to Read|📖 How to read the charts]]
 - [[Glossary|📚 Glossary]]
 - [[How the AI Works|⚙️ How the AI works]]
+- [[Game Mechanics|🧪 Game mechanics]]
 - [[Scaling|📈 Scaling]]
 
 ## ⚔️ Memories

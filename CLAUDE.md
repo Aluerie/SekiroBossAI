@@ -15,7 +15,7 @@ How Sekiro's bosses pick their moves: scripts that read the game files, and a we
 - A boss page is named after the fight, with no "AI" suffix (`Gyoubu Oniwa.md`, title `# 🏇 Gyoubu Oniwa`). The title's emoji is that boss's icon in the author's LiveSplit splits (`C:\_GAMES\Sekiro Helpers\Sekiro ABMB+E Sword.lss`, Fluent emoji); the home page uses 🧠.
 - Every boss page opens with a `## 🔎 At a glance` section: its `choice` charts again with `data-tldr`, drawn small enough for one screen.
 - Then a `## 📊 Stats` section: `<div class="bossai-stats" data-chr="c5080">` (optional `data-rows` picks NpcParam rows when a model spans pages), drawn from `docs/assets/bossai/cXXXX.stats.json`, which `python -m bossai.stats` writes.
-- What every page would repeat lives in the Guide pages instead (`How to Read`, `Glossary`, `How the AI Works`, `Scaling`); boss pages link to `How to Read` under their introduction and list only their own extra card marks.
+- What every page would repeat lives in the Guide pages instead (`How to Read`, `Glossary`, `How the AI Works`, `Game Mechanics`, `Scaling`); boss pages link to `How to Read` under their introduction and list only their own extra card marks.
 
 ## 🔧 Checking changes
 

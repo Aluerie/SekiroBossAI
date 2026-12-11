@@ -31,4 +31,4 @@ A page usually has three charts: **picking a normal action** (each time his last
 
 ## 📊 Stats
 
-Each fight's box shows its HP, posture, poise (also divided by an R1's poise damage) and damage multipliers, from a first playthrough (NG) to NG+7. Its buttons pick the story step (time of day, Demon Bell), the checkbox Charmless; **More** folds away the rest: the kinds of attack he takes more or less damage or posture damage from (hover a kind for which of your attacks it covers), the parts of his body that do (Gyoubu himself, not his horse), and posture regeneration. [[Scaling]] explains where the numbers come from.
+Each fight's box shows its HP, posture, poise (also divided by an R1's poise damage) and damage multipliers, from a first playthrough (NG) to NG+7. Its buttons pick the story step (time of day, Demon Bell), the checkbox Charmless; **More** folds away the rest: the kinds of attack he takes more or less damage or posture damage from (hover a kind for which of your attacks it covers), the parts of his body that do (Gyoubu himself, not his horse), and posture regeneration; [[Game Mechanics]] explains those. [[Scaling]] explains where the numbers come from.
