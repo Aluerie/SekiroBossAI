@@ -168,8 +168,8 @@ Plays animation group `a000_`.
 | 200206 | a8701 @0.00 | kengeki L1632 | Kengeki: you deflected him, weak, left |
 | 200210 | a8401 @0.00 | kengeki L1640 | Kengeki: he deflected you, strong, right |
 | 200211 | a8400 @0.00 | kengeki L1644 | Kengeki: he deflected you, strong, left |
-| 200215 | a8501 @0.00 | kengeki L1681 | Kengeki: he deflected you, weak, right |
-| 200216 | a8500 @0.00 | kengeki L1647 | Kengeki: he deflected you, weak, left |
+| 200215 | a8501 @0.00 | kengeki L1681 | Kengeki: he blocked you (a weak deflect), right |
+| 200216 | a8500 @0.00 | kengeki L1647 | Kengeki: he blocked you (a weak deflect), left |
 | 3710010 | a3050 @0.40, a3055 @0.40, a3076 @0.40 | observed only |  |
 | 3710020 | a3025 @0.00, a3028 @0.50, a3032 @0.50, a3038 @0.53, a3040 @0.50, a3041 @0.50, a3044 @1.90, a3062 @1.90, +10 more | interrupt L1369 | Resets his Kengeki count (slot 0): perilous thrusts, rushes, some hit reactions |
 | 3710030 | a9700 @0.00 | interrupt L1372 | You deflected his attack (from a9700) |
@@ -216,8 +216,8 @@ Plays animation group `a000_`.
 | 200206 | him | AI interrupt judgment_played to the left_weak | Kengeki: you deflected him, weak, left | kengeki Kengeki_Activate L1632 |
 | 200210 | him | AI interrupt judgment_played to the right_strong | Kengeki: he deflected you, strong, right | kengeki Kengeki_Activate L1640 |
 | 200211 | him | AI interrupt judgment_played to the left_strong | Kengeki: he deflected you, strong, left | kengeki Kengeki_Activate L1644 |
-| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he deflected you, weak, right | kengeki Kengeki_Activate L1681 |
-| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he deflected you, weak, left | kengeki Kengeki_Activate L1647 |
+| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he blocked you (a weak deflect), right | kengeki Kengeki_Activate L1681 |
+| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he blocked you (a weak deflect), left | kengeki Kengeki_Activate L1647 |
 | 221000 | him | Parry interrupt rank A |  | has Parry L1447 |
 | 221001 | him | Parry interrupt rank B |  | has Parry L1449 |
 | 400244 | you | Critical _ Light fire / anti-aircraft is effective when jumping _ PC |  | has Activate L71, has Interrupt L1413 |

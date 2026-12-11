@@ -1,3 +1,15 @@
+Stats (NpcParam: hp, stamina = posture, staminaRecoverBaseVel = posture regeneration, hitRadius):
+  50800000: HP 2552, posture 660, regenerates 30/s, radius 1.8 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  50809000: HP 2552, posture 660, regenerates 20/s, radius 1.8 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  50809001: HP 2552, posture 660, regenerates 20/s, radius 1.8 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  50809090: HP 2552, posture 660, regenerates 20/s, radius 1.8 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  50809091: HP 2552, posture 660, regenerates 20/s, radius 1.8 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+
 Starting SpEffects (NpcParam spEffectID0-31):
   50800000:
     200000 AI状態_通常

@@ -254,8 +254,8 @@ Plays animation group `a000_`.
 | 5033 | event target: a100_12000 @0.00, a100_12001 @0.00, a100_12090 @0.00 | has L48 | The Headless Ape is being deathblowed or dying (a100_12000, a100_12090) |
 | 5034 | event target: a100_12000 @1.43, a100_12090 @4.17 | interrupt L995 | The Headless Ape's deathblow or death, a moment in: backstep |
 | 5039 | a20110 @1.33 | interrupt L999 | Firecracker flinch (a20110): the counter slam |
-| 200200 | **no a000_ animation** | kengeki L1080 | Kengeki: you deflected him, strong, he recoils to his right |
-| 200201 | **no a000_ animation** | kengeki L1088 | Kengeki: you deflected him, strong, he recoils to his left |
+| 200200 | a100_8600 @0.00 | kengeki L1080 | Kengeki: you deflected him, strong, he recoils to his right |
+| 200201 | a100_8601 @0.00 | kengeki L1088 | Kengeki: you deflected him, strong, he recoils to his left |
 | 3510020 | a20005 @0.73 | has L1043, has L1060, interrupt L993 | He is in his waiting pose (a20005): getting close or hitting him starts the fight |
 | 3510900 | event target: a3019 @0.00, a100_3001 @0.00, a100_3002 @0.00, a100_3005 @0.00, a100_3007 @0.00, a100_3012 @0.00, a100_3013 @0.40, a100_8605 @0.00 | has L877 | Bride command: the partner holds back (Headless Ape), or keeps circling (Brown ape) |
 | 3510901 | event target: a3023 @0.00, a100_3013 @0.80 | interrupt L1003 | Bride command: attack again (Headless Ape); dung scatter from 35-40 m (Brown ape) |
@@ -284,8 +284,8 @@ Plays animation group `a000_`.
 | 200206 | him | AI interrupt judgment_played to the left_weak | Kengeki: you deflected him, weak, left | kengeki Kengeki_Activate L1104 |
 | 200210 | him | AI interrupt judgment_played to the right_strong | Kengeki: he deflected you, strong, right | kengeki Kengeki_Activate L1112 |
 | 200211 | him | AI interrupt judgment_played to the left_strong | Kengeki: he deflected you, strong, left | kengeki Kengeki_Activate L1120 |
-| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he deflected you, weak, right | kengeki Kengeki_Activate L1128 |
-| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he deflected you, weak, left | kengeki Kengeki_Activate L1136 |
+| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he blocked you (a weak deflect), right | kengeki Kengeki_Activate L1128 |
+| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he blocked you (a weak deflect), left | kengeki Kengeki_Activate L1136 |
 | 3510020 | him | [NTC] Yasha Ape_Battle start can be canceled | He is in his waiting pose (a20005): getting close or hitting him starts the fight | has Interrupt L1043, has Damaged L1060, interrupt Interrupt L993 |
 | 3510900 | event target | [NTC] Yasha Ape_for bride monkey command | Bride command: the partner holds back (Headless Ape), or keeps circling (Brown ape) | has Act43 L877 |
 | 3510901 | event target | [NTC] Yasha Ape_for bride monkey command | Bride command: attack again (Headless Ape); dung scatter from 35-40 m (Brown ape) | interrupt Interrupt L1003 |

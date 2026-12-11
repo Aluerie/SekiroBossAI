@@ -1,3 +1,49 @@
+Stats (NpcParam: hp, stamina = posture, staminaRecoverBaseVel = posture regeneration, hitRadius):
+  14700000: HP 953, posture 270, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14701000: HP 953, posture 270, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14701001: HP 1117, posture 330, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14701003: HP 953, posture 270, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14701004: HP 1117, posture 330, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14701005: HP 1913, posture 540, regenerates 60/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.5, ≤60% HP ×0.17, ≤40% HP ×0.083 (SpEffects multiply)
+  14701006: HP 1917, posture 540, regenerates 60/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.5, ≤60% HP ×0.17, ≤40% HP ×0.083 (SpEffects multiply)
+  14701007: HP 1117, posture 330, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14702000: HP 953, posture 270, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14702001: HP 1117, posture 330, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14702003: HP 953, posture 270, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14702004: HP 1117, posture 330, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14703000: HP 953, posture 270, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14703001: HP 1117, posture 330, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14703002: HP 1913, posture 540, regenerates 60/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.5, ≤60% HP ×0.17, ≤40% HP ×0.083 (SpEffects multiply)
+  14704000: HP 1433, posture 480, regenerates 60/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.5, ≤60% HP ×0.17, ≤40% HP ×0.083 (SpEffects multiply)
+  14705100: HP 1117, posture 330, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14709000: HP 953, posture 270, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14709001: HP 1117, posture 330, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14709080: HP 953, posture 270, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14709081: HP 953, posture 270, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  14709090: HP 953, posture 270, regenerates 30/s, radius 0.4 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+
 Starting SpEffects (NpcParam spEffectID0-31):
   14700000:
     200030 アニメIDオフセット[0]00_000000

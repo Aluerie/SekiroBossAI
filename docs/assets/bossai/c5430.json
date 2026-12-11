@@ -1,7 +1,9 @@
 {
  "boss": "Isshin Ashina",
  "chr": "c5430",
- "scripts": {"": "c5430/543000"},
+ "scripts": {
+  "": "c5430/543000"
+ },
  "acts": {
   "A1": {
    "n": "Three-hit combo",
@@ -365,6 +367,14 @@
    "n": "Deflects",
    "m": "a3101 or a3103",
    "d": "Deflects your attack."
+  },
+  "a3077": {
+   "n": "Rising cut → low sweep",
+   "m": "a3077",
+   "t": [
+    "peril"
+   ],
+   "d": "Cuts the Tsubame-gaeshi stance short: a rising cut (0.37 s) with a perilous warning at 0.50 s, then a low sweep (1.27 s)."
   }
  },
  "charts": {
@@ -1242,6 +1252,24 @@
           {
            "a": "guard",
            "only": "otherwise"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "In his Tsubame-gaeshi stance (a3006, a3007, a3072: from about 1.0 s to 2.9 s), you within 2.5 m?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3077"
           }
          ]
         }

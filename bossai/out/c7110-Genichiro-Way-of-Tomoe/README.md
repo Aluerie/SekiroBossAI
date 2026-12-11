@@ -167,8 +167,8 @@ Plays animation group `a000_`.
 | 200206 | a8701 @0.00 | kengeki L1105 | Kengeki: you deflected him, weak, left |
 | 200210 | a8401 @0.00 | kengeki L1113 | Kengeki: he deflected you, strong, right |
 | 200211 | a8400 @0.00 | kengeki L1117 | Kengeki: he deflected you, strong, left |
-| 200215 | a8501 @0.00 | kengeki L1149 | Kengeki: he deflected you, weak, right |
-| 200216 | a8500 @0.00 | kengeki L1120 | Kengeki: he deflected you, weak, left |
+| 200215 | a8501 @0.00 | kengeki L1149 | Kengeki: he blocked you (a weak deflect), right |
+| 200216 | a8500 @0.00 | kengeki L1120 | Kengeki: he blocked you (a weak deflect), left |
 | 3710010 | a3050 @0.40, a3055 @0.40, a3076 @0.40 | observed only |  |
 | 3710020 | a3025 @0.00, a3028 @0.50, a3032 @0.50, a3038† @0.53, a3040 @0.50, a3041 @0.50, a3044† @1.90, a3062 @1.90, +10 more | interrupt L877 | Resets his Kengeki count (slot 0): perilous thrusts, rushes, some hit reactions |
 | 3710030 | a9700 @0.00 | interrupt L880 | You deflected his attack (from a9700) |
@@ -204,8 +204,8 @@ Plays animation group `a000_`.
 | 200206 | him | AI interrupt judgment_played to the left_weak | Kengeki: you deflected him, weak, left | kengeki Kengeki_Activate L1105 |
 | 200210 | him | AI interrupt judgment_played to the right_strong | Kengeki: he deflected you, strong, right | kengeki Kengeki_Activate L1113 |
 | 200211 | him | AI interrupt judgment_played to the left_strong | Kengeki: he deflected you, strong, left | kengeki Kengeki_Activate L1117 |
-| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he deflected you, weak, right | kengeki Kengeki_Activate L1149 |
-| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he deflected you, weak, left | kengeki Kengeki_Activate L1120 |
+| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he blocked you (a weak deflect), right | kengeki Kengeki_Activate L1149 |
+| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he blocked you (a weak deflect), left | kengeki Kengeki_Activate L1120 |
 | 221000 | him | Parry interrupt rank A |  | has Parry L933 |
 | 221001 | him | Parry interrupt rank B |  | has Parry L935 |
 | 3710010 | him | [NTC] Judgment that rival _ attack was not guarded (reduce swashbuckler count) |  | observed only |

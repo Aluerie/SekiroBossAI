@@ -42,7 +42,7 @@ These cut into what he's doing, triggered by timing windows in his animations or
 
 - **K31 never happens.** Its weight is computed from slot 22's (`probabilities[31] = SetCoolTime(..., probabilities[22], ...)`), which is always 0 in Kengeki. It would have been the Tsubame-gaeshi a3072.
 - **A41's 45 s cooldown is set on the grab (a3104)**, not on its own animation, so the two flowing slashes have no cooldown until he grabs you.
-- Several interrupts listen for timing signals that none of his animations send, so they never fire: an a3077 follow-up, an a3104 grab at 3.5 m, and a stamina-gated a3045.
+- Two interrupts listen for timing signals that none of his animations send, so they never fire: an a3104 grab at 3.5 m, and a stamina-gated a3045.
 - His grab follow-up waits for a signal in a4100, which is most likely his throw: an animation in the throw range with no hits of its own.
 
 Weights and cooldowns are the script's raw numbers. "Second bar" assumes the script's deathblow counter counts the deathblows he has left, which is how other bosses' scripts use it. Defined but unreachable acts are left out.
@@ -110,6 +110,8 @@ Weights and cooldowns are the script's raw numbers. "Second bar" assumes the scr
 ### 🎇 K42 Double iai
 
 ### 🎇 K45 Body slash → fire overhead → low fire combo
+
+### 🈲 a3077 Rising cut → low sweep
 
 ### 🖌️ a3041 Dodge → Dragon Flash
 

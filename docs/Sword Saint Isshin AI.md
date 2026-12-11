@@ -104,6 +104,8 @@ Weights and cooldowns are the scripts' raw numbers. Distances are the script's n
 
 ### 🎇 K11 Perilous thrust
 
+### 🈲 a3077 Rising cut → low sweep
+
 ### 🖌️ a3041 Dodge → Dragon Flash
 
 ### 🖌️ a3023 Spinning cut

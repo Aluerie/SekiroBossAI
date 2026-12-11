@@ -1,7 +1,9 @@
 {
  "boss": "Gyoubu Oniwa",
  "chr": "c5080",
- "scripts": {"": "c5080/508000"},
+ "scripts": {
+  "": "c5080/508000"
+ },
  "acts": {
   "A1": {
    "n": "Two sweeps",
@@ -775,7 +777,7 @@
     [
      "",
      {
-      "if": "Right drift-turn (a3032) ends, you front / right?",
+      "if": "A drift-turn ends (a3032 right; a3033 left, most likely too), you front / right?",
       "kids": [
        [
         "12 m+, gallop not just started",

@@ -140,15 +140,15 @@ Plays animation group `a000_`.
 
 | SpEffect | Sent by (animation @ s) | Read at | Meaning |
 |---|---|---|---|
-| 5030 | **no a000_ animation** | interrupt L1426 |  |
+| 5030 | a3026 @0.83 (via 205030), a3027 @0.77 (via 205030), a3091 @0.77 (via 205030) | interrupt L1426 |  |
 | 5031 | a5202 @0.00, a405012 @0.00 | has L72 |  |
 | 5034 | a3035 @0.00, a3036 @0.07, a3038 @0.00 | has L85 |  |
 | 200200 | a8600 @0.00 | kengeki L1631 | Kengeki: you deflected him, strong, he recoils to his right |
 | 200201 | a8601 @0.00 | kengeki L1640 | Kengeki: you deflected him, strong, he recoils to his left |
 | 200210 | a8401 @0.00 | kengeki L1611 | Kengeki: he deflected you, strong, right |
 | 200211 | a8400 @0.00 | kengeki L1620 | Kengeki: he deflected you, strong, left |
-| 200215 | a8501 @0.00 | kengeki L1648 | Kengeki: he deflected you, weak, right |
-| 200216 | a8500 @0.00, a8510 @0.00 | kengeki L1660 | Kengeki: he deflected you, weak, left |
+| 200215 | a8501 @0.00 | kengeki L1648 | Kengeki: he blocked you (a weak deflect), right |
+| 200216 | a8500 @0.00, a8510 @0.00 | kengeki L1660 | Kengeki: he blocked you (a weak deflect), left |
 | 200226 | a8603 @0.00 | kengeki L1608 | Kengeki: weak special, left |
 | 3506021 | a3002 @1.23, a3003 @1.53, a3010 @0.97, a3015 @1.33, a3017 @1.43, a3019† @1.00, a3026 @1.83, a3027 @1.87, +6 more | observed only |  |
 | 3506022 | a5201 @0.73, a5202 @0.60, a5203 @0.60 | interrupt L1436 |  |
@@ -174,8 +174,8 @@ Plays animation group `a000_`.
 | 200201 | him | AI interrupt judgment_played to the left_strong | Kengeki: you deflected him, strong, he recoils to his left | kengeki Kengeki_Activate L1640 |
 | 200210 | him | AI interrupt judgment_played to the right_strong | Kengeki: he deflected you, strong, right | kengeki Kengeki_Activate L1611 |
 | 200211 | him | AI interrupt judgment_played to the left_strong | Kengeki: he deflected you, strong, left | kengeki Kengeki_Activate L1620 |
-| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he deflected you, weak, right | kengeki Kengeki_Activate L1648 |
-| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he deflected you, weak, left | kengeki Kengeki_Activate L1660 |
+| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he blocked you (a weak deflect), right | kengeki Kengeki_Activate L1648 |
+| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he blocked you (a weak deflect), left | kengeki Kengeki_Activate L1660 |
 | 200226 | him | AI interrupt judgment_played to the left_weak_special | Kengeki: weak special, left | kengeki Kengeki_Activate L1608 |
 | 3506000 | you | [NTC] Ninja Army Chief_Kick_Interrupt Attack (hang on PC) |  | interrupt Interrupt L1412 |
 | 3506004 | you | [NTC] Chief of Ninja Army_Shinobi _For interrupt attack (hang on PC) |  | interrupt Interrupt L1420 |

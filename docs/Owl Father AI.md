@@ -62,7 +62,7 @@ The owl's other acts are copies of these swoops that nothing triggers. It also f
 - **Immortality.** He is immortal until his final deathblow animation (a13700) gives him SpEffect 3506050, which also sends the owl away.
 - **The arena.** If the owl leaves the arena, it is warped back to him.
 
-Weights and cooldowns are the script's raw numbers. "Second bar" is SpEffect 200051, which the map's event gives him at the phase change. Defined but unreachable acts are left out: a poison-ball throw (a3030, A34), a throw that blocks healing (a3031, A35), two falling slashes in a row (A49), a lunge (a3041, A50), a charged downswing (a3026, A13) and more. His interrupt for signal 5030 (a3028, a3029) never fires: none of his animations sends it.
+Weights and cooldowns are the script's raw numbers. "Second bar" is SpEffect 200051, which the map's event gives him at the phase change. Defined but unreachable acts are left out: a poison-ball throw (a3030, A34), a throw that blocks healing (a3031, A35), two falling slashes in a row (A49), a lunge (a3041, A50), a charged downswing (a3026, A13) and more.
 
 ## 📝 My notes
 
@@ -149,6 +149,10 @@ Weights and cooldowns are the script's raw numbers. "Second bar" is SpEffect 200
 ### 🖌️ a3007 Kick-jump → shuriken
 
 ### 🖌️ a3034 Thrust follow-up
+
+### 🖌️ a3028 Spinning slash
+
+### 🖌️ a3029 Leaping spinning slash
 
 ### 🖌️ a3003 Jump slash
 

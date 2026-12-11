@@ -1,3 +1,7 @@
+Stats (NpcParam: hp, stamina = posture, staminaRecoverBaseVel = posture regeneration, hitRadius):
+  11300000: HP 1915, posture 750, regenerates 0/s, radius 0.5 m
+  11309000: HP 1915, posture 750, regenerates 0/s, radius 0.5 m
+
 Starting SpEffects (NpcParam spEffectID0-31):
   11300000:
     221002 パリィ割り込みランクC

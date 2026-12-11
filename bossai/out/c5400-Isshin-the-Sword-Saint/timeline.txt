@@ -865,5 +865,3 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
       0.00-14.07 SPFX 300361 状態異常無効（瞬間）
       0.00-14.07 SPFX 220500 各種リアクション禁止(瞬間)
       0.00-14.07 SPFX 220400 発見UI非表示
-
-Animation ids in the AI scripts that this character does not have: 3055 3056 3066

@@ -34,7 +34,7 @@ Inner Isshin, the Reflection of Strength refight added in the 2020 update, is [[
 **In the files but never used:**
 
 - **A vertical iai with trailing waves (a3043, A15/A34).** It has a cooldown but no weight anywhere.
-- **A fast Tsubame-gaeshi from the strong iai stance (a3091).** It is meant to cut in when you are 10 m or more away. It waits for signal 5032, which none of his sword animations sends.
+- **A fast Tsubame-gaeshi from the strong iai stance (a3091).** While he holds the Tsubame-gaeshi stance (a3006, a3007, a3072) with you 10 m or more away, he cuts it short with a3091, whose two cuts come at 1.13 s and 1.43 s instead of 3.13 s and 3.43 s. Once per stance. Within 2.5 m he does the rising cut (a3077) instead, as Sword Saint Isshin does.
 - **An unseen iai chain (a3080) and a double hit after a deflect (a3081), as K13 and K14.** They have cooldowns but no weight.
 
 **Kengeki:**

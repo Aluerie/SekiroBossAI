@@ -542,4 +542,4 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
   a100_21001  ~15.73s
   a100_21005  ~10.00s
 
-Animation ids in the AI scripts that this character does not have: 3011 3050 3055 3060 3061 3062 3063 3064 3065 3066 3067 3068 3069 3070 3075 3085 3100 3101
+Animation ids in the AI scripts that this character does not have: 3055 3070 3075 3085 3100 3101

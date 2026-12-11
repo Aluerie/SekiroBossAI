@@ -1,3 +1,7 @@
+Stats (NpcParam: hp, stamina = posture, staminaRecoverBaseVel = posture regeneration, hitRadius):
+  54030000: HP 2240, posture 660, regenerates 60/s, radius 0.5 m
+    posture regeneration: ≤80% HP ×0.5, ≤60% HP ×0.17, ≤40% HP ×0.083 (SpEffects multiply)
+
 Starting SpEffects (NpcParam spEffectID0-31):
   54030000:
     200030 アニメIDオフセット[0]00_000000

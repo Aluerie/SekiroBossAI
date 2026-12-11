@@ -1,8 +1,19 @@
 {
  "boss": "Owl",
  "chr": "c5060",
- "scripts": {"": "c5060/506000", "S": "c5060/506001", "B": "c5070/507000"},
- "prefixes": [{"p": "S", "npc": [50600000]}],
+ "scripts": {
+  "": "c5060/506000",
+  "S": "c5060/506001",
+  "B": "c5070/507000"
+ },
+ "prefixes": [
+  {
+   "p": "S",
+   "npc": [
+    50600000
+   ]
+  }
+ ],
  "acts": {
   "A1": {
    "n": "Slash combo",
@@ -585,6 +596,16 @@
    "n": "Smoke bomb escape",
    "m": "a20006 / a20007 / a20008",
    "d": "Ends the begging: a smoke bomb at 0.77 s, his HP refills for the second bar, and he leaps away. Next he picks from the healing-block throw (300), SA8 (100) and SA9 (100)."
+  },
+  "a3028": {
+   "n": "Spinning slash",
+   "m": "a3028",
+   "d": "The charged downswing turns into a horizontal spinning slash at 0.50 s."
+  },
+  "a3029": {
+   "n": "Leaping spinning slash",
+   "m": "a3029",
+   "d": "The charged downswing turns into a leap with a horizontal spinning slash at 0.97 s. In the air from 0.43 s, where a jump kick or an arrow gets a critical on him."
   }
  },
  "charts": {
@@ -1294,6 +1315,40 @@
            "a": "a3007"
           }
          ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "His charged downswing (a3026, a3027, a3091), from about 0.8 s to 1.6 s?",
+      "kids": [
+       [
+        "you anywhere but in front of him",
+        {
+         "pick": [
+          {
+           "a": "a3028"
+          }
+         ]
+        }
+       ],
+       [
+        "in front, 5 m or more away",
+        {
+         "pick": [
+          {
+           "a": "a3029"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "note": "The downswing goes on"
         }
        ]
       ]

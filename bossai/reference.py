@@ -6,9 +6,10 @@ import csv
 import html
 import re
 from collections import defaultdict
+from functools import cache
 from pathlib import Path
 
-from gamedata.params import names
+from gamedata.params import names, param
 
 GLOSSARY = Path(__file__).parent / "glossary.csv"
 START, END = "<!-- bossai:generated -->", "<!-- /bossai:generated -->"
@@ -84,6 +85,21 @@ def load_glossary():
         return {}
     with open(GLOSSARY, newline="", encoding="utf-8") as f:
         return {r["key"]: r["meaning"] for r in csv.DictReader(f) if r["key"] and not r["key"].startswith("#")}
+
+
+@cache
+def cyclers():
+    """{SpEffect id: [ids of SpEffects that keep adding it every few tenths of a second]}: 205026 adds 5026 every
+    0.3 s, so an animation that sends 205026 sends 5026."""
+    out = defaultdict(list)
+    for i, row in param("SpEffectParam").items():
+        if row.get("cycleOccurrenceSpEffectId", -1) > 0:
+            out[row["cycleOccurrenceSpEffectId"]].append(i)
+    return out
+
+
+def via_note(via):
+    return f" (via {via})" if via else ""
 
 
 def cell(items):
@@ -520,20 +536,24 @@ class Reference:
         return uses, observed
 
     def senders(self, sid, any_group=False):
-        """[(animation id, start)] of animations in the script's group that add the SpEffect. With any_group, of
-        animations in every group, with the group kept in the id (100003001)."""
+        """[(animation id, start, via)] of animations in the script's group that add the SpEffect, or a SpEffect
+        that keeps adding it (via: that one's id, else None). With any_group, of animations in every group, with the
+        group kept in the id (100003001)."""
+        ids = {sid: None} | dict.fromkeys(cyclers().get(sid, ()), 0)
         out = []
         for aid, anim in self.anims.items():
             if aid // 1000000 != self.group and not any_group:
                 continue
             for e in anim.events:
-                if e.type in (66, 67) and e.args.get("SpEffectID") == sid:
-                    out.append((aid if any_group else aid % 1000000, e.start))
+                got = e.args.get("SpEffectID")
+                if e.type in (66, 67) and got in ids:
+                    out.append((aid if any_group else aid % 1000000, e.start, got if ids[got] is not None else None))
                     break
-        return sorted(out)
+        return sorted(out, key=lambda x: x[:2])
 
     def signals(self, uses, observed):
         sent_anywhere = {e.args.get("SpEffectID") for a in self.anims.values() for e in a.events if e.type in (66, 67)}
+        sent_anywhere |= {t for t, srcs in cyclers().items() if sent_anywhere & set(srcs)}
         ids = [
             i
             for i in sorted(uses)
@@ -551,25 +571,25 @@ class Reference:
             if whos == {"event target"}:
                 # Sent by the partner's animations, which may be on another group (or another model): no † or bold.
                 snd = self.senders(sid, any_group=True)
-                full = (f"a{a // 1000000:03d}_{a % 1000000}" if a >= 1000000 else f"a{a}" for a, _ in snd)
+                full = (f"a{a // 1000000:03d}_{a % 1000000}" if a >= 1000000 else f"a{a}" for a, _, _ in snd)
                 who = "event target: " + (
-                    cell(f"{n} @{t:.2f}" for n, (_, t) in zip(full, snd, strict=True))
+                    cell(f"{n} @{t:.2f}{via_note(v)}" for n, (_, t, v) in zip(full, snd, strict=True))
                     or "none of this model's animations"
                 )
                 read = cell(f"{h} L{n}" for n, h, _ in uses[sid]) or "observed only"
                 rows.append(f"| {sid} | {who} | {read} | {esc(self.meaning(sid))} |")
                 continue
             snd = self.senders(sid)
-            other = [(a, t) for a, t in self.senders(sid, any_group=True) if a // 1000000 != self.group]
+            other = [(a, t, v) for a, t, v in self.senders(sid, any_group=True) if a // 1000000 != self.group]
             if snd:
-                who = cell(f"{self.label(a)}{'†' if unplayed(a) else ''} @{t:.2f}" for a, t in snd)
+                who = cell(f"{self.label(a)}{'†' if unplayed(a) else ''} @{t:.2f}{via_note(v)}" for a, t, v in snd)
             elif other:
                 # Another group's animations: rows whose SpEffects swap that group in (Lady Butterfly's second bar
                 # plays a100_) send it, so it isn't dead.
-                who = cell(f"a{a // 1000000:03d}_{a % 1000000} @{t:.2f}" for a, t in other)
+                who = cell(f"a{a // 1000000:03d}_{a % 1000000} @{t:.2f}{via_note(v)}" for a, t, v in other)
             else:
                 who = f"no {self.group_name()} animation"
-            if uses[sid] and not other and all(unplayed(a) for a, _ in snd):
+            if uses[sid] and not other and all(unplayed(a) for a, _, _ in snd):
                 who = f"**{who}**"
             read = cell(f"{h} L{n}" for n, h, _ in uses[sid]) or "observed only"
             rows.append(f"| {sid} | {who} | {read} | {esc(self.meaning(sid))} |")

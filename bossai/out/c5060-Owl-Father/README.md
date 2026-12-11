@@ -18,11 +18,11 @@ Inner Father runs a copy of 506000 from `c5063-Inner-Father`; his bird is `c5070
 - **Father's attack counter (slot 5).** Each attack sets it to its value at the start of the act plus 1–25 (the `TimingSetNumber` values are computed when the act is queued, so they don't add up within one combo). At 30 he takes a breather (A23, or A7/A24 within 3 m). A23, A24, K3 and K24 reset it to 0; A27 and A41 lower it by 30. The Great Shinobi keeps the same counter but only reads it in `Kengeki_Activate`.
 - **Father's second bar is map events, not the script.** `m10_00_00_00` 11005912 waits for message 20 (his revive animations a12000/a12110/a13110/a13510 send it at 2.83 s), sets 200051, then waits for 3506022 (a5201/a5202/a5203) to hide him and bring in his bird (entity 1000901). 11005930 hides him and sends the owl AI command 10 whenever he gets 3506020 or 3506021, at most once every 20–30 s. 11005931 swaps him back to the owl's position when the owl gets 3507000/3507001/3507002, forcing a20001, or a3035 after an air swap. 11005936 answers his 5033 (a3042/a3043, his A20) with owl command 20 on slot 1.
 - **Great Shinobi's begging.** `m11_01_00_00` 11115870 waits for message 20, runs EzState command 506000 (a20005, then the a21003 loop) and sets 200051, unless flag 11110860 is set. The script answers 3506080/3506082 with a20006/a20007/a20008 (smoke, HP reset, message 60). Father's script reacts to 3506080 too, but nothing in his fight starts it.
+- **Charged downswings.** `a3026`, `a3027` and `a3091` send 205030, which re-applies 5030 every few tenths of a second, from about 0.8 s to 1.6 s. Father's Interrupt (L962) then turns the downswing into `a3028` (spinning slash) when you are in his back 280°, else into `a3029` (leaping spinning slash) from 5 m. The Great Shinobi's script only observes 5030.
 - **Thrusts and rushes.** Both answer a thrust with the Mikiri throw a3041 (3506070, which would make it a3102, is never set) and a rushing attack with a3103.
 
 ## 🐛 Quirks
 
-- Father's Interrupt for 5030 (a3028 behind, a3029 from 5 m) never fires: no animation sends 5030.
 - Father weights `probabilities[22]` when he has no room diagonally, but there is no Act22 (L140).
 - The Great Shinobi's Kengeki branch for an attack counter of 25+ after a right recoil (L1008) is unreachable: the 22+ check (L996) comes first.
 - The Great Shinobi's A8 has no cooldown; his A9's cooldown is on a3031, which it doesn't play (a3015's 5 s applies instead).
@@ -136,15 +136,15 @@ Plays animation group `a000_`.
 
 | SpEffect | Sent by (animation @ s) | Read at | Meaning |
 |---|---|---|---|
-| 5030 | **no a000_ animation** | interrupt L962 |  |
+| 5030 | a3026 @0.83 (via 205030), a3027 @0.77 (via 205030), a3091 @0.77 (via 205030) | interrupt L962 |  |
 | 5031 | a5202 @0.00, a405012 @0.00 | has L67 |  |
 | 5034 | a3035 @0.00, a3036 @0.07, a3038 @0.00 | has L80 |  |
 | 200200 | a8600 @0.00 | kengeki L1122 | Kengeki: you deflected him, strong, he recoils to his right |
 | 200201 | a8601 @0.00 | kengeki L1131 | Kengeki: you deflected him, strong, he recoils to his left |
 | 200210 | a8401 @0.00 | kengeki L1102 | Kengeki: he deflected you, strong, right |
 | 200211 | a8400 @0.00 | kengeki L1111 | Kengeki: he deflected you, strong, left |
-| 200215 | a8501 @0.00 | kengeki L1139 | Kengeki: he deflected you, weak, right |
-| 200216 | a8500 @0.00, a8510 @0.00 | kengeki L1151 | Kengeki: he deflected you, weak, left |
+| 200215 | a8501 @0.00 | kengeki L1139 | Kengeki: he blocked you (a weak deflect), right |
+| 200216 | a8500 @0.00, a8510 @0.00 | kengeki L1151 | Kengeki: he blocked you (a weak deflect), left |
 | 200226 | a8603 @0.00 | kengeki L1099 | Kengeki: weak special, left |
 | 3506021 | a3002 @1.23, a3003 @1.53, a3010 @0.97, a3015 @1.33, a3017 @1.43, a3019† @1.00, a3026 @1.83, a3027 @1.87, +6 more | observed only |  |
 | 3506022 | a5201 @0.73, a5202 @0.60, a5203 @0.60 | interrupt L972 |  |
@@ -170,8 +170,8 @@ Plays animation group `a000_`.
 | 200201 | him | AI interrupt judgment_played to the left_strong | Kengeki: you deflected him, strong, he recoils to his left | kengeki Kengeki_Activate L1131 |
 | 200210 | him | AI interrupt judgment_played to the right_strong | Kengeki: he deflected you, strong, right | kengeki Kengeki_Activate L1102 |
 | 200211 | him | AI interrupt judgment_played to the left_strong | Kengeki: he deflected you, strong, left | kengeki Kengeki_Activate L1111 |
-| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he deflected you, weak, right | kengeki Kengeki_Activate L1139 |
-| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he deflected you, weak, left | kengeki Kengeki_Activate L1151 |
+| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he blocked you (a weak deflect), right | kengeki Kengeki_Activate L1139 |
+| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he blocked you (a weak deflect), left | kengeki Kengeki_Activate L1151 |
 | 200226 | him | AI interrupt judgment_played to the left_weak_special | Kengeki: weak special, left | kengeki Kengeki_Activate L1099 |
 | 3506000 | you | [NTC] Ninja Army Chief_Kick_Interrupt Attack (hang on PC) |  | interrupt Interrupt L948 |
 | 3506004 | you | [NTC] Chief of Ninja Army_Shinobi _For interrupt attack (hang on PC) |  | interrupt Interrupt L956 |
@@ -270,7 +270,7 @@ Plays animation group `a000_`.
 
 | SpEffect | Sent by (animation @ s) | Read at | Meaning |
 |---|---|---|---|
-| 5030 | no a000_ animation | observed only |  |
+| 5030 | a3026 @0.83 (via 205030), a3027 @0.77 (via 205030), a3091 @0.77 (via 205030) | observed only |  |
 | 5031 | a5202 @0.00, a405012 @0.00 | has L59, has L60 |  |
 | 5032 | a5203 @0.00, a405013 @0.00 | has L59 |  |
 | 5033 | a3042† @0.00, a3043† @0.00, a3069 @0.00, a20006 @0.00, a20007 @0.00, a20008 @0.00 | has L67 |  |
@@ -278,8 +278,8 @@ Plays animation group `a000_`.
 | 200201 | a8601 @0.00 | kengeki L999, kengeki L1018 | Kengeki: you deflected him, strong, he recoils to his left |
 | 200210 | a8401 @0.00 | kengeki L980 | Kengeki: he deflected you, strong, right |
 | 200211 | a8400 @0.00 | kengeki L987, kengeki L999 | Kengeki: he deflected you, strong, left |
-| 200215 | a8501 @0.00 | kengeki L1027 | Kengeki: he deflected you, weak, right |
-| 200216 | a8500 @0.00, a8510 @0.00 | kengeki L999, kengeki L1037 | Kengeki: he deflected you, weak, left |
+| 200215 | a8501 @0.00 | kengeki L1027 | Kengeki: he blocked you (a weak deflect), right |
+| 200216 | a8500 @0.00, a8510 @0.00 | kengeki L999, kengeki L1037 | Kengeki: he blocked you (a weak deflect), left |
 | 200226 | a8603 @0.00 | kengeki L977 | Kengeki: weak special, left |
 | 3506021 | a3002 @1.23, a3003 @1.53, a3010 @0.97, a3015 @1.33, a3017 @1.43, a3019† @1.00, a3026 @1.83, a3027 @1.87, +6 more | observed only |  |
 | 3506080 | a20005 @0.00, a20006 @0.00, a20007 @0.00, a20008 @0.00, a21003 @0.00 | has L910, has L955, interrupt L820 |  |
@@ -309,8 +309,8 @@ Plays animation group `a000_`.
 | 200201 | him | AI interrupt judgment_played to the left_strong | Kengeki: you deflected him, strong, he recoils to his left | kengeki Kengeki_Activate L999, kengeki Kengeki_Activate L1018 |
 | 200210 | him | AI interrupt judgment_played to the right_strong | Kengeki: he deflected you, strong, right | kengeki Kengeki_Activate L980 |
 | 200211 | him | AI interrupt judgment_played to the left_strong | Kengeki: he deflected you, strong, left | kengeki Kengeki_Activate L987, kengeki Kengeki_Activate L999 |
-| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he deflected you, weak, right | kengeki Kengeki_Activate L1027 |
-| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he deflected you, weak, left | kengeki Kengeki_Activate L999, kengeki Kengeki_Activate L1037 |
+| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he blocked you (a weak deflect), right | kengeki Kengeki_Activate L1027 |
+| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he blocked you (a weak deflect), left | kengeki Kengeki_Activate L999, kengeki Kengeki_Activate L1037 |
 | 200226 | him | AI interrupt judgment_played to the left_weak_special | Kengeki: weak special, left | kengeki Kengeki_Activate L977 |
 | 3506000 | you | [NTC] Ninja Army Chief_Kick_Interrupt Attack (hang on PC) |  | interrupt Interrupt L825 |
 | 3506021 | him | [NTC] Ninja Army Chief_Attacking Warp |  | observed only |

@@ -16,6 +16,7 @@ Chart and per-move notes: [Gyoubu Oniwa: AI](../../../docs/Boss%20AI/Gyoubu%20On
 - **Kengeki** only follows a deflect that makes him recoil (`a8600`/`a8601`), within 3 m: K3, K36 or K35. A strong special recoil (`a8602`/`a8603`) gives K10 on his right within 1.5 m, otherwise K30, galloping away.
 - **Interrupts** chain his moves: the drift-turn ends in a sweep or a lunge depending on distance, Swinging Assault ends in the spear spin, a pass that touches you turns into the grab, and a wire pull on his helmet staggers him.
 - **Oddity:** K3's cooldown points at an animation he doesn't have, so it never applies.
+- **The left drift-turn's signal.** `a3033` doesn't send 5026 itself, but 205026 for one frame (2.90–2.93 s), which re-applies 5026 every 0.3 s. If the first tick lands in that frame, the drift-turn interrupt (L1028) fires after the left drift too; the files can't tell.
 
 ## 🗺️ Map events
 
@@ -154,7 +155,7 @@ Plays animation group `a000_`.
 
 | SpEffect | Sent by (animation @ s) | Read at | Meaning |
 |---|---|---|---|
-| 5026 | a3032 @2.83 | interrupt L1028 | Drift-turn ends: 12 m or more away Act17/Act18, else a lunge (a3097) |
+| 5026 | a3032 @2.83, a3033 @2.90 (via 205026) | interrupt L1028 | Drift-turn ends: 12 m or more away Act17/Act18, else a lunge (a3097) |
 | 5027 | no a000_ animation | observed only |  |
 | 5028 | no a000_ animation | observed only |  |
 | 5029 | a3018 @1.17 | interrupt L1060 |  |

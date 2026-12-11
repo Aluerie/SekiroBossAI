@@ -166,10 +166,10 @@ Plays animation group `a000_`.
 
 | SpEffect | Sent by (animation @ s) | Read at | Meaning |
 |---|---|---|---|
-| 5025 | no a000_ animation | observed only |  |
+| 5025 | a3003 @1.40 (via 205025) | observed only |  |
 | 5026 | no a000_ animation | observed only |  |
-| 5027 | **no a000_ animation** | interrupt L1155 | Poison-hand stance: ready to strike (sent over and over by a3021/a3022) |
-| 5028 | a3018 @0.00, a3030† @0.00, a3031 @0.00, a3035 @0.00 | has L1151, interrupt L1165 | Hop back (a3031) under way |
+| 5027 | a3021 @0.00 (via 205027), a3022 @0.00 (via 205027) | interrupt L1155 | Poison-hand stance: ready to strike (sent over and over by a3021/a3022) |
+| 5028 | a3018 @0.00, a3030† @0.00, a3031 @0.00, a3035 @0.00, a405001 @0.00 (via 205028), a405002 @0.00 (via 205028), a405003 @0.00 (via 205028) | has L1151, interrupt L1165 | Hop back (a3031) under way |
 | 5029 | a3000 @1.57, a3002† @1.33, a3006† @1.63, a3008 @1.60, a3017 @1.83, a3020 @1.97, a3024 @1.80, a3032 @1.33, +8 more | interrupt L1170 | An attack ended: window to follow up |
 | 5030 | no a000_ animation | observed only |  |
 | 5031 | no a000_ animation | observed only |  |
@@ -182,8 +182,8 @@ Plays animation group `a000_`.
 | 200206 | a8701 @0.10 | kengeki L1309 | Kengeki: you deflected him, weak, left |
 | 200210 | a8401 @0.00 | kengeki L1273 | Kengeki: he deflected you, strong, right |
 | 200211 | a8400 @0.00 | kengeki L1277 | Kengeki: he deflected you, strong, left |
-| 200215 | a8501 @0.00 | kengeki L1248, kengeki L1302 | Kengeki: he deflected you, weak, right |
-| 200216 | a8500 @0.00 | kengeki L1248, kengeki L1316 | Kengeki: he deflected you, weak, left |
+| 200215 | a8501 @0.00 | kengeki L1248, kengeki L1302 | Kengeki: he blocked you (a weak deflect), right |
+| 200216 | a8500 @0.00 | kengeki L1248, kengeki L1316 | Kengeki: he blocked you (a weak deflect), left |
 | 200225 | a8702 @0.10 | kengeki L1322 | Kengeki: weak special, right |
 | 200227 | a8602 @0.10 | kengeki L1325 | Kengeki: you deflected him, strong special, right |
 | 200228 | a8604 @0.10 | kengeki L1264 | Kengeki: you deflected him, strong special, left |
@@ -217,8 +217,8 @@ Plays animation group `a000_`.
 | 200206 | him | AI interrupt judgment_played to the left_weak | Kengeki: you deflected him, weak, left | kengeki Kengeki_Activate L1309 |
 | 200210 | him | AI interrupt judgment_played to the right_strong | Kengeki: he deflected you, strong, right | kengeki Kengeki_Activate L1273 |
 | 200211 | him | AI interrupt judgment_played to the left_strong | Kengeki: he deflected you, strong, left | kengeki Kengeki_Activate L1277 |
-| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he deflected you, weak, right | kengeki Kengeki_Activate L1248, kengeki Kengeki_Activate L1302 |
-| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he deflected you, weak, left | kengeki Kengeki_Activate L1248, kengeki Kengeki_Activate L1316 |
+| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he blocked you (a weak deflect), right | kengeki Kengeki_Activate L1248, kengeki Kengeki_Activate L1302 |
+| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he blocked you (a weak deflect), left | kengeki Kengeki_Activate L1248, kengeki Kengeki_Activate L1316 |
 | 200225 | him | AI interrupt judgment_played to the right_weak_special | Kengeki: weak special, right | kengeki Kengeki_Activate L1322 |
 | 200227 | him | AI interrupt judgment_played to the right_strong_special | Kengeki: you deflected him, strong special, right | kengeki Kengeki_Activate L1325 |
 | 200228 | him | AI interrupt judgment_played to the left_strong_special | Kengeki: you deflected him, strong special, left | kengeki Kengeki_Activate L1264 |

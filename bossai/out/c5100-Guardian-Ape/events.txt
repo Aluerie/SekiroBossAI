@@ -1,3 +1,25 @@
+Stats (NpcParam: hp, stamina = posture, staminaRecoverBaseVel = posture regeneration, hitRadius):
+  51000000: HP 3520, posture 1140, regenerates 60/s, radius 2.2 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  51000010: HP 1600, posture 480, regenerates 30/s, radius 2.2 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  51000100: HP 2240, posture 750, regenerates 30/s, radius 2.2 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  51009000: HP 1920, posture 660, regenerates 20/s, radius 2.2 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  51009001: HP 1920, posture 600, regenerates 20/s, radius 2.2 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  51009010: HP 1280, posture 360, regenerates 30/s, radius 2.2 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  51009090: HP 1920, posture 660, regenerates 20/s, radius 2.2 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  51009091: HP 1920, posture 600, regenerates 20/s, radius 2.2 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  51009095: HP 1920, posture 660, regenerates 20/s, radius 2.2 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  51009096: HP 1920, posture 660, regenerates 20/s, radius 2.2 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+
 Starting SpEffects (NpcParam spEffectID0-31):
   51000000:
     200030 アニメIDオフセット[0]00_000000

@@ -1,3 +1,11 @@
+Stats (NpcParam: hp, stamina = posture, staminaRecoverBaseVel = posture regeneration, hitRadius):
+  50700000: HP 9999, posture 999, regenerates 1000/s, radius 0.7 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  50709000: HP 9999, posture 999, regenerates 1000/s, radius 0.7 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  50709001: HP 9999, posture 999, regenerates 1000/s, radius 0.7 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+
 Starting SpEffects (NpcParam spEffectID0-31):
   50700000:
     200081 忍殺時体液タイプ_幻影

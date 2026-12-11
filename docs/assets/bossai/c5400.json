@@ -1,8 +1,16 @@
 {
  "boss": "Isshin, the Sword Saint",
  "chr": "c5400",
- "scripts": {"": "c5400/540000", "S": "c5400/540010"},
- "prefixes": [{"p": "S", "group": 100}],
+ "scripts": {
+  "": "c5400/540000",
+  "S": "c5400/540010"
+ },
+ "prefixes": [
+  {
+   "p": "S",
+   "group": 100
+  }
+ ],
  "acts": {
   "A1": {
    "n": "Three-hit combo",
@@ -645,6 +653,14 @@
    "t": [
     "rc"
    ]
+  },
+  "a3077": {
+   "n": "Rising cut → low sweep",
+   "m": "a3077",
+   "t": [
+    "peril"
+   ],
+   "d": "Cuts the Tsubame-gaeshi stance short: a rising cut (0.37 s) with a perilous warning at 0.50 s, then a low sweep (1.27 s)."
   }
  },
  "charts": {
@@ -1360,6 +1376,24 @@
           {
            "a": "guard",
            "only": "otherwise"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "In his Tsubame-gaeshi stance (a3006, a3007, a3072: from about 1.0 s to 2.9 s), you within 2.5 m?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3077"
           }
          ]
         }

@@ -29,7 +29,7 @@ In `m11_01_00_00.emevd` (found with `gamedata/emevd.py`), for entity 1110920:
 
 - `Kengeki31` reads its weight from slot 22, so it is always 0 (same slip as 540000).
 - A41's 45 s cooldown is set on the grab (`a3104`), not on its own `a3084`.
-- Signals 5032, 5038 and 5039 are never sent by `a000_` animations, so those interrupts are dead.
+- Signals 5038 and 5039 are never sent by `a000_` animations, so those interrupts are dead. 5032 comes from 205032, which `a3006`, `a3007` and `a3072` (the Tsubame-gaeshi stance) send from about 1.0 s to 2.9 s: within 2.5 m he cuts the stance short with `a3077` (L954).
 - The grab follow-up waits for signal 5027 in `a4100`, which is most likely the throw (no hits, in the throw range).
 
 <!-- bossai:generated -->
@@ -159,11 +159,11 @@ Plays animation group `a000_`.
 | 5025 | a3103 @0.23 | interrupt L917 | He just deflected you (a3103): counter now |
 | 5026 | no a000_ animation | observed only |  |
 | 5027 | a4100 @2.83 | interrupt L940 | The grab connected: throw follow-up |
-| 5028 | a3032 @3.37 | interrupt L950 |  |
-| 5030 | no a000_ animation | observed only |  |
-| 5031 | no a000_ animation | observed only |  |
-| 5032 | **no a000_ animation** | interrupt L954 |  |
-| 5033 | no a000_ animation | observed only |  |
+| 5028 | a3010† @1.00 (via 205028), a3032 @3.37 | interrupt L950 |  |
+| 5030 | a100_13800 @1.07 | observed only |  |
+| 5031 | a100_3027 @1.70 | observed only |  |
+| 5032 | a3006 @1.27 (via 205032), a3007 @1.30 (via 205032), a3072 @1.03 (via 205032), a3091† @0.00 (via 205032) | interrupt L954 |  |
+| 5033 | a100_3030 @2.00 | observed only |  |
 | 5034 | a3009 @1.90, a3011† @1.77, a3037 @1.77 | interrupt L958 |  |
 | 5035 | a8010 @0.00, a8011 @0.00, a8012 @0.00, a8013 @0.00 | observed only |  |
 | 5036 | a3016 @0.63 | interrupt L974 |  |
@@ -173,8 +173,8 @@ Plays animation group `a000_`.
 | 200200 | a8600 @0.00 | kengeki L1110 | Kengeki: you deflected him, strong, he recoils to his right |
 | 200201 | a8601 @0.00 | kengeki L1118 | Kengeki: you deflected him, strong, he recoils to his left |
 | 200210 | a8400 @0.00 | kengeki L1152 | Kengeki: he deflected you, strong, right |
-| 200215 | a8401 @0.00, a8501 @0.00 | kengeki L1124 | Kengeki: he deflected you, weak, right |
-| 200216 | a8500 @0.00, a8510 @0.00 | kengeki L1140 | Kengeki: he deflected you, weak, left |
+| 200215 | a8401 @0.00, a8501 @0.00 | kengeki L1124 | Kengeki: he blocked you (a weak deflect), right |
+| 200216 | a8500 @0.00, a8510 @0.00 | kengeki L1140 | Kengeki: he blocked you (a weak deflect), left |
 | 200226 | a8502 @0.00, a8602 @0.00 | kengeki L1170 | Kengeki: weak special, left |
 | 200229 | a8504 @0.00 | kengeki L1172 | Kengeki: he deflected a 小太刀 (short sword) attack |
 | 3540020 | a3000 @1.10, a3001 @1.10, a3002 @1.00, a3003 @2.53, a3004 @1.70, a3009 @1.33, a3011† @1.70, a3012† @1.70, +30 more | has L995, has L999, has L1003, has L1049 | Isshin is walking |
@@ -221,8 +221,8 @@ Plays animation group `a000_`.
 | 200205 | him | AI interrupt judgment_played to the right_weak | Kengeki: you deflected him, weak, right | kengeki Kengeki_Activate L1110 |
 | 200206 | him | AI interrupt judgment_played to the left_weak | Kengeki: you deflected him, weak, left | kengeki Kengeki_Activate L1118 |
 | 200210 | him | AI interrupt judgment_played to the right_strong | Kengeki: he deflected you, strong, right | kengeki Kengeki_Activate L1152 |
-| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he deflected you, weak, right | kengeki Kengeki_Activate L1124 |
-| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he deflected you, weak, left | kengeki Kengeki_Activate L1140 |
+| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he blocked you (a weak deflect), right | kengeki Kengeki_Activate L1124 |
+| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he blocked you (a weak deflect), left | kengeki Kengeki_Activate L1140 |
 | 200226 | him | AI interrupt judgment_played to the left_weak_special | Kengeki: weak special, left | kengeki Kengeki_Activate L1170 |
 | 200229 | him | AI interrupt judgment_played Kodachi | Kengeki: he deflected a 小太刀 (short sword) attack | kengeki Kengeki_Activate L1172 |
 | 3540020 | him | [NTC] Revived Kensei_Special effects while walking | Isshin is walking | has Interrupt L995, has Interrupt L999, has Interrupt L1003, has Parry L1049 |

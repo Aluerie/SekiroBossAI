@@ -26,7 +26,7 @@ Genichiro's first bar is a separate character.
 - 540010's `Act14` (`a100_3008`, 240 damage) gets weight only when timer 6 has run out, and the next line zeroes it on the same condition: it never happens.
 - 540000's A6 cooldown is set on `a3019`, which it never plays; A9's is set on `a3004`, A6's animation.
 - 540000 never grabs: its grab interrupt waits for signal 5038, which no `a000_` animation sends. So 5027, which comes from the throw (`a4100`), never comes either.
-- More of 540000's interrupts are dead. 5030, 5032 and 5039 are sent by no animation. 5025, 5028, 5029 and 5037 come from `a3103`, `a3032`, `a3010` and `a3084`, Fire Isshin's moves in the shared archive, which 540000 never plays.
+- More of 540000's interrupts are dead. 5030 and 5039 are sent by none of his `a000_` animations. (5032 works: 205032 in the Tsubame-gaeshi stance, `a3006`/`a3007`/`a3072`, re-applies it from about 1.0 s to 2.9 s, and within 2.5 m he cuts the stance short with `a3077`, L762.) 5025, 5028, 5029 and 5037 come from `a3103`, `a3032`, `a3010` and `a3084`, Fire Isshin's moves in the shared archive, which 540000 never plays.
 - In the `a100_` set both strong recoils, `a100_8600` and `a100_8601`, send 200200 (recoil to the right), and nothing sends 200201. So 540010's left-recoil Kengeki branch (L1014) never runs; the right one answers both.
 - `m11_02_54_01.emevd` is a separate copy of the fight with its own Isshin (entity 1120890): it clears all his NG+ scaling SpEffects (7000–7093) and its phase change swaps him to think 54030100 (scripts 540300/540310, a few extra moves). That points to one of the refights added in the 2020 update rather than the main game. Those scripts aren't extracted here: their think rows start with 5403.
 
@@ -153,12 +153,12 @@ Plays animation group `a000_`.
 | 5025 | **a3103† @0.23** | interrupt L730 | He just deflected you: counter now |
 | 5026 | no a000_ animation | observed only |  |
 | 5027 | a4100 @2.83 | interrupt L740 |  |
-| 5028 | **a3032† @3.37** | interrupt L744 |  |
-| 5029 | **a3010† @3.33** | interrupt L750 |  |
-| 5030 | **no a000_ animation** | interrupt L756 |  |
-| 5031 | no a000_ animation | observed only |  |
-| 5032 | **no a000_ animation** | interrupt L762 |  |
-| 5033 | no a000_ animation | observed only |  |
+| 5028 | a3010† @1.00 (via 205028), a3032† @3.37 | interrupt L744 |  |
+| 5029 | a3010† @3.33 | interrupt L750 |  |
+| 5030 | a100_13800 @1.07 | interrupt L756 |  |
+| 5031 | a100_3027 @1.70 | observed only |  |
+| 5032 | a3006 @1.27 (via 205032), a3007 @1.30 (via 205032), a3072 @1.03 (via 205032), a3091† @0.00 (via 205032) | interrupt L762 |  |
+| 5033 | a100_3030 @2.00 | observed only |  |
 | 5034 | a3009 @1.90, a3011 @1.77, a3037† @1.77 | interrupt L766 |  |
 | 5035 | a8010 @0.00, a8011 @0.00, a8012 @0.00, a8013 @0.00 | observed only |  |
 | 5036 | a3016 @0.63 | interrupt L782 |  |
@@ -168,8 +168,8 @@ Plays animation group `a000_`.
 | 200200 | a8600 @0.00 | kengeki L850 | Kengeki: you deflected him, strong, he recoils to his right |
 | 200201 | a8601 @0.00 | kengeki L861 | Kengeki: you deflected him, strong, he recoils to his left |
 | 200210 | a8400 @0.00 | kengeki L898 | Kengeki: he deflected you, strong, right |
-| 200215 | a8401 @0.00, a8501 @0.00 | kengeki L871 | Kengeki: he deflected you, weak, right |
-| 200216 | a8500 @0.00, a8510 @0.00 | kengeki L885 | Kengeki: he deflected you, weak, left |
+| 200215 | a8401 @0.00, a8501 @0.00 | kengeki L871 | Kengeki: he blocked you (a weak deflect), right |
+| 200216 | a8500 @0.00, a8510 @0.00 | kengeki L885 | Kengeki: he blocked you (a weak deflect), left |
 | 200226 | a8502 @0.00, a8602 @0.00 | kengeki L909 | Kengeki: weak special, left |
 | 200229 | a8504 @0.00 | kengeki L915 | Kengeki: he deflected a 小太刀 (short sword) attack |
 | 3540020 | a3000 @1.10, a3001 @1.10, a3002 @1.00, a3003 @2.53, a3004 @1.70, a3009 @1.33, a3011 @1.70, a3012 @1.70, +30 more | has L803, has L807, has L811 | Isshin is walking |
@@ -214,8 +214,8 @@ Plays animation group `a000_`.
 | 200205 | him | AI interrupt judgment_played to the right_weak | Kengeki: you deflected him, weak, right | kengeki Kengeki_Activate L850 |
 | 200206 | him | AI interrupt judgment_played to the left_weak | Kengeki: you deflected him, weak, left | kengeki Kengeki_Activate L861 |
 | 200210 | him | AI interrupt judgment_played to the right_strong | Kengeki: he deflected you, strong, right | kengeki Kengeki_Activate L898 |
-| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he deflected you, weak, right | kengeki Kengeki_Activate L871 |
-| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he deflected you, weak, left | kengeki Kengeki_Activate L885 |
+| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he blocked you (a weak deflect), right | kengeki Kengeki_Activate L871 |
+| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he blocked you (a weak deflect), left | kengeki Kengeki_Activate L885 |
 | 200226 | him | AI interrupt judgment_played to the left_weak_special | Kengeki: weak special, left | kengeki Kengeki_Activate L909 |
 | 200229 | him | AI interrupt judgment_played Kodachi | Kengeki: he deflected a 小太刀 (short sword) attack | kengeki Kengeki_Activate L915 |
 | 3540020 | him | [NTC] Revived Kensei_Special effects while walking | Isshin is walking | has Interrupt L803, has Interrupt L807, has Interrupt L811 |
@@ -323,7 +323,7 @@ Plays animation group `a100_`.
 
 | SpEffect | Sent by (animation @ s) | Read at | Meaning |
 |---|---|---|---|
-| 5025 | no a100_ animation | observed only |  |
+| 5025 | a000_3103 @0.23 | observed only |  |
 | 5027 | a100_3016 @1.40, a100_3017 @1.40, a100_3021 @3.37, a100_3040† @3.93 | interrupt L959 |  |
 | 5028 | a100_3016 @2.80, a100_3017 @2.80 | interrupt L965 |  |
 | 5029 | a100_8010 @0.50, a100_8011 @0.50, a100_8012 @0.50, a100_8013 @0.50 | observed only |  |
@@ -333,11 +333,11 @@ Plays animation group `a100_`.
 | 5033 | a100_3030 @2.00 | observed only |  |
 | 5034 | a100_3007 @1.67, a100_3009 @1.67, a100_3056 @2.87 | interrupt L974 |  |
 | 200200 | a100_8600 @0.00, a100_8601 @0.00 | kengeki L1005 | Kengeki: you deflected him, strong, he recoils to his right |
-| 200201 | **no a100_ animation** | kengeki L1014 | Kengeki: you deflected him, strong, he recoils to his left |
+| 200201 | a000_8601 @0.00 | kengeki L1014 | Kengeki: you deflected him, strong, he recoils to his left |
 | 200210 | a100_8401 @0.00 | kengeki L1051 | Kengeki: he deflected you, strong, right |
 | 200211 | a100_8400 @0.00 | kengeki L1066 | Kengeki: he deflected you, strong, left |
-| 200215 | a100_8501 @0.00 | kengeki L1029 | Kengeki: he deflected you, weak, right |
-| 200216 | a100_8500 @0.00, a100_8510 @0.00 | kengeki L1042 | Kengeki: he deflected you, weak, left |
+| 200215 | a100_8501 @0.00 | kengeki L1029 | Kengeki: he blocked you (a weak deflect), right |
+| 200216 | a100_8500 @0.00, a100_8510 @0.00 | kengeki L1042 | Kengeki: he blocked you (a weak deflect), left |
 | 200225 | a100_8604 @0.00 | kengeki L1077 | Kengeki: weak special, right |
 | 200226 | a100_8605 @0.00 | kengeki L1089 | Kengeki: weak special, left |
 | 200229 | a100_8504 @0.00 | kengeki L1023 | Kengeki: he deflected a 小太刀 (short sword) attack |
@@ -368,8 +368,8 @@ Plays animation group `a100_`.
 | 200206 | him | AI interrupt judgment_played to the left_weak | Kengeki: you deflected him, weak, left | kengeki Kengeki_Activate L1014 |
 | 200210 | him | AI interrupt judgment_played to the right_strong | Kengeki: he deflected you, strong, right | kengeki Kengeki_Activate L1051 |
 | 200211 | him | AI interrupt judgment_played to the left_strong | Kengeki: he deflected you, strong, left | kengeki Kengeki_Activate L1066 |
-| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he deflected you, weak, right | kengeki Kengeki_Activate L1029 |
-| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he deflected you, weak, left | kengeki Kengeki_Activate L1042 |
+| 200215 | him | AI interrupt judgment_played to the right_weak | Kengeki: he blocked you (a weak deflect), right | kengeki Kengeki_Activate L1029 |
+| 200216 | him | AI interrupt judgment_played to the left_weak | Kengeki: he blocked you (a weak deflect), left | kengeki Kengeki_Activate L1042 |
 | 200225 | him | AI interrupt judgment_played to the right_weak_special | Kengeki: weak special, right | kengeki Kengeki_Activate L1077 |
 | 200226 | him | AI interrupt judgment_played to the left_weak_special | Kengeki: weak special, left | kengeki Kengeki_Activate L1089 |
 | 200229 | him | AI interrupt judgment_played Kodachi | Kengeki: he deflected a 小太刀 (short sword) attack | kengeki Kengeki_Activate L1023 |

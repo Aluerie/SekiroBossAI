@@ -77,6 +77,9 @@
     return (all && all[script] && all[script][fn]) || null;
   }
 
+  // A chart can rename a phase tag for its boss: "tags": {"p2": "Unchained"}.
+  const tag = (data, x) => data.tags && data.tags[x] ? TAG[x].replace(/>[^<]*</, `>${esc(data.tags[x])}<`) : TAG[x];
+
   function card(data, item, max) {
     const o = Object.assign({}, data.acts[item.a], item);
     const t = o.t || [];
@@ -91,7 +94,7 @@
     } else if (extra) {
       meta = `<div class="ba-meta">${extra}</div>`;
     }
-    return `<div class="${cls}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => TAG[x]).join("")}</div>`
+    return `<div class="${cls}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x)).join("")}</div>`
       + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m, combosOf(data, item.a))}</span>${o.cd ? `<span class="ba-an">cooldown ${cooldown(o.cd)}</span>` : ""}${clipButton(data, item.a)}</div>`
       + `<p class="ba-d">${animIds(data, o.d)}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
   }
