@@ -1,0 +1,918 @@
+{
+ "boss": "Ashina Elite",
+ "chr": "c1400",
+ "scripts": {
+  "": "c1400/140020"
+ },
+ "acts": {
+  "A3": {
+   "n": "Step-in pommel strike → iai slash",
+   "m": "a100_3021 → a100_3022",
+   "cd": "5 s",
+   "d": "A step in with a pommel strike (0.23 s); if you are within 4 m in front, the iai slash: a moving draw cut (0.40 s) and Tsubame-gaeshi (0.57 s)."
+  },
+  "A10": {
+   "n": "Iai slash",
+   "m": "a100_3010",
+   "cd": "1 s",
+   "d": "Walks to about 4.2 m, then draws: a moving cut (0.40 s) and Tsubame-gaeshi (0.57 s). Drawing leaves his sword out; see the interrupts for what follows."
+  },
+  "A15": {
+   "n": "Sheathes his sword",
+   "m": "a3031 / a3033",
+   "mv": 1,
+   "d": "Back to the iai stance: on the spot (a3031), or stepping back (a3033) within 2 m with room behind him."
+  },
+  "A19": {
+   "n": "Step in",
+   "m": "a100_5200",
+   "cd": "1.4 s",
+   "mv": 1,
+   "d": "A quick step forward."
+  },
+  "A20": {
+   "n": "Walk up",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks to 3 m from you, for up to 3 s."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A22": {
+   "n": "Sidestep",
+   "m": "a100_5202 / a100_5203 (→ a100_3021 → a100_3022)",
+   "mv": 1,
+   "d": "Sheathed: a sidestep, then half the time (you within 4 m in front) the step-in pommel strike and iai slash, else a step in. Sword drawn: a sidestep while sheathing (a3034 / a3035)."
+  },
+  "A23": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you for 0.5–1.5 s."
+  },
+  "A24": {
+   "n": "Backstep",
+   "m": "a5201",
+   "mv": 1,
+   "d": "A step back. After his first backstep (or sheathe, or K15), A24 has a tenth of its weight, except within 1.5 m."
+  },
+  "A25": {
+   "n": "Back off",
+   "m": "walk",
+   "mv": 1,
+   "d": "Backs away to 2–4.5 m for 0.8–2 s."
+  },
+  "A26": {
+   "n": "Wait",
+   "m": "wait",
+   "mv": 1,
+   "d": "Waits 0.5 s."
+  },
+  "A27": {
+   "n": "Keep his distance",
+   "m": "walk",
+   "mv": 1,
+   "d": "When he can't reach you: moves to where he can look up at you, then circles you for 3 s."
+  },
+  "K12": {
+   "n": "Reverse body cut",
+   "m": "a3076",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A cut across your body at 0.57 s."
+  },
+  "K14": {
+   "n": "Recovery, or a low sweep",
+   "m": "a3066 / a3083",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Sheathed: a3066, with no hit. Sword drawn: half the time a3066, half the time a perilous low sweep at 0.73 s (a3083, or a3087 right after he deflected you to the right)."
+  },
+  "K15": {
+   "n": "Sheathes",
+   "m": "a3031 / a3066",
+   "t": [
+    "k"
+   ],
+   "mv": 1,
+   "d": "Within 2.4 m with room behind him, a3066 (no hit; afterwards the step-in A19 or the iai slash A10 get a big weight); else he sheathes on the spot (a3031)."
+  },
+  "K17": {
+   "n": "Sidestep",
+   "m": "a3034 / a3035",
+   "t": [
+    "k"
+   ],
+   "mv": 1,
+   "d": "A sidestep, to whichever side has room."
+  },
+  "a100_3010": {
+   "n": "Iai slash",
+   "m": "a100_3010",
+   "d": "A moving draw cut (0.40 s) and Tsubame-gaeshi (0.57 s)."
+  },
+  "a100_5200": {
+   "n": "Step in",
+   "m": "a100_5200",
+   "mv": 1,
+   "d": "A quick step forward."
+  },
+  "a5201": {
+   "n": "Backstep",
+   "m": "a5201",
+   "mv": 1,
+   "d": "A step back."
+  },
+  "a3031": {
+   "n": "Sheathes",
+   "m": "a3031",
+   "mv": 1,
+   "d": "Sheathes his sword on the spot."
+  },
+  "a3032": {
+   "n": "Sheathes, after the kill",
+   "m": "a3032",
+   "mv": 1,
+   "d": "A flourish as he sheathes."
+  },
+  "a3033": {
+   "n": "Steps back, sheathing",
+   "m": "a3033",
+   "mv": 1,
+   "d": "Steps back as he sheathes."
+  },
+  "a3034": {
+   "n": "Sidestep, sheathing",
+   "m": "a3034",
+   "mv": 1,
+   "d": "Steps to the side as he sheathes."
+  },
+  "a3035": {
+   "n": "Sidestep, sheathing",
+   "m": "a3035",
+   "mv": 1,
+   "d": "Steps to the other side as he sheathes."
+  },
+  "a3012": {
+   "n": "a3012",
+   "m": "a3012",
+   "mv": 1,
+   "d": "No hit in it."
+  },
+  "deflect": {
+   "n": "Deflect or block",
+   "m": "a3101 / a3100",
+   "mv": 1,
+   "d": "Deflects (a3101) with a chance of 100% × the number of your hits he blocked in a row (so always after one blocked hit), else blocks (a3100)."
+  },
+  "none": {
+   "n": "No counter",
+   "m": "—",
+   "mv": 1,
+   "d": "His normal choice runs."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect or block?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#kengeki\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "His sword drawn (200030)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A15",
+          "w": 3000
+         },
+         {
+          "a": "A22",
+          "w": 100,
+          "only": "during a hit reaction (5027)",
+          "also": "400 with no room behind him within 6 m"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead or resurrecting?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The shared reaction: waits or turns while you are dead; as you resurrect, a backstep, a sidestep or a wait, then circling"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Can't reach you with an attack?",
+     "kids": [
+      [
+       "you above or below",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 50
+         },
+         {
+          "a": "A27",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Given a crowd role by his team?",
+     "kids": [
+      [
+       "a spectator",
+       {
+        "note": "Backs off and watches"
+       }
+      ],
+      [
+       "a surrounder",
+       {
+        "note": "Surrounds you with the others"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         },
+         {
+          "a": "A22",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You within 2.5 m, during or right after his sheathing sidestep (a3034 / a3035)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A3",
+          "w": 1000,
+          "also": "added to the distance roll below, which it outweighs"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "How far are you?",
+     "kids": [
+      [
+       "≥ 8.5 m",
+       {
+        "pick": [
+         {
+          "a": "A19",
+          "w": 60,
+          "only": "you within 90° in front"
+         },
+         {
+          "a": "A20",
+          "w": 100
+         },
+         {
+          "a": "A21",
+          "w": 100,
+          "only": "you outside 120° in front, in place of both"
+         }
+        ]
+       }
+      ],
+      [
+       "5.5–8.5 m",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 100
+         },
+         {
+          "a": "A19",
+          "w": 50,
+          "also": "500 after K15's a3066"
+         },
+         {
+          "a": "A20",
+          "w": 30
+         },
+         {
+          "a": "A23",
+          "w": 40
+         },
+         {
+          "a": "A26",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "3.8–5.5 m",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 15
+         },
+         {
+          "a": "A19",
+          "w": 30,
+          "also": "10000 after K15's a3066"
+         },
+         {
+          "a": "A20",
+          "w": 10
+         },
+         {
+          "a": "A22",
+          "w": 30
+         },
+         {
+          "a": "A23",
+          "w": 25
+         },
+         {
+          "a": "A24",
+          "w": 15
+         },
+         {
+          "a": "A25",
+          "w": 10
+         },
+         {
+          "a": "A26",
+          "w": 70
+         }
+        ]
+       }
+      ],
+      [
+       "1.5–3.8 m",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 100,
+          "also": "400 after K15's a3066"
+         },
+         {
+          "a": "A23",
+          "w": 1
+         },
+         {
+          "a": "A24",
+          "w": 100,
+          "also": "10 after K15's a3066; ×0.1 after his first backstep"
+         },
+         {
+          "a": "A25",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 100,
+          "also": "400 after K15's a3066"
+         },
+         {
+          "a": "A23",
+          "w": 1
+         },
+         {
+          "a": "A24",
+          "w": 500
+         },
+         {
+          "a": "A25",
+          "w": 10
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "note": "Then: you posture-broken → A22–A25 out, A26 at 1; you within 5.2 m and 60° in front, beyond 1 m → A10 ×3, A24 ×0.5, A25 ×0.3; you more than 1.5 m above him → A10 and A26 at 1; after four K15 a3066s in a row, A10 at 1 once. No room in front → no A19; no room behind within 6 m → A22 at 400 (200 with a little room) and no A24; no room to the sides → no A22 or A23."
+    }
+   ]
+  },
+  "kengeki": {
+   "start": "A deflect, either way",
+   "ladder": [
+    {
+     "if": "His posture fully broken, or you 2.8 m or farther away?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected you?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K14",
+          "w": 100
+         },
+         {
+          "a": "K15",
+          "w": 100
+         },
+         {
+          "a": "K17",
+          "w": 20
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He blocked you?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K14",
+          "w": 100
+         },
+         {
+          "a": "none",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "You deflected him (strong)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K12",
+          "w": 100
+         },
+         {
+          "a": "K14",
+          "w": 100
+         },
+         {
+          "a": "K15",
+          "w": 50
+         },
+         {
+          "a": "K17",
+          "w": 100
+         },
+         {
+          "a": "none",
+          "w": 50
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "A strong special deflect of him, left (200228)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K14",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "A weak deflect of him, left, within 0.2 m?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A24",
+          "w": 20
+         },
+         {
+          "a": "none",
+          "w": 30
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "Otherwise",
+     "kids": [
+      [
+       "",
+       {
+        "pick": [
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "note": "No room behind him: no K12, K14 ×5. No room to the sides: no K17."
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You throw or shoot at him?",
+      "kids": [
+       [
+        "sword drawn, from within 20° in front",
+        {
+         "note": "Blocks (a3100), after a wait from beyond 15 m"
+        }
+       ],
+       [
+        "sheathed, within 20 m",
+        {
+         "note": "Deflects it (a3100)"
+        }
+       ],
+       [
+        "sheathed, farther",
+        {
+         "note": "Sidesteps (a5202 / a5203), or blocks with no room"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You attack him, in front within reach?",
+      "kids": [
+       [
+        "a rushing attack, sword drawn",
+        {
+         "note": "A special deflect (a3103)"
+        }
+       ],
+       [
+        "a rushing attack, sheathed",
+        {
+         "note": "Blocks (a3100)"
+        }
+       ],
+       [
+        "a thrust",
+        {
+         "note": "He deflects (a3101) every time"
+        }
+       ],
+       [
+        "unblockable",
+        {
+         "pick": [
+          {
+           "a": "a5201",
+           "also": "a long leap back, a5211"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "pick": [
+          {
+           "a": "deflect"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Sword drawn, he takes damage or a hit reaction (5027)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3031"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You use an item? (at most every 10 s)",
+      "kids": [
+       [
+        "sword drawn, or farther than 10 m",
+        {
+         "note": "He picks again"
+        }
+       ],
+       [
+        "≤ 5 m",
+        {
+         "pick": [
+          {
+           "a": "a100_3010"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 10 m",
+        {
+         "pick": [
+          {
+           "a": "a100_5200"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Late in his iai slash (5029: 1.30 s, 1.43 s, 1.97 s)?",
+      "kids": [
+       [
+        "you within 2 m in front",
+        {
+         "pick": [
+          {
+           "a": "a3033",
+           "w": 70
+          },
+          {
+           "a": "a3035",
+           "w": 15
+          },
+          {
+           "a": "a3034",
+           "w": 15
+          }
+         ]
+        }
+       ],
+       [
+        "you on his right within 4 m",
+        {
+         "pick": [
+          {
+           "a": "a3035"
+          }
+         ]
+        }
+       ],
+       [
+        "you on his left within 4 m",
+        {
+         "pick": [
+          {
+           "a": "a3034"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Late in his iai slash (5025, 1.10–2.23 s), your HP at 0?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3032"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After his shuriken-deflecting slash (a100_3011)?",
+      "kids": [
+       [
+        "within 2 m, before his first backstep",
+        {
+         "pick": [
+          {
+           "a": "a3033"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "pick": [
+          {
+           "a": "a3012"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Sheathed, you come within 2.5 m in front? (once per action)",
+      "kids": [
+       [
+        "you to his side",
+        {
+         "pick": [
+          {
+           "a": "a5201"
+          }
+         ]
+        }
+       ],
+       [
+        "during his sheathing sidestep",
+        {
+         "note": "He picks again (A3 or A19 next)"
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "pick": [
+          {
+           "a": "a100_3010"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Sheathed, you come within 5.2 m and 60° in front? (once per action, 4 s apart)",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a100_3010",
+           "w": 80
+          },
+          {
+           "a": "a5201",
+           "w": 20
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You are posture-broken?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He drops the action and picks again"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}
