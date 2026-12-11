@@ -14,7 +14,7 @@ How the [[Divine Dragon]] picks his next move, read from his decompiled AI scrip
 
 - **He never moves.** Every pick is an attack in place, chosen mostly by how high you are above him (on the trees or in the air), not by distance.
 - **The gale.** In the main phase the gale (A5), which blows you back, has weight 10000 in every roll, so it comes whenever its 40 s cooldown is over.
-- **Two phases.** The main phase lasts until his HP reaches 30%. Then a map event forces a long storm animation, and he switches to a second roll: the gale or the crush close in, sword-wave combos from afar, and every 30 s the double strike into four strikes (A47), which ends holding the storm; his next pick is then the storm into a rising wind (A18).
+- **Two phases.** The main phase lasts until his HP reaches 30%. Then a map event forces a long storm animation, in which the trees around him wither, and he switches to a second roll: the gale or the crush close in, sword-wave combos from afar, and every 30 s the double strike into four strikes (A47), which ends holding the storm; his next pick is then the storm into a rising wind (A18).
 - **His script's first phase never runs.** It has a roll of its own, but the map event gives him the main-phase state as soon as his fight starts.
 
 Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll.
