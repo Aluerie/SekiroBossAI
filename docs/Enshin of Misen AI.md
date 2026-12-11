@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [[Enshin|Enshin of Misen]] picks his next move, read from his decompiled AI script (`105000_battle.lua`) and his animation timelines. Every Shinobi Hunter runs the same script; Enshin has two bars, 1276 HP and 360 posture.
+How [Enshin of Misen](https://aluerie.github.io/SekiroNotes/guides/minibosses/enshin/) picks his next move, read from his decompiled AI script (`105000_battle.lua`) and his animation timelines. Every Shinobi Hunter runs the same script; Enshin has two bars, 1276 HP and 360 posture.
 
 - **Mostly perilous thrusts.** The four thrusts, the charged thrust, the turning thrusts and the flash-step thrust are all perilous thrusts.
 - **Range decides.** From 10 m and farther, the flash-step thrust (A7) has weight 800, but a 40 s cooldown. From 2 to 10 m, the charged thrust (A4) and the butt strikes (A3) join. Within 2 m, only the feint sweep, the butt strikes and the charged thrust, which starts with a leap back.

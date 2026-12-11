@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How the [[Monkeys|Folding Screen Monkeys]] behave, read from their decompiled AI scripts (`126000_battle.lua`, `126000_logic.lua`) and the map events of their arena. All four run the same script; what sets them apart is their senses, a marker SpEffect each, and the map events built around them.
+How the [Folding Screen Monkeys](https://aluerie.github.io/SekiroNotes/guides/memories/monkeys/) behave, read from their decompiled AI scripts (`126000_battle.lua`, `126000_logic.lua`) and the map events of their arena. All four run the same script; what sets them apart is their senses, a marker SpEffect each, and the map events built around them.
 
 - **Senses.** The Seeing monkey sees 70 m and is deaf. The Hearing monkey hears 30 m and sees less, and goes deaf in one room. The Speaking monkey sees 50 m in a narrow cone and is deaf. The Invisible monkey sees and smells everything within 180 m: it always knows where you are.
 - **They run.** At 1 m or more, a monkey looks up a point by the room it is in and the room you are in, and runs there. At the point it watches you while you are in front of it; after 7 s there without seeing you, it forgets you. Their attacks sit behind a distance check that almost never passes: they only come within 1 m, right after you get up from a resurrection, or when a monkey can't reach you.

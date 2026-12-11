@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [[O'Rin of the Water]] picks her next move, read from her decompiled AI script (`700000_battle.lua`) and her animation timelines.
+How [O'Rin of the Water](https://aluerie.github.io/SekiroNotes/guides/minibosses/orin-of-the-water/) picks her next move, read from her decompiled AI script (`700000_battle.lua`) and her animation timelines.
 
 - **She vanishes a lot.** Her dash (A2), her hops (A9, A10) and her drop from a ledge (A29) turn her transparent. When she reappears close to you, two quick cuts follow (a3006).
 - **Her Kengeki count never resets** until she uses one of her vanishing combos. Every deflect exchange, either way, adds 1. From the third on, each deflect can trigger the vanishing combo (K44 on her last bar, K45 before), which ends in a perilous low sweep.

@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How the [[Duo Ape (P2)|Headless Ape and the Brown ape]] (Ashina Depths) fight together, read from their decompiled AI scripts, their animation timelines and the map's event script.
+How the [Headless Ape and the Brown ape](https://aluerie.github.io/SekiroNotes/guides/memories/duo-ape-p2/) (Ashina Depths) fight together, read from their decompiled AI scripts, their animation timelines and the map's event script.
 
 - **The Headless Ape** (NpcParam 51000100: 2240 HP, 750 posture) runs `510010_battle.lua`, the same script as the Sunken Valley ape after he loses his head. His charts are on [[Guardian Ape AI#💀 Headless: picking a normal action|the Guardian Ape's page]]; this page lists what changes here.
 - **The Brown ape** (the game calls her the bride, 嫁猿; NpcParam 51000010: 1600 HP, 480 posture) runs `510001_battle.lua`. It's a copy of the Guardian Ape's first-bar script with the same moves and act numbers (BA here), but a new, much shorter choice: most of her attacks are answers to his moves.

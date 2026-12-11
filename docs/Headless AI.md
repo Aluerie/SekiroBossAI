@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How the [[Headless (Surface)|Headless]] on land pick their next move, read from their decompiled AI script (`135000_battle.lua`) and their animation timelines. All three (Ashina Outskirts, Ashina Depths, Sunken Valley) run the same script with the same stats: two bars, 1915 HP and 600 posture. The two underwater Headless use another script.
+How the [Headless](https://aluerie.github.io/SekiroNotes/guides/minibosses/headless-surface/) on land pick their next move, read from their decompiled AI script (`135000_battle.lua`) and their animation timelines. All three (Ashina Outskirts, Ashina Depths, Sunken Valley) run the same script with the same stats: two bars, 1915 HP and 600 posture. The two underwater Headless use another script.
 
 - **With his back to you, he grabs.** Whenever he ends up behind you, the grab window (A6) has weight 1000, well above everything else.
 - **Far away:** slams with a run-up (A1, A2), the flying press (A12) and hair shots (A40).

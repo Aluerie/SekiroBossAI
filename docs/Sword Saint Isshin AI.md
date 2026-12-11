@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [[Sword Saint Isshin|Isshin, the Sword Saint]] picks his next move, read from his decompiled AI scripts and his animation timelines. He runs two scripts:
+How [Isshin, the Sword Saint](https://aluerie.github.io/SekiroNotes/guides/memories/sword-saint-isshin/) picks his next move, read from his decompiled AI scripts and his animation timelines. He runs two scripts:
 
 - `540000_battle.lua` for his first bar: sword only. It is also the base of [[Fire Isshin AI|Fire Isshin's AI]].
 - `540010_battle.lua` for his last two bars: spear, pistol, and lightning on the last one. His phase change (A40) sets an animation offset (SpEffect 200031), and the map's event script waits for it and swaps his AI. From then on every animation number refers to his second set (`a100_` in the game files): a3007 is the jumping spear strike there, not the Tsubame-gaeshi it is on his first bar. Acts of this script are numbered SA and SK here.

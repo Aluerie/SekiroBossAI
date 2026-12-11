@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How the [[Underwater Headless]] pick their next move, read from their decompiled AI script (`134000_battle.lua`) and their animation timelines. Both, in Ashina Castle's waters and Fountainhead Palace's lake, have one bar and 1913 HP; the Ashina Castle one has 660 posture, the Fountainhead one 750. The Fountainhead one has an Illusion that dies with him.
+How the [Underwater Headless](https://aluerie.github.io/SekiroNotes/guides/minibosses/underwater-headless/) pick their next move, read from their decompiled AI script (`134000_battle.lua`) and their animation timelines. Both, in Ashina Castle's waters and Fountainhead Palace's lake, have one bar and 1913 HP; the Ashina Castle one has 660 posture, the Fountainhead one 750. The Fountainhead one has an Illusion that dies with him.
 
 - **Far away:** light waves (A6) and hair shots (A7). From 5 to 8 m, the grab (A4) joins them.
 - **Close:** the all-around attack (A5). After it, the perilous grab (A4) is almost certain, unless it was used in the last 8 s.

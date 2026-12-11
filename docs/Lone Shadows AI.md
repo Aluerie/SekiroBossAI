@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How the four [[Lone Shadows]] mini-bosses pick their next move, read from their decompiled AI script (`147000_battle.lua`) and their animation timelines. They don't have copies of one script: all four run the very same one, and so does every ordinary Lone Shadow. What sets them apart is a few flags on each enemy, and a couple of branches that check which one is running the script.
+How the four [Lone Shadows](https://aluerie.github.io/SekiroNotes/guides/minibosses/lone-shadows/) mini-bosses pick their next move, read from their decompiled AI script (`147000_battle.lua`) and their animation timelines. They don't have copies of one script: all four run the very same one, and so does every ordinary Lone Shadow. What sets them apart is a few flags on each enemy, and a couple of branches that check which one is running the script.
 
 Their health bars read Lone Shadow Masanaga the Spear-Bearer (both fights), Lone Shadow Vilehand and Lone Shadow Longswordsman. The game's text has a fifth name, Lone Shadow Masanari the Fellblade, that no fight shows: probably a cut boss.
 

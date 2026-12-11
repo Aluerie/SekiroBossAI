@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How the [[Chained Ogre]] picks his next move, read from his decompiled AI script (`502000_battle.lua`) and his animation timelines. The Ashina Outskirts ogre and the Ashina Castle ogre run the same script with the same stats: 2560 HP and 750 posture.
+How the [Chained Ogre](https://aluerie.github.io/SekiroNotes/guides/minibosses/chained-ogre/) picks his next move, read from his decompiled AI script (`502000_battle.lua`) and his animation timelines. The Ashina Outskirts ogre and the Ashina Castle ogre run the same script with the same stats: 2560 HP and 750 posture.
 
 - **Chained, then unchained.** He starts chained, with kicks only: low kicks, a front kick, a dashing toe kick and dropkicks. Breaking his chains swaps in a second set of animations: the same kicks, plus grabs, tackles, a slam and an elbow drop.
 - **What breaks the chains.** He picks the chain break (A10) once his HP is at 70% or less, or after his fire reaction. Breaking his posture while he is chained also unchains him, with no chain break.

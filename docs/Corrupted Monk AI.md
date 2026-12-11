@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [[Corrupted Monk]] picks her next move, read from her decompiled AI script (`500000_battle.lua`) and her animation timelines. The Illusion on the Mibu bridge and the True Monk at the Fountainhead run the same script; they differ in their stats, their number of bars and the map events around them.
+How [Corrupted Monk](https://aluerie.github.io/SekiroNotes/guides/memories/corrupted-monk/) picks her next move, read from her decompiled AI script (`500000_battle.lua`) and her animation timelines. The Illusion on the Mibu bridge and the True Monk at the Fountainhead run the same script; they differ in their stats, their number of bars and the map events around them.
 
 - **Illusion: one bar.** The Illusion has a single bar (3513 HP, 990 posture, regenerating 240/s), so she is always on her last bar: her spinning slashes (A22) come at her first pick after the entrance and every 50 s after that. Her illusion-break reaction (`a20150`, 幻術解除: what a Snap Seed does) works twice; the third time she cuts it short with the leaping back sweep, and after that it no longer plays.
 - **True Monk: three bars.** On the second bar the water hide (A16) comes at her first pick and every 70 s: she sinks, decoys come up around you in waves, and she comes back up when the third decoy swings after 20 s. On the third bar she turns into the centipede form, the third-bar moves below, and the spinning slashes come back every 50 s.

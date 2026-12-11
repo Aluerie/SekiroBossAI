@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How the [[Mist Noble]] picks his next move, read from his decompiled AI script (`130000_battle.lua`, shared with the Palace Nobles) and his animation timelines. He has two bars, 397 HP and 150 posture.
+How the [Mist Noble](https://aluerie.github.io/SekiroNotes/guides/minibosses/mist-noble/) picks his next move, read from his decompiled AI script (`130000_battle.lua`, shared with the Palace Nobles) and his animation timelines. He has two bars, 397 HP and 150 posture.
 
 - **Three moves.** An arm flail up close (A2), a falling stab with his flute (A4) and a long animation with no hit (A5) from range.
 - **Walking into A5** starts two crawling bites. While A5 runs, his next pick is A5 again.

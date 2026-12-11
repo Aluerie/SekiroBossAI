@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How the [[Seven Spears]] pick their next move, read from their decompiled AI script (`102020_battle.lua`) and their animation timelines. Shume Masaji Oniwa and Shikibu Toshikatsu Yamauchi, both in the Ashina Reservoir map, run the same script with the same stats: 1598 HP and 600 posture over two bars, regenerating posture twice as fast as most. They use the generals' model with its spear animations (the a100_ group).
+How the [Seven Spears](https://aluerie.github.io/SekiroNotes/guides/minibosses/seven-spears/) pick their next move, read from their decompiled AI script (`102020_battle.lua`) and their animation timelines. Shume Masaji Oniwa and Shikibu Toshikatsu Yamauchi, both in the Ashina Reservoir map, run the same script with the same stats: 1598 HP and 600 posture over two bars, regenerating posture twice as fast as most. They use the generals' model with its spear animations (the a100_ group).
 
 - **Range picks.** From 7 m and farther, the most likely picks are the dashing thrust (SA5) and the three thrusts (SA10). From 3 to 7 m, the overhead swing (SA6), the slam (SA7) and, between 5 and 7 m, the deadly stance (SA8). Up close, the shove combo (SA3) and the rising thrust (SA11) join.
 - **The overhead swing (SA6)** can't come again for 12 s after itself or one of the counters that share its swing (SK5, SK9, SK10).

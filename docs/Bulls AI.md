@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How the [[Bull|Blazing Bull]] (Ashina Castle) and the Sakura Bull of the Palace (Fountainhead Palace) pick their moves, read from their decompiled AI script (`137000_battle.lua`) and their animation timelines. Both run the same script with the same animations. What differs:
+How the [Blazing Bull](https://aluerie.github.io/SekiroNotes/guides/minibosses/bull/) (Ashina Castle) and the Sakura Bull of the Palace (Fountainhead Palace) pick their moves, read from their decompiled AI script (`137000_battle.lua`) and their animation timelines. Both run the same script with the same animations. What differs:
 
 | | HP / posture | Burns you | Own branches |
 |---|---|---|---|

@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [[Genichiro|Genichiro Ashina]] picks his next move, read from his decompiled AI scripts and his animation timelines. You fight him three times, and two scripts cover all three fights:
+How [Genichiro Ashina](https://aluerie.github.io/SekiroNotes/guides/memories/genichiro/) picks his next move, read from his decompiled AI scripts and his animation timelines. You fight him three times, and two scripts cover all three fights:
 
 - `710000_battle.lua` runs **Genichiro** (model c7100): the tutorial fight and the first two bars on the castle rooftops.
 - `711000_battle.lua` runs **Genichiro, Way of Tomoe** (model c7110): the third bar on the rooftops, and the fight before Isshin, the Sword Saint. He is a separate character with his own animations, so an animation number can mean another move than in Genichiro's script: a3009 is an arrow for Genichiro and a lariat grab for Tomoe. Acts of this script are numbered SA and SK here.

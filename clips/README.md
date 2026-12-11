@@ -80,7 +80,7 @@ uv run python -m clips push
 
 `publish` encodes each newly picked card clip small for the web (432p, 60 fps, ~0.1 MB a second) into `D:\CODE\SekiroClips\c5080-Gyoubu-Oniwa\`, and writes `docs/assets/bossai/c5080.clips.json`, which tells the chart which cards have a clip. `push` uploads the [SekiroClips](https://github.com/Aluerie/SekiroClips) repo, whose GitHub Pages site serves the clips. Clips already encoded are kept (delete `D:\CODE\SekiroClips\c5080-Gyoubu-Oniwa` to encode them all again, after changing the encoding say). That repo keeps one commit, replaced on every push, so re-publishing never makes it grow.
 
-The website shows the new clips once SekiroNotes is deployed too, since it needs the new `.clips.json`.
+The website shows the new clips once SekiroBossAI is deployed too, since it needs the new `.clips.json`.
 
 ## 👀 Previewing locally
 

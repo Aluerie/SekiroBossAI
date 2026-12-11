@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [[Owl|Great Shinobi Owl]] at the top of Ashina Castle picks his moves, read from his decompiled AI script (`506001_battle.lua`), the map's event script and his animation timelines. He shares his model and animations with [[Owl Father AI|Owl (Father)]], but his script is a different one: its act numbers don't match Father's, so its moves are numbered SA and SK here.
+How [Great Shinobi Owl](https://aluerie.github.io/SekiroNotes/guides/memories/owl/) at the top of Ashina Castle picks his moves, read from his decompiled AI script (`506001_battle.lua`), the map's event script and his animation timelines. He shares his model and animations with [[Owl Father AI|Owl (Father)]], but his script is a different one: its act numbers don't match Father's, so its moves are numbered SA and SK here.
 
 - **Healing block and poison.** His powder throws (SA9, SA11) block your healing. While they're on you he always runs at you, and he stops throwing the powder. While you're poisoned he throws it more (SA9 ×1.5, SA11 ×2). On his second bar, when his kick hits you he throws poison balls (a3030).
 - **He answers your thrusts with a throw** (a3041, 32 + 208), and your rushing attacks and shuriken with a special deflect.

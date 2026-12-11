@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [[Father|Owl (Father)]] in the Hirata Estate picks his moves, read from his decompiled AI script (`506000_battle.lua`), his bird's (`507000_battle.lua`, model c5070), the map's event script and their animation timelines. The [[Great Shinobi Owl AI|Great Shinobi]] at Ashina Castle runs another script on the same model; [[Inner Father AI|Inner Father]] runs a copy of this one with additions.
+How [Owl (Father)](https://aluerie.github.io/SekiroNotes/guides/memories/father/) in the Hirata Estate picks his moves, read from his decompiled AI script (`506000_battle.lua`), his bird's (`507000_battle.lua`, model c5070), the map's event script and their animation timelines. The [[Great Shinobi Owl AI|Great Shinobi]] at Ashina Castle runs another script on the same model; [[Inner Father AI|Inner Father]] runs a copy of this one with additions.
 
 - **An attack counter.** Almost every attack raises a counter by 5 to 25. At 30 or more he takes a breather: he circles you from 3 m out, or throws firecrackers or backsteps up close. Circling resets it. At 27 or more, after a deflect, he answers with a kick or a backstep.
 - **He answers your thrusts with a throw** (a3041, 32 + 208), and your rushing attacks with a special deflect.

@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How the Ashina [[Generals]] and Shigenori Yamauchi pick their next move, read from their decompiled AI scripts (`102000_battle.lua`, `102010_battle.lua`) and their animation timelines. All of them have two bars.
+How the Ashina [Generals](https://aluerie.github.io/SekiroNotes/guides/minibosses/generals/) and Shigenori Yamauchi pick their next move, read from their decompiled AI scripts (`102000_battle.lua`, `102010_battle.lua`) and their animation timelines. All of them have two bars.
 
 | Who | Where | HP | Posture | Script |
 |---|---|---|---|---|

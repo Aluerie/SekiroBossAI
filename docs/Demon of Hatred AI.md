@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How the [[Demon|Demon of Hatred]] picks his next move, read from his decompiled AI script (`702000_battle.lua`) and his animation timelines.
+How the [Demon of Hatred](https://aluerie.github.io/SekiroNotes/guides/memories/demon/) picks his next move, read from his decompiled AI script (`702000_battle.lua`) and his animation timelines.
 
 - **Three bars, five states.** On the first bar he has his own roll. After your first deathblow his first pick is the transformation (A31): his HP refills and an explosion goes off around him. The second bar starts with a short roll (backsteps, sidesteps, the cut-through sweep) until he breathes fire (A34); then the full second-bar roll, with the fire orbs (A37) and more fire from range. The third bar starts with the fire ring (A12), and adds the jump with an explosion (A36).
 - **Opener.** On later attempts his first pick is three swipes (A45). On the first meeting the map event skips it.

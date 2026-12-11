@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How the [[Drunktard|drunkards]] pick their next move, read from their decompiled AI script (`107000_battle.lua`) and their animation timelines. All four run the same script, with two bars each.
+How the [drunkards](https://aluerie.github.io/SekiroNotes/guides/minibosses/drunktard/) pick their next move, read from their decompiled AI script (`107000_battle.lua`) and their animation timelines. All four run the same script, with two bars each.
 
 | Who | Where | HP | Posture | Breath |
 |---|---|---|---|---|

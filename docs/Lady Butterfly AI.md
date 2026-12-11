@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [[Lady Butterfly]] picks her next move, read from her decompiled AI script (`509000_battle.lua`) and her animation timelines. Both health bars run the same script, but they are two separate enemies in the map: when the first bar is gone, a map event swaps in the second, whose NpcParam row turns on her illusion branches.
+How [Lady Butterfly](https://aluerie.github.io/SekiroNotes/guides/memories/lady-butterfly/) picks her next move, read from her decompiled AI script (`509000_battle.lua`) and her animation timelines. Both health bars run the same script, but they are two separate enemies in the map: when the first bar is gone, a map event swaps in the second, whose NpcParam row turns on her illusion branches.
 
 - **The wires are a state.** Several moves take her up onto the wires (A2, A5, A15, A16, A32, the end of combo C). While she is up there she picks only from a few wire moves, and when a wire leap ends, the script sends her straight into the next one by distance: the drop throw if you are knocked down, needles from far, a dive from mid range, a leap back from close.
 - **Two counters steer her.** Each attack adds 3 to 10 attack points; at 20 she strafes once and the count starts over. Separately, combos A, B and C, the plain somersault (A9's second half) and the needle rush (A1) each add 1 to a combo count; from 3 on, her roll is a wire move instead (A2, A5, A15, A37); all but A5 set the count back to 0.

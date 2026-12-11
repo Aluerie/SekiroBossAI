@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How the [[Divine Dragon]] picks his next move, read from his decompiled AI script (`520000_battle.lua`) and his animation timelines. Most of this fight is map events (lightning, the trees, the deathblows); his script only picks his attacks.
+How the [Divine Dragon](https://aluerie.github.io/SekiroNotes/guides/memories/divine-dragon/) picks his next move, read from his decompiled AI script (`520000_battle.lua`) and his animation timelines. Most of this fight is map events (lightning, the trees, the deathblows); his script only picks his attacks.
 
 - **He never moves.** Every pick is an attack in place, chosen mostly by how high you are above him (on the trees or in the air), not by distance.
 - **The gale.** In the main phase the gale (A5), which blows you back, has weight 10000 in every roll, so it comes whenever its 40 s cooldown is over.

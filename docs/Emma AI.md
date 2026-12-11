@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [[Emma]] (Emma, the Gentle Blade, the Shura ending) picks her next move, read from her decompiled AI script (`740000_battle.lua`) and her animation timelines. After her comes [[Fire Isshin AI|Isshin Ashina]].
+How [Emma](https://aluerie.github.io/SekiroNotes/guides/memories/emma/) (Emma, the Gentle Blade, the Shura ending) picks her next move, read from her decompiled AI script (`740000_battle.lua`) and her animation timelines. After her comes [[Fire Isshin AI|Isshin Ashina]].
 
 - **One roll by distance.** From 7 m and beyond she walks up; from 5 m the jumping thrust (at most every 30 s) or the stepping rising slash; closer, her combos.
 - **The iai.** She sheathes her sword and draws it in a two-hit iai (A42 and the ends of several counters). While she holds it sheathed, any attack on her gets a special deflect, and if you are 6.5 m or more away, or get more than 7 m away, she draws at once with a quick two-hit slash. She uses the iai more once either of you is under 60% HP or posture, and always when you are knocked down (at most every 10 s).

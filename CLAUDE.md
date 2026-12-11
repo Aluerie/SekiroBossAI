@@ -1,25 +1,23 @@
-# 🏯 SekiroNotes
+# 🧠 SekiroBossAI
 
-Obsidian vault in `docs/`, published with Material for MkDocs. `website/hooks/obsidian.py` translates Obsidian syntax for the website. Content was imported from a Google Doc with `website/import_gdoc/import_gdoc.py`; the vault is now the source of truth, so don't re-run the importer over edited notes.
+How Sekiro's bosses pick their moves: scripts that read the game files, and a website that charts them. The site is an Obsidian vault in `docs/`, published with Material for MkDocs; `website/hooks/obsidian.py` translates Obsidian syntax for the website. Personal boss guides live in the sibling repo SekiroNotes (`D:\CODE\SekiroNotes`, <https://aluerie.github.io/SekiroNotes/>), which shares this site's styles and hook.
 
 ## ✍️ Writing conventions
 
 - Only use syntax that renders in both Obsidian and MkDocs: wikilinks, `![[embeds]]`, `> [!callouts]`, `==highlight==` or `<mark>`, `%% comments %%`, inline `<span class="...">`, HTML tables. Don't use MkDocs-only syntax (`!!!` admonitions, `===` content tabs).
-- Pages can have frontmatter `type:` (`boss`, `miniboss`, `mechanic`, `item`), which drives link colour and icon.
-- Pages in a section share that section's cover as `banner: "[[doc-imageN.webp]]"` plus `banner_y:` (crop position in %). New pages should copy them from a sibling page.
-- Open tasks are tracked in `TODO.md`.
+- Links to SekiroNotes guides are plain URLs (`https://aluerie.github.io/SekiroNotes/guides/memories/gyoubu-oniwa/`): the two vaults can't wikilink each other. The URL is the page's path, lowercased, with spaces as dashes.
+- Pages share the cover `banner: "[[doc-image46.webp]]"` plus `banner_y: 50`.
 - The author's emoji prefixes carry meaning (🪪 boss, ⚔️ combat art, 🍭 consumable, 🪣 skill, 🪚 prosthetic, 🟢 player move, 🖌️/🈲 enemy act, 🎇 kengeki). Keep them.
 - Text colour classes: meaning aliases `boss`, `art`, `act`, `kengeki`, `consumable`, `skill`, `prosthetic`, `move`, `status`; colour names `c-red`, `c-orange`, … (full list in the CSS). Highlight classes: `perilous`, `safe`, `punish`, `dim`.
-- Coloured table cells: `<td style="--bg:#fff2cc">`.
-- Headings start with an emoji. Heading links must include it: `[[iFrames#🥐 Mystery]]`.
-- Styles live only in `docs/.obsidian/snippets/sekiro.css`, which is published as `assets/sekiro.css`.
-- Page order in the navigation comes from `.nav.yml` files; add new pages there.
-- Large videos go on YouTube; only short clips go in `docs/assets/clips/`.
+- Headings start with an emoji. Heading links must include it.
+- Styles live only in `docs/.obsidian/snippets/sekiro.css`, which is published as `assets/sekiro.css`. SekiroNotes has its own copy; a fix to shared styles may apply to both.
+- Page order in the navigation comes from `docs/.nav.yml`; add new pages there.
 
 ## 🔧 Checking changes
 
 - `NO_MKDOCS_2_WARNING=1 uv run mkdocs build` must finish without warnings. Broken wikilinks and images are reported as warnings.
-- Python: `uv run ruff check`, `uv run ruff format --check` and `uv run ty check` must pass. Dependencies live in `pyproject.toml` (`uv add`, groups `dev` and `gdoc`), locked in `uv.lock`.
+- Python: `uv run ruff check`, `uv run ruff format --check` and `uv run ty check` must pass. Dependencies live in `pyproject.toml` (`uv add`, groups `website`, `clips` and `dev`), locked in `uv.lock`.
+- The project is installable only for `gamedata`, which SekiroRouting imports from this repo's git URL. Keep `gamedata` free of imports from `bossai` and `clips`.
 
 ## 🧠 Boss AI
 

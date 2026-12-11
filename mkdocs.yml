@@ -1,14 +1,13 @@
-site_name: Sekiro Notes
-site_description: Boss guides, mechanics, and challenge-run knowledge for Sekiro.
-site_url: https://aluerie.github.io/SekiroNotes/
+site_name: Sekiro Boss AI
+site_description: How Sekiro's bosses pick their moves, read from the game's AI scripts and animations.
+site_url: https://aluerie.github.io/SekiroBossAI/
 
 docs_dir: docs
 site_dir: .site  # build output, recreated by every build
 
-# Never published: Obsidian config, templates.
+# Never published: Obsidian config.
 exclude_docs: |
   .*
-  _templates/
 
 # Visible with `mkdocs serve`, left out of the published site.
 draft_docs: |
@@ -56,7 +55,6 @@ theme:
 
 plugins:
   - search
-  - tags
   - awesome-nav  # page order from .nav.yml files
   - callouts  # Obsidian "> [!tip]" callouts -> Material admonitions
 

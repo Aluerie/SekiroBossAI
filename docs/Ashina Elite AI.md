@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How the [[Elite|Ashina Elites]], Jinsuke Saze and Ujinari Mizuo, pick their next move, read from their decompiled AI script (`140020_battle.lua`) and their animation timelines. Both are in Ashina Castle and run the same script, with two bars, 714 HP and 270 posture. The plain Ashina Fencers use other scripts.
+How the [Ashina Elites](https://aluerie.github.io/SekiroNotes/guides/minibosses/elite/), Jinsuke Saze and Ujinari Mizuo, pick their next move, read from their decompiled AI script (`140020_battle.lua`) and their animation timelines. Both are in Ashina Castle and run the same script, with two bars, 714 HP and 270 posture. The plain Ashina Fencers use other scripts.
 
 - **Sheathed, then drawn.** He starts with his sword sheathed, in the iai stance. His only attacks from it are the iai slash (a moving draw cut into Tsubame-gaeshi) and the step-in pommel strike that leads into it. The slash leaves his sword drawn, and with his sword drawn his next pick is almost always to sheathe it again (A15, weight 3000).
 - **Stepping in front of him.** While sheathed, coming within 5.2 m in front of him starts the iai slash 80% of the time (else a backstep), at most once every 4 s. Within 2.5 m to his side, he backsteps instead.

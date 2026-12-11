@@ -1,28 +1,35 @@
 [project]
-name = "SekiroNotes"
+name = "SekiroBossAI"
 version = "0.1.0"
-description = "Sekiro notes: the website build and the scripts that read the game files"
+description = "Sekiro boss AI: game-file readers, AI extraction, move clips and the website that charts them"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
-    "mkdocs>=1.6,<2",
-    "mkdocs-material>=9.6",
-    "mkdocs-callouts>=1.14",
-    "mkdocs-awesome-nav>=3.3",
     "click>=8.5.1",
 ]
 
 [dependency-groups]
+website = [
+    "mkdocs>=1.6,<2",
+    "mkdocs-material>=9.6",
+    "mkdocs-callouts>=1.14",
+    "mkdocs-awesome-nav>=3.3",
+]
 clips = [
     "obsws-python>=1.8.1",
 ]
 dev = ["ruff", "ty"]
-# website/import_gdoc/import_gdoc.py; also needs ffmpeg on PATH.
-gdoc = ["pypandoc_binary"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+# Installable only for `gamedata`, which SekiroRouting imports from here (its `extract` group).
+[tool.hatch.build.targets.wheel]
+packages = ["gamedata"]
 
 [tool.uv]
-# Not a package to install: scripts and a website.
-package = false
+default-groups = ["dev", "website", "clips"]
 
 [tool.ruff]
 line-length = 120

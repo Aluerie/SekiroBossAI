@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [[Shizu|Okami Leader Shizu]] picks her next move, read from her decompiled AI script (`131030_battle.lua`, shared with the Okami who kick balls) and her animation timelines. She is in Fountainhead Palace, with one bar, 791 HP and 150 posture.
+How [Okami Leader Shizu](https://aluerie.github.io/SekiroNotes/guides/minibosses/shizu/) picks her next move, read from her decompiled AI script (`131030_battle.lua`, shared with the Okami who kick balls) and her animation timelines. She is in Fountainhead Palace, with one bar, 791 HP and 150 posture.
 
 - **Far, lightning.** From 7 m, the perilous lightning ball (A1), the header and spin kick (A6) and strafing (A23) share the roll evenly.
 - **Mid range, volleys.** From 4.5 to 7 m, mostly the two volleys (A5), then the leaps into volleys (A10).

@@ -10,7 +10,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [[Snake Eyes]] Shirafuji and Shirahagi pick their next move, read from their decompiled AI script (`119010_battle.lua`, the Sunken Valley snipers') and their animation timelines. Both are in Sunken Valley, with two bars and 1597 HP; Shirafuji has 480 posture, Shirahagi 420.
+How [Snake Eyes](https://aluerie.github.io/SekiroNotes/guides/minibosses/snake-eyes/) Shirafuji and Shirahagi pick their next move, read from their decompiled AI script (`119010_battle.lua`, the Sunken Valley snipers') and their animation timelines. Both are in Sunken Valley, with two bars and 1597 HP; Shirafuji has 480 posture, Shirahagi 420.
 
 - **Far away, he shoots.** From 7 m and farther, the aimed shot (A1) is his most likely pick, with the bayonet combo (A10) and, within 15 m, the anchor hook (A11).
 - **Close, he hooks.** Within 7 m the anchor hook has weight 600 against 130 for each bayonet combo, but a 35 s cooldown: after it, the three bayonet combos share the roll.
