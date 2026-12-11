@@ -1,0 +1,841 @@
+{
+ "boss": "Chained Ogre",
+ "chr": "c5020",
+ "scripts": {
+  "": "c5020/502000"
+ },
+ "tags": {
+  "p2": "Unchained"
+ },
+ "acts": {
+  "A1": {
+   "n": "Low kicks",
+   "m": "a3000",
+   "d": "Walks to about 1.9 m, then a low kick (1.07 s) and a second one (2.23 s)."
+  },
+  "A2": {
+   "n": "Front kick",
+   "m": "a3001",
+   "cd": "15 s",
+   "d": "Walks to about 2.4 m, then a front kick at 1.00 s."
+  },
+  "A3": {
+   "n": "Dashing toe kick",
+   "m": "a3002",
+   "cd": "8 s",
+   "d": "Walks to about 2.7 m, then a toe kick out of a dash at 0.87 s."
+  },
+  "A4": {
+   "n": "Dropkick",
+   "m": "a3003",
+   "cd": "8 s",
+   "d": "Walks to about 3.8 m, then a dropkick at 1.17 s. In the air from 0.83 s, where a jump kick or an arrow gets a critical on him."
+  },
+  "A5": {
+   "n": "Running dropkick",
+   "m": "a3004",
+   "cd": "8 s",
+   "d": "Runs to about 9 m, then a dropkick at 1.03 s. In the air from 0.77 s, where a jump kick or an arrow gets a critical on him."
+  },
+  "A6": {
+   "n": "Grab",
+   "m": "a100_3005",
+   "cd": "8 s",
+   "t": [
+    "peril",
+    "p2"
+   ],
+   "d": "A perilous grab with both hands, on the spot, at 0.57 s; if it catches you, a power bomb."
+  },
+  "A7": {
+   "n": "Two-handed slam",
+   "m": "a100_3006",
+   "cd": "8 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Walks to about 0.9 m, then slams both hands down at 0.87 s."
+  },
+  "A8": {
+   "n": "Long dash grab",
+   "m": "a100_3007",
+   "cd": "8 s",
+   "t": [
+    "peril",
+    "p2"
+   ],
+   "d": "Runs to about 7.9 m, then a perilous dashing grab at 2.17 s; if it catches you, a power bomb."
+  },
+  "A9": {
+   "n": "Dash grab",
+   "m": "a100_3008",
+   "cd": "8 s",
+   "t": [
+    "peril",
+    "p2"
+   ],
+   "d": "Runs to about 4.8 m, then a perilous short dashing grab at 1.00 s; if it catches you, a power bomb."
+  },
+  "A10": {
+   "n": "Breaks his chains",
+   "m": "a3010",
+   "mv": 1,
+   "d": "Tears his chains off (an object-breaking hit at 1.30 s). From 1.43 s he is unchained: a3010 sends 200031, which swaps his animations for the a100_ group with the grabs."
+  },
+  "A11": {
+   "n": "Elbow drop",
+   "m": "a100_3011",
+   "cd": "8 s",
+   "t": [
+    "p2"
+   ],
+   "d": "Walks to about 3.6 m, then an elbow drop at 0.90 s."
+  },
+  "A13": {
+   "n": "Tackle grab",
+   "m": "a100_3013",
+   "cd": "8 s",
+   "t": [
+    "peril",
+    "p2"
+   ],
+   "d": "Walks to about 3.8 m, then a perilous tackle grab at 1.13 s; if it catches you, he pounds you and throws you behind him."
+  },
+  "A14": {
+   "n": "Long tackle grab",
+   "m": "a100_3014",
+   "cd": "8 s",
+   "t": [
+    "peril",
+    "p2"
+   ],
+   "d": "Runs to about 8.8 m, then a perilous tackle: a shove (1.10 s) and the grab (1.33 s); if it catches you, he pounds you and throws you behind him."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A25": {
+   "n": "Back off",
+   "m": "walk",
+   "mv": 1,
+   "d": "Backs away to 4 m from you for 2 to 4 s, if he has room."
+  },
+  "A27": {
+   "n": "Keep his distance",
+   "m": "walk",
+   "mv": 1,
+   "d": "When he can't reach you: if you are 3 m or more above him, moves to where he can look up at you; then circles you for 3 s, or waits when he has no room."
+  },
+  "A45": {
+   "n": "Two-handed slam",
+   "m": "a100_3006",
+   "d": "Slams both hands down at 0.87 s, where he stands."
+  },
+  "A46": {
+   "n": "Dashing toe kick",
+   "m": "a100_3002",
+   "d": "A toe kick out of a dash at 0.87 s, where he stands."
+  },
+  "A47": {
+   "n": "Walk to a point",
+   "m": "walk",
+   "mv": 1,
+   "d": "Walks to map point 1102319."
+  },
+  "a100_3016": {
+   "n": "Elbow drop after the low kicks",
+   "m": "a100_3016",
+   "t": [
+    "p2"
+   ],
+   "d": "An elbow drop at 0.77 s."
+  },
+  "a100_3006": {
+   "n": "Two-handed slam",
+   "m": "a100_3006",
+   "t": [
+    "p2"
+   ],
+   "d": "Slams both hands down at 0.87 s."
+  },
+  "a100_3011": {
+   "n": "Elbow drop",
+   "m": "a100_3011",
+   "t": [
+    "p2"
+   ],
+   "d": "An elbow drop at 0.90 s."
+  },
+  "a100_3013": {
+   "n": "Tackle grab",
+   "m": "a100_3013",
+   "t": [
+    "peril",
+    "p2"
+   ],
+   "d": "A perilous tackle grab at 1.13 s."
+  },
+  "a100_3008": {
+   "n": "Dash grab",
+   "m": "a100_3008",
+   "t": [
+    "peril",
+    "p2"
+   ],
+   "d": "A perilous short dashing grab at 1.00 s."
+  },
+  "a100_3004": {
+   "n": "Running dropkick",
+   "m": "a100_3004",
+   "t": [
+    "p2"
+   ],
+   "d": "A dropkick at 1.03 s."
+  },
+  "a100_3014": {
+   "n": "Long tackle grab",
+   "m": "a100_3014",
+   "t": [
+    "peril",
+    "p2"
+   ],
+   "d": "A perilous tackle: a shove (1.10 s) and the grab (1.33 s)."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "You dead or resurrecting?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The shared reaction: waits or turns to you while you are dead, sidesteps or waits as you get up (he never backsteps)"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Can't reach you with an attack?",
+     "kids": [
+      [
+       "no path, and he is in area 1102318",
+       {
+        "pick": [
+         {
+          "a": "A45",
+          "w": 100
+         },
+         {
+          "a": "A46",
+          "w": 100
+         },
+         {
+          "a": "A47",
+          "w": 200
+         }
+        ]
+       }
+      ],
+      [
+       "no path",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "you high above",
+       {
+        "pick": [
+         {
+          "a": "A4",
+          "w": 100,
+          "m": "a100_3003",
+          "t": [
+           "p2"
+          ]
+         },
+         {
+          "a": "A7",
+          "w": 100,
+          "also": "chained, a3006 doesn't exist"
+         }
+        ]
+       }
+      ],
+      [
+       "you below",
+       {
+        "pick": [
+         {
+          "a": "A3",
+          "w": 100,
+          "m": "a100_3002",
+          "t": [
+           "p2"
+          ]
+         },
+         {
+          "a": "A11",
+          "w": 100,
+          "also": "chained, a3011 doesn't exist"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Still chained, and his fire reaction or a9510 has played, or his HP is at 70% or less?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You in area 1102316 or 1102317?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A25",
+          "w": 10000,
+          "only": "has room around him"
+         },
+         {
+          "a": "A27",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Just unchained, at the Outskirts? (the first time)",
+     "kids": [
+      [
+       "≥ 5 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 1,
+          "m": "a100_3000 (→ a100_3015)",
+          "t": [
+           "p2"
+          ],
+          "d": "Walks to about 1.9 m, then a low kick (1.07 s) and a second one (2.23 s); half the time, a front kick follows (a100_3015, 1.00 s). If the second kick hits you, an elbow drop follows (see the interrupts)."
+         },
+         {
+          "a": "A8",
+          "w": 50000000
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 1,
+          "m": "a100_3000 (→ a100_3015)",
+          "t": [
+           "p2"
+          ],
+          "d": "Walks to about 1.9 m, then a low kick (1.07 s) and a second one (2.23 s); half the time, a front kick follows (a100_3015, 1.00 s). If the second kick hits you, an elbow drop follows (see the interrupts)."
+         },
+         {
+          "a": "A9",
+          "w": 50000000
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You posture-broken?",
+     "kids": [
+      [
+       "chained, ≥ 7 m",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 200
+         }
+        ]
+       }
+      ],
+      [
+       "chained, closer",
+       {
+        "pick": [
+         {
+          "a": "A3",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "unchained, ≥ 7 m",
+       {
+        "pick": [
+         {
+          "a": "A14",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "unchained, closer",
+       {
+        "pick": [
+         {
+          "a": "A9",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Chained: how far are you?",
+     "kids": [
+      [
+       "≥ 7 m",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 200
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A2",
+          "w": 100
+         },
+         {
+          "a": "A3",
+          "w": 100
+         },
+         {
+          "a": "A4",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Unchained: how far are you?",
+     "kids": [
+      [
+       "≥ 8 m",
+       {
+        "pick": [
+         {
+          "a": "A3",
+          "w": 50,
+          "m": "a100_3002",
+          "t": [
+           "p2"
+          ]
+         },
+         {
+          "a": "A5",
+          "w": 200,
+          "m": "a100_3004",
+          "t": [
+           "p2"
+          ]
+         },
+         {
+          "a": "A8",
+          "w": 100
+         },
+         {
+          "a": "A14",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "7–8 m",
+       {
+        "pick": [
+         {
+          "a": "A3",
+          "w": 100,
+          "m": "a100_3002",
+          "t": [
+           "p2"
+          ]
+         },
+         {
+          "a": "A5",
+          "w": 200,
+          "m": "a100_3004",
+          "t": [
+           "p2"
+          ]
+         },
+         {
+          "a": "A8",
+          "w": 100
+         },
+         {
+          "a": "A14",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "5–7 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 30,
+          "m": "a100_3000 (→ a100_3015)",
+          "t": [
+           "p2"
+          ],
+          "d": "Walks to about 1.9 m, then a low kick (1.07 s) and a second one (2.23 s); half the time, a front kick follows (a100_3015, 1.00 s). If the second kick hits you, an elbow drop follows (see the interrupts)."
+         },
+         {
+          "a": "A2",
+          "w": 50,
+          "m": "a100_3001",
+          "t": [
+           "p2"
+          ]
+         },
+         {
+          "a": "A3",
+          "w": 100,
+          "m": "a100_3002",
+          "t": [
+           "p2"
+          ]
+         },
+         {
+          "a": "A8",
+          "w": 100
+         },
+         {
+          "a": "A13",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "3–5 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100,
+          "m": "a100_3000 (→ a100_3015)",
+          "t": [
+           "p2"
+          ],
+          "d": "Walks to about 1.9 m, then a low kick (1.07 s) and a second one (2.23 s); half the time, a front kick follows (a100_3015, 1.00 s). If the second kick hits you, an elbow drop follows (see the interrupts)."
+         },
+         {
+          "a": "A2",
+          "w": 100,
+          "m": "a100_3001",
+          "t": [
+           "p2"
+          ]
+         },
+         {
+          "a": "A3",
+          "w": 100,
+          "m": "a100_3002",
+          "t": [
+           "p2"
+          ]
+         },
+         {
+          "a": "A4",
+          "w": 100,
+          "m": "a100_3003",
+          "t": [
+           "p2"
+          ]
+         },
+         {
+          "a": "A9",
+          "w": 100
+         },
+         {
+          "a": "A13",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "1–3 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100,
+          "m": "a100_3000 (→ a100_3015)",
+          "t": [
+           "p2"
+          ],
+          "d": "Walks to about 1.9 m, then a low kick (1.07 s) and a second one (2.23 s); half the time, a front kick follows (a100_3015, 1.00 s). If the second kick hits you, an elbow drop follows (see the interrupts)."
+         },
+         {
+          "a": "A2",
+          "w": 100,
+          "m": "a100_3001",
+          "t": [
+           "p2"
+          ]
+         },
+         {
+          "a": "A4",
+          "w": 100,
+          "m": "a100_3003",
+          "t": [
+           "p2"
+          ]
+         },
+         {
+          "a": "A7",
+          "w": 100
+         },
+         {
+          "a": "A9",
+          "w": 100
+         },
+         {
+          "a": "A11",
+          "w": 100
+         },
+         {
+          "a": "A13",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "≤ 1 m",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 200
+         },
+         {
+          "a": "A7",
+          "w": 200
+         },
+         {
+          "a": "A9",
+          "w": 50
+         },
+         {
+          "a": "A11",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You are posture-broken?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He drops the action and picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You step into or out of area 1102316 or 1102317?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He drops the action and picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Chained, his fire reaction (a8900) or a9510 starts?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "His next pick is A10, breaking his chains"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Unchained, the second low kick of A1 (a100_3000) hits you?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a100_3016"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "Unchained, the recovery of a grab or a slam (a100_3005–3008, 3013, 3014), you in front? (not within 10 s of a follow-up at 1.3 m)",
+      "kids": [
+       [
+        "≤ 1.3 m",
+        {
+         "pick": [
+          {
+           "a": "a100_3006",
+           "w": 33
+          },
+          {
+           "a": "a100_3011",
+           "w": 33
+          },
+          {
+           "a": "a100_3013",
+           "w": 33
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 4.8 m",
+        {
+         "pick": [
+          {
+           "a": "a100_3008",
+           "w": 50
+          },
+          {
+           "a": "a100_3013",
+           "w": 50
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 8.8 m",
+        {
+         "pick": [
+          {
+           "a": "a100_3004",
+           "w": 50
+          },
+          {
+           "a": "a100_3014",
+           "w": 50
+          }
+         ]
+        }
+       ],
+       [
+        "further",
+        {
+         "note": "Nothing"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

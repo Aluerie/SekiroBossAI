@@ -1,0 +1,67 @@
+id	japanese	english
+1040	盾強化1	Shield strengthening 1
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+5020	ロジック判定用 汎用効果1	General Purpose for Logic
+5025	ロジック判定用 汎用効果6	General Purpose for Logic
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5303	常駐ダメージアニメ変化【汎用/中・吹っ飛び(小)のみ】	Resident damage animation change [general purpose / medium / blow-off (small) only]
+5350	ダメージアニメ変化【全て無効】（瞬間）	Damage animation change [All invalid] (moment)
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5360	SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】	Damage animation change at SA [No animation (additional animation playback)]
+5450	エネミー特殊待機中：イベント処理用	Enemy special standby: For event processing
+5920	【Behavior】落下防止アシストを無効化する	[Behavior] Disable fall prevention assist
+6020	【Behavior】炎反応アニメを再生する	[Behavior] Play the flame reaction animation
+6030	【Behavior】雷ダメージ有効_8秒	[Behavior] Lightning damage effective _8 seconds
+6031	【Behavior】雷ダメージ有効_2.5秒_ライバル用	[Behavior] Lightning damage effective_2.5 seconds_for rivals
+6080	【Behavior】リアクション保証時間中につき崩れない	[Behavior] It does not collapse during the reaction guarantee time
+8002	リフレッシュ_状態異常回復全て	Refresh_Abnormal state recovery All
+8300	目眩ましリアクション中	During dizziness reaction
+100401	PCダメージアニメ変化【全て→極小】	PC damage animation change [All → Minimal]
+118000	血煙忍殺タイプ指定_通常_赤血	Blood smoke shinobi type designation_normal_ red blood
+118200	傀儡忍殺タイプ指定_通常	Puppet ninja killing type designation_normal
+118400	付与忍殺タイプ指定_通常_赤血	Granted Ninja Type Designation_Normal_Red Blood
+200000	AI状態_通常	AI state_normal
+200001	AI状態_非戦闘警戒	AI state_non-combat vigilance
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200030	アニメIDオフセット[0]00_000000	Anime ID offset [0] 00_000000
+200031	アニメIDオフセット[1]00_000000	Anime ID offset [1] 00_000000
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+205026	ロジック判定用 汎用効果7　周期発動	General-purpose effect for logic judgment 7 cycles activated
+205051	ロジック判定用_common_logicで何もしない_瞬間	Do nothing with _common_logic for logic judgment_moment
+220020	傀儡忍殺_効果中判定用	Puppet Shinobi _ For judgment during effect
+220300	変若水_赤目VFX	Weird Wakamizu_Red Eye VFX
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+221002	パリィ割り込みランクC	Parry interrupt rank C
+230611	敵回し_敵回しVFX_橙_中	Enemy turn _ Enemy turn VFX_Orange_Medium
+230616	敵回し_敵回しVFX_金_中	Enemy Turn_Enemy Turn VFX_Gold_Medium
+230631	敵回し_無効（特定タイミング）	Enemy turning_invalid (specific timing)
+240000	【共通AI分岐】PCの復活の術を感知する	[Common AI branch] Detect the technique of PC revival
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241100	【共通AI分岐】中ボス_音反応/探すアニメ有り	[Common AI branch] Middle boss_sound reaction / There is an animation to search
+255020	【NTC】赤鬼_爆竹リアクションクールタイム	[NTC] Akaoni_Firecracker Reaction Cool Time
+255021	【NTC】赤鬼_にぎり灰リアクションクールタイム	[NTC] Akaoni_Nigiri Ash Reaction Cool Time
+285020	【NTC】赤鬼_赤目炎リアクションクールタイム_リアクション中	[NTC] Akaoni_Red Eye Flame Reaction Cool Time_Reacting
+300341	SAダメージ倍率0（瞬間）	SA damage multiplier 0 (instantaneous)
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+400220	クリティカル_悶えているとき全体的に有効	Critical_Overall effective when in agony
+400240	クリティカル_飛び跳ねているとき軽射/対空が有効	Critical_Light fire / anti-aircraft is effective when jumping
+400400	チーム攻撃影響力0	Team attack influence 0
+510010	【NTC】ワイヤーがヒット_8910に遷移	[NTC] Wire transitions to hit _8910
+510011	【NTC】ワイヤーがヒット_8911に遷移	[NTC] Wire transitions to hit _8911
+510090	【NTC】ワイヤーがヒット_投げ中のみ	[NTC] Only when the wire is hit_throwing
+3101520	【NTC】落武者_配置用_赤鬼が投げをしなくなる	[NTC] Ochimusha_For placement_Akaoni no longer throws
+3502000	【NTC】赤鬼_割り込み攻撃用（赤鬼に掛ける様）	[NTC] Akaoni_for interrupt attack (like hanging on Akaoni)
+3502010	【NTC】赤鬼_割り込み攻撃用（PCに掛ける様）	[NTC] Akaoni_for interrupt attack (like hanging on a PC)
+3502020	【NTC】赤鬼_首枷にワイヤー可能_つかみ	[NTC] Akaoni _ Wire is possible on the choker _ Grab
+3502021	【NTC】赤鬼_首枷にワイヤー可能_タックル	[NTC] Akaoni _ Wire is possible on the choker _ Tackle
+3502022	【NTC】赤鬼_首枷にワイヤー可能_崩れ	[NTC] Akaoni_Wire is possible on the choker_Collapse
+3502030	【NTC】赤鬼_炎恐慌リアクション出さない	[NTC] Akaoni_Flame Depression No reaction
+3502040	【NTC】赤鬼_ダメージ判定用	[NTC] Akaoni_for damage judgment
+3502500	【NTC】赤鬼_E3判定用_鎖破壊後に戦闘移行アニメ	[NTC] Akaoni_E3 Judgment_Battle transition animation after chain destruction
+3502520	【NTC】赤鬼_配置用_落武者に対する攻撃力を99倍	[NTC] Akaoni_For placement_Attack power against Ochimusha is 99 times
+3502530	【NTC】赤鬼_配置用_鎖ついている赤鬼	[NTC] Red Demon _ For Placement _ Red Demon with Chain
+3502540	【NTC】赤鬼_特定領域でおとなしくなる	[NTC] Akaoni_Become quiet in a specific area

@@ -1,0 +1,29 @@
+judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflectable,on_deflect,grab,hits,speffects,note
+10,250200010,attack,Akaoni_Akaoni Self-harm damage,赤鬼_赤鬼自傷ダメージ,1,36,0,Light Hit,yes,yes,flinch only,,nobody,,
+100,250200100,attack,Akaoni_Low Kick Combo 0,赤鬼_ローキックコンボ0,128,36,3,Light Hit,yes,yes,flinch only,,player,,
+101,250200101,attack,Akaoni_Low Kick Combo 1,赤鬼_ローキックコンボ1,128,36,3,Light Hit,yes,yes,flinch only,,player,3502010,
+110,250200110,attack,Akaoni_Front kick,赤鬼_前蹴り,128,36,4,Light Hit,yes,yes,flinch only,,player,,
+120,250200120,attack,Akaoni_Too kick from dash,赤鬼_ダッシュからのトゥーキック,176,48,9,Light Hit,yes,yes,flinch only,,player,,
+130,250200130,attack,Akaoni_Dropkick,赤鬼_ドロップキック,176,48,10,Light Hit,yes,yes,flinch only,,player,,
+510,250200510,attack,Akaoni_Grab both hands,赤鬼_両手掴み,32,12,2,Light Hit,no,no,flinch only,grab start,player,,
+520,250200520,attack,Akaoni_Power bomb throwing from both hands,赤鬼_両手掴みからのパワーボム投げ,240,18,0,Light Hit,yes,yes,flinch only,grab hit,player,,
+530,250200530,attack,Akaoni_Slamming with both hands,赤鬼_両手叩き付け,176,48,6,Light Hit,yes,yes,flinch only,,player,,
+531,250200531,attack,Akaoni_Brapping with both hands (earthquake),赤鬼_両手叩き付け（地震）,,,,,,,,,,,missing AtkParam row: never hits
+540,250200540,attack,Red Demon_Dash Throw,赤鬼_ダッシュ投げ,32,12,2,Light Hit,no,no,flinch only,grab start,player,,
+550,250200550,attack,Akaoni_Dash Throw (Short Distance),赤鬼_ダッシュ投げ（短距離）,32,12,2,Light Hit,no,no,flinch only,grab start,player,,
+560,250200560,attack,Red Demon_Elbow Drop,赤鬼_エルボードロップ,144,42,6,Light Hit,yes,yes,flinch only,,player,,
+570,250200570,attack,Akaoni_Body Press,赤鬼_ボディプレス,,,,,,,,,,,missing AtkParam row: never hits
+580,250200580,attack,Red Demon_Tackle Grab (Push Damage),赤鬼_タックル掴み(押しダメージ),1,30,2,Light Hit,yes,yes,flinch only,,player,,
+581,250200581,attack,Akaoni_Tackle Grab,赤鬼_タックル掴み,32,12,2,Light Hit,no,no,flinch only,grab start,player,,
+590,250200590,attack,Akaoni_Pound from tackle grab &amp; throw back,赤鬼_タックル掴みからのパウンド&後ろ放り投げ,240,18,0,Light Hit,yes,yes,flinch only,grab hit,player,,
+600,250200600,attack,Akaoni_Front kick from low kick,赤鬼_ローキックからの前蹴り,128,36,4,Light Hit,yes,yes,flinch only,,player,,
+610,250200610,attack,Akaoni_Elbow drop from low kick,赤鬼_ローキックからのエルボードロップ,144,42,6,Light Hit,yes,yes,flinch only,,player,,
+900,250200900,attack,Akaoni_Weak play,赤鬼_弱弾き,,,,,,,,,,,missing AtkParam row: never hits
+910,250200910,attack,Red Demon_Object Destruction Attack,赤鬼_オブジェ破壊用攻撃,96,24,3,Slash,yes,yes,flinch only,,allies/objects only,,
+911,250200911,attack,Red Demon_Object Destruction Attack_Foot,赤鬼_オブジェ破壊用攻撃_足,96,24,3,Slash,yes,yes,flinch only,,nobody,,
+912,250200912,attack,Red Demon_Object Destruction Attack_Hand,赤鬼_オブジェ破壊用攻撃_手,96,24,3,Slash,yes,yes,flinch only,,nobody,,
+980,250200980,bullet,Akaoni_Dummy bullet_Dangerous attack sign Grab both hands on the spot,赤鬼_ダミー弾丸_危険な攻撃予兆　その場両手掴み,0,0,0,Neutral,no,no,,,player,,perilous warning
+981,250200981,bullet,Red Demon_Dummy Bullet_Dangerous Attack Prediction Medium-range two-handed grab,赤鬼_ダミー弾丸_危険な攻撃予兆　中距離両手掴み,0,0,0,Neutral,no,no,,,player,,perilous warning
+982,250200982,bullet,Akaoni_Dummy bullet_Dangerous attack sign,赤鬼_ダミー弾丸_危険な攻撃予兆　遠距離両手掴み,0,0,0,Neutral,no,no,,,player,,perilous warning
+983,250200983,bullet,Red Demon_Dummy Bullet_Dangerous Attack Prediction Medium Range Tackle,赤鬼_ダミー弾丸_危険な攻撃予兆　中距離タックル,0,0,0,Neutral,no,no,,,player,,perilous warning
+984,250200984,bullet,Red Demon_Dummy Bullet_Dangerous Attack Prediction Long Range Tackle,赤鬼_ダミー弾丸_危険な攻撃予兆　遠距離タックル,0,0,0,Neutral,no,no,,,player,,perilous warning
