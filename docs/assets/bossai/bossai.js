@@ -17,8 +17,9 @@
     rc: '<span class="ba-rc" title="Recoils when deflected">↻</span>',
   };
   // A37, K36, a3046; a boss whose later phases run another script numbers those SA1, SK1, a100_3012, and a
-  // partner fighting alongside him (the Brown ape next to the Headless Ape) BA1, BK1.
-  const NOTE_ID = /\b([SB]?[AK]\d+|a\d{3}_\d{4,5}|a\d{4,5})\b/;
+  // partner fighting alongside him (the Brown ape next to the Headless Ape) BA1, BK1, and a third script LA1, LK1
+  // (Shigenori Yamauchi next to the generals and the Seven Spears).
+  const NOTE_ID = /\b([SBL]?[AK]\d+|a\d{3}_\d{4,5}|a\d{4,5})\b/;
   // Move clips live in the SekiroClips repo's site. Previewing locally, serve that repo's folder on port 8001.
   const LOCAL = ["127.0.0.1", "localhost"].includes(location.hostname);
   const CLIP_HOST = LOCAL ? "http://127.0.0.1:8001/" : "https://aluerie.github.io/SekiroClips/";
@@ -68,7 +69,7 @@
   // The range checks of a card's act (cXXXX.combos.json, written by `python -m bossai`): the chart's "scripts"
   // names the script each card prefix comes from, e.g. {"": "c5400/540000", "S": "c5400/540010"}.
   function combosOf(data, key) {
-    const m = /^([SB]?)([AK])(\d+)$/.exec(key);
+    const m = /^([SBL]?)([AK])(\d+)$/.exec(key);
     const src = m && data.scripts && data.scripts[m[1]];
     if (!src) return null;
     const [chr, script] = src.split("/");
@@ -84,7 +85,7 @@
     const o = Object.assign({}, data.acts[item.a], item);
     const t = o.t || [];
     const cls = ["ba-card", t.includes("peril") ? "ba-peril" : "", o.mv ? "ba-mv" : "", t.includes("k") ? "ba-kk" : ""].join(" ");
-    const id = /^[SB]?[AK]\d/.test(item.a) ? `<span class="ba-id">${esc(item.a)}</span>` : "";
+    const id = /^[SBL]?[AK]\d/.test(item.a) ? `<span class="ba-id">${esc(item.a)}</span>` : "";
     // "only if" is a condition for the move to be in the roll; "also" is any other remark (another weight, say).
     const extra = (item.only ? `<span>only if ${esc(item.only)}</span>` : "") + (item.also ? `<span>${esc(item.also)}</span>` : "");
     let meta = "";

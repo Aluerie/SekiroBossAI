@@ -13,6 +13,7 @@ import re
 import subprocess
 import sys
 import tempfile
+from collections import defaultdict
 from pathlib import Path
 
 import click
@@ -202,9 +203,26 @@ def anim_label(aid):
     return f"a{aid}" if aid < 100000000 else f"a{aid // 1000000:03d}_{aid % 100000000}"
 
 
-def write_timeline(anims, rows, scripts_text, out):
+def judges_by_group(rows, npcs, name):
+    """{animation group: {judge id: (attack row, name)}}. Rows that start with an animIdOffset SpEffect (200031)
+    play that group (a100_), so their behavior variation names its hits: the Seven Spears' spear rows and the
+    generals' sword rows share judge ids. Key None holds every variation, for groups no row starts in."""
+    offsets = param("SpEffectParam")
+    group_vars = defaultdict(set)
+    for npc, ids in starting_speffects(npcs).items():
+        offset = max((offsets[i]["animIdOffset"] for i in ids if i in offsets), default=-1)
+        group_vars[max(offset, 0) // 1000000].add(param("NpcParam")[npc]["behaviorVariationId"])
+    out = {None: {judge: (a, name(en, jp)) for judge, _, _, a, (en, jp) in rows}}
+    for group, variations in group_vars.items():
+        mine = [r for r in rows if (r[1] - 200000000) // 1000 in variations]
+        own = {judge: (a, name(en, jp)) for judge, _, _, a, (en, jp) in mine}
+        out[group] = out[None] | own
+    return out
+
+
+def write_timeline(anims, rows, npcs, scripts_text, out):
     """timeline.txt: per animation, its hitboxes, bullets and SpEffects with timings."""
-    by_judge = {judge: (a, jp or en) for judge, _, _, a, (en, jp) in rows}
+    groups = judges_by_group(rows, npcs, lambda en, jp: jp or en)
     sp_names = names("SpEffectParam", "Japanese")
     used = {int(n) for n in re.findall(r"\b(\d{4,5})\b", scripts_text)}
     lines = [
@@ -229,6 +247,7 @@ def write_timeline(anims, rows, scripts_text, out):
             span = f"{e.start:6.2f}-{min(e.end, 99):5.2f}"
             if e.type in (1, 2):
                 judge = e.args["BehaviorJudgeID"]
+                by_judge = groups.get(aid // 1000000, groups[None])
                 a, name = by_judge.get(judge, (None, "?"))
                 what = "HIT" if e.type == 1 else "BULLET"
                 extra = "" if a else "  [no AtkParam]"
@@ -262,15 +281,16 @@ def attack_name(en, jp):
     return f"{en} ({jp})" if en and jp and jp != en else en or jp
 
 
-def write_names(anims, rows, chr_id):
+def write_names(anims, rows, npcs, chr_id):
     """docs/assets/bossai/cXXXX.names.json: {animation label: what the game files call its hits}, for the chart
     cards' hover text on animation ids. Only hits that can reach you and deal damage count, not perilous warnings,
     sonar bullets, Mikiri dummies or hitboxes that break objects."""
-    by_judge = {judge: (a, attack_name(en, jp)) for judge, _, _, a, (en, jp) in rows}
+    groups = judges_by_group(rows, npcs, attack_name)
     out = {}
     for aid, anim in sorted(anims.items()):
         if not 3000 <= aid % 100000000 < 100000:
             continue
+        by_judge = groups.get(aid // 1000000, groups[None])
         hits = []
         for e in anim.events:
             a, name = by_judge.get(e.args.get("BehaviorJudgeID"), (None, "")) if e.type in (1, 2) else (None, "")
@@ -472,8 +492,9 @@ def main(character, anim):
     chr_num = int(chr_id[1:])
     # Which think row each placed enemy runs is set in the maps, not in NpcParam; scripts can branch on it.
     placed = placements(chr_num)
-    # A model with no rows of its own borrows another's: Inner Genichiro (c7103) is placed with Genichiro's.
-    npcs = npc_rows(chr_num) or sorted({npc for _, _, _, npc in placed})
+    # Its own rows, and the rows its placed enemies use when they are another number's: Inner Genichiro (c7103) is
+    # placed with Genichiro's, and the Seven Spears (c1020 think rows) with 1021xxxx rows of their own.
+    npcs = sorted(set(npc_rows(chr_num)) | {npc for _, _, _, npc in placed})
     if not npcs:
         sys.exit(f"No NpcParam rows for {chr_id}.")
     out = OUT / chr_folder(chr_id)
@@ -492,8 +513,8 @@ def main(character, anim):
     anims = read_tae(open_bnd(CHR / f"{anim_id}.anibnd.dcx")[f"{anim_id}.tae"])
     rows = behaviors(npcs)
     write_attacks(rows, out)
-    write_timeline(anims, rows, scripts_text, out)
-    write_names(anims, rows, chr_id)
+    write_timeline(anims, rows, npcs, scripts_text, out)
+    write_names(anims, rows, npcs, chr_id)
     write_speffects(anims, scripts_text, npcs, out)
     write_events(npcs, {entity for _, entity, _, _ in placed} - {0}, out)
     runs = entity_thinks(placed)

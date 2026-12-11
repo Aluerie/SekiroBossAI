@@ -11,8 +11,9 @@ from gamedata.params import names
 BAR = ("Display Boss Health Bar", "Display Miniboss Health Bar")
 # Typos in Smithbox's row names, for models the game never names on a health bar.
 SMITHBOX_FIXES = {"Chained Orge": "Chained Ogre"}
-# Models whose row names are wrong: c5070 is Owl (Father)'s bird (長の梟), not Owl himself.
-OVERRIDES = {"c5070": "Owl's Bird"}
+# Models whose health bar names don't make a model name: c5070 is Owl (Father)'s bird (長の梟), not Owl himself;
+# c1020's bars name six different generals and spearmen, which share no words.
+OVERRIDES = {"c5070": "Owl's Bird", "c1020": "Samurai General"}
 
 
 @cache

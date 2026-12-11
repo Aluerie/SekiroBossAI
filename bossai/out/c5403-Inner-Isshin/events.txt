@@ -1,8 +1,34 @@
 Stats (NpcParam: hp, stamina = posture, staminaRecoverBaseVel = posture regeneration, hitRadius):
+  54000000: HP 2240, posture 660, regenerates 60/s, radius 0.5 m
+    posture regeneration: ≤80% HP ×0.5, ≤60% HP ×0.17, ≤40% HP ×0.083 (SpEffects multiply)
   54030000: HP 2240, posture 660, regenerates 60/s, radius 0.5 m
     posture regeneration: ≤80% HP ×0.5, ≤60% HP ×0.17, ≤40% HP ×0.083 (SpEffects multiply)
 
 Starting SpEffects (NpcParam spEffectID0-31):
+  54000000:
+    200030 アニメIDオフセット[0]00_000000
+    200004 AI状態_発見/戦闘
+    221000 パリィ割り込みランクA
+    200080 忍殺時体液タイプ_通常
+    230611 敵回し_敵回しVFX_橙_中
+    230616 敵回し_敵回しVFX_金_中
+    5320 常駐ダメージアニメ変化【NTC標準】
+    5375 SA時ダメージアニメ変化【蹴りのみ有効】
+    6021 【Behavior】雷ダメージアニメを再生する
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    241200 【共通AI分岐】ボス
+    200050 行動パターン変化0
+    400110 被ダメージ時ビヘイビアからの旋回を確実に入れる（寿命無限）
+    205060 ロジック判定用_音に対してリアクションしない_永続
+    9461 感電ダメージ倍率変化_0.25倍
+    220081 灰袋無効(永続)
+    205090 ロジック判定用_仮死状態で忘れない_永続
+    205080 ロジック判定用_状態遷移しない_永続
+    3540130 【NTC】蘇った剣聖_SFX判定
+    3540150 【NTC】蘇った剣聖_HU前HP・体幹倍率
+    300605 HP80%以下で体幹性能DOWN　（体幹エリート用）
+    300606 HP60%以下で体幹性能DOWN　（体幹エリート用）
+    300607 HP40%以下で体幹性能DOWN　（体幹エリート用）
   54030000:
     200030 アニメIDオフセット[0]00_000000
     200004 AI状態_発見/戦闘
