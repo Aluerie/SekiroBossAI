@@ -104,19 +104,24 @@ body {
 /* The home page's boss lists (cssclasses: boss-index): lists of page links become a grid of tiles.
    Wikilinks are a.wikilink on the website, a.internal-link in Obsidian. */
 .boss-index ul:has(a.wikilink, a.internal-link) {
-  list-style: none; padding: 0; margin: 0.8em 0 1.6em;
-  display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: 0.5rem;
+  list-style: none; padding: 0; margin: 0.5em 0 1em;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); gap: 0.35rem;
 }
 .md-typeset .boss-index ul:has(a.wikilink) { margin-left: 0; }
 .md-typeset .boss-index ul:has(a.wikilink) > li { margin: 0; }
 .boss-index ul:has(a.internal-link) .list-bullet { display: none; }
 .boss-index ul :is(a.wikilink, a.internal-link) {
   display: flex; align-items: center; height: 100%;
-  padding: 0.55rem 0.8rem; border-radius: 8px; font-weight: 600; text-decoration: none;
+  padding: 0.3rem 0.6rem; border-radius: 6px; font-size: 0.85em; line-height: 1.3; font-weight: 600; text-decoration: none;
   background: color-mix(in srgb, var(--md-default-fg-color, var(--text-normal)) 6%, transparent);
   border: 1.5px solid color-mix(in srgb, var(--md-default-fg-color, var(--text-normal)) 15%, transparent);
   transition: border-color 0.15s, transform 0.15s;
 }
+/* The home page fits on one screen: a thinner banner and tighter headings. */
+.boss-index .page-banner { height: clamp(60px, 7vw, 110px); }
+.md-typeset .boss-index h1 { margin-bottom: 0.6em; }
+.md-typeset .boss-index h2 { margin: 1em 0 0.4em; }
+.boss-index ul :is(a.wikilink, a.internal-link) { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .boss-index ul :is(a.wikilink, a.internal-link):hover {
   border-color: var(--md-accent-fg-color, var(--interactive-accent)); transform: translateY(-1px);
 }

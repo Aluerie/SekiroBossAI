@@ -40,6 +40,10 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 
 <div class="bossai" data-boss="c5100" data-chart="choice2" data-tldr></div>
 
+**Headless: Kengeki**
+
+<div class="bossai" data-boss="c5100" data-chart="kengeki2" data-tldr></div>
+
 ## 🔪 Losing his head
 
 The second bar is a map event (11705821), not the AI:

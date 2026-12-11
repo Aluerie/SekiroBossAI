@@ -22,7 +22,13 @@ How [Gyoubu Oniwa](https://aluerie.github.io/SekiroNotes/guides/memories/gyoubu-
 
 The charts below at a glance, each small enough for one screen: every roll's moves, with their share of it. Click a move for its card.
 
+**Picking a normal action**
+
 <div class="bossai" data-boss="c5080" data-chart="choice" data-tldr></div>
+
+**Kengeki: after you perfectly deflect him**
+
+<div class="bossai" data-boss="c5080" data-chart="kengeki" data-tldr></div>
 
 ## 🌳 Picking a normal action
 

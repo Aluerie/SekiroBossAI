@@ -6,7 +6,7 @@ hide:
   - toc
 ---
 
-# 🌾 Inner Isshin
+# 🍶 Inner Isshin
 
 Inner Isshin, the Reflection of Strength refight added in the 2020 update, is [[Sword Saint Isshin|Isshin, the Sword Saint's AI]] with changes. His scripts are copies of the Sword Saint's (`540300_battle.lua` for his first bar, `540310_battle.lua` for his spear bars), so this page only lists what differs. The move ids (A33, K7, SA46) are the scripts' numbers, as on the Sword Saint's page.
 

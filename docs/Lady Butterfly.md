@@ -31,7 +31,13 @@ Each pink hexagon is a condition the script checks; down the left, the first one
 
 The charts below at a glance, each small enough for one screen: every roll's moves, with their share of it. Click a move for its card.
 
+**Picking a normal action**
+
 <div class="bossai" data-boss="c5090" data-chart="choice" data-tldr></div>
+
+**Kengeki: after a deflect**
+
+<div class="bossai" data-boss="c5090" data-chart="kengeki" data-tldr></div>
 
 ## 🌳 Picking a normal action
 

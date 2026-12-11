@@ -1,15 +1,14 @@
 {% extends "base.html" %}
 
 {% block content %}
-  {% if page.meta and page.meta.banner_url %}
-    <div class="page-banner" aria-hidden="true">
-      <img src="{{ page.meta.banner_url }}" alt="" style="object-position: {{ page.meta.banner_position }}">
-    </div>
-  {% endif %}
   {# Obsidian's cssclasses property: the same classes on the website, so a page's styles work in both. #}
-  {% if page.meta and page.meta.cssclasses %}
-    <div class="{{ page.meta.cssclasses | join(' ') }}">{{ super() }}</div>
-  {% else %}
+  {% set classes = page.meta.cssclasses | join(' ') if page.meta and page.meta.cssclasses else '' %}
+  <div class="{{ classes }}">
+    {% if page.meta and page.meta.banner_url %}
+      <div class="page-banner" aria-hidden="true">
+        <img src="{{ page.meta.banner_url }}" alt="" style="object-position: {{ page.meta.banner_position }}">
+      </div>
+    {% endif %}
     {{ super() }}
-  {% endif %}
+  </div>
 {% endblock %}

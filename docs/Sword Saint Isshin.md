@@ -6,7 +6,7 @@ hide:
   - toc
 ---
 
-# 🌾 Isshin, the Sword Saint
+# 🍶 Isshin, the Sword Saint
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
@@ -30,9 +30,17 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 
 <div class="bossai" data-boss="c5400" data-chart="choice1" data-tldr></div>
 
+**First bar: Kengeki**
+
+<div class="bossai" data-boss="c5400" data-chart="kengeki1" data-tldr></div>
+
 **Spear bars: picking a normal action**
 
 <div class="bossai" data-boss="c5400" data-chart="choice2" data-tldr></div>
+
+**Spear bars: Kengeki**
+
+<div class="bossai" data-boss="c5400" data-chart="kengeki2" data-tldr></div>
 
 ## 🗡️ First bar: picking a normal action
 

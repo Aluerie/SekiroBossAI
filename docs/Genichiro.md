@@ -25,9 +25,17 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 
 <div class="bossai" data-boss="c7100" data-chart="choice1" data-tldr></div>
 
+**Genichiro: Kengeki**
+
+<div class="bossai" data-boss="c7100" data-chart="kengeki1" data-tldr></div>
+
 **Way of Tomoe: picking a normal action**
 
 <div class="bossai" data-boss="c7100" data-chart="choice2" data-tldr></div>
+
+**Way of Tomoe: Kengeki**
+
+<div class="bossai" data-boss="c7100" data-chart="kengeki2" data-tldr></div>
 
 ## 🗺️ The fights
 

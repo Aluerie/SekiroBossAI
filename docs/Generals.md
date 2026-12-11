@@ -38,9 +38,17 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 
 <div class="bossai" data-boss="c1020" data-chart="choice" data-tldr></div>
 
+**Kengeki: the generals after a deflect**
+
+<div class="bossai" data-boss="c1020" data-chart="kengeki" data-tldr></div>
+
 **Picking a normal action: Shigenori Yamauchi**
 
 <div class="bossai" data-boss="c1020" data-chart="choiceL" data-tldr></div>
+
+**Kengeki: Shigenori Yamauchi**
+
+<div class="bossai" data-boss="c1020" data-chart="kengekiL" data-tldr></div>
 
 ## 🌳 Picking a normal action: the generals
 

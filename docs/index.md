@@ -10,39 +10,35 @@ hide:
 
 # 🧠 Sekiro Boss AI
 
-How Sekiro's bosses and minibosses pick their moves, read from the game's own files: their decompiled AI scripts, their animation timelines and the maps' event scripts. Each page charts one fight: first at a glance, then with a card for each move, most of them with a short clip.
+How Sekiro's bosses and minibosses pick their moves, read from the game's own files: their decompiled AI scripts, their animation timelines and the maps' event scripts. Memories come in the order of the Mortal Journey gauntlet (then the two it leaves out), minibosses in the order an all-bosses run meets them.
 
 ## ⚔️ Memories
-
-In the order of the Mortal Journey gauntlet, then the two memories it leaves out.
 
 - [[Gyoubu Oniwa|🏇 Gyoubu Oniwa]]
 - [[Lady Butterfly|🦋 Lady Butterfly]]
 - [[Genichiro|⚡ Genichiro Ashina]]
-- [[Guardian Ape|🦧 Guardian Ape and Headless Ape]]
+- [[Guardian Ape|🦧 Guardian Ape]]
 - [[Corrupted Monk|🛖 Corrupted Monk]]
 - [[Great Shinobi Owl|🦉 Great Shinobi Owl]]
-- [[Ape Duo|🦍 Headless Ape and the Brown ape]]
+- [[Ape Duo|🦍 Headless Ape duo]]
 - [[Emma|💃 Emma]]
 - [[Fire Isshin|🔥 Isshin Ashina]]
 - [[Owl Father|🪶 Owl (Father)]]
 - [[Demon of Hatred|😈 Demon of Hatred]]
-- [[Sword Saint Isshin|🌾 Isshin, the Sword Saint]]
+- [[Sword Saint Isshin|🍶 Sword Saint Isshin]]
 - [[Inner Genichiro|⚡ Inner Genichiro]]
 - [[Inner Father|🪶 Inner Father]]
-- [[Inner Isshin|🌾 Inner Isshin]]
+- [[Inner Isshin|🍶 Inner Isshin]]
 - [[Folding Screen Monkeys|🙈 Folding Screen Monkeys]]
 - [[Divine Dragon|🐉 Divine Dragon]]
 
 ## 👹 Minibosses
 
-In the order an all-bosses run meets them.
-
 - [[Generals|🪖 Generals]]
 - [[Chained Ogre|👹 Chained Ogre]]
 - [[Enshin of Misen|🎯 Enshin of Misen]]
 - [[Drunkards|🍺 Drunkards]]
-- [[Bulls|🐂 Blazing Bull and Sakura Bull]]
+- [[Bulls|🐂 Blazing & Sakura Bull]]
 - [[Armored Warrior|🛡️ Armored Warrior]]
 - [[Long-arm Centipede|🐛 Long-arm Centipede]]
 - [[Ashina Elite|🗡️ Ashina Elite]]
