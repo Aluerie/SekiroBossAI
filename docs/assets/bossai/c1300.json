@@ -1,0 +1,226 @@
+{
+ "boss": "Mist Noble",
+ "chr": "c1300",
+ "scripts": {
+  "": "c1300/130000"
+ },
+ "acts": {
+  "A2": {
+   "n": "Arm flail",
+   "m": "a3004",
+   "cd": "15 s",
+   "d": "Walks to about 1.2 m, then swings his arms twice (1.13 s, 2.43 s)."
+  },
+  "A4": {
+   "n": "Falling flute stab",
+   "m": "a3009",
+   "cd": "8 s",
+   "d": "Walks to about 3.6 m (for up to 4.5 s), then falls forward and stabs with his flute at 2.90 s."
+  },
+  "A5": {
+   "n": "a3014 → a3015 ×3",
+   "m": "a3014 → a3015 → a3015 → a3015",
+   "d": "Walks to about 7.7 m, then a3014 and three a3015, with no hit. They hold 5026, so while they run his next pick is A5 again; walking up to him meanwhile starts the crawling bites."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A27": {
+   "n": "Keep his distance",
+   "m": "walk",
+   "mv": 1,
+   "d": "Moves to where he can look at you, circles you for 3 s and, 60% of the time, waits 3–5 s. Coming within 1.2 m of him meanwhile starts the arm flail."
+  },
+  "a3004": {
+   "n": "Arm flail",
+   "m": "a3004",
+   "d": "Swings his arms twice (1.13 s, 2.43 s)."
+  },
+  "a3016": {
+   "n": "Crawling bites",
+   "m": "a3016",
+   "d": "Crawls at you and bites twice (1.37 s, 3.17 s)."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "In a3014 / a3015 (5026)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead or resurrecting?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The shared reaction: waits or turns while you are dead"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Given a crowd role by his team?",
+     "kids": [
+      [
+       "a spectator",
+       {
+        "note": "Backs off and watches"
+       }
+      ],
+      [
+       "a surrounder",
+       {
+        "note": "Surrounds you with the others"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "No path to you?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "How far are you?",
+     "kids": [
+      [
+       "≥ 10 m",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 100
+         },
+         {
+          "a": "A27",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "6–10 m",
+       {
+        "pick": [
+         {
+          "a": "A4",
+          "w": 200
+         },
+         {
+          "a": "A5",
+          "w": 200
+         },
+         {
+          "a": "A27",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 100
+         },
+         {
+          "a": "A4",
+          "w": 200
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "During A5, you come within 3.7–5.2 m in front of him?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3016"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "While he keeps his distance (A27), you come within 1.2 m?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3004"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

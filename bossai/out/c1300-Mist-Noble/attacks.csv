@@ -1,0 +1,15 @@
+judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflectable,on_deflect,grab,hits,speffects,note
+100,213000100,bullet,c1300: Japanese style Innsmouth _ sucks life,c1300:和風インスマス_生気を吸う,,,,,,,,,,,missing AtkParam row: never hits
+101,213000101,bullet,c1300: Japanese-style Innsmouth _ Bring back life,c1300:和風インスマス_生気を戻す,,,,,,,,,,,missing AtkParam row: never hits
+102,213000102,bullet,c1300: Japanese style Innsmouth_dummy bullet_for changing PC appearance,c1300:和風インスマス_ダミー弾丸_PC外見変更用,,,,,,,,,,,missing AtkParam row: never hits
+110,213000110,attack,c1300: Japanese style Innsmouth _ swing your arms around,c1300:和風インスマス_腕を振り回す,32,12,1,Light Hit,yes,yes,flinch only,,player,,
+120,213000120,bullet,c1300: Call Japanese Innsmouth_Genpei Samurai,c1300:和風インスマス_源平武者を呼ぶ,0,0,0,Neutral,no,no,,,player,,
+130,213000130,attack,c1300: Japanese style Innsmouth _ fallen whistle stab,c1300:和風インスマス_倒れ込み笛突き刺し,80,18,1,Slash,yes,yes,flinch only,,player,,
+140,213000140,attack,c1300: Japanese style Innsmouth_Crawling bite 1,c1300:和風インスマス_這いずり噛み付き1,32,12,1,Slash,yes,yes,flinch only,,player,,
+141,213000141,attack,c1300: Japanese style Innsmouth_Crawling bite 2,c1300:和風インスマス_這いずり噛み付き2,32,12,1,Slash,yes,yes,flinch only,,player,,
+200,213000200,bullet,c1300: Japanese style Innsmouth _ sucks life,c1300:和風インスマス_生気を吸う,0,0,0,Neutral,no,no,,,player,,
+800,213000800,attack,c1300: Japanese style Innsmouth _ leaning throw _ move _ start,c1300:和風インスマス_のしかかり投げ_移動_始動,16,12,2,Light Hit,no,no,flinch only,grab start,player,,
+801,213000801,attack,c1300: Japanese-style Innsmouth _,c1300:和風インスマス_のしかかり投げ,96,18,0,Light Hit,yes,yes,,grab hit,player,,
+900,213000900,bullet,c1300: Japanese-style Innsmouth_Returns vitality upon death,c1300:和風インスマス_死亡時に生気を返す,0,0,0,Neutral,no,no,,,player,,
+980,213000980,bullet,Japanese Innsmouth_Dummy Bullet_Dangerous Attack Prediction_Looking Throw_Move,和風インスマス_ダミー弾丸_危険な攻撃予兆_のしかかり投げ_移動,0,0,0,Neutral,no,no,,,player,,perilous warning
+981,213000981,bullet,Japanese Innsmouth_Dummy Bullet_Dangerous Attack Prediction_Initial Throw_On the spot,和風インスマス_ダミー弾丸_危険な攻撃予兆_のしかかり投げ_その場,0,0,0,Neutral,no,no,,,player,,perilous warning
