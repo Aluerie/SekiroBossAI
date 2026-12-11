@@ -29,6 +29,7 @@ theme:
   name: material
   custom_dir: website/overrides  # page banners
   language: en
+  favicon: assets/favicon.svg  # Fluent emoji 💃 (microsoft/fluentui-emoji, MIT)
   palette:
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
