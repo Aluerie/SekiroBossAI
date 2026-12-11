@@ -46,11 +46,24 @@ uv run python -m clips cut c5080
 This cuts every logged move that has a recording into `D:\recordings\clips\c5080-Gyoubu-Oniwa\`:
 
 - `A37\`, `K36\`: one clip per take of a card, from its first animation to the end of its last one (`a3082 → a3083 → a3084`), plus its recovery. A second script's acts (`SA12`, `SK5`) and a partner's (`BA12`) need the chart's `prefixes` rules (see `bossai/README.md`); without them they'd be filed under the `A`/`K` card with the same number.
+- `card_a3046\`, `card_back\`: one clip per take of a card that isn't an act: an interrupt or reaction named by its animation (`a3046`), or a move named by a word (`back`, `defl`). It starts at the card's first animation (any of them, for `a3101 / a3100`) and goes on through its later ones. Its act number doesn't matter: interrupts cut into whatever act he was in. Cards that show no animation (`none`, `circle`) get no clip.
 - `a3082\`: one clip per take of a single animation, for timing.
 
 Each clip has a `.webp` still next to it. `takes.json` lists every take ever cut, so a clip you delete stays deleted (`--redo` cuts everything again).
 
 Then it updates `picks.json`, the take each card uses. A card with no take yet gets its best one: not interrupted by a stagger, not cut off, showing the most of the card's animations, newest first. A card that already has a take keeps it, so recording again never changes clips you were happy with.
+
+## 📋 What's left to record
+
+```
+uv run python -m clips status
+```
+
+```
+uv run python -m clips status c5080
+```
+
+`status` shows, for every chart, how many of its cards have a clip on the website (and how many have a take picked but not published). Name a boss, or add `--details`, to list what is missing: the numbers to type into SekiroTool's **Force Act** and **Force Kengeki Act**, by script (`SA cards, script c5400/540010: Force Act 2 4` means forcing those numbers while that script runs: on the Sword Saint's spear bars), then the cards that can't be forced (interrupts and reactions), to provoke by hand.
 
 ## 🔁 Updating some clips
 

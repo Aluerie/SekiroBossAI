@@ -1,4 +1,4 @@
-"""Publish the picked act clips: encode them for the web into the SekiroClips repo, and tell the website about them.
+"""Publish the picked card clips: encode them for the web into the SekiroClips repo, and tell the website about them.
 
 The repo keeps no history of clips: each push replaces its one commit, so re-encoding never makes it grow.
 """
@@ -8,7 +8,7 @@ import shutil
 import subprocess
 from pathlib import Path
 
-from clips.cut import CHARTS, CLIPS, ffmpeg, save_json
+from clips.cut import CHARTS, CLIPS, card_key, ffmpeg, save_json
 from gamedata.names import chr_folder
 from gamedata.paths import CLIPS_REPO
 
@@ -30,7 +30,7 @@ COMMIT = "🎞️ Publish clips\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anth
 
 
 def publish(chr_id):
-    """Encode each act card's picked take into CLIPS_REPO/c5080-Gyoubu-Oniwa/ and write
+    """Encode each card's picked take into CLIPS_REPO/c5080-Gyoubu-Oniwa/ and write
     docs/assets/bossai/c5080.clips.json. Clips already encoded for the same take are kept; files of takes no longer
     picked are removed."""
     picks = json.loads((CLIPS / chr_folder(chr_id) / "picks.json").read_text(encoding="utf-8"))
@@ -38,8 +38,9 @@ def publish(chr_id):
     out.mkdir(parents=True, exist_ok=True)
     media = {"base": f"{out.name}/", "clips": {}}
     encoded = 0
-    for key, name in picks.items():
-        if key.startswith("a"):  # animation takes are for timing, not for the cards
+    for pick_key, name in picks.items():
+        key = card_key(pick_key)  # A37, or a3046 for card_a3046
+        if key is None:  # animation takes are for timing, not for the cards
             continue
         src = CLIPS / chr_folder(chr_id) / name
         stem = f"{key}-{Path(name).stem}"  # the take's time in the name: a new pick never hits a stale cache

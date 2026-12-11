@@ -1,7 +1,9 @@
-"""Cut the recordings into clips, using SekiroTool's animation logs. Two kinds, each with a still frame:
+"""Cut the recordings into clips, using SekiroTool's animation logs. Three kinds, each with a still frame:
 
 - one per animation (a3082), for timing;
-- one per act as the chart's cards show it (A37: a3082 → a3083 → a3084), for the cards.
+- one per act as the chart's cards show it (A37: a3082 → a3083 → a3084), for the cards;
+- one per card that isn't an act (an interrupt or reaction such as a3046, or "back" for a backstep), from its
+  first animation on, for the cards too. These go in card_a3046\\, apart from a3046\\'s timing clips.
 """
 
 import csv
@@ -18,8 +20,11 @@ from gamedata.paths import ANIMATION_LOGS, CLIPS, RECORDINGS
 CHARTS = Path(__file__).parent.parent / "docs" / "assets" / "bossai"
 BEFORE = 0.25  # seconds before a take starts
 # Seconds after it ends: act clips show the move off on the cards, so they keep its recovery and follow-through.
-AFTER = {"animation": 0.8, "act": 1.2}
-LONGEST = {"animation": 6.0, "act": 10.0}  # a take still going after this long is cut off here
+AFTER = {"animation": 0.8, "act": 1.2, "card": 1.2}
+LONGEST = {"animation": 6.0, "act": 10.0, "card": 10.0}  # a take still going after this long is cut off here
+ACT_KEY = re.compile(r"[SBL]?[AK]\d+")  # an act card: A37, K36, SA12, BK3
+ANIMATION = re.compile(r"a(?:(\d{3})_)?(\d{4,5})")  # a3082, a100_3082
+CARD_TAKE = "card_"  # folder and pick prefix of a take for a card that isn't an act: card_a3046
 
 
 @dataclass
@@ -56,6 +61,10 @@ class Row:
         return 8000 <= self.number < 9000
 
     @property
+    def label(self):
+        return animation_label(self.animation)
+
+    @property
     def is_layer(self):
         """a9000-a9999 (turning towards you, steps, idle) play on top of a move and start while it is still going,
         so they neither end a move nor start one."""
@@ -64,9 +73,9 @@ class Row:
 
 @dataclass
 class Take:
-    kind: str  # "animation" or "act"
+    kind: str  # "animation", "act" or "card"
     chr_id: str
-    key: str  # folder name: a3082, a100_3082, A37 or K36
+    key: str  # folder name: a3082, a100_3082, A37, K36 or card_a3046
     start_ms: float
     end_ms: float  # when the next move started
     act: int
@@ -105,7 +114,46 @@ def chart_cards(chart):
     without one."""
     if chart is None:
         return None
-    return {key: [int(n) for n in re.findall(r"a(?:\d{3}_)?(\d{4,5})", act["m"])] for key, act in chart["acts"].items()}
+    return {key: [int(n) for _, n in ANIMATION.findall(act["m"])] for key, act in chart["acts"].items()}
+
+
+@dataclass
+class OtherCard:
+    """A chart card that isn't an act but shows animations: an interrupt or reaction (a3046, a100_3012), or a move
+    like "back" (a5201)."""
+
+    labels: list[str]  # its animations in order: a3090, a3021
+    grouped: bool  # match animations by group too (a100_3018 is not a3018)
+    either: bool  # the animations are alternatives (a3101 / a3100), any of which starts the move
+
+
+def other_cards(chart):
+    """{card key: OtherCard} for the chart's cards that aren't acts. A label without a group takes the key's group
+    (the Headless Ape's a100_3018 card writes its animation a3018), and matches any group when the key is a name."""
+    out = {}
+    for key, act in (chart or {}).get("acts", {}).items():
+        if ACT_KEY.fullmatch(key):
+            continue
+        own = ANIMATION.fullmatch(key)
+        group = own[1] if own and own[1] else None
+        found = ANIMATION.findall(act["m"])
+        labels = [f"a{g or group}_{n}" if (g or group) else f"a{n}" for g, n in found]
+        if labels:
+            grouped = group is not None or any(g for g, _ in found)
+            out[key] = OtherCard(list(dict.fromkeys(labels)), grouped, " / " in act["m"])
+    return out
+
+
+def card_key(pick_key):
+    """The chart card a pick is for: A37 for A37, a3046 for card_a3046; None for an animation's timing take."""
+    if pick_key.startswith(CARD_TAKE):
+        return pick_key.removeprefix(CARD_TAKE)
+    return pick_key if ACT_KEY.fullmatch(pick_key) else None
+
+
+def same_animation(row, label, grouped):
+    """Whether the row plays the animation: by group and number, or by number alone for a card without groups."""
+    return row.label == label if grouped else f"a{row.number}" == label
 
 
 def prefix(row, chart):
@@ -186,13 +234,49 @@ def act_takes(rows, cards):
         yield current
 
 
+def card_takes(rows, others):
+    """Every play of a card that isn't an act, from its first animation (any of them, for alternatives) while the
+    next ones are the card's later animations. Its act number doesn't matter: interrupts cut into whatever act the
+    boss was in, and SekiroTool can't force them."""
+    moves = [r for r in rows if not r.is_layer or r.new_target]
+    for i, row in enumerate(moves):
+        if row.new_target:  # caught mid-animation
+            continue
+        for key, card in others[row.chr_id].items():
+            starts = card.labels if card.either else card.labels[:1]
+            if not any(same_animation(row, label, card.grouped) for label in starts):
+                continue
+            seen, place, nxt = [row.number], 0, None
+            if not card.either:
+                for later in moves[i + 1 :]:
+                    if later.npc != row.npc or later.new_target:
+                        break
+                    step = next(
+                        (j for j, label in enumerate(card.labels) if same_animation(later, label, card.grouped)), -1
+                    )
+                    if step <= place:  # not one of the card's later animations: the move is over
+                        nxt = later
+                        break
+                    seen.append(later.number)
+                    place = step
+            else:  # one of the alternatives is the whole move
+                after = moves[i + 1] if i + 1 < len(moves) else None
+                nxt = after if after and after.npc == row.npc and not after.new_target else None
+            take = Take("card", row.chr_id, CARD_TAKE + key, row.t, 0, row.act, seen)
+            take.end_ms = nxt.t if nxt else row.t + LONGEST["card"] * 1000
+            ended_early = not card.either and place < len(card.labels) - 1
+            take.interrupted = nxt is not None and nxt.is_reaction and ended_early
+            yield take
+
+
 def all_takes():
     rows = read_logs()
     charts = {chr_id: read_chart(chr_id) for chr_id in {r.chr_id for r in rows}}
     cards = {chr_id: chart_cards(chart) for chr_id, chart in charts.items()}
+    others = {chr_id: other_cards(chart) for chr_id, chart in charts.items()}
     for row in rows:
         row.prefix = prefix(row, charts[row.chr_id])
-    for take in [*animation_takes(rows, cards), *act_takes(rows, cards)]:
+    for take in [*animation_takes(rows, cards), *act_takes(rows, cards), *card_takes(rows, others)]:
         limit = take.start_ms + LONGEST[take.kind] * 1000
         take.capped = take.end_ms >= limit
         take.end_ms = min(take.end_ms, limit)
@@ -259,7 +343,7 @@ def cut(chr_filter=None, redo=False):
     Without chr_filter, only enemies with a chart are cut: a playthrough's log has every enemy ever locked on."""
     videos = recordings()
     ledgers = {}
-    made, skipped = {"animation": 0, "act": 0}, 0
+    made, skipped = {"animation": 0, "act": 0, "card": 0}, 0
     no_chart = set()
     for take in all_takes():
         if chr_filter and take.chr_id != chr_filter:
@@ -273,7 +357,7 @@ def cut(chr_filter=None, redo=False):
             continue
         ledger = ledgers.setdefault(take.chr_id, load_ledger(take.chr_id))
         stamp = datetime.fromtimestamp(take.start_ms / 1000).strftime("%Y%m%d-%H%M%S-%f")[:-3]
-        name = f"{take.key}/" + (f"{stamp}_act{take.act:02d}.mp4" if take.kind == "animation" else f"{stamp}.mp4")
+        name = f"{take.key}/" + (f"{stamp}_act{take.act:02d}.mp4" if take.kind != "act" else f"{stamp}.mp4")
         clip = CLIPS / chr_folder(take.chr_id) / name
         known = name in ledger or clip.exists()  # clips cut before the ledger existed count as known too
         ledger[name] = asdict(take)
@@ -286,7 +370,10 @@ def cut(chr_filter=None, redo=False):
     for chr_id, ledger in ledgers.items():
         save_json(CLIPS / chr_folder(chr_id) / "takes.json", ledger)
         pick(chr_id)
-    print(f"Cut {made['animation']} animation clips and {made['act']} act clips into {CLIPS}.")
+    print(
+        f"Cut {made['animation']} animation clips, {made['act']} act clips and {made['card']} clips of other cards"
+        f" into {CLIPS}."
+    )
     if skipped:
         print(f"{skipped} logged takes had no recording.")
     if no_chart:
@@ -308,7 +395,9 @@ def pick(chr_id, keys=(), everything=False):
 
     A card keeps the take it has, so new recordings don't change picks already made. A card gets its best take
     when it has none yet, when its picked clip was deleted, when it is one of `keys` (A37, a3082), or when
-    `everything` is set."""
+    `everything` is set. A key names a card that isn't an act as on the chart (a3046) or as its folder
+    (card_a3046)."""
+    keys = {*keys, *(CARD_TAKE + k for k in keys)}
     folder = CLIPS / chr_folder(chr_id)
     old = json.loads((folder / "picks.json").read_text(encoding="utf-8")) if (folder / "picks.json").exists() else {}
     best = {}
@@ -322,7 +411,7 @@ def pick(chr_id, keys=(), everything=False):
         if picks[key] != old.get(key):
             changed.append(key)
     save_json(folder / "picks.json", picks)
-    acts = sum(1 for k in picks if not k.startswith("a"))
-    print(f"{chr_id}: {acts} acts and {len(picks) - acts} animations have a take.", end=" ")
+    cards = sum(1 for k in picks if card_key(k))
+    print(f"{chr_id}: {cards} cards and {len(picks) - cards} animations have a take.", end=" ")
     print(f"New picks: {', '.join(changed)}." if changed else "No pick changed.")
     return picks

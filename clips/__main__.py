@@ -5,19 +5,20 @@
   uv run python -m clips pick c5080 A37  give these cards their best take again (--all: every card)
   uv run python -m clips publish [c5080] encode newly picked act clips into the SekiroClips repo, for the website
   uv run python -m clips push            upload the SekiroClips repo (replaces its single commit)
+  uv run python -m clips status [c5080]  how many cards have a clip, and the acts to force for the rest
 
 Without a boss, cut, pick and publish go over every boss that has a chart, so one recording of a whole playthrough
 fills every boss it met. Before recording, tick "Log Animations" in SekiroTool's Target tab; it logs the last enemy
 locked on, and stays on through loading screens.
 
-Clips go to D:\\recordings\\clips\\<boss>\\<A37 or a3082>\\, one per take, with a still frame. Each card's take is
-listed in picks.json there. A card keeps its take until you delete that take's .mp4 (the next best is picked) or
-name the card in `pick`, so a new recording only fills cards that had none.
+Clips go to D:\\recordings\\clips\\<boss>\\<A37, card_a3046 or a3082>\\, one per take, with a still frame.
+Each card's take is listed in picks.json there. A card keeps its take until you delete that take's .mp4 (the next
+best is picked) or name the card in `pick`, so a new recording only fills cards that had none.
 """
 
 import click
 
-from clips import cut, publish, record
+from clips import cut, publish, record, status
 
 
 def boss_id(boss):
@@ -73,6 +74,14 @@ def publish_command(boss):
 def push_command():
     """Upload the SekiroClips repo."""
     publish.push()
+
+
+@main.command("status")
+@click.argument("boss", required=False)
+@click.option("--details", is_flag=True, help="List what is left to record for every boss.")
+def status_command(boss, details):
+    """Show how many cards have a clip. BOSS: also list the acts to force for the rest, e.g. c5080."""
+    status.status(boss_id(boss), details)
 
 
 if __name__ == "__main__":
