@@ -11,6 +11,15 @@ A boss's HP and posture in the game files are only a base. Three layers multiply
 
 Each enemy's NpcParam row names an area scaling SpEffect (`growthDopingSpEffectID`, the game's *growth doping*). Its last digit moves with story progress, in five steps the game names morning, midday, evening, night, and night with the Demon Bell. So the same fight is tougher later in the story.
 
+| Step | Starts |
+|---|---|
+| Morning | waking in the Dilapidated Temple, after the tutorial Genichiro |
+| Midday | after the first of Genichiro (castle roof), the Corrupted Monk, the Guardian Ape and the Folding Screen Monkeys; only the first two can come first without glitches |
+| Evening | after three of those four |
+| Night | entering Fountainhead Palace |
+
+(From the author's [Global Debuffs](https://aluerie.github.io/SekiroNotes/learning/theory-data/global-debuffs/) notes, which also cover what else each time of day changes.)
+
 The steps differ by area. Ashina Outskirts goes ×1, ×1.25, ×1.5, ×2 and ×3, so Gyoubu has 2552 HP on the first step and 3190 on the second. The endgame areas start high and change little: ×4.25, then ×4.5. A few fights have the offset off and never change: the tutorial Genichiro.
 
 **The Demon Bell** raises the step by one: Gyoubu at dawn has 2552 HP, and 3190 with the Bell, his second step. So a night fight with the Bell is the last step, which the game names "night with the Demon Bell".

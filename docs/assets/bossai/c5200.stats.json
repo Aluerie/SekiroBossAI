@@ -38,6 +38,8 @@
      "posture": null
     }
    ],
+   "defence": null,
+   "airborne": false,
    "parts": [],
    "steps": [
     {

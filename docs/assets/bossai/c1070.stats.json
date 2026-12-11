@@ -32,18 +32,20 @@
      "posture": 1.35
     },
     {
-     "kind": "Blunt",
-     "attacks": "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+     "kind": "Strike",
+     "attacks": "kicks, Praying Strikes, the Loaded Spear's cleave, Ceramic Shard, Sen Throw",
      "damage": 0.6,
      "posture": 0.6
     },
     {
-     "kind": "Loaded Axe",
+     "kind": "Axe Strike",
      "attacks": "the Loaded Axe and Fang and Blade's axe",
      "damage": 0.6,
      "posture": 0.6
     }
    ],
+   "defence": null,
+   "airborne": false,
    "parts": [],
    "steps": [
     {
@@ -715,18 +717,20 @@
      "posture": 1.35
     },
     {
-     "kind": "Blunt",
-     "attacks": "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+     "kind": "Strike",
+     "attacks": "kicks, Praying Strikes, the Loaded Spear's cleave, Ceramic Shard, Sen Throw",
      "damage": 0.6,
      "posture": 0.6
     },
     {
-     "kind": "Loaded Axe",
+     "kind": "Axe Strike",
      "attacks": "the Loaded Axe and Fang and Blade's axe",
      "damage": 0.6,
      "posture": 0.6
     }
    ],
+   "defence": null,
+   "airborne": false,
    "parts": [],
    "steps": [
     {
@@ -1017,13 +1021,13 @@
      "posture": 1.35
     },
     {
-     "kind": "Blunt",
-     "attacks": "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+     "kind": "Strike",
+     "attacks": "kicks, Praying Strikes, the Loaded Spear's cleave, Ceramic Shard, Sen Throw",
      "damage": 0.6,
      "posture": 0.6
     },
     {
-     "kind": "Loaded Axe",
+     "kind": "Axe Strike",
      "attacks": "the Loaded Axe and Fang and Blade's axe",
      "damage": 0.6,
      "posture": 0.6
@@ -1035,6 +1039,8 @@
      "posture": null
     }
    ],
+   "defence": null,
+   "airborne": false,
    "parts": [],
    "steps": [
     {
@@ -1325,18 +1331,20 @@
      "posture": 1.35
     },
     {
-     "kind": "Blunt",
-     "attacks": "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+     "kind": "Strike",
+     "attacks": "kicks, Praying Strikes, the Loaded Spear's cleave, Ceramic Shard, Sen Throw",
      "damage": 0.6,
      "posture": 0.6
     },
     {
-     "kind": "Loaded Axe",
+     "kind": "Axe Strike",
      "attacks": "the Loaded Axe and Fang and Blade's axe",
      "damage": 0.6,
      "posture": 0.6
     }
    ],
+   "defence": null,
+   "airborne": false,
    "parts": [],
    "steps": [
     {

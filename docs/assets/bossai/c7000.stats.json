@@ -26,13 +26,13 @@
    "poison": 100,
    "resist": [
     {
-     "kind": "Blunt",
-     "attacks": "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+     "kind": "Strike",
+     "attacks": "kicks, Praying Strikes, the Loaded Spear's cleave, Ceramic Shard, Sen Throw",
      "damage": 1.15,
      "posture": 1.15
     },
     {
-     "kind": "Loaded Axe",
+     "kind": "Axe Strike",
      "attacks": "the Loaded Axe and Fang and Blade's axe",
      "damage": 1.15,
      "posture": 1.15
@@ -44,6 +44,11 @@
      "posture": null
     }
    ],
+   "defence": {
+    "name": "Apparition Defence",
+    "rate": 0.67
+   },
+   "airborne": false,
    "parts": [],
    "steps": [
     {

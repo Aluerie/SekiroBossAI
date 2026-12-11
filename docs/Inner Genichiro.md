@@ -13,7 +13,7 @@ Inner Genichiro, the Reflection of Strength refight added in the 2020 update, is
 - He is fought on the castle rooftops (entity 1110890, then 1110891 for Tomoe). He has no NpcParam rows of his own: he uses the rooftop rows (71001000, then 71100000), and his event script (`m11_01_71_01.emevd`) swaps in his AI. So he plays the rooftop versions of every move: arrows and lightning on, no Mortal Blade.
 - That event script clears the NG+ scaling and sets the fight's own: SpEffects 7962–7965 (4.25–5.75× HP, 3.5–4.5× damage), stacked with one of 7966–7973 (1.5–1.75× HP, 1.165–1.3× damage). Which ones depends on flag 6911, the Bell Demon and flags 2310–2350.
 - After his two bars, Tomoe fades in for the last one, as on the rooftops.
-- His one new attack animation, the rising spin slash, deals dark damage only.
+- His one new attack animation, the rising spin slash, deals only [[Game Mechanics#🗡️ Damage types|guard-piercing]] damage: it hurts you through a block.
 
 ## 🗡️ First two bars (Genichiro)
 

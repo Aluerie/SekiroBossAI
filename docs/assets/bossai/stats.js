@@ -63,6 +63,14 @@
     return out.length ? `<div class="bs-res"><b>Hits on</b> ${out.join(" · ")}</div>` : "";
   }
 
+  // Starting SpEffects that change how he takes every hit: Apparition Defence, or always counting as airborne.
+  function special(f) {
+    const out = [];
+    if (f.defence) out.push(`<div class="bs-res"><b>${esc(f.defence.name)}</b> ×${f.defence.rate} damage and posture damage from your hits (not from deflects, nor a deathblow's damage). A sword hit with Divine Confetti lifts it for 0.3 s.</div>`);
+    if (f.airborne) out.push(`<div class="bs-res"><b>Always airborne</b>: takes what any enemy takes in the air, Projectile ×2 damage and ×8 posture damage, Shockwave ×1.5.</div>`);
+    return out.join("");
+  }
+
   function fight(f, label) {
     const steps = f.steps.length > 1
       ? `<div class="bs-steps" role="group" aria-label="Scaling step">${f.steps.map((s, i) => `<button type="button" data-i="${i}"${i ? "" : ' class="bs-on"'}>${esc(s.label)}</button>`).join("")}</div>`
@@ -73,7 +81,7 @@
     return `<div class="bs-fight"><div class="bs-head"><b>${esc(label)}</b>`
       + (f.area ? `<span title="The area scaling its NpcParam row uses: not always where he stands">scales as ${esc(f.area)}</span>` : "")
       + `</div><div class="bs-ctl">${steps}<label class="bs-charm"><input type="checkbox"> Charmless</label></div>`
-      + `<div class="bs-tw bs-main"></div><details class="bs-more"><summary>More</summary>${resist(f.resist)}${parts(f.parts)}<div class="bs-tw bs-sub"></div>`
+      + `<div class="bs-tw bs-main"></div><details class="bs-more"><summary>More</summary>${special(f)}${resist(f.resist)}${parts(f.parts)}<div class="bs-tw bs-sub"></div>`
       + `<p>${notes.join(" ")}</p></details></div>`;
   }
 

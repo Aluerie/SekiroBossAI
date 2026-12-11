@@ -25,34 +25,40 @@
      "posture": 0.75
     },
     {
-     "kind": "Blunt",
-     "attacks": "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+     "kind": "Strike",
+     "attacks": "kicks, Praying Strikes, the Loaded Spear's cleave, Ceramic Shard, Sen Throw",
      "damage": 0.0,
      "posture": 1.2
     },
     {
-     "kind": "Loaded Axe",
+     "kind": "Axe Strike",
      "attacks": "the Loaded Axe and Fang and Blade's axe",
      "damage": 0.0,
      "posture": 1.2
     },
     {
-     "kind": "Jump kick",
-     "attacks": "the jump kick",
+     "kind": "Stomp",
+     "attacks": "the jump kick, Senpou Leaping Kicks' downward kick",
      "damage": 0.0,
      "posture": 1.0
     },
     {
-     "kind": "Anti-air",
-     "attacks": "Dragon Flash, Projected Force",
+     "kind": "Shockwave",
+     "attacks": "Dragon Flash, Senpou Leaping Kicks' leap, Projected Force",
      "damage": 0.0,
      "posture": 1.0
     },
     {
-     "kind": "Shuriken",
+     "kind": "Projectile",
      "attacks": "the Loaded Shuriken, Gouging Top, Phantom Kunai",
      "damage": 0.0,
      "posture": 0.75
+    },
+    {
+     "kind": "No attribute",
+     "attacks": "the Phantom Kunai's butterflies, the upgraded Axe's and Mist Raven's explosions",
+     "damage": 0.0,
+     "posture": 1.0
     },
     {
      "kind": "Deathblow",
@@ -61,7 +67,7 @@
      "posture": 1.0
     },
     {
-     "kind": "Dark",
+     "kind": "Guard-piercing",
      "attacks": "combat arts spending Spirit Emblems (Ashina Cross, One Mind, Floating Passage, Spiral Cloud Passage, Sakura Dance, Dragon Flash, Whirlwind Slash, Shadowfall's aerial hits), Gouging Top, Lazulite Shuriken, Spiral Spear, Piercing Sabimaru, Projected Force",
      "damage": 0.0,
      "posture": null
@@ -85,6 +91,8 @@
      "posture": null
     }
    ],
+   "defence": null,
+   "airborne": false,
    "parts": [],
    "steps": [
     {

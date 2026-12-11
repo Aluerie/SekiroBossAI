@@ -26,7 +26,7 @@
    "poison": 25,
    "resist": [
     {
-     "kind": "Dark",
+     "kind": "Guard-piercing",
      "attacks": "combat arts spending Spirit Emblems (Ashina Cross, One Mind, Floating Passage, Spiral Cloud Passage, Sakura Dance, Dragon Flash, Whirlwind Slash, Shadowfall's aerial hits), Gouging Top, Lazulite Shuriken, Spiral Spear, Piercing Sabimaru, Projected Force",
      "damage": 0.6,
      "posture": null
@@ -36,8 +36,16 @@
      "attacks": "Flame Vent, Sparking Axe, Leaping Flame, Great Feather Mist Raven, burning",
      "damage": 0.6,
      "posture": null
+    },
+    {
+     "kind": "Lightning",
+     "attacks": "Lightning Reversal",
+     "damage": 0.5,
+     "posture": null
     }
    ],
+   "defence": null,
+   "airborne": false,
    "parts": [],
    "steps": [
     {

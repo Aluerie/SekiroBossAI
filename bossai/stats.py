@@ -42,11 +42,12 @@ RATES = (
     ("postureAttack", "staminaAttackRate", "StaminaAttackRate"),
 )
 CYCLES = range(8)  # NG, NG+1 ... NG+7
-# What a boss takes from each kind of the player's attacks: (label, the attacks, damage field, posture field). The
-# kind is the attack's AtkParam_Pc atkAttribute (posture: staminaPhysicsAttribute); the elements are its atkMag/
-# atkFire/atkThun/atkDarkCorrection on the weapon's attackBase. Combat arts spending Spirit Emblems deal dark damage
-# instead of physical (Ashina Cross: dark 200/400, physical 133/267 with no emblems). Left out: the Loaded Spear's
-# pulls (attribute B: no damage, and thrust for posture).
+# What a boss takes from each kind of the player's attacks: (label, the attacks, damage field, posture field), named
+# as in the author's SekiroNotes. The kind is the attack's AtkParam_Pc atkAttribute (posture: staminaPhysicsAttribute);
+# the elements are its atkMag/atkFire/atkThun/atkDarkCorrection on the weapon's attackBase. Guard-piercing is the
+# files' "dark", which the game's loading screens call a Piercing Attack: it damages through a guard. Combat arts
+# spending Spirit Emblems deal it instead of physical damage (Ashina Cross: 200/400, physical 133/267 with no
+# emblems). Left out: the Loaded Spear's pulls (attribute B: no damage, and thrust for posture).
 KINDS = (
     ("Slash", "Kusabimaru's swings and most combat arts", "slashDamageCutRate", "slashStaminaDmgRate"),
     (
@@ -56,23 +57,39 @@ KINDS = (
         "thrustStaminaDmgRate",
     ),
     (
-        "Blunt",
-        "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+        "Strike",
+        "kicks, Praying Strikes, the Loaded Spear's cleave, Ceramic Shard, Sen Throw",
         "lightHitDamageCutRate",
         "lightHitStaminaDmgRate",
     ),
-    ("Loaded Axe", "the Loaded Axe and Fang and Blade's axe", "heavyHitDamageRate", "heavyHitStaminaDmgRate"),
-    ("Jump kick", "the jump kick", "antiGroundDamageRate", "antiGroundStaminaDmgRate"),
-    ("Anti-air", "Dragon Flash, Projected Force", "antiAirDamageRate", "antiAirStaminaDmgRate"),
-    ("Shuriken", "the Loaded Shuriken, Gouging Top, Phantom Kunai", "lightShootDamageRate", "lightShootStaminaDmgRate"),
+    ("Axe Strike", "the Loaded Axe and Fang and Blade's axe", "heavyHitDamageRate", "heavyHitStaminaDmgRate"),
+    ("Stomp", "the jump kick, Senpou Leaping Kicks' downward kick", "antiGroundDamageRate", "antiGroundStaminaDmgRate"),
+    (
+        "Shockwave",
+        "Dragon Flash, Senpou Leaping Kicks' leap, Projected Force",
+        "antiAirDamageRate",
+        "antiAirStaminaDmgRate",
+    ),
+    (
+        "Projectile",
+        "the Loaded Shuriken, Gouging Top, Phantom Kunai",
+        "lightShootDamageRate",
+        "lightShootStaminaDmgRate",
+    ),
+    (
+        "No attribute",
+        "the Phantom Kunai's butterflies, the upgraded Axe's and Mist Raven's explosions",
+        "neutralDamageCutRate",
+        "neutralStaminaDmgRate",
+    ),
     # Firecrackers do no damage, and posture damage (15) only to beasts.
     ("Firecracker", "the Loaded Firecracker, on a beast", None, "attriAStaminaDmgRate"),
     ("Deathblow", "deathblow damage", "ninsatsuDamageRate", "ninsatuStaminaDmgRate"),
     (
-        "Dark",
-        "combat arts spending Spirit Emblems (Ashina Cross, One Mind, Floating Passage, Spiral Cloud Passage, "
-        "Sakura Dance, Dragon Flash, Whirlwind Slash, Shadowfall's aerial hits), Gouging Top, Lazulite Shuriken, "
-        "Spiral Spear, Piercing Sabimaru, Projected Force",
+        "Guard-piercing",
+        "combat arts spending Spirit Emblems (Ashina Cross, One Mind, Floating Passage, Spiral Cloud "
+        "Passage, Sakura Dance, Dragon Flash, Whirlwind Slash, Shadowfall's aerial hits), Gouging Top, Lazulite "
+        "Shuriken, Spiral Spear, Piercing Sabimaru, Projected Force",
         "darkDamageCutRate",
         None,
     ),
@@ -86,6 +103,10 @@ KINDS = (
     ("Fire", "Flame Vent, Sparking Axe, Leaping Flame, Great Feather Mist Raven, burning", "fireDamageCutRate", None),
     ("Lightning", "Lightning Reversal", "thunderDamageCutRate", None),
 )
+# Every enemy takes these while airborne (SpEffect 400240): an NpcParam row with the same rates always counts as such.
+AIRBORNE = 400240
+# Starting SpEffects that cut every kind of damage alike, by their name on the website.
+DEFENCES = {230640: "Apparition Defence", 230641: "Apparition Defence", 230642: "Apparition Defence"}
 # What the NPC part groups of a model are (gamedata.hkxpwv), for the groups NpcParam gives a multiplier.
 PARTS = {
     "c5080": {
@@ -195,6 +216,7 @@ def stats(chr_num):
                 values["poise"] = [floor(r["superArmorDurability"] / x) for x in sa]
                 step["charmless" if charmless else "normal"] = values
             steps.append(step)
+        kinds, defence, airborne = resistances(r, effects)
         fight = {
             "row": row,
             "name": name,
@@ -206,7 +228,9 @@ def stats(chr_num):
             "regen": r["staminaRecoverBaseVel"],
             "regenSteps": regen_steps(r, effects),
             "poison": r["resist_poison"],
-            "resist": resistances(r),
+            "resist": kinds,
+            "defence": defence,
+            "airborne": airborne,
             "parts": body_parts(f"c{chr_num:04d}", r),
             "steps": steps,
         }
@@ -228,17 +252,61 @@ def body_parts(chr_name, r):
     return out
 
 
-def resistances(r):
-    """The kinds of attack this NpcParam row takes more or less than normal from: label, attacks, damage, posture."""
+def sp_field(field, columns):
+    """The SpEffectParam field that scales the same thing as an NpcParam damage or posture field, or None."""
+    for f in (
+        field,
+        "def" + field[0].upper() + field[1:],
+        "def" + field[0].upper() + field[1:].replace("DamageRate", "DmgRate"),
+    ):
+        if f in columns:
+            return f
+    return None
+
+
+def resistances(r, effects):
+    """What this NpcParam row takes more or less than normal from, with its starting SpEffects.
+
+    Returns (kinds: [{kind, attacks, damage, posture}], defence: {name, rate} or None, airborne: bool). A starting
+    SpEffect cutting all kinds alike is the defence (Apparition Defence); the others multiply into the kinds (the
+    Sword Saint's lightning x0.25).
+    """
+    columns = next(iter(effects.values())).keys()
+    start = [s for s in (r[f"spEffectID{i}"] for i in range(32)) if s > 0 and s in effects]
+    defence = None
+    rates = {}  # NpcParam field -> multiplier
+    for _, _, dmg, stam in KINDS:
+        for f in (dmg, stam):
+            if f:
+                rates[f] = r[f]
+    for s in start:
+        own = {f: effects[s][sf] for f in rates if (sf := sp_field(f, columns))}
+        # Deathblow damage stays whole: the defence doesn't save him from a deathblow.
+        cut = {round(x, 3) for f, x in own.items() if f != "ninsatsuDamageRate"}
+        if len(cut) == 1 and abs(next(iter(cut)) - 1) > 1e-6:
+            defence = {
+                "name": DEFENCES.get(s, names("SpEffectParam").get(s, str(s))),
+                "rate": round(next(iter(own.values())), 3),
+            }
+            continue
+        for f, x in own.items():
+            rates[f] *= x
+    air = effects[AIRBORNE]
+    airborne = all(
+        abs(rates[f] - air[sp_field(f, columns)]) < 1e-6
+        for f in ("lightShootDamageRate", "lightShootStaminaDmgRate", "antiAirDamageRate", "antiAirStaminaDmgRate")
+    )
     out = []
     for label, attacks, dmg, stam in KINDS:
-        d = round(r[dmg], 3) if dmg else None
-        p = round(r[stam], 3) if stam else None
+        if airborne and label in ("Projectile", "Shockwave"):
+            continue
+        d = round(rates[dmg], 3) if dmg else None
+        p = round(rates[stam], 3) if stam else None
         if label == "Firecracker" and p == 0:
             p = None  # zero on almost every row: only beasts take firecracker posture damage at all
         if any(x is not None and abs(x - 1) > 1e-6 for x in (d, p)):
             out.append({"kind": label, "attacks": attacks, "damage": d, "posture": p})
-    return out
+    return out, defence, airborne
 
 
 def page_models():

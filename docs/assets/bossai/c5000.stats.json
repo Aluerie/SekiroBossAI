@@ -38,6 +38,8 @@
      "posture": null
     }
    ],
+   "defence": null,
+   "airborne": false,
    "parts": [],
    "steps": [
     {
@@ -702,6 +704,8 @@
    ],
    "poison": 200,
    "resist": [],
+   "defence": null,
+   "airborne": false,
    "parts": [],
    "steps": [
     {

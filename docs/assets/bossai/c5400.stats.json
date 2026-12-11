@@ -24,7 +24,16 @@
     ]
    ],
    "poison": 200,
-   "resist": [],
+   "resist": [
+    {
+     "kind": "Lightning",
+     "attacks": "Lightning Reversal",
+     "damage": 0.25,
+     "posture": null
+    }
+   ],
+   "defence": null,
+   "airborne": false,
    "parts": [],
    "steps": [
     {

@@ -25,6 +25,8 @@
    ],
    "poison": 150,
    "resist": [],
+   "defence": null,
+   "airborne": false,
    "parts": [],
    "steps": [
     {
@@ -689,6 +691,8 @@
    ],
    "poison": 150,
    "resist": [],
+   "defence": null,
+   "airborne": false,
    "parts": [],
    "steps": [
     {
