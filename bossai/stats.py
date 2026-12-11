@@ -5,14 +5,14 @@ Writes docs/assets/bossai/cXXXX.stats.json for the models given, or for every mo
 (<div class="bossai-stats" data-chr="c1370 c1380">). The page's script draws the table; "📈 Scaling" on the website
 explains the numbers.
 
-How the game scales an enemy (checked against published NG+7 and XP numbers, see docs/Scaling.md):
+How the game scales an enemy (see docs/Scaling.md for what has been checked in game):
 
 - NpcParam growthDopingSpEffectID is the area scaling: a SpEffect whose rates multiply HP, posture, attack and so on.
-  With isDopingProgressOffset set, its last digit moves with story progress (0 morning, 1 midday, 2 evening,
-  3 night) and the Demon Bell makes it 4.
+  With isDopingProgressOffset set, its last digit moves with story progress (the names say 0 morning, 1 midday,
+  2 evening, 3 night, 4 night with the Demon Bell). Charmless uses the series 700 higher (7010 -> 7710).
 - On NG+ the row's GameClearSpEffectID (same digit) multiplies on top, and so does ClearCountCorrectParam row N
-  (N = NG+N; Charmless: 100 + N).
-- Charmless also adds HardModeSpEffectID.
+  (N = NG+N; Charmless: 100 + N). That row's SuperArmorDamageRate scales poise damage taken, so poise is divided by it.
+- Charmless also adds HardModeSpEffectID (for bosses: XP only).
 """
 
 import json
@@ -45,8 +45,9 @@ CYCLES = range(8)  # NG, NG+1 ... NG+7
 def area_and_step(name):
     """("Ashina Outskirts", "Morning") from "Area Scaling - Ashina Outskirts (Morning)"."""
     name = re.sub(r"^Area Scaling - ", "", name or "")
-    if "Demon Bell" in name:
-        return re.sub(r"\s*\([^()]*Demon Bell\)$", "", name), "Demon Bell"
+    m = re.match(r"(.*) \(([^()]*Demon Bell)\)$", name)
+    if m:
+        return m.group(1), m.group(2).replace("Demon Bell", "Bell")
     m = re.match(r"(.*) \((" + "|".join(TIMES) + r")\)$", name)
     return (m.group(1), m.group(2)) if m else (name, "Normal")
 
@@ -111,11 +112,11 @@ def stats(chr_num):
             if growth > 0 and g is None:
                 continue  # no step for that time in this area
             label = area_and_step(sp_names.get(growth + d))[1] if growth > 0 else "Normal"
-            if d == 4:
-                label = "Demon Bell"
             step = {"label": label}
             for charmless in (False, True):
-                area_rates = rates(g, "sp")
+                # Charmless has its own area scaling, 700 higher: Gyoubu Charmless with the Bell measured 4083 HP,
+                # 2552 * 1.6 from 7711, where 7011 would be 1.25.
+                area_rates = rates(effects.get(growth + 700 + d, g) if charmless else g, "sp")
                 hard_rates = rates(effects.get(hard) if charmless and hard > 0 else None, "sp")
                 cycle_rates = rates(effects.get(clear + d) if clear > 0 else None, "sp")
 
@@ -128,6 +129,9 @@ def stats(chr_num):
                 # The game drops the fraction: Gyoubu's NG+7 HP is 16651 (2552 * 4.35 * 1.5 = 16651.8).
                 values = {w: [floor(b * mult(w, n)) for n in CYCLES] for w, b in bases.items()}
                 values |= {w: [round(mult(w, n), 3) for n in CYCLES] for w in ("attack", "postureAttack")}
+                # Poise (superArmorDurability) only scales on NG+, by the poise damage the cycle's row lets through.
+                sa = [cc[n + (100 if charmless else 0)]["SuperArmorDamageRate"] if n else 1 for n in CYCLES]
+                values["poise"] = [floor(r["superArmorDurability"] / x) for x in sa]
                 step["charmless" if charmless else "normal"] = values
             steps.append(step)
         taken = {

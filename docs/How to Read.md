@@ -31,4 +31,4 @@ A page usually has three charts: **picking a normal action** (each time his last
 
 ## 📊 Stats
 
-The stats table shows each fight's HP, posture and posture regeneration, and how they grow. Its buttons pick the time of day or the Demon Bell, the checkbox Charmless, and the columns go from a first playthrough (NG) to NG+7. [[Scaling]] explains where the numbers come from.
+Each fight's box shows its HP, posture, poise (also divided by an R1's poise damage) and damage multipliers, from a first playthrough (NG) to NG+7. Its buttons pick the story step (time of day, Demon Bell), the checkbox Charmless; **More** folds away posture regeneration and resistances. [[Scaling]] explains where the numbers come from.

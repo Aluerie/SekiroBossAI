@@ -5,15 +5,15 @@ hide:
 
 # 📈 Scaling: time of day, Demon Bell, Charmless and NG+
 
-A boss's HP and posture in the game files are only a base. Three layers multiply them, and the stats tables on the boss pages show the result. Damage, posture damage and posture regeneration scale the same way.
+A boss's HP and posture in the game files are only a base. Three layers multiply them, and the stats tables on the boss pages show the result. Damage, posture damage and posture regeneration scale the same way; poise only on NG+.
 
 ## 🌅 Area scaling
 
-Each enemy's NpcParam row names an area scaling SpEffect (`growthDopingSpEffectID`, the game's *growth doping*). Its last digit follows the story: 0 morning, 1 midday, 2 evening, 3 night, and **4 with the Demon Bell**. So the same fight is tougher later in the story, and the Bell moves every enemy to its strongest step.
+Each enemy's NpcParam row names an area scaling SpEffect (`growthDopingSpEffectID`, the game's *growth doping*). Its last digit moves with story progress, in five steps the game names morning, midday, evening, night, and night with the Demon Bell. So the same fight is tougher later in the story.
 
-The steps differ by area. Ashina Outskirts goes ×1, ×1.25, ×1.5, ×2 and ×3 with the Bell, so Gyoubu has 2552 HP in the morning and 7656 with the Bell. The endgame areas start high and the Bell adds little: ×4.25, ×4.5 with the Bell. A few fights have the offset off and never change: the tutorial Genichiro.
+The steps differ by area. Ashina Outskirts goes ×1, ×1.25, ×1.5, ×2 and ×3, so Gyoubu has 2552 HP on the first step and 3190 on the second. The endgame areas start high and change little: ×4.25, then ×4.5. A few fights have the offset off and never change: the tutorial Genichiro.
 
-Which steps a fight can really be fought at depends on the story: the table shows every step its area has.
+**The Demon Bell** raises the step, but by how much isn't settled. The step names suggest it adds one (night becomes "night with the Bell"): Gyoubu Charmless with the Bell measured 4083 HP, his Charmless second step, which fits a morning fight one step up. The stats tables show every step an area has, so pick the one that fits.
 
 ## 🔁 NG+
 
@@ -31,16 +31,15 @@ On NG+ two more layers multiply on top of the area step:
 
 NG+7 is the last step: later cycles stay there. The game drops the fraction of the result.
 
-**Checked:** Gyoubu at NG+7 has 2552 × 4.35 × 1.5 = 16,651 HP and 660 × 4.35 × 1.5 = 4,306 posture, and 16,747 HP at midday (2552 × 1.25 × 3.5 × 1.5), all as players have recorded. The XP these layers give matches too: Gyoubu's 15,000 on NG+, the Demon of Hatred's 18,750 on NG+ and 28,125 on NG+2. The Demon Bell steps follow the same files but haven't been checked in game yet.
+**Poise** doesn't take area or cycle scaling. Instead the row's `SuperArmorDamageRate` cuts the poise damage a boss takes, from ×0.95 on NG+2 to ×0.65 on NG+7 (Charmless: ×0.95 on NG+1 to ×0.6), so his poise is effectively divided by it: Gyoubu's 360 becomes 553 on NG+7. The tables also show it divided by an R1's poise damage, 40.
+
+**Checked:** Gyoubu at NG+7 has 2552 × 4.35 × 1.5 = 16,651 HP and 660 × 4.35 × 1.5 = 4,306 posture, and 16,747 HP on the second step (2552 × 1.25 × 3.5 × 1.5), all as players have recorded. The XP these layers give matches too: Gyoubu's 15,000 on NG+, the Demon of Hatred's 18,750 on NG+ and 28,125 on NG+2.
 
 ## 🪬 Charmless
 
-Giving back Kuro's Charm adds one more SpEffect (`HardModeSpEffectID`), by enemy rank:
+Without Kuro's Charm, a first playthrough uses its own area scaling, 700 higher in the SpEffect ids (Ashina Outskirts 7710 for 7010), with bigger steps: ×1.2, ×1.6, ×2, ×2.6 and ×4 HP in Ashina Outskirts, and more damage. **Checked:** Gyoubu Charmless with the Demon Bell measured 4083 HP, 1056 posture, 48/s regeneration and ×1.5 damage: exactly 7711's ×1.6 and ×1.5.
 
-- **Bosses**: only +20% XP. On a first playthrough a boss has the same HP and posture with or without the charm.
-- **Minibosses**: ×1.125 HP, posture and posture regeneration, and +20% XP.
-
-On NG+ the Charmless rows of the table above replace the normal ones. Charmless's effects on you, like damage through your guard, aren't part of these params.
+Charmless also adds a SpEffect by enemy rank (`HardModeSpEffectID`): +20% XP for bosses; minibosses also get ×1.125 HP, posture and regeneration. On NG+ the Charmless rows of the table above replace the normal ones; which area scaling Charmless NG+ starts from hasn't been checked. Charmless's effects on you, like damage through your guard, aren't part of these params.
 
 ## 🪞 Reflections
 

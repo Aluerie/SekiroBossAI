@@ -541,16 +541,23 @@ a[href*="fandom.com"] {
 
 /* Boss stats tables: drawn by assets/bossai/stats.js. */
 .bossai-stats { margin: 0.8em 0 1.6em; font-size: 0.75rem; }
-.bossai-stats .bs-charm { display: inline-flex; align-items: center; gap: 0.35em; font-weight: 700; cursor: pointer; }
+.bossai-stats .bs-ctl { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin: 0.4em 0 0.2em; }
+.bossai-stats .bs-charm { display: inline-flex; align-items: center; gap: 0.35em; font-size: 0.7rem; font-weight: 700; cursor: pointer; }
 .bossai-stats .bs-fight {
   margin-top: 0.8em; padding: 0.6em 0.9em; border-radius: 8px;
   border: 1.5px solid color-mix(in srgb, var(--md-default-fg-color) 15%, transparent);
 }
 .bossai-stats .bs-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.8em; font-size: 0.85rem; }
 .bossai-stats .bs-head span { color: var(--md-default-fg-color--light); font-size: 0.7rem; }
-.bossai-stats .bs-base { margin: 0.2em 0 0.4em; color: var(--md-default-fg-color--light); }
-.bossai-stats .bs-base b { color: var(--md-default-fg-color); }
-.bossai-stats .bs-steps { display: flex; flex-wrap: wrap; gap: 4px; margin: 0.3em 0; }
+.bossai-stats .bs-more { margin-top: 0.4em; color: var(--md-default-fg-color--light); }
+.bossai-stats .bs-more summary { cursor: pointer; font-size: 0.68rem; font-weight: 700; }
+.md-typeset .bossai-stats .bs-more p { margin: 0.3em 0 0; }
+/* Material draws every <details> as an admonition: a plain fold here. */
+.md-typeset .bossai-stats details.bs-more { border: 0; box-shadow: none; background: none; padding: 0; margin: 0.4em 0 0; font-size: inherit; }
+.md-typeset .bossai-stats details.bs-more > summary { padding: 0; margin: 0; background: none; border: 0; font-size: 0.68rem; }
+.md-typeset .bossai-stats details.bs-more > summary::before { display: none; }
+.md-typeset .bossai-stats details.bs-more > summary::after { position: static; display: inline-block; vertical-align: middle; margin-left: 0.2em; width: 0.9rem; height: 0.9rem; }
+.bossai-stats .bs-steps { display: flex; flex-wrap: wrap; gap: 4px; }
 .bossai-stats .bs-steps button {
   font: inherit; font-size: 0.65rem; font-weight: 700; color: inherit; cursor: pointer;
   padding: 1px 9px; border-radius: 999px; background: none;
