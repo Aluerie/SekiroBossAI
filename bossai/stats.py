@@ -114,21 +114,24 @@ def stats(chr_num):
             label = area_and_step(sp_names.get(growth + d))[1] if growth > 0 else "Normal"
             step = {"label": label}
             for charmless in (False, True):
-                # Charmless has its own area scaling, 700 higher: Gyoubu Charmless with the Bell measured 4083 HP,
-                # 2552 * 1.6 from 7711, where 7011 would be 1.25.
-                area_rates = rates(effects.get(growth + 700 + d, g) if charmless else g, "sp")
+                # A Charmless first playthrough has its own area scaling, 700 higher: Gyoubu Charmless at dawn has
+                # 3062 HP (2552 * 1.2 from 7710). Charmless NG+ goes back to the normal series: 13321 on NG+1 is
+                # 2552 * 4.35 * 1.2, from 7010.
+                area_rates = rates(g, "sp")
+                first_rates = rates(effects.get(growth + 700 + d, g) if charmless else g, "sp")
                 hard_rates = rates(effects.get(hard) if charmless and hard > 0 else None, "sp")
                 cycle_rates = rates(effects.get(clear + d) if clear > 0 else None, "sp")
 
-                def mult(what, n, charmless=charmless, a=area_rates, h=hard_rates, c=cycle_rates):
+                def mult(what, n, charmless=charmless, a=area_rates, f=first_rates, h=hard_rates, c=cycle_rates):
                     """NG+n's multiplier: area, Charmless, and on NG+ the cycle SpEffect and ClearCountCorrectParam."""
-                    m = a[what] * h[what]
-                    return m * c[what] * rates(cc.get(n + (100 if charmless else 0)), "cc")[what] if n else m
+                    if not n:
+                        return f[what] * h[what]
+                    return a[what] * h[what] * c[what] * rates(cc.get(n + (100 if charmless else 0)), "cc")[what]
 
                 bases = {"hp": r["hp"], "posture": r["stamina"], "regen": r["staminaRecoverBaseVel"]}
                 # The game drops the fraction: Gyoubu's NG+7 HP is 16651 (2552 * 4.35 * 1.5 = 16651.8).
                 values = {w: [floor(b * mult(w, n)) for n in CYCLES] for w, b in bases.items()}
-                values |= {w: [round(mult(w, n), 3) for n in CYCLES] for w in ("attack", "postureAttack")}
+                values |= {w: [round(mult(w, n) + 1e-9, 3) for n in CYCLES] for w in ("attack", "postureAttack")}
                 # Poise (superArmorDurability) only scales on NG+, by the poise damage the cycle's row lets through.
                 sa = [cc[n + (100 if charmless else 0)]["SuperArmorDamageRate"] if n else 1 for n in CYCLES]
                 values["poise"] = [floor(r["superArmorDurability"] / x) for x in sa]

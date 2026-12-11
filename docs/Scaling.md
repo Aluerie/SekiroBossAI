@@ -13,7 +13,7 @@ Each enemy's NpcParam row names an area scaling SpEffect (`growthDopingSpEffectI
 
 The steps differ by area. Ashina Outskirts goes ×1, ×1.25, ×1.5, ×2 and ×3, so Gyoubu has 2552 HP on the first step and 3190 on the second. The endgame areas start high and change little: ×4.25, then ×4.5. A few fights have the offset off and never change: the tutorial Genichiro.
 
-**The Demon Bell** raises the step, but by how much isn't settled. The step names suggest it adds one (night becomes "night with the Bell"): Gyoubu Charmless with the Bell measured 4083 HP, his Charmless second step, which fits a morning fight one step up. The stats tables show every step an area has, so pick the one that fits.
+**The Demon Bell** raises the step by one: Gyoubu at dawn has 2552 HP, and 3190 with the Bell, his second step. So a night fight with the Bell is the last step, which the game names "night with the Demon Bell".
 
 ## 🔁 NG+
 
@@ -39,8 +39,16 @@ NG+7 is the last step: later cycles stay there. The game drops the fraction of t
 
 Without Kuro's Charm, a first playthrough uses its own area scaling, 700 higher in the SpEffect ids (Ashina Outskirts 7710 for 7010), with bigger steps: ×1.2, ×1.6, ×2, ×2.6 and ×4 HP in Ashina Outskirts, and more damage. **Checked:** Gyoubu Charmless with the Demon Bell measured 4083 HP, 1056 posture, 48/s regeneration and ×1.5 damage: exactly 7711's ×1.6 and ×1.5.
 
-Charmless also adds a SpEffect by enemy rank (`HardModeSpEffectID`): +20% XP for bosses; minibosses also get ×1.125 HP, posture and regeneration. On NG+ the Charmless rows of the table above replace the normal ones; which area scaling Charmless NG+ starts from hasn't been checked. Charmless's effects on you, like damage through your guard, aren't part of these params.
+Charmless also adds a SpEffect by enemy rank (`HardModeSpEffectID`): +20% XP for bosses; minibosses also get ×1.125 HP, posture and regeneration. On NG+, Charmless goes back to the normal area scaling, and the Charmless rows of the table above replace the normal ones: Gyoubu Charmless on NG+1 has 2552 × 4.35 × 1.2 = 13,321 HP. Charmless's effects on you, like damage through your guard, aren't part of these params.
 
 ## 🪞 Reflections
 
-Reflection of Strength fights use their own NpcParam rows, with none of these scaling fields: Gyoubu's Reflection rows have the same HP and posture as his story fight but regenerate posture at 20/s, not 30/s. How Reflections scale isn't covered here, so the stats tables show the story fights only.
+Reflection of Strength fights don't use area or cycle scaling. Instead the map events give the boss two SpEffects of their own, picked by Demon Bell and Charmless, and a bigger second one in the Mortal Journey. Most bosses share one set:
+
+| | Normal | Bell | Charmless | Charmless + Bell |
+|---|---|---|---|---|
+| HP, posture (7950–7953) | ×3.5 | ×3.75 | ×4.4 | ×5 |
+| Reflection (7954–7957) | ×1.5 | ×1.65 | ×1.5 | ×1.65 |
+| Mortal Journey (7958–7961) | ×1.65 | ×1.75 | ×1.65 | ×1.75 |
+
+**Checked:** Gyoubu's Reflection has 2552 × 3.5 × 1.5 = 13,398 HP, and 22,330 in a Charmless Mortal Journey with the Bell (× 5 × 1.75). The Guardian Ape, the Demon of Hatred, Inner Genichiro, and the story's back-to-back fights (Emma and Isshin Ashina) have sets of their own, which the stats tables don't show yet.
