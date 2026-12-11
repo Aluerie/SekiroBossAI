@@ -303,6 +303,49 @@ def write_names(anims, rows, npcs, chr_id):
     path.write_bytes((json.dumps(out, indent=1, ensure_ascii=False) + "\n").encode("utf-8"))
 
 
+def hit_marks(a, jp, bullet):
+    """The letters the chart's hit strips read for one hitbox: r/l recoil right/left when deflected, f flinch only,
+    x can't be deflected, n can't be blocked, g grab, b a projectile fired; ! alone for the perilous warning."""
+    if bullet and "危険" in jp:
+        return "!"
+    marks = {1: "r", 2: "l", 11: "f"}.get(a["justDeflectedAction"], "")
+    marks += "x" if a["disableJustGuard_vsGuardAttribute0"] else ""
+    marks += "n" if a["disableGuard_vsGuardAttribute0"] else ""
+    marks += "g" if a["throwFlag"] else ""
+    return marks + ("b" if bullet else "")
+
+
+def write_hits(anims, rows, npcs, chr_id):
+    """docs/assets/bossai/cXXXX.hits.json: {animation label: [[start s, end s, marks], ...]}, when each hitbox is
+    out and what a deflect does to it, for the timing strips on the chart cards. The same hits as names.json, plus
+    the perilous warning (a dummy bullet whose name says 危険) as "!"."""
+    groups = judges_by_group(rows, npcs, lambda en, jp: jp)
+    out = {}
+    for aid, anim in sorted(anims.items()):
+        if not 3000 <= aid % 100000000 < 100000:
+            continue
+        # An animation that imports another's events (a3092 from a8603) has none of its own.
+        events = anim.events or (anims[anim.imported_from].events if anim.imported_from in anims else [])
+        by_judge = groups.get(aid // 1000000, groups[None])
+        hits = []
+        for e in events:
+            if e.type not in (1, 2):
+                continue
+            a, jp = by_judge.get(e.args.get("BehaviorJudgeID"), (None, ""))
+            if a is None:
+                continue
+            warning = e.type == 2 and "危険" in jp
+            hurts = a["atkPhys"] or any(a[k] for k in ELEMENTS)
+            if warning or (hurts and a["opposeTarget"]):
+                hits.append([round(e.start, 2), round(min(e.end, e.start + 5), 2), hit_marks(a, jp, e.type == 2)])
+        if hits:
+            out[anim_label(aid)] = hits
+    # One line per animation, so a change shows up as one line in a diff.
+    lines = [f" {json.dumps(k)}: {json.dumps(v, separators=(',', ':'))}" for k, v in out.items()]
+    path = CHARTS / f"{chr_id}.hits.json"
+    path.write_bytes(("{\n" + ",\n".join(lines) + "\n}\n").encode("utf-8"))
+
+
 def write_combos(combos, chr_id):
     """docs/assets/bossai/cXXXX.combos.json: {battle script id: {act function: {animation: check}}}, the range and
     angle checks that keep each act's combo going, for the chart cards (a chart's "scripts" says which script
@@ -515,6 +558,7 @@ def main(character, anim):
     write_attacks(rows, out)
     write_timeline(anims, rows, npcs, scripts_text, out)
     write_names(anims, rows, npcs, chr_id)
+    write_hits(anims, rows, npcs, chr_id)
     write_speffects(anims, scripts_text, npcs, out)
     write_events(npcs, {entity for _, entity, _, _ in placed} - {0}, out)
     runs = entity_thinks(placed)

@@ -12,10 +12,10 @@ Personal boss guides live in [SekiroNotes](https://github.com/Aluerie/SekiroNote
 | `bossai/` | Reads a boss's AI from the game files into `bossai/out/`. [`bossai/README.md`](bossai/README.md) explains the output and the charts |
 | `clips/` | Cuts boss move clips out of recordings for the chart cards. See [`clips/README.md`](clips/README.md) |
 | `docs/` | The Obsidian vault and the website content: one page per fight |
-| `docs/assets/bossai/` | Chart data (`cXXXX.json`) and the script that draws it (`bossai.js`) |
+| `docs/assets/bossai/` | Chart data (`cXXXX.json`, plus generated names, range checks, hit timings, stats and clips) and the script that draws it (`bossai.js`) |
 | `docs/.obsidian/snippets/sekiro.css` | Styles, shared by Obsidian and the website |
 | `mkdocs.yml` | Website settings |
-| `website/hooks/` | `obsidian.py` converts Obsidian syntax; `clips.py` serves local clips during `mkdocs serve` |
+| `website/hooks/` | `obsidian.py` converts Obsidian syntax; `bossai.py` puts the charts' moves in the search index; `clips.py` serves local clips during `mkdocs serve` |
 | `website/overrides/` | Theme override that draws page banners |
 | `TODO.md` | Open tasks |
 

@@ -95,6 +95,10 @@ Cards can play a clip of their move: [`clips/README.md`](../clips/README.md) exp
 
 Card text describes what the move looks like, not what the game files call it. Those names are one hover away instead: `python -m bossai` writes `docs/assets/bossai/cXXXX.names.json` (`{"a3007": "Thrust from the right position (右構えからの突き)"}`, every damaging hit of the animation), and any animation id on a card, in `m` or `d`, shows them on hover; a tap spells them out after the id. The English is the community's machine translation, so the Japanese comes along.
 
+Cards also draw their hits over time: `python -m bossai` writes `docs/assets/bossai/cXXXX.hits.json`, one line per animation: `"a3009": [[0.5,0.6,"!"],[1.53,1.77,"fn"]]`, each hitbox's start and end (seconds into the animation, from the TAE) and marks from its AtkParam row: `r`/`l` recoils right/left when deflected, `f` only flinches, `x` can't be deflected, `n` can't be blocked, `g` grab, `b` a projectile fired, and `!` alone for the perilous warning (the dummy bullet whose name says 危険). The same hits as `names.json`: damaging, aimed at you. Each animation of a card's `m` that has hits gets a strip, on one scale per card with a tick every second; an interrupt or a partner's card reads the file of the model its script belongs to (`scripts`). Animations chain at times the TAE doesn't fix, so the strips stay one per animation rather than one timeline for the combo.
+
+A card's id links to it: `gyoubu-oniwa/#A37` scrolls to that card and flashes it, so a guide can link to one move. The full charts' moves are also written into the page as a hidden list by `website/hooks/bossai.py`, so the site search finds a move by its name or description; that hook warns when a page's chart div names a missing `cXXXX.json` or chart.
+
 ## 📖 Reading the battle script
 
 `Goal.Activate` runs each time the previous action ends. It fills `probabilities[n]` (weights) and `acts[n] = self.ActNN`, then `Common_Battle_Activate` picks one by weight. Inside it:

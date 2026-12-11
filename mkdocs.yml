@@ -16,6 +16,7 @@ draft_docs: |
 hooks:
   - website/hooks/obsidian.py
   - website/hooks/clips.py
+  - website/hooks/bossai.py  # chart moves in the search index
 
 extra_css:
   - assets/sekiro.css

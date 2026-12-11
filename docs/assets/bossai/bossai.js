@@ -3,7 +3,7 @@
    assets/bossai/c5080.json and draws that chart. Notes written under the page's "My notes" heading,
    one ### heading per move whose text contains the move id (A37, K36, a3046), are moved into the
    matching cards. Add data-tldr for the chart at a glance: each roll as a row of chips with its share of the roll,
-   which jump to the full card when clicked. */
+   which jump to the full card when clicked. A card's id links to it: page/#A37 scrolls to that card and flashes it. */
 (() => {
   const BASE = new URL(".", document.currentScript.src).href;
   const cache = {};
@@ -79,6 +79,46 @@
     return (all && all[script] && all[script][fn]) || null;
   }
 
+  // The model whose script runs a card: the chart's "scripts" by the card's prefix (BA12 is the Brown ape's), the
+  // main script for interrupts (a3046).
+  function chrOf(data, key) {
+    const m = /^([SBL]?)[AK]\d+$/.exec(key);
+    const src = data.scripts && data.scripts[m ? m[1] : ""];
+    return src ? src.split("/")[0] : null;
+  }
+
+  // Hit strips (cXXXX.hits.json, written by `python -m bossai`): one line per animation of the card that hits, on a
+  // shared scale with a tick every second. A bar is a hitbox while it is out; R/L above it is the side he recoils
+  // to when you deflect it. Marks: r/l recoil, f flinch only, x can't be deflected, n can't be blocked, g grab,
+  // b a projectile fired, "!" the perilous warning.
+  const HIT_WORDS = {
+    r: "deflect: he recoils right", l: "deflect: he recoils left", f: "deflect: he only flinches",
+    x: "can't be deflected", n: "can't be blocked", g: "grab", b: "projectile fired",
+  };
+  function hitStrips(data, key, moves) {
+    const hits = data.hits && data.hits[chrOf(data, key)];
+    if (!hits) return "";
+    const ids = [...new Set(String(moves).match(ANIM_ID) || [])].filter(id => hits[id]);
+    if (!ids.length) return "";
+    const span = Math.max(1, Math.ceil(Math.max(...ids.flatMap(id => hits[id].map(h => h[1]))) + 0.15));
+    const pct = t => (t / span * 100).toFixed(2);
+    const rows = ids.map(id => {
+      const marks = hits[id].map(([start, end, m]) => {
+        const time = start === end ? `${start} s` : `${start}–${end} s`;
+        if (m === "!") {
+          return `<i class="ba-h ba-h-warn" style="left:${pct(start)}%" title="${esc(`${id} · ${start} s · perilous warning`)}"></i>`;
+        }
+        const words = [...m].map(c => HIT_WORDS[c]).filter(Boolean);
+        const cls = ["ba-h", m.includes("x") ? "ba-h-x" : /[rl]/.test(m) ? "ba-h-rc" : "", m.includes("b") ? "ba-h-b" : ""];
+        const side = m.includes("r") ? "R" : m.includes("l") ? "L" : "";
+        return `<i class="${cls.join(" ")}" style="left:${pct(start)}%;width:${pct(end - start)}%"`
+          + `${side ? ` data-s="${side}"` : ""} title="${esc([`${id} · ${time}`, ...words].join(" · "))}"></i>`;
+      }).join("");
+      return `<div class="ba-hrow"><span class="ba-hid">${id}</span><span class="ba-hl">${marks}</span></div>`;
+    }).join("");
+    return `<div class="ba-hits" style="--ba-sec:${(100 / span).toFixed(3)}%" title="Hits over time, a tick per second">${rows}</div>`;
+  }
+
   // A chart can rename a phase tag for its boss: "tags": {"p2": "Unchained"}.
   const tag = (data, x) => data.tags && data.tags[x] ? TAG[x].replace(/>[^<]*</, `>${esc(data.tags[x])}<`) : TAG[x];
 
@@ -86,7 +126,7 @@
     const o = Object.assign({}, data.acts[item.a], item);
     const t = o.t || [];
     const cls = ["ba-card", t.includes("peril") ? "ba-peril" : "", o.mv ? "ba-mv" : "", t.includes("k") ? "ba-kk" : ""].join(" ");
-    const id = /^[SBL]?[AK]\d/.test(item.a) ? `<span class="ba-id">${esc(item.a)}</span>` : "";
+    const id = /^[SBL]?[AK]\d/.test(item.a) ? `<a class="ba-id" href="#${esc(item.a)}" title="Link to this card">${esc(item.a)}</a>` : "";
     // "only if" is a condition for the move to be in the roll; "also" is any other remark (another weight, say).
     const extra = (item.only ? `<span>only if ${esc(item.only)}</span>` : "") + (item.also ? `<span>${esc(item.also)}</span>` : "");
     let meta = "";
@@ -98,6 +138,7 @@
     }
     return `<div class="${cls}" data-a="${esc(item.a)}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x)).join("")}</div>`
       + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m, combosOf(data, item.a))}</span>${o.cd ? `<span class="ba-an">cooldown ${cooldown(o.cd)}</span>` : ""}${clipButton(data, item.a)}</div>`
+      + hitStrips(data, item.a, o.m)
       + `<p class="ba-d">${animIds(data, o.d)}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
   }
 
@@ -216,8 +257,18 @@
 
   // A chip in the at-a-glance chart scrolls to its move's card in the full chart, and flashes it.
   function jump(chart, act) {
-    const sel = `.bossai[data-chart="${chart}"]:not([data-tldr]) .ba-card[data-a="${act}"]`;
-    const target = document.querySelector(sel) || document.querySelector(`.bossai:not([data-tldr]) .ba-card[data-a="${act}"]`);
+    const a = CSS.escape(act);
+    const sel = `.bossai[data-chart="${CSS.escape(chart)}"]:not([data-tldr]) .ba-card[data-a="${a}"]`;
+    flash(document.querySelector(sel) || document.querySelector(`.bossai:not([data-tldr]) .ba-card[data-a="${a}"]`));
+  }
+
+  // A link to a card, page/#A37: once the charts are drawn, and whenever the hash changes.
+  function jumpToHash() {
+    const key = decodeURIComponent(location.hash.slice(1));
+    if (key) flash(document.querySelector(`.bossai:not([data-tldr]) .ba-card[data-a="${CSS.escape(key)}"]`));
+  }
+
+  function flash(target) {
     if (!target) return;
     target.scrollIntoView({behavior: "smooth", block: "center"});
     target.classList.remove("ba-flash");
@@ -242,8 +293,11 @@
       ]).then(([data, media, names]) => {
         // Range checks come from each model the chart's scripts belong to (a chart can borrow another's script).
         const chrs = [...new Set(Object.values(data.scripts || {}).map(s => s.split("/")[0]))];
-        return Promise.all(chrs.map(c => fetch(BASE + c + ".combos.json").then(r => (r.ok ? r.json() : null)).catch(() => null)))
-          .then(found => Object.assign(data, {media, names, combos: Object.fromEntries(chrs.map((c, i) => [c, found[i]]))}));
+        // Hit timings too (cXXXX.hits.json): an interrupt or a partner's card times its hits with its own model's.
+        const each = file => Promise.all(chrs.map(c => fetch(BASE + c + file).then(r => (r.ok ? r.json() : null)).catch(() => null)))
+          .then(found => Object.fromEntries(chrs.map((c, i) => [c, found[i]])));
+        return Promise.all([each(".combos.json"), each(".hits.json")])
+          .then(([combos, hits]) => Object.assign(data, {media, names, combos, hits}));
       });
       let data;
       try {
@@ -253,6 +307,10 @@
         continue;
       }
       const spec = data.charts[el.dataset.chart];
+      if (!spec) {
+        el.textContent = `No chart "${el.dataset.chart}" in ${boss}.json.`;
+        continue;
+      }
       const tldr = el.hasAttribute("data-tldr");
       if (tldr) el.classList.add("ba-tldr");
       const b = build(data, tldr);
@@ -267,6 +325,8 @@
         if (button) toggleClip(button);
         const aid = e.target.closest(".ba-aid");
         if (aid) aid.classList.toggle("ba-open");
+        const link = e.target.closest("a.ba-id");
+        if (link && link.hash === location.hash) jumpToHash();  // no hashchange when the hash is already this card's
         const chipped = e.target.closest(".ba-chip");
         if (chipped) jump(el.dataset.chart, chipped.dataset.a);
       });
@@ -274,9 +334,11 @@
       draw(el);
     }
     if (document.fonts) document.fonts.ready.then(() => charts.forEach(draw));
+    jumpToHash();
   }
 
   // Material's instant navigation swaps pages without reloading scripts: document$ fires on every page.
+  window.addEventListener("hashchange", jumpToHash);
   if (window.document$) window.document$.subscribe(render);
   else document.addEventListener("DOMContentLoaded", render);
 })();

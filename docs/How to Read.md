@@ -27,7 +27,9 @@ A page usually has three charts: **picking a normal action** (each time his last
 - **Range checks** after an animation, like `a3001 ≤3.3 m · front`: the move only goes on past that animation if it hit you, or if you are that close (and in front of him) as it ends. Otherwise the move stops there and he picks again.
 - **Marks:** a red border and <span class="c-red">Perilous</span> for a *perilous attack*; <span class="c-blue">2nd bar</span> and <span class="c-green">3rd bar</span> for moves only on that health bar; a blue card and <span class="c-orange">Kengeki</span> for a counter after a deflect; ↻ for an attack that *recoils* when deflected, which is what starts Kengeki; a teal card for movement with no attack. A page lists its own extra marks under its introduction.
 - **"only if"** under the weight is a condition for the card to be in that roll at all.
+- **Hit strips** under the animations, one line per animation that hits, with a tick every second: each bar is a hitbox while it is out. A <span class="c-gold">gold</span> bar *recoils* when deflected, and the R or L above it is the side he recoils to; a <span class="c-red">red</span> bar can't be deflected; a white bar can be, but he only flinches; a hollow bar fires a projectile. A red diamond is the *perilous* warning. Hover a mark for its times.
 - **▶ clip** plays a short recording of the move, where one has been cut.
+- **Links:** click a card's id to link to that card; the page then opens scrolled to it.
 
 ## 📊 Stats
 

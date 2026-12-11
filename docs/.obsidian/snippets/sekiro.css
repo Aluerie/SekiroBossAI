@@ -414,6 +414,7 @@ a[href*="fandom.com"] {
   line-height: 1.45;
 }
 .bossai * { box-sizing: border-box; min-width: 0; }
+.bossai > .ba-index { display: none; } /* the moves for the search index, until the chart is drawn */
 .bossai > .ba-inner { position: relative; }
 .bossai .ba-edges { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
 .bossai .ba-edges path { fill: none; stroke: var(--ba-edge); stroke-width: 1.6; }
@@ -457,7 +458,8 @@ a[href*="fandom.com"] {
 .bossai .ba-card.ba-kk { background: var(--ba-kb); border-color: var(--ba-kbS); }
 .bossai .ba-card.ba-peril { border-color: var(--ba-red); border-width: 2px; }
 .bossai .ba-top { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 9px; }
-.bossai .ba-id { font-weight: 800; color: var(--ba-soft); }
+.md-typeset .bossai a.ba-id { font-weight: 800; color: var(--ba-soft); text-decoration: none; }
+.md-typeset .bossai a.ba-id:hover { color: var(--md-accent-fg-color); text-decoration: underline; }
 .bossai .ba-nm { font-weight: 700; }
 .bossai .ba-an { color: var(--ba-soft); font-size: 0.65rem; }
 /* A hard cooldown takes the move out of the roll; a soft one (every other) only drops it to weight 1. */
@@ -477,6 +479,31 @@ a[href*="fandom.com"] {
 .bossai .ba-t-k { background: var(--ba-gold); }
 .bossai .ba-rc { color: var(--ba-gold); font-weight: 800; }
 .md-typeset .bossai .ba-d { margin: 3px 0 0; }
+/* Hit strips: a line per animation, a tick per second; bars are hitboxes, R/L the side of his deflect recoil. */
+.bossai .ba-hits { margin-top: 4px; display: grid; gap: 1px; }
+.bossai .ba-hrow { display: flex; align-items: flex-end; gap: 6px; height: 17px; }
+.bossai .ba-hid { flex: 0 0 auto; min-width: 4.6em; font-size: 0.55rem; color: var(--ba-soft); line-height: 1; }
+.bossai .ba-hl {
+  position: relative; flex: 1; height: 7px; border-left: 1px solid var(--ba-cardS);
+  background:
+    linear-gradient(var(--ba-cardS), var(--ba-cardS)) left 50% / 100% 1px no-repeat,
+    repeating-linear-gradient(90deg, transparent 0 calc(var(--ba-sec) - 1px), var(--ba-cardS) calc(var(--ba-sec) - 1px) var(--ba-sec));
+}
+.bossai .ba-h {
+  position: absolute; top: 0; height: 100%; min-width: 3px; border-radius: 2px;
+  background: var(--md-default-fg-color); cursor: help;
+}
+.bossai .ba-h.ba-h-rc { background: var(--ba-gold); }
+.bossai .ba-h.ba-h-x { background: var(--ba-red); }
+.bossai .ba-h.ba-h-b { background: transparent; border: 1.5px solid currentColor; box-sizing: border-box; }
+.bossai .ba-h[data-s]::after {
+  content: attr(data-s); position: absolute; left: 0; bottom: 100%;
+  font: 800 0.5rem/1 var(--md-text-font-family); color: var(--ba-gold); font-style: normal;
+}
+.bossai .ba-h.ba-h-warn {
+  width: 7px; min-width: 0; margin-left: -3.5px; border-radius: 0; transform: rotate(45deg) scale(0.85);
+  background: var(--ba-red);
+}
 .bossai .ba-meta {
   display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px;
   margin-top: 6px; font-size: 0.65rem; color: var(--ba-soft);
