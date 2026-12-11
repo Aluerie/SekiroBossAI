@@ -1,0 +1,76 @@
+id	japanese	english
+1000	武器魔法強化1	Weapon magic enhancement 1
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3020	リジェネ_発動 + 「続治（小）」	Pellet - VFX
+3021	リジェネ_効果：HPリジェネ（小）	Pellet - Effect
+3040	エリクサー_発動 + 「治（大）」 + 効果：HP/体幹回復	Divine Grass - Heal
+3050	変若水血栓_発動 + 「赤目」	Red Lump - VFX
+3060	おはぎ_発動 + 「続治」（大）	Sweet Rice Ball - VFX
+3061	おはぎ_効果：HPリジェネ（大）	Sweet Rice Ball - Heal
+3070	柿_発動 + 「続幹」（中）	Persimmon - VFX
+3071	柿_効果：体幹リジェネ（大）	Persimmon - Effect
+3075	柿（下男）_発動 + 「続幹」（大）	Taro Persimmon - VFX
+3085	稚児米_細雪_発動 + 「続治（中）」	Fine Snow - VFX
+5020	ロジック判定用 汎用効果1	General Purpose for Logic
+5021	ロジック判定用 汎用効果2	General Purpose for Logic
+5025	ロジック判定用 汎用効果6	General Purpose for Logic
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5027	ロジック判定用 汎用効果8	General Purpose for Logic
+5028	ロジック判定用 汎用効果9	General Purpose for Logic
+5029	ロジック判定用 汎用効果10	General Purpose for Logic
+5030	ロジック判定用 汎用効果11	General Purpose for Logic
+5031	ロジック判定用 汎用効果12	General Purpose for Logic
+5032	ロジック判定用 汎用効果13	General Purpose for Logic
+5033	ロジック判定用 汎用効果14	General Purpose for Logic
+5034	ロジック判定用 汎用効果15	General Purpose for Logic
+5035	ロジック判定用 汎用効果16	General Purpose for Logic
+5036	ロジック判定用 汎用効果17	General Purpose for Logic
+5037	ロジック判定用 汎用効果18	General Purpose for Logic
+5201	戦闘バランス調整テスト_HP75%～50%で体幹性能DOWN	Combat balance adjustment test_HP 75% -50% core performance DOWN
+5202	戦闘バランス調整テスト_HP50%～25%で体幹性能DOWN	Combat balance adjustment test_HP 50% -25% core performance DOWN
+5203	戦闘バランス調整テスト_HP25%～0%で体幹性能DOWN	Combat balance adjustment test _HP 25% to 0%, core performance DOWN
+5211	戦闘バランス調整テスト_ボス_HP全快	Battle balance adjustment test_Boss_HP complete recovery
+5305	常駐ダメージアニメ変化【汎用/中のみ】	Resident damage animation change [general purpose / medium only]
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5360	SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】	Damage animation change at SA [No animation (additional animation playback)]
+5450	エネミー特殊待機中：イベント処理用	Enemy special standby: For event processing
+5900	【Behavior】空中ダメージ/崩れ/死亡アニメを再生する	[Behavior] Play aerial damage / collapse / death animation
+5910	【Behavior】着地モーションを出さない	[Behavior] No landing motion
+5920	【Behavior】落下防止アシストを無効化する	[Behavior] Disable fall prevention assist
+6080	【Behavior】リアクション保証時間中につき崩れない	[Behavior] It does not collapse during the reaction guarantee time
+90111	毒無効	Poison invalid
+104026	クリティカル記号SFX_リアクション系_指笛	Critical VFX - Finger Whistle
+118000	血煙忍殺タイプ指定_通常_赤血	Blood smoke shinobi type designation_normal_ red blood
+118200	傀儡忍殺タイプ指定_通常	Puppet ninja killing type designation_normal
+118400	付与忍殺タイプ指定_通常_赤血	Granted Ninja Type Designation_Normal_Red Blood
+200000	AI状態_通常	AI state_normal
+200001	AI状態_非戦闘警戒	AI state_non-combat vigilance
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+200200	AI割り込み判定_右に弾かれた_強	AI interrupt judgment_played to the right_strong
+200201	AI割り込み判定_左に弾かれた_強	AI interrupt judgment_played to the left_strong
+200205	AI割り込み判定_右に弾かれた_弱	AI interrupt judgment_played to the right_weak
+200206	AI割り込み判定_左に弾かれた_弱	AI interrupt judgment_played to the left_weak
+200530	マップ視界タイプ【明るいところが見えない0】	Map visibility type [0 where bright areas cannot be seen]
+205029	ロジック判定用 汎用効果10　周期発動	General-purpose effect for logic judgment 10 cycles activated
+205030	ロジック判定用 汎用効果11　周期発動	General-purpose effect for logic judgment 11 Cycle activation
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+221002	パリィ割り込みランクC	Parry interrupt rank C
+230541	指笛LV3_短調_キャンセルタイミング	Malcontent - Apparition Madness Cancel
+230611	敵回し_敵回しVFX_橙_中	Enemy turn _ Enemy turn VFX_Orange_Medium
+230616	敵回し_敵回しVFX_金_中	Enemy Turn_Enemy Turn VFX_Gold_Medium
+230640	対霊_怨霊バリア_首なし	Normal Attack Damage Reduction - Headless
+240000	【共通AI分岐】PCの復活の術を感知する	[Common AI branch] Detect the technique of PC revival
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241100	【共通AI分岐】中ボス_音反応/探すアニメ有り	[Common AI branch] Middle boss_sound reaction / There is an animation to search
+300341	SAダメージ倍率0（瞬間）	SA damage multiplier 0 (instantaneous)
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+400240	クリティカル_飛び跳ねているとき軽射/対空が有効	Critical_Light fire / anti-aircraft is effective when jumping
+400400	チーム攻撃影響力0	Team attack influence 0
+3135000	【NTC】首なし_沼生成	[NTC] Neckless_swamp generation
+3135010	【NTC】首なし_透明化	[NTC] Neckless_Transparency
+3135500	【NTC】首なし_怨霊エンチャント	[NTC] Neckless_Grief Enchantment

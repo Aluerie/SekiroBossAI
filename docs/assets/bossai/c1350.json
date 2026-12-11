@@ -1,0 +1,906 @@
+{
+ "boss": "Headless",
+ "chr": "c1350",
+ "scripts": {
+  "": "c1350/135000"
+ },
+ "acts": {
+  "A1": {
+   "n": "Left slam → right slam",
+   "m": "a3000 → a3004",
+   "cd": "8 s",
+   "d": "Runs to about 7.6 m, slams down to his left (3.80–4.27 s); with you within 7.1 m in front, a3004 (right slam, 1.50–2.20 s)."
+  },
+  "A2": {
+   "n": "Right → left → right slam",
+   "m": "a3001 → a3003 → a3004",
+   "cd": "10 s",
+   "d": "Runs to about 8.1 m, slams down to his right (4.00–4.47 s); with you within 7.1 m in front, a3003 (left slam, 1.23–2.00 s); again, a3004 (right slam, 1.50–2.20 s)."
+  },
+  "A4": {
+   "n": "Four two-handed slams",
+   "m": "a3009",
+   "cd": "15 s",
+   "d": "Runs to about 5.6 m, then four two-handed slams (2.67, 3.93, 6.47, 9.10 s)."
+  },
+  "A5": {
+   "n": "All-around attack",
+   "m": "a3010",
+   "cd": "8 s",
+   "d": "Runs to about 6.6 m, then an attack all around him (1.13–3.17 s). Turns invisible at 3.00 s; the map then warps him onto you and he rises into a grab window, or he reappears where he was (see the interrupts)."
+  },
+  "A6": {
+   "n": "Grab window",
+   "m": "a3011",
+   "d": "Opens a grab window from 0.43 s to 4.97 s, where he stands (see the interrupts)."
+  },
+  "A7": {
+   "n": "Swamp",
+   "m": "a3021",
+   "cd": "30 s",
+   "d": "Raises his swamp (3135000). The map clears it when his a8010 reaction plays and asks for a new one 10 s later."
+  },
+  "A9": {
+   "n": "Left slam → left slam",
+   "m": "a3005 → a3003",
+   "cd": "8 s",
+   "d": "Runs to about 7.1 m, slams down to his left (1.57–2.17 s); with you within 7.1 m in front, a3003 (left slam, 1.23–2.00 s)."
+  },
+  "A10": {
+   "n": "Right slam → left slam",
+   "m": "a3006 → a3003",
+   "cd": "8 s",
+   "d": "Runs to about 7.1 m, slams down to his right (1.77–2.40 s); with you within 7.1 m in front, a3003 (left slam, 1.23–2.00 s)."
+  },
+  "A12": {
+   "n": "Flying press",
+   "m": "a3017",
+   "cd": "25 s",
+   "d": "Leaps and lands on you at 4.30–4.90 s."
+  },
+  "A13": {
+   "n": "All-around attack",
+   "m": "a3010",
+   "cd": "8 s",
+   "d": "An attack all around him (1.13–3.17 s), where he stands. Starts its 15 s timer. Turns invisible at 3.00 s; the map then warps him onto you and he rises into a grab window, or he reappears where he was (see the interrupts)."
+  },
+  "A14": {
+   "n": "Left slam → right slam",
+   "m": "a3007 → a3004",
+   "cd": "8 s",
+   "d": "Runs to about 3.1 m, slams down to his left (1.57–2.17 s); with you within 7.1 m in front, a3004 (right slam, 1.50–2.20 s)."
+  },
+  "A15": {
+   "n": "Right slam → left slam",
+   "m": "a3008 → a3003",
+   "cd": "8 s",
+   "d": "Runs to about 3.1 m, slams down to his right (1.77–2.40 s); with you within 7.1 m in front, a3003 (left slam, 1.23–2.00 s)."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A23": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you for 1.5 s."
+  },
+  "A25": {
+   "n": "Back off",
+   "m": "walk",
+   "mv": 1,
+   "d": "Backs away toward 8.5 m for 2 s."
+  },
+  "A26": {
+   "n": "Wait",
+   "m": "wait",
+   "mv": 1,
+   "d": "Waits 1.5 s."
+  },
+  "A27": {
+   "n": "Keep his distance",
+   "m": "walk",
+   "mv": 1,
+   "d": "Moves to where he can look at you, then circles you for 3 s."
+  },
+  "A28": {
+   "n": "Hang around",
+   "m": "walk",
+   "mv": 1,
+   "d": "Within 3 m, backs off to 5–7 m; within 8 m, circles you for 1.5 s; farther, comes to 8 m."
+  },
+  "A30": {
+   "n": "Rise",
+   "m": "a3020",
+   "d": "Rises at 0.40 s into a grab window (a3015)."
+  },
+  "A40": {
+   "n": "Hair shots",
+   "m": "a3022",
+   "cd": "4 s",
+   "d": "Ten hair shots, 1.03–1.97 s."
+  },
+  "A45": {
+   "n": "Slam → fast sweep → left slam",
+   "m": "a3070 → a3071 → a3003",
+   "cd": "15 s",
+   "d": "Runs to about 3.6 m, a two-handed slam (0.77 s), a fast sweep (0.87–1.53 s) and a3003 (left slam, 1.23–2.00 s)."
+  },
+  "A46": {
+   "n": "Slam → slam down → left slam",
+   "m": "a3070 → a3019 → a3003",
+   "cd": "15 s, shared with A45",
+   "d": "Runs to about 3.6 m, a two-handed slam (0.77 s), a slam straight down (1.87–2.03 s) and a3003 (left slam, 1.23–2.00 s)."
+  },
+  "K1": {
+   "n": "Rising slash",
+   "m": "a3050",
+   "t": [
+    "k"
+   ],
+   "d": "A rising slash at 0.57–0.97 s."
+  },
+  "K2": {
+   "n": "Rising slash",
+   "m": "a3055",
+   "t": [
+    "k"
+   ],
+   "d": "A rising slash at 0.57–0.97 s, the other way."
+  },
+  "K3": {
+   "n": "Two-handed slam",
+   "m": "a3060",
+   "t": [
+    "k"
+   ],
+   "d": "A two-handed slam at 1.03–1.20 s."
+  },
+  "K4": {
+   "n": "Two-handed slam",
+   "m": "a3061",
+   "t": [
+    "k"
+   ],
+   "d": "A two-handed slam at 1.03–1.20 s, the other way."
+  },
+  "K10": {
+   "n": "All-around attack",
+   "m": "a3010",
+   "t": [
+    "k"
+   ],
+   "d": "An attack all around him (1.13–3.17 s). Turns invisible at 3.00 s; the map then warps him onto you and he rises into a grab window, or he reappears where he was (see the interrupts). It doesn't restart the 15 s timer."
+  },
+  "none": {
+   "n": "No counter",
+   "m": "—",
+   "mv": 1,
+   "d": "His normal choice runs."
+  },
+  "a3014": {
+   "n": "All-around attack",
+   "m": "a3014",
+   "d": "An attack all around him (1.27–2.93 s). Starts the 15 s timer. Turns invisible at 3.00 s; the map then warps him onto you and he rises into a grab window, or he reappears where he was (see the interrupts)."
+  },
+  "a3032": {
+   "n": "Scuttle",
+   "m": "a3032 (→ a3033)",
+   "d": "Starts scuttling; with you within 6.5 m in front during 1.03–3.10 s, the sweep (a3033)."
+  },
+  "a3033": {
+   "n": "Scuttling sweep",
+   "m": "a3033",
+   "d": "A sweep out of the scuttle, 1.27–1.93 s."
+  },
+  "a3015": {
+   "n": "Grab window",
+   "m": "a3015",
+   "d": "Opens a grab window from 0 s to 4.97 s."
+  },
+  "a3012": {
+   "n": "Grab",
+   "m": "a3012",
+   "t": [
+    "peril"
+   ],
+   "d": "Perilous: a grab at 0.53–0.73 s. If it catches you, 72 + 168 magic damage."
+  },
+  "a3013": {
+   "n": "a3013",
+   "m": "a3013",
+   "d": "A 7 s animation with no hit."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Deflected?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#kengeki\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead or resurrecting?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The shared reaction: waits or turns while you are dead; as you resurrect, circles you or waits; after that, backs off and watches"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "The map asks for A30 (command 20)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A30",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Has 3135501?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A26",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "The Ashina Outskirts one (5021), you outside his area and 3 m or farther?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A25",
+          "w": 10000,
+          "only": "1 m of room behind him"
+         },
+         {
+          "a": "A23",
+          "w": 100,
+          "only": "1 m of room to a side"
+         },
+         {
+          "a": "A27",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "No path to you?",
+     "kids": [
+      [
+       "≥ 8.5 m",
+       {
+        "pick": [
+         {
+          "a": "A40",
+          "w": 100
+         },
+         {
+          "a": "A27",
+          "w": 10
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A25",
+          "w": 10000,
+          "only": "1 m of room behind him"
+         },
+         {
+          "a": "A27",
+          "w": 100
+         },
+         {
+          "a": "A40",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Given a crowd role by his team?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A28",
+          "w": 200
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "The map asks for his swamp (command 10)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A7",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You posture-broken?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A4",
+          "w": 100
+         },
+         {
+          "a": "A6",
+          "w": 1000,
+          "only": "he is behind you"
+         },
+         {
+          "a": "A28",
+          "w": 50,
+          "only": "not within 5 s of his a8010 reaction"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "How far are you?",
+     "kids": [
+      [
+       "≥ 12 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A12",
+          "w": 150
+         },
+         {
+          "a": "A40",
+          "w": 200
+         },
+         {
+          "a": "A6",
+          "w": 1000,
+          "only": "he is behind you"
+         },
+         {
+          "a": "A28",
+          "w": 50,
+          "only": "not within 5 s of his a8010 reaction"
+         }
+        ]
+       }
+      ],
+      [
+       "7–12 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A2",
+          "w": 100
+         },
+         {
+          "a": "A40",
+          "w": 200
+         },
+         {
+          "a": "A6",
+          "w": 1000,
+          "only": "he is behind you"
+         },
+         {
+          "a": "A28",
+          "w": 50,
+          "only": "not within 5 s of his a8010 reaction"
+         }
+        ]
+       }
+      ],
+      [
+       "5–7 m",
+       {
+        "pick": [
+         {
+          "a": "A4",
+          "w": 10
+         },
+         {
+          "a": "A5",
+          "w": 30
+         },
+         {
+          "a": "A9",
+          "w": 100
+         },
+         {
+          "a": "A10",
+          "w": 100
+         },
+         {
+          "a": "A6",
+          "w": 1000,
+          "only": "he is behind you"
+         },
+         {
+          "a": "A28",
+          "w": 50,
+          "only": "not within 5 s of his a8010 reaction"
+         }
+        ]
+       }
+      ],
+      [
+       "3–5 m",
+       {
+        "pick": [
+         {
+          "a": "A4",
+          "w": 100
+         },
+         {
+          "a": "A9",
+          "w": 100
+         },
+         {
+          "a": "A10",
+          "w": 100
+         },
+         {
+          "a": "A45",
+          "w": 150
+         },
+         {
+          "a": "A46",
+          "w": 100
+         },
+         {
+          "a": "A13",
+          "w": 300,
+          "only": "15 s after his last A13 or a3014"
+         },
+         {
+          "a": "A6",
+          "w": 1000,
+          "only": "he is behind you"
+         },
+         {
+          "a": "A28",
+          "w": 50,
+          "only": "not within 5 s of his a8010 reaction"
+         }
+        ]
+       }
+      ],
+      [
+       "closer, A13 ready",
+       {
+        "pick": [
+         {
+          "a": "A13",
+          "w": 100
+         },
+         {
+          "a": "A14",
+          "w": 100
+         },
+         {
+          "a": "A15",
+          "w": 100
+         },
+         {
+          "a": "A45",
+          "w": 150
+         },
+         {
+          "a": "A46",
+          "w": 120
+         },
+         {
+          "a": "A6",
+          "w": 1000,
+          "only": "he is behind you"
+         },
+         {
+          "a": "A28",
+          "w": 50,
+          "only": "not within 5 s of his a8010 reaction"
+         }
+        ]
+       }
+      ],
+      [
+       "closer, otherwise",
+       {
+        "pick": [
+         {
+          "a": "A4",
+          "w": 100
+         },
+         {
+          "a": "A14",
+          "w": 100
+         },
+         {
+          "a": "A15",
+          "w": 100
+         },
+         {
+          "a": "A45",
+          "w": 150
+         },
+         {
+          "a": "A46",
+          "w": 120
+         },
+         {
+          "a": "A6",
+          "w": 1000,
+          "only": "he is behind you"
+         },
+         {
+          "a": "A28",
+          "w": 50,
+          "only": "not within 5 s of his a8010 reaction"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "kengeki": {
+   "start": "A deflect, either way",
+   "ladder": [
+    {
+     "if": "His posture at 0?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "none",
+          "w": 100
+         },
+         {
+          "a": "K10",
+          "w": 300,
+          "only": "15 s after his last A13 or a3014"
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "You 4 m or farther away?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "none",
+          "w": 100
+         },
+         {
+          "a": "K10",
+          "w": 300,
+          "only": "15 s after his last A13 or a3014"
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "You deflected him?",
+     "kids": [
+      [
+       "strong",
+       {
+        "pick": [
+         {
+          "a": "K1",
+          "w": 100
+         },
+         {
+          "a": "K2",
+          "w": 100
+         },
+         {
+          "a": "K3",
+          "w": 100
+         },
+         {
+          "a": "K4",
+          "w": 100
+         },
+         {
+          "a": "K10",
+          "w": 300,
+          "only": "15 s after his last A13 or a3014"
+         }
+        ]
+       }
+      ],
+      [
+       "weak, he recoils right",
+       {
+        "pick": [
+         {
+          "a": "K1",
+          "w": 100
+         },
+         {
+          "a": "K2",
+          "w": 100,
+          "only": "farther than 0.2 m"
+         },
+         {
+          "a": "K3",
+          "w": 100,
+          "only": "farther than 0.2 m"
+         },
+         {
+          "a": "K4",
+          "w": 100,
+          "only": "farther than 0.2 m"
+         },
+         {
+          "a": "K10",
+          "w": 300,
+          "only": "15 s after his last A13 or a3014"
+         }
+        ]
+       }
+      ],
+      [
+       "weak, he recoils left",
+       {
+        "pick": [
+         {
+          "a": "K2",
+          "w": 100
+         },
+         {
+          "a": "K10",
+          "w": 300,
+          "only": "15 s after his last A13 or a3014"
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "Anything else?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "none",
+          "w": 100
+         },
+         {
+          "a": "K10",
+          "w": 300,
+          "only": "15 s after his last A13 or a3014"
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "A slam ends (a3000 to a3009, a3019, a3060, a3061)?",
+      "kids": [
+       [
+        "≤ 7 m, A13 ready, not in A4",
+        {
+         "pick": [
+          {
+           "a": "a3014"
+          }
+         ]
+        }
+       ],
+       [
+        "≥ 4.5 m, 8 s since the last scuttle",
+        {
+         "pick": [
+          {
+           "a": "a3032"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "note": "Nothing"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "During the scuttle (a3032, 1.03–3.10 s), you within 6.5 m in front?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3033"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "He turns invisible after an all-around attack?",
+      "kids": [
+       [
+        "you in his area, out of the water: warped onto you, he rises (a20004)",
+        {
+         "pick": [
+          {
+           "a": "a3015"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "note": "Reappears where he was after 1 s (a20001)"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "During a grab window (A6, A30, a3015)?",
+      "kids": [
+       [
+        "he is within 2.5 m behind you",
+        {
+         "pick": [
+          {
+           "a": "a3012"
+          }
+         ]
+        }
+       ],
+       [
+        "he is within 3.5 m in front of you",
+        {
+         "pick": [
+          {
+           "a": "a3013"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You are posture-broken?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He drops the action and picks again"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}
