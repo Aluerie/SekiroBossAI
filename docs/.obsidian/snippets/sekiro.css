@@ -101,6 +101,26 @@ body {
   mask-image: linear-gradient(to bottom, #000 55%, transparent);
 }
 
+/* The home page's boss lists (cssclasses: boss-index): lists of page links become a grid of tiles.
+   Wikilinks are a.wikilink on the website, a.internal-link in Obsidian. */
+.boss-index ul:has(a.wikilink, a.internal-link) {
+  list-style: none; padding: 0; margin: 0.8em 0 1.6em;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: 0.5rem;
+}
+.md-typeset .boss-index ul:has(a.wikilink) { margin-left: 0; }
+.md-typeset .boss-index ul:has(a.wikilink) > li { margin: 0; }
+.boss-index ul:has(a.internal-link) .list-bullet { display: none; }
+.boss-index ul :is(a.wikilink, a.internal-link) {
+  display: flex; align-items: center; height: 100%;
+  padding: 0.55rem 0.8rem; border-radius: 8px; font-weight: 600; text-decoration: none;
+  background: color-mix(in srgb, var(--md-default-fg-color, var(--text-normal)) 6%, transparent);
+  border: 1.5px solid color-mix(in srgb, var(--md-default-fg-color, var(--text-normal)) 15%, transparent);
+  transition: border-color 0.15s, transform 0.15s;
+}
+.boss-index ul :is(a.wikilink, a.internal-link):hover {
+  border-color: var(--md-accent-fg-color, var(--interactive-accent)); transform: translateY(-1px);
+}
+
 /* Wider pages: the doc's tables were designed for wide pages. */
 .md-grid {
   max-width: 1600px;
@@ -469,6 +489,39 @@ a[href*="fandom.com"] {
 .bossai .ba-nh { font-size: 0.6rem; font-weight: 800; color: var(--md-accent-fg-color); text-transform: uppercase; letter-spacing: 0.04em; }
 .md-typeset .bossai .ba-notes > :not(.ba-nh) { margin: 0.3em 0; }
 .md-typeset .bossai .ba-notes ul { margin-left: 1.2em; }
+/* A chip's jump target flashes. */
+@keyframes ba-flash { from { box-shadow: 0 0 0 4px var(--md-accent-fg-color); } to { box-shadow: 0 0 0 4px transparent; } }
+.bossai .ba-card.ba-flash { animation: ba-flash 1.6s ease-out; }
+/* At a glance (data-tldr): the same chart, packed to fit a screen, with chips for cards. */
+.bossai.ba-tldr { margin: 0.6em 0 1.4em; }
+.bossai.ba-tldr .ba-br { gap: 26px; }
+.bossai.ba-tldr .ba-pn { flex-basis: 132px; }
+.bossai.ba-tldr .ba-kids { gap: 5px; }
+.bossai.ba-tldr .ba-rung { margin-bottom: 12px; }
+.bossai.ba-tldr .ba-dec, .bossai.ba-tldr .ba-start { width: 132px; min-height: 0; padding: 4px 14px; font-size: 0.6rem; }
+.bossai.ba-tldr .ba-start { padding: 3px 8px; }
+.bossai.ba-tldr .ba-el { display: inline-block; margin: 0 6px 0 0; }
+.bossai.ba-tldr .ba-kid { display: flex; align-items: flex-start; }
+.bossai.ba-tldr .ba-kid > .ba-el { flex: none; white-space: nowrap; margin-top: 4px; }
+.bossai.ba-tldr .ba-kid > :last-child { flex: 1; }
+.bossai.ba-tldr .ba-note { padding: 2px 0; }
+.bossai .ba-chips { display: flex; flex-wrap: wrap; gap: 4px; }
+.bossai .ba-chip {
+  display: inline-flex; align-items: baseline; gap: 5px;
+  padding: 1px 8px; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: 0.65rem; font-weight: 600; color: inherit;
+  background: var(--ba-card); border: 1.5px solid var(--ba-cardS);
+}
+.bossai .ba-chip:hover { border-color: var(--md-accent-fg-color); }
+.bossai .ba-chip.ba-mv { background: var(--ba-move); border-color: var(--ba-moveS); }
+.bossai .ba-chip.ba-kk { background: var(--ba-kb); border-color: var(--ba-kbS); }
+.bossai .ba-chip.ba-peril { border-color: var(--ba-red); border-width: 2px; }
+.bossai .ba-chip b { color: var(--ba-soft); font-weight: 800; }
+.bossai .ba-chip .ba-tag { padding: 0 4px; font-size: 0.55rem; }
+@container bossai (max-width: 860px) {
+  .bossai.ba-tldr .ba-rung { margin-bottom: 30px; }
+  .bossai.ba-tldr .ba-no { margin: -24px 0 8px 70px; }
+}
 /* The whole page gets the window's width. */
 .md-main__inner:has(.bossai) { max-width: 110rem; }
 /* Too narrow for the flowchart: an indented list instead. */

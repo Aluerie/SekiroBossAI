@@ -6,5 +6,10 @@
       <img src="{{ page.meta.banner_url }}" alt="" style="object-position: {{ page.meta.banner_position }}">
     </div>
   {% endif %}
-  {{ super() }}
+  {# Obsidian's cssclasses property: the same classes on the website, so a page's styles work in both. #}
+  {% if page.meta and page.meta.cssclasses %}
+    <div class="{{ page.meta.cssclasses | join(' ') }}">{{ super() }}</div>
+  {% else %}
+    {{ super() }}
+  {% endif %}
 {% endblock %}

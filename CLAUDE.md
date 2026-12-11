@@ -11,7 +11,9 @@ How Sekiro's bosses pick their moves: scripts that read the game files, and a we
 - Text colour classes: meaning aliases `boss`, `art`, `act`, `kengeki`, `consumable`, `skill`, `prosthetic`, `move`, `status`; colour names `c-red`, `c-orange`, … (full list in the CSS). Highlight classes: `perilous`, `safe`, `punish`, `dim`.
 - Headings start with an emoji. Heading links must include it.
 - Styles live only in `docs/.obsidian/snippets/sekiro.css`, which is published as `assets/sekiro.css`. SekiroNotes has its own copy; a fix to shared styles may apply to both.
-- Page order in the navigation comes from `docs/.nav.yml`; add new pages there.
+- Page order in the navigation comes from `docs/.nav.yml`; add new pages there. Memories go in the order of the Mortal Journey gauntlet (then Folding Screen Monkeys and Divine Dragon, which it leaves out); minibosses in the order an all-bosses run meets them.
+- A boss page is named after the fight, with no "AI" suffix (`Gyoubu Oniwa.md`, title `# 🏇 Gyoubu Oniwa`). The title's emoji is that boss's icon in the author's LiveSplit splits (`C:\_GAMES\Sekiro Helpers\Sekiro ABMB+E Sword.lss`, Fluent emoji); the home page uses 🧠.
+- Every boss page opens with a `## 🔎 At a glance` section: its `choice` charts again with `data-tldr`, drawn small enough for one screen.
 
 ## 🔧 Checking changes
 

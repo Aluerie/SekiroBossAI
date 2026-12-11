@@ -2,7 +2,8 @@
    A page places <div class="bossai" data-boss="c5080" data-chart="choice"></div>; this script loads
    assets/bossai/c5080.json and draws that chart. Notes written under the page's "My notes" heading,
    one ### heading per move whose text contains the move id (A37, K36, a3046), are moved into the
-   matching cards. */
+   matching cards. Add data-tldr for the chart at a glance: each roll as a row of chips with its share of the roll,
+   which jump to the full card when clicked. */
 (() => {
   const BASE = new URL(".", document.currentScript.src).href;
   const cache = {};
@@ -95,12 +96,24 @@
     } else if (extra) {
       meta = `<div class="ba-meta">${extra}</div>`;
     }
-    return `<div class="${cls}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x)).join("")}</div>`
+    return `<div class="${cls}" data-a="${esc(item.a)}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x)).join("")}</div>`
       + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m, combosOf(data, item.a))}</span>${o.cd ? `<span class="ba-an">cooldown ${cooldown(o.cd)}</span>` : ""}${clipButton(data, item.a)}</div>`
       + `<p class="ba-d">${animIds(data, o.d)}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
   }
 
-  function build(data) {
+  // The at-a-glance chart's chip: name, tags and the move's share of its roll ("*" marks a move that is only
+  // sometimes in it).
+  function chip(data, item, total) {
+    const o = Object.assign({}, data.acts[item.a], item);
+    const t = o.t || [];
+    const cls = ["ba-chip", t.includes("peril") ? "ba-peril" : "", o.mv ? "ba-mv" : "", t.includes("k") ? "ba-kk" : ""].join(" ");
+    const phase = ["p2", "p3"].filter(x => t.includes(x)).map(x => tag(data, x)).join("");
+    const share = item.w && total > item.w ? `<b>${Math.round(item.w / total * 100) || "<1"}%${item.only ? "*" : ""}</b>` : "";
+    const title = [item.a, item.only ? `only if ${item.only}` : "", item.also || ""].filter(Boolean).join(" · ");
+    return `<button type="button" class="${cls}" data-a="${esc(item.a)}" title="${esc(title)}">${esc(o.n)}${phase}${share}</button>`;
+  }
+
+  function build(data, tldr) {
     let n = 0;
     const edges = [];
     const uid = () => "ba" + Math.random().toString(36).slice(2, 7) + n++;
@@ -109,6 +122,10 @@
       if (x.if !== undefined) return {id, html: `<div class="ba-dec${x.ken ? " ba-ken" : ""}" id="${id}">${esc(x.if)}</div>`};
       if (x.start !== undefined) return {id, html: `<div class="ba-start" id="${id}">${esc(x.start)}</div>`};
       if (x.note !== undefined) return {id, html: `<span class="ba-note" id="${id}">${x.note}</span>`};
+      if (tldr) {
+        const total = x.pick.reduce((sum, i) => sum + (i.w || 0), 0);
+        return {id, html: `<div class="ba-chips" id="${id}">${x.pick.map(i => chip(data, i, total)).join("")}</div>`};
+      }
       const max = Math.max(0, ...x.pick.map(i => i.w || 0));
       const cards = x.pick.map(i => card(data, i, max)).join("");
       if (x.pick.length === 1) return {id, html: `<div id="${id}">${cards}</div>`};
@@ -119,8 +136,10 @@
       if (!x.kids) return me;
       const kids = x.kids.map(([label, child]) => {
         const r = tree(child);
-        edges.push([me.id, r.id, label, "h"]);
-        return `<div class="ba-kid">${label ? `<div class="ba-el">${esc(label)}</div>` : ""}${r.html}</div>`;
+        // At a glance, the label sits in line before its node, so the arrow points at the label.
+        const kid = tldr ? uid() : null;
+        edges.push([me.id, kid || r.id, label, "h"]);
+        return `<div class="ba-kid"${kid ? ` id="${kid}"` : ""}>${label ? `<div class="ba-el">${esc(label)}</div>` : ""}${r.html}</div>`;
       }).join("");
       return {id: me.id, html: `<div class="ba-br"><div class="ba-pn">${me.html}</div><div class="ba-kids">${kids}</div></div>`};
     }
@@ -157,7 +176,7 @@
         if (l) s += `<text x="${x + 8}" y="${(y1 + y2) / 2 + 4}">${esc(l)}</text>`;
       } else {
         const x1 = a.right - R.left, y1 = a.top + a.height / 2 - R.top, x2 = b.left - R.left - 2;
-        const y2 = b.top + Math.min(b.height / 2, 40) - R.top, mx = x1 + 18;
+        const y2 = b.top + Math.min(b.height / 2, el._tldr ? 10 : 40) - R.top, mx = x1 + 18;
         s += `<path d="M${x1} ${y1}H${mx}V${y2}H${x2}" marker-end="url(#${el._mid})"/>`;
       }
     }
@@ -195,6 +214,17 @@
     });
   }
 
+  // A chip in the at-a-glance chart scrolls to its move's card in the full chart, and flashes it.
+  function jump(chart, act) {
+    const sel = `.bossai[data-chart="${chart}"]:not([data-tldr]) .ba-card[data-a="${act}"]`;
+    const target = document.querySelector(sel) || document.querySelector(`.bossai:not([data-tldr]) .ba-card[data-a="${act}"]`);
+    if (!target) return;
+    target.scrollIntoView({behavior: "smooth", block: "center"});
+    target.classList.remove("ba-flash");
+    void target.offsetWidth;
+    target.classList.add("ba-flash");
+  }
+
   async function render() {
     const charts = [...document.querySelectorAll(".bossai[data-boss][data-chart]")];
     if (!charts.length) return;
@@ -223,17 +253,22 @@
         continue;
       }
       const spec = data.charts[el.dataset.chart];
-      const b = build(data);
+      const tldr = el.hasAttribute("data-tldr");
+      if (tldr) el.classList.add("ba-tldr");
+      const b = build(data, tldr);
       const html = spec.ladder ? b.ladder(spec.start, spec.ladder) : b.tree(spec).html;
       el._edges = b.edges;
-      el._mid = "bam" + el.dataset.chart;
+      el._tldr = tldr;
+      el._mid = "bam" + el.dataset.chart + (tldr ? "t" : "");
       el.innerHTML = `<div class="ba-inner"><svg class="ba-edges" aria-hidden="true"><defs><marker id="${el._mid}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z"/></marker></defs><g></g></svg>${html}</div>`;
-      fillNotes(el, notes);
+      if (!tldr) fillNotes(el, notes);
       el.addEventListener("click", e => {
         const button = e.target.closest(".ba-play");
         if (button) toggleClip(button);
         const aid = e.target.closest(".ba-aid");
         if (aid) aid.classList.toggle("ba-open");
+        const chipped = e.target.closest(".ba-chip");
+        if (chipped) jump(el.dataset.chart, chipped.dataset.a);
       });
       new ResizeObserver(() => draw(el)).observe(el.firstElementChild);
       draw(el);
