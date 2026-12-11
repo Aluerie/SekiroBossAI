@@ -28,7 +28,7 @@ Every boss takes the same from Strike as from Axe Strike.
 
 ## 🔥 Elements
 
-A hit's damage (not its posture damage) is also split into elements: mostly physical, and on some attacks guard-piercing, magic, fire or lightning. Each has its own multiplier in NpcParam.
+A hit's damage (not its posture damage) is also split into elements: mostly physical, and on some attacks guard-piercing, magic, fire or lightning. Physical has no multiplier of its own: the damage type's applies to it; the other elements each have one in NpcParam.
 
 | Element | Your attacks |
 |---|---|
