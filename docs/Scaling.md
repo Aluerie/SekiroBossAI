@@ -18,7 +18,7 @@ Each enemy's NpcParam row names an area scaling SpEffect (`growthDopingSpEffectI
 | Evening | after three of those four |
 | Night | entering Fountainhead Palace |
 
-(From the author's [Global Debuffs](https://aluerie.github.io/SekiroNotes/learning/theory-data/global-debuffs/) notes, which also cover what else each time of day changes.)
+(From my (@irene) [Global Debuffs](https://aluerie.github.io/SekiroNotes/learning/theory-data/global-debuffs/) notes, which also cover what else each time of day changes.)
 
 The steps differ by area. Ashina Outskirts goes ×1, ×1.25, ×1.5, ×2 and ×3, so Gyoubu has 2552 HP on the first step and 3190 on the second. The endgame areas start high and change little: ×4.25, then ×4.5. A few fights have the offset off and never change: the tutorial Genichiro.
 

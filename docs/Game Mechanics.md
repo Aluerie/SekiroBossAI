@@ -5,11 +5,11 @@ hide:
 
 # 🧪 Game mechanics
 
-How the game decides what your hits do to a boss, as far as the stats boxes on the boss pages use it. The numbers come from the game files: each attack's AtkParam row, each enemy's NpcParam row, the SpEffects he starts with, and his model. The names follow the author's [SekiroNotes](https://aluerie.github.io/SekiroNotes/), whose [Attack Attributes](https://aluerie.github.io/SekiroNotes/learning/theory-data/attack-attributes/) page goes further into damage, posture, impact levels and motion values.
+How the game decides what your hits do to a boss, as far as the stats boxes on the boss pages use it. The numbers come from the game files: each attack's AtkParam row, each enemy's NpcParam row, the SpEffects he starts with, and his model. The names follow my (@irene) [SekiroNotes](https://aluerie.github.io/SekiroNotes/), whose [Attack Attributes](https://aluerie.github.io/SekiroNotes/learning/theory-data/attack-attributes/) page goes further into damage, posture, impact levels and motion values.
 
 ## 🗡️ Damage types
 
-Every hit has a **damage type**, one for its damage and one for its posture damage (almost always the same). An enemy's NpcParam row multiplies what he takes from each, and the **More** fold of a boss's stats box lists the ones that aren't ×1. Hover a type there for its attacks.
+Every hit has a **damage type**, one for its damage and one for its posture damage (almost always the same). An enemy's NpcParam row multiplies what he takes from each, and on each boss page, the **More** fold of the boss's stats box lists the ones that aren't ×1. Hover a type there for its attacks.
 
 | Type | In the files | Your attacks |
 |---|---|---|
@@ -28,10 +28,11 @@ Every boss takes the same from Strike as from Axe Strike.
 
 ## 🔥 Elements
 
-A hit's damage (not its posture damage) is also split into elements: physical, and on some attacks guard-piercing, magic, fire or lightning. Each has its own multiplier in NpcParam.
+A hit's damage (not its posture damage) is also split into elements: mostly physical, and on some attacks guard-piercing, magic, fire or lightning. Each has its own multiplier in NpcParam.
 
 | Element | Your attacks |
 |---|---|
+| Physical | almost everything: Kusabimaru, the arts with no emblems, the Axe, the Spear, shuriken, kicks |
 | Guard-piercing | combat arts spending Spirit Emblems (Ashina Cross, One Mind, Floating Passage, Spiral Cloud Passage, Sakura Dance), Dragon Flash, Whirlwind Slash, Shadowfall's aerial hits, Gouging Top, Lazulite Shuriken, Spiral Spear, Piercing Sabimaru, Projected Force |
 | Magic | Divine Confetti, Mortal Draw, Bestowal Ninjutsu, the Lazulite Axe, Sacred Flame and Shuriken, the Butterfly Phantom Kunai |
 | Fire | Flame Vent, Sparking Axe, Leaping Flame, Great Feather Mist Raven, burning |
