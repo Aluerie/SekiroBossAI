@@ -1,0 +1,253 @@
+{
+ "boss": "Okami Leader Shizu",
+ "chr": "c1310",
+ "scripts": {
+  "": "c1310/131030"
+ },
+ "acts": {
+  "A1": {
+   "n": "Lightning overhead kick",
+   "m": "a300_3006",
+   "cd": "10 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Perilous: kicks a lightning ball over her head at 3.30 s (kanji at 1.40 s)."
+  },
+  "A5": {
+   "n": "Volley → volley",
+   "m": "a300_3004 → a300_3005",
+   "cd": "10 s",
+   "d": "Two volleyed balls, at 0.83 s and 0.43 s."
+  },
+  "A6": {
+   "n": "Header → heel → spin kick",
+   "m": "a300_3008",
+   "cd": "10 s",
+   "d": "Heads the ball, lifts it with her heel and kicks it with a spin, ball at 2.63 s."
+  },
+  "A7": {
+   "n": "Kick-ups → leaps",
+   "m": "a300_3020 (→ a300_3044 / a300_3045)",
+   "cd": "10 s",
+   "d": "Walks to about 2.4 m, kicks up twice (0.60 s, 0.87 s), then, with 3 m of room back-left and back-right, two leaps with no hit (a300_3044, a300_3045, in random order)."
+  },
+  "A10": {
+   "n": "Leaps → volleys",
+   "m": "a300_3044 / a300_3045 → a300_3010 → a300_3005",
+   "cd": "10 s",
+   "d": "Two leaps with no hit (a300_3044, a300_3045, in random order), then a volley (a300_3010, ball at 1.00 s) and another (a300_3005, 0.43 s)."
+  },
+  "A11": {
+   "n": "Lightning overhead kick, map version",
+   "m": "a300_3007",
+   "t": [
+    "peril"
+   ],
+   "d": "Perilous: a lightning ball over her head at 3.00 s (kanji at 1.40 s), the map-gimmick version of A1."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A23": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you for 1.2 s."
+  },
+  "A26": {
+   "n": "Wait",
+   "m": "wait",
+   "mv": 1,
+   "d": "Waits 0.5 s."
+  },
+  "a300_3045": {
+   "n": "Leap → volleys",
+   "m": "a300_3045 → a300_3010 → a300_3005",
+   "d": "Drops what she's doing: a leap with no hit, then a volley (a300_3010, ball at 1.00 s) and another (a300_3005, 0.43 s)."
+  },
+  "a300_3044": {
+   "n": "Two leaps",
+   "m": "a300_3044 → a300_3045",
+   "d": "Two leaps with no hit, queued after what she's doing."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "She picks a new action",
+   "ladder": [
+    {
+     "if": "You dead or resurrecting?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The shared reaction: waits or turns while you are dead; as you resurrect, circles you or waits; after that, backs off and watches"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind her?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "How far are you?",
+     "kids": [
+      [
+       "≥ 40 m, you in or under water",
+       {
+        "if": "You in one area (2502630)?",
+        "kids": [
+         [
+          "yes",
+          {
+           "pick": [
+            {
+             "a": "A26",
+             "w": 1
+            }
+           ]
+          }
+         ],
+         [
+          "no",
+          {
+           "pick": [
+            {
+             "a": "A11",
+             "w": 100000000000
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "≥ 40 m, otherwise",
+       {
+        "pick": [
+         {
+          "a": "A26",
+          "w": 1
+         }
+        ]
+       }
+      ],
+      [
+       "7–40 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A6",
+          "w": 100
+         },
+         {
+          "a": "A23",
+          "w": 100,
+          "only": "1 m of room to a side"
+         }
+        ]
+       }
+      ],
+      [
+       "4.5–7 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 20
+         },
+         {
+          "a": "A5",
+          "w": 100
+         },
+         {
+          "a": "A10",
+          "w": 50,
+          "only": "3 m of room back-left and back-right"
+         },
+         {
+          "a": "A23",
+          "w": 10,
+          "only": "1 m of room to a side"
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A7",
+          "w": 100
+         },
+         {
+          "a": "A10",
+          "w": 100,
+          "only": "3 m of room back-left and back-right"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You hit her?",
+      "kids": [
+       [
+        "3 m of room back-left and back-right, 3 m behind her",
+        {
+         "pick": [
+          {
+           "a": "a300_3045",
+           "w": 50
+          },
+          {
+           "a": "a300_3044",
+           "w": 50
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "note": "Nothing"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

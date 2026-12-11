@@ -1,0 +1,78 @@
+judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflectable,on_deflect,grab,hits,speffects,note
+100,213100100,attack,Genpei Warrior_Sword_Mai Slash Up → Jump Nagisa 0,源平武者_刀_舞斬り上げ→ジャンプなぎ払い0,48,12,2,Slash,yes,yes,recoil right,,player,,
+101,213100101,attack,Genpei Warrior_Sword_Mai Slash Up → Jump Nagisa 1,源平武者_刀_舞斬り上げ→ジャンプなぎ払い1,64,18,3,Slash,yes,yes,recoil left,,player,,
+110,213100110,attack,Genpei Warrior_Sword_Mai Consecutive Attack_Left,源平武者_刀_舞連撃_左,32,12,1,Slash,yes,yes,flinch only,,player,,
+111,213100111,attack,Genpei Warrior_Sword_Mai Continuous Attack_Right,源平武者_刀_舞連撃_右,32,12,1,Slash,yes,yes,flinch only,,player,,
+112,213100112,attack,Genpei Warrior_Sword_Mai Consecutive Attack_Stop,源平武者_刀_舞連撃_とどめ,64,18,3,Slash,yes,yes,recoil right,,player,,
+113,213100113,attack,Genpei Warrior_Sword_Mai Consecutive Attack_Rotating Slash in Front of Lightning,源平武者_刀_舞連撃_雷前の回転斬り,64,18,2,Slash,yes,yes,flinch only,,player,,
+114,213100114,attack,Genpei Warrior_Sword_Mai Continuous Attack_Thunder Finish_Sword Blade,源平武者_刀_舞連撃_雷フィニッシュ_刀身,0,0,3,Neutral,yes,yes,flinch only,,player,,
+115,213100115,attack,Genpei Warrior_Sword_Mai Strike_Thunder Finish_Thunder,源平武者_刀_舞連撃_雷フィニッシュ_雷,0 + 16 lightning,0,3,Neutral,yes,yes,flinch only,,player,9492,
+120,213100120,attack,Genpei Samurai_Sword_Push from Hachimanju,源平武者_刀_八艘飛びからの突き,64,18,2,Slash,yes,yes,recoil right,,player,,
+130,213100130,attack,Genpei Samurai_Sword_Fly 3 consecutive attacks 1,源平武者_刀_飛び3連撃1,48,12,3,Slash,yes,yes,flinch only,,player,,
+131,213100131,attack,Genpei Samurai_Sword_Flying 3 consecutive attacks 2,源平武者_刀_飛び3連撃2,48,12,3,Slash,yes,yes,flinch only,,player,,
+132,213100132,attack,Genpei Warrior_Sword_Flying 3 Consecutive Attacks 3,源平武者_刀_飛び3連撃3,64,18,3,Slash,yes,yes,recoil left,,player,,
+160,213100160,attack,Genpei Samurai_Sword_Slash up and jump over,源平武者_刀_斬り上げ飛び越え,,,,,,,,,,,missing AtkParam row: never hits
+161,213100161,attack,Genpei Samurai_Sword_Lower stage from slashing and jumping over,源平武者_刀_斬り上げ飛び越えからの下段,,,,,,,,,,,missing AtkParam row: never hits
+170,213100170,attack,Genpei Warrior_Sword_Right Kasaya,源平武者_刀_右袈裟きり,48,12,2,Slash,yes,yes,recoil right,,player,,
+171,213100171,attack,Genpei Samurai_Sword_Left Nagibuki back from right sword sword,源平武者_刀_右袈裟斬りからの左なぎ払いバック,48,12,2,Slash,yes,yes,recoil left,,player,,
+180,213100180,attack,Genpei Samurai_Sword_Go through to the left,源平武者_刀_左へ切り抜け,,,,,,,,,,,missing AtkParam row: never hits
+181,213100181,attack,Genpei Samurai_Sword_Push through to the left,源平武者_刀_左へ切り抜けからの突き,,,,,,,,,,,missing AtkParam row: never hits
+190,213100190,attack,Genpei Warrior_Sword_Slash to the right,源平武者_刀_右へ斬り抜け,48,12,2,Slash,yes,yes,recoil left,,player,,
+191,213100191,attack,Genpei Samurai_Sword_Slash from right to left,源平武者_刀_右へ斬り抜けから左へ斬り抜け,48,12,2,Slash,yes,yes,recoil right,,player,,
+192,213100192,attack,Genpei Samurai_Sword_Slash to the left and jump to the right,源平武者_刀_左へ斬りぬけからの右へ斬り上げジャンプ,48,12,2,Slash,yes,yes,recoil left,,player,,
+200,213100200,attack,Genpei Samurai_Sword_Rotating thrust,源平武者_刀_回転突き,96,24,2,Thrust,no,yes,flinch only,,player,104000,
+201,213100201,attack,Genpei Samurai_Sword_Rotating Thrust_Thunder Finish_Sword Blade,源平武者_刀_回転突き_雷フィニッシュ_刀身,0,24,3,Neutral,yes,yes,flinch only,,player,,
+202,213100202,attack,Genpei Warrior_Sword_Rotating Thunder_Thunder Finish_Thunder,源平武者_刀_回転突き_雷フィニッシュ_雷,16,0,3,Neutral,yes,yes,flinch only,,player,9492,
+500,213100500,attack,Genpei Samurai_Sword_Rotating sword from being hit in the air,源平武者_刀_空中弾かれからの回転袈裟斬り,48,12,3,Slash,yes,yes,recoil left,,player,,
+510,213100510,attack,Genpei Samurai_Sword_Slamming from being hit in the air,源平武者_刀_空中弾かれからの叩き付け,48,12,3,Slash,yes,yes,recoil left,,player,,
+520,213100520,bullet,Genpei warrior_sword_bow common,源平武者_刀_弓共通,80,18,2,Light Shoot,yes,yes,,,player,,
+540,213100540,attack,Genpei Warrior_Sword_Slamming from aerial hit_Thunder finish_Sword blade,源平武者_刀_空中弾かれからの叩き付け_雷フィニッシュ_刀身,0,0,3,Neutral,yes,yes,flinch only,,player,,
+541,213100541,attack,Genpei Warrior_Sword_Slamming from aerial hit_Thunder finish_Thunder,源平武者_刀_空中弾かれからの叩き付け_雷フィニッシュ_雷,0 + 16 lightning,0,3,Neutral,yes,yes,flinch only,,player,9492,
+900,213100900,attack,Genpei Warrior_Sword_Play / Guard,源平武者_刀_弾き/ガード,0,0,0,Slash,yes,yes,,,player,,
+940,213100940,attack,Genpei Samurai_Sword_Discontinued dummy,源平武者_刀_見切られダミー,0,0,0,Thrust,no,no,,,player,,
+941,213100941,attack,Genpei Samurai_Sword_Discontinued dummy (thunder),源平武者_刀_見切られダミー（雷）,,,,,,,,,,,missing AtkParam row: never hits
+980,213100980,bullet,Genpei Warrior_Sword_Dummy Bullet_Dangerous Attack Prediction,源平武者_刀_ダミー弾丸_危険な攻撃予兆　突き,0,0,0,Neutral,no,no,,,player,,perilous warning
+981,213100981,bullet,Genpei Warrior_Sword_Dummy Bullet_Dangerous Attack Prediction Lightning Attack,源平武者_刀_ダミー弾丸_危険な攻撃予兆　雷攻撃,0,0,0,Neutral,no,no,,,player,,perilous warning
+990,213100990,attack,Genpei Warrior_Sword_Object Destruction,源平武者_刀_オブジェ破壊,0,0,0,Neutral,yes,yes,,,allies/objects only,,
+100,213101100,attack,Genpei Samurai_Naginata_Flying Yokonagi,源平武者_薙刀_飛び横薙ぎ,80,18,2,Slash,yes,yes,recoil left,,player,,
+101,213101101,attack,Genpei Samurai_Naginata_Lower row from the flying side Naginata,源平武者_薙刀_飛び横薙ぎからの下段,80,18,3,Slash,no,no,flinch only,,player,,
+110,213101110,attack,Genpei Samurai_Naginata_Naginata 3 consecutive attacks 1,源平武者_薙刀_薙刀三連撃1,80,18,2,Slash,yes,yes,recoil right,,player,,
+111,213101111,attack,Genpei Samurai_Naginata_Naginata 3 consecutive attacks 2,源平武者_薙刀_薙刀三連撃2,80,18,2,Slash,yes,yes,recoil left,,player,,
+112,213101112,attack,Genpei Warrior_Nagito_Nagito 3 consecutive attacks 3,源平武者_薙刀_薙刀三連撃3,80,18,2,Slash,yes,yes,recoil right,,player,,
+120,213101120,attack,Genpei Samurai_Naginata_Aerial slamming,源平武者_薙刀_空中叩きつけ,128,36,3,Slash,yes,yes,recoil left,,player,,
+121,213101121,attack,Genpei Samurai_Naginata_Aerial Slamming_Lightning Finish_Naginata,源平武者_薙刀_空中叩きつけ_雷フィニッシュ_薙刀,0,0,3,Slash,yes,yes,flinch only,,player,,
+122,213101122,attack,Genpei Warrior_Naginata_Aerial Slamming_Thunder Finish_Thunder,源平武者_薙刀_空中叩きつけ_雷フィニッシュ_雷,16,0,8,Neutral,yes,yes,flinch only,,player,9492,
+130,213101130,attack,Genpei Samurai_Naginata_Flying Rotation Slash 1,源平武者_薙刀_飛び回転斬り1,80,18,2,Slash,no,no,flinch only,,player,,
+131,213101131,attack,Genpei Samurai_Naginata_Flying Rotation Slash 2,源平武者_薙刀_飛び回転斬り2,80,18,2,Slash,no,no,flinch only,,player,,
+132,213101132,attack,Genpei Samurai_Naginata_Flying Rotation Slash_Thunder Finish_Naginata,源平武者_薙刀_飛び回転斬り_雷フィニッシュ_薙刀,0,36,3,Slash,yes,yes,flinch only,,player,,
+133,213101133,attack,Genpei Samurai_Naginata_Flying Rotation Slash_Thunder Finish_Thunder,源平武者_薙刀_飛び回転斬り_雷フィニッシュ_雷,0 + 16 lightning,0,3,Neutral,yes,yes,flinch only,,player,9492,
+140,213101140,attack,Genpei Samurai_Naginata_Slanting to the right,源平武者_薙刀_右斜め下がりなぎ払い,48,12,2,Slash,yes,yes,flinch only,,player,,
+150,213101150,attack,Genpei Samurai_Naginata_Rotating back from the right hand holding posture,源平武者_薙刀_右手持ち姿勢からの回転なぎ払いバック,48,12,2,Slash,yes,yes,flinch only,,player,,
+160,213101160,attack,Genpei Samurai_Naginata_Burning Monk Top Rotating (1-3),源平武者_薙刀_破戒僧コマ回し（1～3）,80,18,1,Slash,no,no,flinch only,,player,,
+161,213101161,attack,Genpei Samurai_Naginata_Burning Monk Top Rotating (Last),源平武者_薙刀_破戒僧コマ回し（ラスト）,80,18,2,Slash,no,no,flinch only,,player,,
+170,213101170,attack,Genpei Samurai_Naginata_Spot thrust,源平武者_薙刀_その場突き,48,12,2,Thrust,no,yes,recoil right,,player,104000,
+500,213101500,attack,Genpei Samurai_Naginata_Push from being hit in the air,源平武者_薙刀_空中弾かれからの突き,80,18,2,Thrust,no,yes,flinch only,,player,104000,
+501,213101501,attack,Genpei Samurai_Naginata_Push_Thunder Finish_Naginata,源平武者_薙刀_突き_雷フィニッシュ_薙刀,0,0,3,Thrust,no,yes,flinch only,,player,104000,
+502,213101502,attack,Genpei Samurai_Naginata_Push_Thunder Finish_Thunder,源平武者_薙刀_突き_雷フィニッシュ_雷,16,0,3,Neutral,yes,yes,flinch only,,player,9492,
+900,213101900,attack,Genpei Samurai_Naginata_Play / Guard,源平武者_薙刀_弾き/ガード,0,0,0,Slash,yes,yes,,,player,,
+940,213101940,attack,Genpei Samurai_Naginata_Discontinued dummy,源平武者_薙刀_見切られダミー,0,0,0,Thrust,no,no,,,player,,
+941,213101941,attack,Genpei Samurai_Naginata_Discontinued dummy (thunder),源平武者_薙刀_見切られダミー（雷）,,,,,,,,,,,missing AtkParam row: never hits
+980,213101980,bullet,Genpei Samurai_Naginata_Dummy Bullet_Dangerous Attack Prediction,源平武者_薙刀_ダミー弾丸_危険な攻撃予兆　突き,0,0,0,Neutral,no,no,,,player,,perilous warning
+981,213101981,bullet,Genpei Samurai_Naginata_Dummy Bullet_Dangerous Attack Prediction Lower,源平武者_薙刀_ダミー弾丸_危険な攻撃予兆　下段,0,0,0,Neutral,no,no,,,player,,perilous warning
+982,213101982,bullet,Genpei Samurai_Naginata_Dummy Bullet_Dangerous Attack Prediction Flying Rotation Slash 2,源平武者_薙刀_ダミー弾丸_危険な攻撃予兆　飛び回転斬り2,0,0,0,Neutral,no,no,,,player,,perilous warning
+983,213101983,bullet,Genpei Warrior_Naginata_Dummy Bullet_Dangerous Attack Prediction,源平武者_薙刀_ダミー弾丸_危険な攻撃予兆　破戒僧コマ回し,0,0,0,Neutral,no,no,,,player,,perilous warning
+985,213101985,bullet,Genpei Warrior_Naginata_Dummy Bullet_Dangerous Attack Prediction Lightning Attack,源平武者_薙刀_ダミー弾丸_危険な攻撃予兆　雷攻撃,0,0,0,Neutral,no,no,,,player,,perilous warning
+990,213101990,attack,Genpei Warrior_Sword_Object Destruction,源平武者_刀_オブジェ破壊,0,0,0,Neutral,yes,yes,,,allies/objects only,,
+100,213103100,bullet,Genpei Warrior_Kemari_Overhead Shoot,源平武者_蹴鞠_オーバーヘッドシュート,192,42,10,Light Shoot,yes,yes,,,player,,
+110,213103110,bullet,Genpei Samurai_Kemari_Ject Shoot (Over 15m),源平武者_蹴鞠_ジェクトシュート(Over 15m),,,,,,,,,,,missing AtkParam row: never hits
+120,213103120,bullet,Genpei Samurai_Kemari_Ject Shoot (Under 15m),源平武者_蹴鞠_ジェクトシュート(Under 15m),,,,,,,,,,,missing AtkParam row: never hits
+140,213103140,bullet,Genpei Samurai_Kemari_Volley Shoot,源平武者_蹴鞠_ボレーシュート,80,18,3,Light Shoot,yes,yes,,,player,,
+150,213103150,bullet,Genpei Warrior_Kemari_Front Jump Kick,源平武者_蹴鞠_前ジャンプ蹴り,,,,,,,,,,,missing AtkParam row: never hits
+151,213103151,bullet,Genpei Samurai_Kemari_Front jump Landing shot from kick,源平武者_蹴鞠_前ジャンプ蹴りからの着地シュート,,,,,,,,,,,missing AtkParam row: never hits
+160,213103160,bullet,Genpei Samurai_Kemari_Heading ⇒ Heel Lifting ⇒ Left Foot Rotation Shoot,源平武者_蹴鞠_ヘディング⇒かかとリフティング⇒左足回転シュート,80,18,3,Light Shoot,yes,yes,,,player,,
+170,213103170,attack,Genpei Samurai_Kemari_Left foot kick up → Right foot kick up 1,源平武者_蹴鞠_左足蹴り上げ→右足蹴り上げ1,48,12,2,Light Hit,yes,yes,recoil left,,player,,
+171,213103171,attack,Genpei Samurai_Kemari_Left foot kick up → Right foot kick up 2,源平武者_蹴鞠_左足蹴り上げ→右足蹴り上げ2,48,12,2,Light Hit,yes,yes,recoil right,,player,,
+180,213103180,bullet,Genpei Samurai_Kemari_Lightning Overhead Shoot,源平武者_蹴鞠_雷オーバーヘッドシュート,0 + 32 lightning,0,3,Neutral,yes,yes,,,player,,
+190,213103190,bullet,Genpei Warrior_Kemari_Thunder Overhead Shoot_For Map Gimmick,源平武者_蹴鞠_雷オーバーヘッドシュート_マップギミック用,0 + 32 lightning,0,8,Neutral,yes,yes,,,player,,
+980,213103980,bullet,Genpei Warrior_Sword_Dummy Bullet_Dangerous Attack Prediction Thunder Kemari,源平武者_刀_ダミー弾丸_危険な攻撃予兆　雷蹴鞠,0,0,0,Neutral,no,no,,,player,,perilous warning
+990,213103990,attack,Genpei Warrior_Sword_Object Destruction,源平武者_刀_オブジェ破壊,0,0,0,Neutral,yes,yes,,,allies/objects only,,
