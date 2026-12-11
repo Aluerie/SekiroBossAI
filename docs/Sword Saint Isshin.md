@@ -1,12 +1,10 @@
 ---
-banner: "[[doc-image46.webp]]"
-banner_y: 50
 hide:
   - navigation
   - toc
 ---
 
-# 🍶 Isshin, the Sword Saint
+# 😇 Isshin, the Sword Saint
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 

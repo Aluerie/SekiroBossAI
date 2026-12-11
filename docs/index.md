@@ -10,27 +10,27 @@ hide:
 
 # 🧠 Sekiro Boss AI
 
-How Sekiro's bosses and minibosses pick their moves, read from the game's own files: their decompiled AI scripts, their animation timelines and the maps' event scripts. Memories come in the order of the Mortal Journey gauntlet (then the two it leaves out), minibosses in the order an all-bosses run meets them.
+How Sekiro's bosses and minibosses pick their moves, read from the game's own files: their decompiled AI scripts, their animation timelines and the maps' event scripts. Memories come in the order of the Reflection of Strength menu, minibosses in the order an all-bosses run meets them.
 
 ## ⚔️ Memories
 
 - [[Gyoubu Oniwa|🏇 Gyoubu Oniwa]]
 - [[Lady Butterfly|🦋 Lady Butterfly]]
 - [[Genichiro|⚡ Genichiro Ashina]]
+- [[Folding Screen Monkeys|🙈 Folding Screen Monkeys]]
 - [[Guardian Ape|🦧 Guardian Ape]]
+- [[Ape Duo|🦍 Headless Ape duo]]
 - [[Corrupted Monk|🛖 Corrupted Monk]]
 - [[Great Shinobi Owl|🦉 Great Shinobi Owl]]
-- [[Ape Duo|🦍 Headless Ape duo]]
+- [[Owl Father|🪶 Owl (Father)]]
+- [[Divine Dragon|🐉 Divine Dragon]]
 - [[Emma|💃 Emma]]
 - [[Fire Isshin|🔥 Isshin Ashina]]
-- [[Owl Father|🪶 Owl (Father)]]
+- [[Sword Saint Isshin|😇 Sword Saint Isshin]]
 - [[Demon of Hatred|😈 Demon of Hatred]]
-- [[Sword Saint Isshin|🍶 Sword Saint Isshin]]
 - [[Inner Genichiro|⚡ Inner Genichiro]]
 - [[Inner Father|🪶 Inner Father]]
-- [[Inner Isshin|🍶 Inner Isshin]]
-- [[Folding Screen Monkeys|🙈 Folding Screen Monkeys]]
-- [[Divine Dragon|🐉 Divine Dragon]]
+- [[Inner Isshin|😇 Inner Isshin]]
 
 ## 👹 Minibosses
 

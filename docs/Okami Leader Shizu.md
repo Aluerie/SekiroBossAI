@@ -1,6 +1,4 @@
 ---
-banner: "[[doc-image46.webp]]"
-banner_y: 50
 hide:
   - navigation
   - toc

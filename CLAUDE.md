@@ -6,13 +6,13 @@ How Sekiro's bosses pick their moves: scripts that read the game files, and a we
 
 - Only use syntax that renders in both Obsidian and MkDocs: wikilinks, `![[embeds]]`, `> [!callouts]`, `==highlight==` or `<mark>`, `%% comments %%`, inline `<span class="...">`, HTML tables. Don't use MkDocs-only syntax (`!!!` admonitions, `===` content tabs).
 - Links to SekiroNotes guides are plain URLs (`https://aluerie.github.io/SekiroNotes/guides/memories/gyoubu-oniwa/`): the two vaults can't wikilink each other. The URL is the page's path, lowercased, with spaces as dashes.
-- Pages share the cover `banner: "[[doc-image46.webp]]"` plus `banner_y: 50`.
+- Only the home page has a cover (`banner: "[[doc-image46.webp]]"` plus `banner_y: 50`); boss pages have none, so their charts start higher.
 - The author's emoji prefixes carry meaning (🪪 boss, ⚔️ combat art, 🍭 consumable, 🪣 skill, 🪚 prosthetic, 🟢 player move, 🖌️/🈲 enemy act, 🎇 kengeki). Keep them.
 - Text colour classes: meaning aliases `boss`, `art`, `act`, `kengeki`, `consumable`, `skill`, `prosthetic`, `move`, `status`; colour names `c-red`, `c-orange`, … (full list in the CSS). Highlight classes: `perilous`, `safe`, `punish`, `dim`.
 - Headings start with an emoji. Heading links must include it.
 - Styles live only in `docs/.obsidian/snippets/sekiro.css`, which is published as `assets/sekiro.css`. SekiroNotes has its own copy; a fix to shared styles may apply to both.
-- Page order in the navigation comes from `docs/.nav.yml`; add new pages there. Memories go in the order of the Mortal Journey gauntlet (then Folding Screen Monkeys and Divine Dragon, which it leaves out); minibosses in the order an all-bosses run meets them.
-- A boss page is named after the fight, with no "AI" suffix (`Gyoubu Oniwa.md`, title `# 🏇 Gyoubu Oniwa`). The title's emoji is that boss's icon in the author's LiveSplit splits (`C:\_GAMES\Sekiro Helpers\Sekiro ABMB+E Sword.lss`, Fluent emoji), except Isshin, the Sword Saint and Inner Isshin, who get 🍶 for the splits' 🌾; the home page uses 🧠.
+- Page order in the navigation comes from `docs/.nav.yml`; add new pages there. Memories go in the order of the Reflection of Strength menu (the game's item names 11000–11170); minibosses in the order an all-bosses run meets them.
+- A boss page is named after the fight, with no "AI" suffix (`Gyoubu Oniwa.md`, title `# 🏇 Gyoubu Oniwa`). The title's emoji is that boss's icon in the author's LiveSplit splits (`C:\_GAMES\Sekiro Helpers\Sekiro ABMB+E Sword.lss`, Fluent emoji), except Isshin, the Sword Saint and Inner Isshin, who get 😇 (the saint) for the splits' 🌾; the home page uses 🧠.
 - Every boss page opens with a `## 🔎 At a glance` section: its `choice` charts again with `data-tldr`, drawn small enough for one screen.
 
 ## 🔧 Checking changes
