@@ -1,0 +1,61 @@
+id	japanese	english
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3020	リジェネ_発動 + 「続治（小）」	Pellet - VFX
+3040	エリクサー_発動 + 「治（大）」 + 効果：HP/体幹回復	Divine Grass - Heal
+3041	エリクサー_効果：状態異常回復	Divine Grass - All Status Cure
+5025	ロジック判定用 汎用効果6	General Purpose for Logic
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5305	常駐ダメージアニメ変化【汎用/中のみ】	Resident damage animation change [general purpose / medium only]
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5360	SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】	Damage animation change at SA [No animation (additional animation playback)]
+5379	SA時ダメージアニメ変化【全てアニメなし(加算アニメ再生しない)】(瞬間)	Damage animation change at SA [No animation (no additional animation)] (moment)
+5450	エネミー特殊待機中：イベント処理用	Enemy special standby: For event processing
+5900	【Behavior】空中ダメージ/崩れ/死亡アニメを再生する	[Behavior] Play aerial damage / collapse / death animation
+5910	【Behavior】着地モーションを出さない	[Behavior] No landing motion
+5920	【Behavior】落下防止アシストを無効化する	[Behavior] Disable fall prevention assist
+6021	【Behavior】雷ダメージアニメを再生する	[Behavior] Play lightning damage animation
+6030	【Behavior】雷ダメージ有効_8秒	[Behavior] Lightning damage effective _8 seconds
+6032	【Behavior】雷ダメージ有効_1秒	[Behavior] Lightning damage effective _1 seconds
+6080	【Behavior】リアクション保証時間中につき崩れない	[Behavior] It does not collapse during the reaction guarantee time
+8300	目眩ましリアクション中	During dizziness reaction
+9480	感電_耐性削り許可	Allow Shock on Player When Touching Ground
+90111	毒無効	Poison invalid
+104026	クリティカル記号SFX_リアクション系_指笛	Critical VFX - Finger Whistle
+108000	鈍足効果（沼）	Slow foot effect (swamp)
+118000	血煙忍殺タイプ指定_通常_赤血	Blood smoke shinobi type designation_normal_ red blood
+118200	傀儡忍殺タイプ指定_通常	Puppet ninja killing type designation_normal
+118400	付与忍殺タイプ指定_通常_赤血	Granted Ninja Type Designation_Normal_Red Blood
+200000	AI状態_通常	AI state_normal
+200001	AI状態_非戦闘警戒	AI state_non-combat vigilance
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+200211	AI割り込み判定_左に弾いた_強	AI interrupt judgment_played to the left_strong
+200220	敵のジャストガード_弾き防御力強化	Enemy Just Guard_Playing Defense Strengthening
+200500	マップ視界タイプ【常に良好】	Map visibility type [always good]
+220020	傀儡忍殺_効果中判定用	Puppet Shinobi _ For judgment during effect
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+221002	パリィ割り込みランクC	Parry interrupt rank C
+230541	指笛LV3_短調_キャンセルタイミング	Malcontent - Apparition Madness Cancel
+230611	敵回し_敵回しVFX_橙_中	Enemy turn _ Enemy turn VFX_Orange_Medium
+230616	敵回し_敵回しVFX_金_中	Enemy Turn_Enemy Turn VFX_Gold_Medium
+230641	対霊_怨霊バリア_七面武者	Normal Attack Damage Reduction - Shichimen Warrior
+240000	【共通AI分岐】PCの復活の術を感知する	[Common AI branch] Detect the technique of PC revival
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241100	【共通AI分岐】中ボス_音反応/探すアニメ有り	[Common AI branch] Middle boss_sound reaction / There is an animation to search
+251080	【NTC】七面武者_爆竹リアクションクールタイム	[NTC] Seven-sided warrior_firecracker reaction cool time
+251081	【NTC】七面武者_にぎり灰リアクションクールタイム	[NTC] Seven-sided warrior_nigiri ash reaction cool time
+300341	SAダメージ倍率0（瞬間）	SA damage multiplier 0 (instantaneous)
+300360	状態異常無効（永続）	Abnormal state invalid (permanent)
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+400240	クリティカル_飛び跳ねているとき軽射/対空が有効	Critical_Light fire / anti-aircraft is effective when jumping
+400400	チーム攻撃影響力0	Team attack influence 0
+3108020	【NTC】七面武者_ワープ中透明化	[NTC] Seven-sided warrior_transparency during warp
+3108030	【NTC】七面武者_霊体SFX	[NTC] Seven-sided warrior_spirit body SFX
+3108040	【NTC】七面武者_ガード移行アニメ再生中	[NTC] Seven-sided warrior_guard transition animation is playing
+3108050	【NTC】七面武者_個体識別_地下牢	[NTC] Seven-sided warrior_Individual identification_Dungeon
+3108051	【NTC】七面武者_個体識別_渓谷	[NTC] Seven-sided warrior_Individual identification_Valley
+3108052	【NTC】七面武者_個体識別_水没都	[NTC] Seven-sided warrior_Individual identification_Submerged city

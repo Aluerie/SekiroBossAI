@@ -1,0 +1,81 @@
+{
+ "108000": {
+  "Act01": {
+   "a3000": "in front"
+  },
+  "Act02": {
+   "a3000": "in front"
+  },
+  "Act03": {
+   "a3010": "in front"
+  },
+  "Act04": {
+   "a3010": "in front"
+  },
+  "Act05": {
+   "a3020": "in front"
+  },
+  "Act06": {
+   "a3020": "in front"
+  },
+  "Act08": {
+   "a3031": "≤5.8 m, in front"
+  },
+  "Act11": {
+   "a3003": "in front"
+  },
+  "Act12": {
+   "a3003": "in front"
+  },
+  "Act13": {
+   "a3013": "in front"
+  },
+  "Act14": {
+   "a3013": "in front"
+  },
+  "Act15": {
+   "a3023": "in front"
+  },
+  "Act16": {
+   "a3023": "in front"
+  },
+  "Act31": {
+   "a3010": "in front",
+   "a3000": "in front"
+  },
+  "Act32": {
+   "a3000": "in front",
+   "a3010": "in front"
+  },
+  "Act33": {
+   "a3003": "in front"
+  },
+  "Act34": {
+   "a3013": "in front"
+  },
+  "Act36": {
+   "a3023": "in front"
+  },
+  "Act37": {
+   "a3000": "in front"
+  },
+  "Act38": {
+   "a3010": "in front"
+  },
+  "Act39": {
+   "a3020": "in front"
+  },
+  "Act40": {
+   "a3003": "in front"
+  },
+  "Act41": {
+   "a3013": "in front"
+  },
+  "Act42": {
+   "a3003": "in front"
+  },
+  "Act43": {
+   "a3013": "in front"
+  }
+ }
+}

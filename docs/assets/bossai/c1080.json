@@ -1,0 +1,782 @@
+{
+ "boss": "Shichimen Warrior",
+ "chr": "c1080",
+ "scripts": {
+  "": "c1080/108000"
+ },
+ "acts": {
+  "A7": {
+   "n": "Overhead swing",
+   "m": "a3030",
+   "cd": "10 s",
+   "d": "Swings down where he stands, at 1.07 s."
+  },
+  "A8": {
+   "n": "Sweep → sweep",
+   "m": "a3031 → a3032",
+   "cd": "10 s",
+   "d": "A sweep where he stands (0.83 s); with you within 5.8 m in front, another (0.57 s)."
+  },
+  "A10": {
+   "n": "Mass summon",
+   "m": "a3040",
+   "d": "A 13.8 s summon: a burst around himself at 1.13 s (named a terror bullet), then spirits firing rapid shots, homing shots and three large balls until 7.67 s. Starts timer 0 at 30 s."
+  },
+  "A20": {
+   "n": "Torrent",
+   "m": "a3041",
+   "cd": "15 s after A8",
+   "d": "A torrent at 3.43–4.40 s. Its cooldown is set on a3031, the sweep of A8, not on its own animation. At 1.30 s it sends the map event message 10, which fires homing spirits from fixed points around the arena. Starts timer 0 at 15 s."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A22": {
+   "n": "Sidestep shot",
+   "m": "a5212 / a5213",
+   "mv": 1,
+   "d": "Steps to his left or right, firing two homing shots at 0.47 s and 0.87 s."
+  },
+  "A25": {
+   "n": "Back off",
+   "m": "walk",
+   "mv": 1,
+   "d": "Backs away toward 30 m for 2.5–3.5 s."
+  },
+  "A26": {
+   "n": "Wait",
+   "m": "wait",
+   "mv": 1,
+   "d": "Waits 0.5 s."
+  },
+  "A32": {
+   "n": "Rapid fire → homing → big ball",
+   "m": "a3000 → a3010 → a3020",
+   "d": "Five rapid shots (0.97–2.47 s), five homing shots (0.63–1.30 s), a big ball (1.17 s)."
+  },
+  "A33": {
+   "n": "Rapid fire ×2",
+   "m": "a3003 → a3004",
+   "cd": "8 s",
+   "d": "Five rapid shots (1.03–2.53 s), then five more (1.20–2.70 s)."
+  },
+  "A34": {
+   "n": "Homing ×2",
+   "m": "a3013 → a3014",
+   "cd": "8 s",
+   "d": "Five homing shots (0.47–1.13 s), then five more (0.63–1.30 s)."
+  },
+  "A36": {
+   "n": "Big ball ×2",
+   "m": "a3023 → a3024",
+   "cd": "8 s",
+   "d": "A big ball (1.47 s), then another (0.73 s)."
+  },
+  "A37": {
+   "n": "Rapid fire ×2",
+   "m": "a3000 → a3000",
+   "cd": "8 s",
+   "d": "Five rapid shots (0.97–2.47 s), twice."
+  },
+  "A38": {
+   "n": "Homing ×2",
+   "m": "a3010 → a3010",
+   "cd": "8 s",
+   "d": "Five homing shots (0.63–1.30 s), twice."
+  },
+  "A39": {
+   "n": "Big ball ×2",
+   "m": "a3020 → a3020",
+   "cd": "8 s",
+   "d": "A big ball (1.17 s), twice."
+  },
+  "A42": {
+   "n": "Rapid fire → rapid fire",
+   "m": "a3003 → a3006",
+   "cd": "8 s",
+   "d": "Five rapid shots (1.03–2.53 s), then four quicker ones (0.87–1.67 s)."
+  },
+  "A43": {
+   "n": "Homing → homing",
+   "m": "a3013 → a3017",
+   "cd": "8 s",
+   "d": "Five homing shots (0.47–1.13 s), then five more (0.80–1.47 s)."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "You dead or resurrecting?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The shared reaction: waits or turns while you are dead; as you resurrect, a backstep, a sidestep or a wait, then circling"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "The map just warped him (command 10)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Has 5025?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A25",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Hidden while the map warps him (3108020)?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A26",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Given a crowd role by his team?",
+     "kids": [
+      [
+       "a spectator",
+       {
+        "note": "Backs off and watches"
+       }
+      ],
+      [
+       "a surrounder",
+       {
+        "note": "Surrounds you with the others"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "His first action?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Has 5026?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A7",
+          "w": 100
+         },
+         {
+          "a": "A8",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You posture-broken?",
+     "kids": [
+      [
+       "≥ 5 m",
+       {
+        "pick": [
+         {
+          "a": "A20",
+          "w": 300,
+          "only": "not the Abandoned Dungeon one"
+         },
+         {
+          "a": "A32",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A33",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Deathblows left?",
+     "kids": [
+      [
+       "1 (second bar)",
+       {
+        "if": "How far are you?",
+        "kids": [
+         [
+          "≥ 25 m",
+          {
+           "pick": [
+            {
+             "a": "A20",
+             "w": 800,
+             "only": "not the Abandoned Dungeon one"
+            },
+            {
+             "a": "A42",
+             "w": 200
+            },
+            {
+             "a": "A43",
+             "w": 400
+            },
+            {
+             "a": "A37",
+             "w": 200
+            },
+            {
+             "a": "A38",
+             "w": 300
+            },
+            {
+             "a": "A39",
+             "w": 100
+            },
+            {
+             "a": "A10",
+             "w": 4000,
+             "only": "30 s after his last A10 or 15 s after A20",
+             "also": "twice the rest combined: 2 in 3"
+            }
+           ]
+          }
+         ],
+         [
+          "15–25 m",
+          {
+           "pick": [
+            {
+             "a": "A20",
+             "w": 800,
+             "only": "not the Abandoned Dungeon one"
+            },
+            {
+             "a": "A22",
+             "w": 100,
+             "only": "4 m of room diagonally ahead"
+            },
+            {
+             "a": "A42",
+             "w": 200
+            },
+            {
+             "a": "A43",
+             "w": 400
+            },
+            {
+             "a": "A37",
+             "w": 100
+            },
+            {
+             "a": "A38",
+             "w": 100
+            },
+            {
+             "a": "A39",
+             "w": 300
+            },
+            {
+             "a": "A10",
+             "w": 4000,
+             "only": "30 s after his last A10 or 15 s after A20",
+             "also": "twice the rest combined: 2 in 3"
+            }
+           ]
+          }
+         ],
+         [
+          "3–15 m",
+          {
+           "pick": [
+            {
+             "a": "A20",
+             "w": 300,
+             "only": "not the Abandoned Dungeon one"
+            },
+            {
+             "a": "A22",
+             "w": 100,
+             "only": "4 m of room diagonally ahead"
+            },
+            {
+             "a": "A37",
+             "w": 200
+            },
+            {
+             "a": "A38",
+             "w": 100
+            },
+            {
+             "a": "A39",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "closer",
+          {
+           "pick": [
+            {
+             "a": "A7",
+             "w": 100
+            },
+            {
+             "a": "A8",
+             "w": 100
+            },
+            {
+             "a": "A22",
+             "w": 100,
+             "only": "4 m of room diagonally ahead"
+            },
+            {
+             "a": "A37",
+             "w": 100
+            },
+            {
+             "a": "A38",
+             "w": 200
+            },
+            {
+             "a": "A39",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "2, with 11 m of room behind him",
+       {
+        "if": "How far are you?",
+        "kids": [
+         [
+          "≥ 25 m",
+          {
+           "pick": [
+            {
+             "a": "A20",
+             "w": 900,
+             "only": "not the Abandoned Dungeon one"
+            },
+            {
+             "a": "A33",
+             "w": 100
+            },
+            {
+             "a": "A34",
+             "w": 400
+            },
+            {
+             "a": "A36",
+             "w": 100
+            },
+            {
+             "a": "A42",
+             "w": 200
+            },
+            {
+             "a": "A43",
+             "w": 400
+            },
+            {
+             "a": "A37",
+             "w": 1
+            },
+            {
+             "a": "A38",
+             "w": 4
+            },
+            {
+             "a": "A39",
+             "w": 1
+            },
+            {
+             "a": "A10",
+             "w": 4212,
+             "only": "30 s after his last A10 or 15 s after A20",
+             "also": "twice the rest combined: 2 in 3"
+            }
+           ]
+          }
+         ],
+         [
+          "15–25 m",
+          {
+           "pick": [
+            {
+             "a": "A20",
+             "w": 800,
+             "only": "not the Abandoned Dungeon one"
+            },
+            {
+             "a": "A22",
+             "w": 100,
+             "only": "4 m of room diagonally ahead"
+            },
+            {
+             "a": "A33",
+             "w": 100
+            },
+            {
+             "a": "A34",
+             "w": 400
+            },
+            {
+             "a": "A36",
+             "w": 100
+            },
+            {
+             "a": "A42",
+             "w": 200
+            },
+            {
+             "a": "A43",
+             "w": 400
+            },
+            {
+             "a": "A37",
+             "w": 1
+            },
+            {
+             "a": "A38",
+             "w": 4
+            },
+            {
+             "a": "A39",
+             "w": 1
+            },
+            {
+             "a": "A10",
+             "w": 4212,
+             "only": "30 s after his last A10 or 15 s after A20",
+             "also": "twice the rest combined: 2 in 3"
+            }
+           ]
+          }
+         ],
+         [
+          "3–15 m",
+          {
+           "pick": [
+            {
+             "a": "A20",
+             "w": 400,
+             "only": "not the Abandoned Dungeon one"
+            },
+            {
+             "a": "A22",
+             "w": 100,
+             "only": "4 m of room diagonally ahead"
+            },
+            {
+             "a": "A33",
+             "w": 100
+            },
+            {
+             "a": "A34",
+             "w": 400
+            },
+            {
+             "a": "A36",
+             "w": 100
+            },
+            {
+             "a": "A42",
+             "w": 200
+            },
+            {
+             "a": "A43",
+             "w": 400
+            },
+            {
+             "a": "A37",
+             "w": 1
+            },
+            {
+             "a": "A38",
+             "w": 4
+            },
+            {
+             "a": "A39",
+             "w": 1
+            }
+           ]
+          }
+         ],
+         [
+          "closer",
+          {
+           "pick": [
+            {
+             "a": "A7",
+             "w": 300
+            },
+            {
+             "a": "A8",
+             "w": 300
+            },
+            {
+             "a": "A22",
+             "w": 100,
+             "only": "4 m of room diagonally ahead"
+            },
+            {
+             "a": "A33",
+             "w": 100
+            },
+            {
+             "a": "A34",
+             "w": 400
+            },
+            {
+             "a": "A36",
+             "w": 100
+            },
+            {
+             "a": "A42",
+             "w": 200
+            },
+            {
+             "a": "A43",
+             "w": 400
+            },
+            {
+             "a": "A37",
+             "w": 1
+            },
+            {
+             "a": "A38",
+             "w": 4
+            },
+            {
+             "a": "A39",
+             "w": 1
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ],
+      [
+       "2, otherwise",
+       {
+        "if": "How far are you?",
+        "kids": [
+         [
+          "≥ 15 m",
+          {
+           "pick": [
+            {
+             "a": "A20",
+             "w": 200,
+             "only": "not the Abandoned Dungeon one"
+            },
+            {
+             "a": "A37",
+             "w": 100
+            },
+            {
+             "a": "A38",
+             "w": 150
+            },
+            {
+             "a": "A39",
+             "w": 100
+            },
+            {
+             "a": "A10",
+             "w": 1100,
+             "only": "30 s after his last A10 or 15 s after A20",
+             "also": "twice the rest combined: 2 in 3"
+            }
+           ]
+          }
+         ],
+         [
+          "3–15 m",
+          {
+           "pick": [
+            {
+             "a": "A20",
+             "w": 200,
+             "only": "not the Abandoned Dungeon one"
+            },
+            {
+             "a": "A37",
+             "w": 100
+            },
+            {
+             "a": "A38",
+             "w": 150
+            },
+            {
+             "a": "A39",
+             "w": 100
+            }
+           ]
+          }
+         ],
+         [
+          "closer",
+          {
+           "pick": [
+            {
+             "a": "A7",
+             "w": 100
+            },
+            {
+             "a": "A8",
+             "w": 100
+            },
+            {
+             "a": "A22",
+             "w": 100,
+             "only": "4 m of room diagonally ahead"
+            },
+            {
+             "a": "A37",
+             "w": 100
+            },
+            {
+             "a": "A39",
+             "w": 100
+            }
+           ]
+          }
+         ]
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "During A32, A37 or A39, you within 15 m of him?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He drops the action and picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You are posture-broken?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He drops the action and picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "After a 5026 signal, you attack him from within reach in front?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "Deflects (a3101), once per signal"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}

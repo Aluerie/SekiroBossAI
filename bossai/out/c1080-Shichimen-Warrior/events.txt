@@ -1,0 +1,744 @@
+Stats (NpcParam: hp, stamina = posture, staminaRecoverBaseVel = posture regeneration, hitRadius):
+  10800000: HP 1596, posture 420, regenerates 30/s, radius 0.6 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  10801000: HP 1596, posture 420, regenerates 30/s, radius 0.6 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  10802000: HP 1596, posture 420, regenerates 30/s, radius 0.6 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  10809000: HP 1596, posture 420, regenerates 30/s, radius 0.6 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+  10809001: HP 1596, posture 420, regenerates 30/s, radius 0.6 m
+    posture regeneration: ≤80% HP ×0.6, ≤60% HP ×0.3, ≤40% HP ×0.1 (SpEffects multiply)
+
+Starting SpEffects (NpcParam spEffectID0-31):
+  10800000:
+    221002 パリィ割り込みランクC
+    118000 血煙忍殺タイプ指定_通常_赤血
+    118200 傀儡忍殺タイプ指定_通常
+    118400 付与忍殺タイプ指定_通常_赤血
+    200080 忍殺時体液タイプ_通常
+    230611 敵回し_敵回しVFX_橙_中
+    200500 マップ視界タイプ【常に良好】
+    230641 対霊_怨霊バリア_七面武者
+    90111 毒無効
+    5305 常駐ダメージアニメ変化【汎用/中のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    6021 【Behavior】雷ダメージアニメを再生する
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    241100 【共通AI分岐】中ボス_音反応/探すアニメ有り
+    300360 状態異常無効（永続）
+    240000 【共通AI分岐】PCの復活の術を感知する
+    230616 敵回し_敵回しVFX_金_中
+    3108050 【NTC】七面武者_個体識別_地下牢
+    3108030 【NTC】七面武者_霊体SFX
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  10801000:
+    221002 パリィ割り込みランクC
+    118000 血煙忍殺タイプ指定_通常_赤血
+    118200 傀儡忍殺タイプ指定_通常
+    118400 付与忍殺タイプ指定_通常_赤血
+    200080 忍殺時体液タイプ_通常
+    230611 敵回し_敵回しVFX_橙_中
+    200500 マップ視界タイプ【常に良好】
+    230641 対霊_怨霊バリア_七面武者
+    90111 毒無効
+    5305 常駐ダメージアニメ変化【汎用/中のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    6021 【Behavior】雷ダメージアニメを再生する
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    241100 【共通AI分岐】中ボス_音反応/探すアニメ有り
+    300360 状態異常無効（永続）
+    240000 【共通AI分岐】PCの復活の術を感知する
+    230616 敵回し_敵回しVFX_金_中
+    3108052 【NTC】七面武者_個体識別_水没都
+    3108030 【NTC】七面武者_霊体SFX
+    91110 ?
+    9480 感電_耐性削り許可
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  10802000:
+    221002 パリィ割り込みランクC
+    118000 血煙忍殺タイプ指定_通常_赤血
+    118200 傀儡忍殺タイプ指定_通常
+    118400 付与忍殺タイプ指定_通常_赤血
+    200080 忍殺時体液タイプ_通常
+    230611 敵回し_敵回しVFX_橙_中
+    200500 マップ視界タイプ【常に良好】
+    230641 対霊_怨霊バリア_七面武者
+    90111 毒無効
+    5305 常駐ダメージアニメ変化【汎用/中のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    6021 【Behavior】雷ダメージアニメを再生する
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    241100 【共通AI分岐】中ボス_音反応/探すアニメ有り
+    300360 状態異常無効（永続）
+    240000 【共通AI分岐】PCの復活の術を感知する
+    230616 敵回し_敵回しVFX_金_中
+    3108051 【NTC】七面武者_個体識別_渓谷
+    3108030 【NTC】七面武者_霊体SFX
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  10809000:
+    221002 パリィ割り込みランクC
+    118000 血煙忍殺タイプ指定_通常_赤血
+    118200 傀儡忍殺タイプ指定_通常
+    118400 付与忍殺タイプ指定_通常_赤血
+    200080 忍殺時体液タイプ_通常
+    230611 敵回し_敵回しVFX_橙_中
+    200500 マップ視界タイプ【常に良好】
+    230641 対霊_怨霊バリア_七面武者
+    90111 毒無効
+    5305 常駐ダメージアニメ変化【汎用/中のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    6021 【Behavior】雷ダメージアニメを再生する
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    241100 【共通AI分岐】中ボス_音反応/探すアニメ有り
+    300360 状態異常無効（永続）
+    240000 【共通AI分岐】PCの復活の術を感知する
+    230616 敵回し_敵回しVFX_金_中
+    3108030 【NTC】七面武者_霊体SFX
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+  10809001:
+    200004 AI状態_発見/戦闘
+    221002 パリィ割り込みランクC
+    118000 血煙忍殺タイプ指定_通常_赤血
+    118200 傀儡忍殺タイプ指定_通常
+    118400 付与忍殺タイプ指定_通常_赤血
+    200080 忍殺時体液タイプ_通常
+    230611 敵回し_敵回しVFX_橙_中
+    200500 マップ視界タイプ【常に良好】
+    230641 対霊_怨霊バリア_七面武者
+    90111 毒無効
+    5305 常駐ダメージアニメ変化【汎用/中のみ】
+    5360 SA時ダメージアニメ変化【全てアニメなし（加算アニメ再生）】
+    6021 【Behavior】雷ダメージアニメを再生する
+    240100 【共通AI分岐】敵回しでPCを見失わない
+    241100 【共通AI分岐】中ボス_音反応/探すアニメ有り
+    300360 状態異常無効（永続）
+    240000 【共通AI分岐】PCの復活の術を感知する
+    230616 敵回し_敵回しVFX_金_中
+    3108030 【NTC】七面武者_霊体SFX
+    300600 HP80%以下で体幹性能DOWN
+    300601 HP60%以下で体幹性能DOWN
+    300602 HP40%以下で体幹性能DOWN
+
+Map events that name him (entity 1300200, 1700520, 2500580), as they run.
+IF lines add to a condition group (negative: OR, positive: AND, 0: the event waits for it).
+Runs of shared common_func templates come after the map's own events.
+
+== m13_00_00_00 event 11305251
+    0  (De)activate Object  Target Object Entity ID: 1301300; State: 0
+    1  Delete Object-following SFX  Object Entity ID: 1301300; Should Delete Root: 1
+    2  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1302350; Number of Target Characters: 1
+    3  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 11300200
+    4  IF Character AI State  Result Condition Group: -1; Target Entity ID: 1300200 (him); AI State: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Character AI State  Result Condition Group: -1; Target Entity ID: 1300200 (him); AI State: 2; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Character AI State  Result Condition Group: -1; Target Entity ID: 1300200 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+    8  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    9  (De)activate Object  Target Object Entity ID: 1301300; State: 1
+   10  Delete Object-following SFX  Object Entity ID: 1301300; Should Delete Root: 1
+   11  Create Object-following SFX  Object Entity ID: 1301300; Dummypoly ID: 101; SFX ID: 12
+   12  IF In/Outside Area  Result Condition Group: 5; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 1302350; Number of Target Characters: 1
+   13  IF Character AI State  Result Condition Group: 5; Target Entity ID: 1300200 (him); AI State: 0; Comparison Type: 0; Number of Target Characters: 1
+   14  IF Condition Group  Result Condition Group: -5; Desired Condition Group State: 1; Target Condition Group: 5
+   15  IF Event Flag  Result Condition Group: -5; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11300200
+   16  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -5
+   17  END Unconditionally  Execution End Type: 1
+
+== m13_00_00_00 event 11305252
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11300200
+    1  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1302350; Number of Target Characters: 1
+    2  Force Character Target  Targeter Entity ID: 1300200 (him); Targeted Entity ID: 10000
+    3  IF In/Outside Area  Result Condition Group: 0; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 1302350; Number of Target Characters: 1
+    4  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+    5  END Unconditionally  Execution End Type: 1
+
+== m17_00_00_00 event 11705520
+    0  WAIT Fixed Time (Frames)  Time (Frames): 1
+    1  Change Character Enable State  Entity ID: 1700520 (him); Disabled/Enabled: 0
+    2  Set Character Animation State  Entity ID: 1700520 (him); Disabled/Enabled: 0
+    3  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 9314
+    4  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8307
+    5  Change Character Enable State  Entity ID: 1700520 (him); Disabled/Enabled: 1
+    6  Set Character Animation State  Entity ID: 1700520 (him); Disabled/Enabled: 1
+    7  END Unconditionally  Execution End Type: 0
+
+== m17_00_51_01 event 11705200
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 2; Target Event Flag ID: 0
+    1  Change Character Enable State  Entity ID: 1700520 (him); Disabled/Enabled: 0
+    2  Set Character Animation State  Entity ID: 1700520 (him); Disabled/Enabled: 0
+    3  Set Character Backread State  Entity ID: 1700520 (him); Removed: 0
+    4  Set Area Welcome Message State  State: 0
+    5  Set Event Flag  Event Flag ID: 6703; Flag State: 1
+
+== common_func template 20005210, started by:
+     m17_00_00_00 event 0, given 1700520 401 402 0 0 0 1 1 1 0 0
+   as run by the first of them:
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 2; Target Event Flag ID: 0
+    1  SKIP IF Comparison  Number Of Skipped Lines: 2; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
+    2  Set Character Gravity  Entity ID: 1700520 (him); Disabled/Enabled: 0
+    3  Set Character MapHit  Entity ID: 1700520 (him); Disabled: 1
+    4  Force Animation Playback  Entity ID: 1700520 (him); Animation ID: 401; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    5  IF Character Type  Result Condition Group: 10; Target Entity ID: 10000; Target Type: 2; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Character Has SpEffect  Result Condition Group: 10; Target Entity ID: 10000; SpEffect ID: 3710 ?; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: -10; Desired Condition Group State: 1; Target Condition Group: 10
+    8  IF Character Type  Result Condition Group: -10; Target Entity ID: 10000; Target Type: 0; Comparison Type: 0; Number of Target Characters: 1
+    9  IF Character Type  Result Condition Group: -10; Target Entity ID: 10000; Target Type: 8; Comparison Type: 0; Number of Target Characters: 1
+   10  IF Character Type  Result Condition Group: -10; Target Entity ID: 10000; Target Type: 1; Comparison Type: 0; Number of Target Characters: 1
+   11  IF Entity In/Outside Radius Of Entity  Result Condition Group: 9; Desired State: 1; Target Entity A ID: 10000; Target Entity B ID: 1700520 (him); Target Distance: 0; Minimum Number of Targets: 1
+   12  IF Character Backread Status  Result Condition Group: 1; Target Entity ID: 1700520 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+   13  IF Character Has SpEffect  Result Condition Group: 2; Target Entity ID: 1700520 (him); SpEffect ID: 5450 エネミー特殊待機中：イベント処理用; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   14  IF Parameter Comparison  Result Condition Group: 8; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
+   15  IF Parameter Comparison  Result Condition Group: 8; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
+   16  IF Parameter Comparison  Result Condition Group: 8; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
+   17  GOTO IF Condition Group State (Uncompiled)  Label: 8; Desired Condition Group State: 1; Target Condition Group: 8
+   18  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
+   19  IF Character AI State  Result Condition Group: -8; Target Entity ID: 1700520 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   20  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
+   21  IF Character AI State  Result Condition Group: -8; Target Entity ID: 1700520 (him); AI State: 1; Comparison Type: 0; Number of Target Characters: 1
+   22  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
+   23  IF Character AI State  Result Condition Group: -8; Target Entity ID: 1700520 (him); AI State: 2; Comparison Type: 0; Number of Target Characters: 1
+   24  IF Condition Group  Result Condition Group: -3; Desired Condition Group State: 1; Target Condition Group: -8
+   25  Label 8  
+   26  IF Condition Group  Result Condition Group: 9; Desired Condition Group State: 1; Target Condition Group: -10
+   27  IF Condition Group  Result Condition Group: -3; Desired Condition Group State: 1; Target Condition Group: 9
+   28  IF Damage Type  Result Condition Group: -2; Target Entity ID: 1700520 (him); Attacker Entity ID: -1; Damage Type: 0
+   29  IF Character Posture Ratio  Result Condition Group: -2; Target Entity ID: 1700520 (him); Comparison Type: 0; Target Posture Ratio: 1; Number of Target Characters: 1
+   30  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700520 (him); SpEffect ID: 3500 陶片_自分にだけ聞こえるAI音弾丸発射; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   31  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700520 (him); SpEffect ID: 3501 陶片_自分にだけ聞こえるAI音弾丸発射（ぶら下がり）; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   32  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700520 (him); SpEffect ID: 3502 陶片_自分にだけ聞こえるAI音弾丸発射（覗き込み_左）; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   33  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700520 (him); SpEffect ID: 3503 陶片_自分にだけ聞こえるAI音弾丸発射（覗き込み_右）; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   34  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700520 (him); SpEffect ID: 3520 油壷（炎上耐性DOWN）; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   35  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700520 (him); SpEffect ID: 8300 目眩ましリアクション中; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   36  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: -2
+   37  IF Character Has SpEffect  Result Condition Group: -3; Target Entity ID: 1700520 (him); SpEffect ID: 9045 病毒ダメージ05【PC_小太刀毒】; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   38  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
+   39  IF Character AI State  Result Condition Group: -3; Target Entity ID: 0; AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   40  IF Condition Group  Result Condition Group: 2; Desired Condition Group State: 1; Target Condition Group: -3
+   41  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 2
+   42  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+   43  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   44  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
+   45  GOTO IF Condition Group State (Compiled)  Label: 1; Desired Condition Group State: 1; Target Condition Group: -2
+   46  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+   47  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 1; Target Entity ID: 1700520 (him); SpEffect ID: 5450 エネミー特殊待機中：イベント処理用; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   48  GOTO IF Condition Group State (Compiled)  Label: 2; Desired Condition Group State: 1; Target Condition Group: -2
+   49  IF Character AI State  Result Condition Group: -5; Target Entity ID: 1700520 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   50  IF Character AI State  Result Condition Group: -5; Target Entity ID: 1700520 (him); AI State: 1; Comparison Type: 0; Number of Target Characters: 1
+   51  IF Character AI State  Result Condition Group: -5; Target Entity ID: 1700520 (him); AI State: 2; Comparison Type: 0; Number of Target Characters: 1
+   52  IF Elapsed Seconds  Result Condition Group: -5; Target Time (Seconds): 0
+   53  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -5
+   54  GOTO IF Comparison  Label: 1; Comparison Type: 2; Left-hand Side: 0; Right-hand Side: 0
+   55  GOTO IF Character Has SpEffect  Label: 2; Target Entity ID: 1700520 (him); SpEffect ID: 5450 エネミー特殊待機中：イベント処理用; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   56  Label 1  
+   57  Force Animation Playback  Entity ID: 1700520 (him); Animation ID: 402; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   58  Label 2  
+   59  SKIP IF Comparison  Number Of Skipped Lines: 2; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
+   60  Set Character Gravity  Entity ID: 1700520 (him); Disabled/Enabled: 1
+   61  Set Character MapHit  Entity ID: 1700520 (him); Disabled: 0
+   62  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
+   63  Force Character Target  Targeter Entity ID: 1700520 (him); Targeted Entity ID: 10000
+
+== common_func template 20005290, started by:
+     m13_00_00_00 event 0, given 1300200 401 402 0 0 1 1 1 0 0
+     m25_00_00_00 event 0, given 2500580 411 412 0 0 0 1 1 0 0
+     m25_00_52_00 event 0, given 2500580 411 412 0 0 0 1 1 0 0
+   as run by the first of them:
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 2; Target Event Flag ID: 0
+    1  SKIP IF Comparison  Number Of Skipped Lines: 2; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
+    2  Set Character Gravity  Entity ID: 1300200 (him); Disabled/Enabled: 0
+    3  Set Character MapHit  Entity ID: 1300200 (him); Disabled: 1
+    4  Force Animation Playback  Entity ID: 1300200 (him); Animation ID: 401; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    5  IF Character Backread Status  Result Condition Group: 1; Target Entity ID: 1300200 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Character Has SpEffect  Result Condition Group: 2; Target Entity ID: 1300200 (him); SpEffect ID: 5450 エネミー特殊待機中：イベント処理用; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Parameter Comparison  Result Condition Group: 8; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
+    8  IF Parameter Comparison  Result Condition Group: 8; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
+    9  IF Parameter Comparison  Result Condition Group: 8; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
+   10  GOTO IF Condition Group State (Uncompiled)  Label: 8; Desired Condition Group State: 1; Target Condition Group: 8
+   11  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
+   12  IF Character AI State  Result Condition Group: -8; Target Entity ID: 1300200 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   13  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
+   14  IF Character AI State  Result Condition Group: -8; Target Entity ID: 1300200 (him); AI State: 1; Comparison Type: 0; Number of Target Characters: 1
+   15  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
+   16  IF Character AI State  Result Condition Group: -8; Target Entity ID: 1300200 (him); AI State: 2; Comparison Type: 0; Number of Target Characters: 1
+   17  IF Condition Group  Result Condition Group: -3; Desired Condition Group State: 1; Target Condition Group: -8
+   18  IF Condition Group  Result Condition Group: 2; Desired Condition Group State: 1; Target Condition Group: -3
+   19  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 2
+   20  Label 8  
+   21  IF Damage Type  Result Condition Group: -2; Target Entity ID: 1300200 (him); Attacker Entity ID: -1; Damage Type: 0
+   22  IF Character Posture Ratio  Result Condition Group: -2; Target Entity ID: 1300200 (him); Comparison Type: 0; Target Posture Ratio: 1; Number of Target Characters: 1
+   23  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1300200 (him); SpEffect ID: 3500 陶片_自分にだけ聞こえるAI音弾丸発射; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   24  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1300200 (him); SpEffect ID: 3501 陶片_自分にだけ聞こえるAI音弾丸発射（ぶら下がり）; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   25  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1300200 (him); SpEffect ID: 3502 陶片_自分にだけ聞こえるAI音弾丸発射（覗き込み_左）; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   26  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1300200 (him); SpEffect ID: 3503 陶片_自分にだけ聞こえるAI音弾丸発射（覗き込み_右）; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   27  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1300200 (him); SpEffect ID: 3520 油壷（炎上耐性DOWN）; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   28  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1300200 (him); SpEffect ID: 8300 目眩ましリアクション中; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   29  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: -2
+   30  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1300200 (him); SpEffect ID: 9045 病毒ダメージ05【PC_小太刀毒】; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   31  SKIP IF Comparison  Number Of Skipped Lines: 3; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
+   32  IF Character AI State  Result Condition Group: -3; Target Entity ID: 0; AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   33  IF Condition Group  Result Condition Group: 2; Desired Condition Group State: 1; Target Condition Group: -3
+   34  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 2
+   35  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+   36  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+   37  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
+   38  GOTO IF Condition Group State (Compiled)  Label: 1; Desired Condition Group State: 1; Target Condition Group: -2
+   39  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+   40  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 1; Target Entity ID: 1300200 (him); SpEffect ID: 5450 エネミー特殊待機中：イベント処理用; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   41  GOTO IF Condition Group State (Compiled)  Label: 2; Desired Condition Group State: 1; Target Condition Group: -2
+   42  IF Character AI State  Result Condition Group: -5; Target Entity ID: 1300200 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   43  IF Character AI State  Result Condition Group: -5; Target Entity ID: 1300200 (him); AI State: 1; Comparison Type: 0; Number of Target Characters: 1
+   44  IF Character AI State  Result Condition Group: -5; Target Entity ID: 1300200 (him); AI State: 2; Comparison Type: 0; Number of Target Characters: 1
+   45  IF Elapsed Seconds  Result Condition Group: -5; Target Time (Seconds): 0
+   46  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -5
+   47  GOTO IF Comparison  Label: 1; Comparison Type: 2; Left-hand Side: 1; Right-hand Side: 0
+   48  GOTO IF Character Has SpEffect  Label: 2; Target Entity ID: 1300200 (him); SpEffect ID: 5450 エネミー特殊待機中：イベント処理用; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   49  Label 1  
+   50  Force Animation Playback  Entity ID: 1300200 (him); Animation ID: 402; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   51  Label 2  
+   52  SKIP IF Comparison  Number Of Skipped Lines: 2; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
+   53  Set Character Gravity  Entity ID: 1300200 (him); Disabled/Enabled: 1
+   54  Set Character MapHit  Entity ID: 1300200 (him); Disabled: 0
+   55  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
+   56  Force Character Target  Targeter Entity ID: 1300200 (him); Targeted Entity ID: 10000
+
+== common_func template 20005330, started by:
+     m13_00_00_00 event 0, given 1300200 911080 0 4
+     m17_00_00_00 event 0, given 1700520 911081 0 4
+     m25_00_00_00 event 0, given 2500580 911080 0 4
+     m25_00_52_00 event 0, given 2500580 911080 0 4
+   as run by the first of them:
+    0  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+    1  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 1300200 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  END IF Condition Group State (Uncompiled)  Execution End Type: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    3  IF Character Dead/Alive  Result Condition Group: 10; Target Entity ID: 1300200 (him); Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Character AI State  Result Condition Group: 10; Target Entity ID: 1300200 (him); AI State: 0; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Condition Group  Result Condition Group: -10; Desired Condition Group State: 1; Target Condition Group: 10
+    6  IF Character Backread Status  Result Condition Group: -10; Target Entity ID: 1300200 (him); Is Backread: 0; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: 11; Desired Condition Group State: 1; Target Condition Group: -10
+    8  IF Character Has SpEffect  Result Condition Group: 11; Target Entity ID: 10000; SpEffect ID: 110136 チェックポイント_判別用; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    9  GOTO IF Condition Group State (Uncompiled)  Label: 12; Desired Condition Group State: 1; Target Condition Group: 11
+   10  IF Character AI State  Result Condition Group: -2; Target Entity ID: 1300200 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   11  IF Character AI State  Result Condition Group: -2; Target Entity ID: 1300200 (him); AI State: 1; Comparison Type: 0; Number of Target Characters: 1
+   12  IF Condition Group  Result Condition Group: 2; Desired Condition Group State: 1; Target Condition Group: -2
+   13  IF Character Dead/Alive  Result Condition Group: 2; Target Entity ID: 1300200 (him); Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+   14  IF Character Backread Status  Result Condition Group: 2; Target Entity ID: 1300200 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+   15  IF Entity Loaded  Result Condition Group: 2; Target Entity ID: 1300200 (him); Is Loaded: 1; Comparison Type: 0; Number of Target Characters: 1
+   16  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
+   17  Display Miniboss Health Bar  Disabled/Enabled: 1; Entity ID: 1300200 (him); Slot Number: 0; Name ID: 911080
+   18  Set Network Update Rate  Entity ID: 1300200 (him); Use Fixed Frequency: 1; Update Frequency: 0
+   19  GOTO IF Comparison  Label: 6; Comparison Type: 0; Left-hand Side: 4; Right-hand Side: 1
+   20  GOTO IF Comparison  Label: 7; Comparison Type: 0; Left-hand Side: 4; Right-hand Side: 2
+   21  GOTO IF Comparison  Label: 8; Comparison Type: 0; Left-hand Side: 4; Right-hand Side: 3
+   22  GOTO IF Comparison  Label: 9; Comparison Type: 0; Left-hand Side: 4; Right-hand Side: 4
+   23  Label 6  
+   24  Set Event Flag  Event Flag ID: 9201; Flag State: 1
+   25  GOTO Unconditionally  Label: 10
+   26  label 7  
+   27  Set Event Flag  Event Flag ID: 9202; Flag State: 1
+   28  GOTO Unconditionally  Label: 10
+   29  Label 8  
+   30  Set Event Flag  Event Flag ID: 9203; Flag State: 1
+   31  GOTO Unconditionally  Label: 10
+   32  Label 9  
+   33  Set Event Flag  Event Flag ID: 9204; Flag State: 1
+   34  Label 10  
+   35  IF Character AI State  Result Condition Group: 3; Target Entity ID: 1300200 (him); AI State: 0; Comparison Type: 0; Number of Target Characters: 1
+   36  IF Character Dead/Alive  Result Condition Group: 3; Target Entity ID: 1300200 (him); Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+   37  IF Condition Group  Result Condition Group: -4; Desired Condition Group State: 1; Target Condition Group: 3
+   38  IF Character Backread Status  Result Condition Group: -14; Target Entity ID: 1300200 (him); Is Backread: 0; Comparison Type: 0; Number of Target Characters: 1
+   39  IF Entity Loaded  Result Condition Group: -14; Target Entity ID: 1300200 (him); Is Loaded: 0; Comparison Type: 0; Number of Target Characters: 1
+   40  IF Condition Group  Result Condition Group: 4; Desired Condition Group State: 1; Target Condition Group: -14
+   41  IF Character Dead/Alive  Result Condition Group: 4; Target Entity ID: 1300200 (him); Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+   42  IF Condition Group  Result Condition Group: -4; Desired Condition Group State: 1; Target Condition Group: 4
+   43  IF Character Dead/Alive  Result Condition Group: -4; Target Entity ID: 1300200 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+   44  IF Character Has SpEffect  Result Condition Group: -4; Target Entity ID: 1300200 (him); SpEffect ID: 220020 傀儡忍殺_効果中判定用; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   45  IF Event Flag  Result Condition Group: -4; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9200
+   46  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -4
+   47  Label 12  
+   48  Display Miniboss Health Bar  Disabled/Enabled: 0; Entity ID: 1300200 (him); Slot Number: 0; Name ID: 911080
+   49  Set Network Update Rate  Entity ID: 1300200 (him); Use Fixed Frequency: 0; Update Frequency: 0
+   50  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 1; Left-hand Side: 4; Right-hand Side: 4
+   51  Set Event Flag  Event Flag ID: 9204; Flag State: 0
+   52  GOTO IF Event Flag  Label: 11; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9200
+   53  IF Map Alert Music State  Result Condition Group: 5; Music State: 3; Playing: 0
+   54  GOTO IF Condition Group State (Uncompiled)  Label: 11; Desired Condition Group State: 1; Target Condition Group: 5
+   55  IF Map Alert Music State  Result Condition Group: -7; Music State: 3; Playing: 0
+   56  IF Character AI State  Result Condition Group: -6; Target Entity ID: 1300200 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   57  IF Character AI State  Result Condition Group: -6; Target Entity ID: 1300200 (him); AI State: 1; Comparison Type: 0; Number of Target Characters: 1
+   58  IF Condition Group  Result Condition Group: 7; Desired Condition Group State: 1; Target Condition Group: -6
+   59  IF Character Dead/Alive  Result Condition Group: 7; Target Entity ID: 1300200 (him); Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+   60  IF Character Backread Status  Result Condition Group: 7; Target Entity ID: 1300200 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+   61  IF Entity Loaded  Result Condition Group: 7; Target Entity ID: 1300200 (him); Is Loaded: 1; Comparison Type: 0; Number of Target Characters: 1
+   62  IF Character Has SpEffect  Result Condition Group: 7; Target Entity ID: 1300200 (him); SpEffect ID: 220020 傀儡忍殺_効果中判定用; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   63  IF Condition Group  Result Condition Group: -7; Desired Condition Group State: 1; Target Condition Group: 7
+   64  IF Event Flag  Result Condition Group: -7; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9200
+   65  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -7
+   66  GOTO IF Event Flag  Label: 11; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9200
+   67  IF Character AI State  Result Condition Group: -8; Target Entity ID: 1300200 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   68  IF Character AI State  Result Condition Group: -8; Target Entity ID: 1300200 (him); AI State: 1; Comparison Type: 0; Number of Target Characters: 1
+   69  IF Condition Group  Result Condition Group: 8; Desired Condition Group State: 1; Target Condition Group: -8
+   70  IF Character Dead/Alive  Result Condition Group: 8; Target Entity ID: 1300200 (him); Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+   71  IF Character Backread Status  Result Condition Group: 8; Target Entity ID: 1300200 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+   72  IF Entity Loaded  Result Condition Group: 8; Target Entity ID: 1300200 (him); Is Loaded: 1; Comparison Type: 0; Number of Target Characters: 1
+   73  IF Character Has SpEffect  Result Condition Group: 8; Target Entity ID: 1300200 (him); SpEffect ID: 220020 傀儡忍殺_効果中判定用; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   74  END IF Condition Group State (Uncompiled)  Execution End Type: 1; Desired Condition Group State: 1; Target Condition Group: 8
+   75  Label 11  
+   76  GOTO IF Comparison  Label: 1; Comparison Type: 0; Left-hand Side: 4; Right-hand Side: 1
+   77  GOTO IF Comparison  Label: 2; Comparison Type: 0; Left-hand Side: 4; Right-hand Side: 2
+   78  GOTO IF Comparison  Label: 3; Comparison Type: 0; Left-hand Side: 4; Right-hand Side: 3
+   79  GOTO IF Comparison  Label: 4; Comparison Type: 0; Left-hand Side: 4; Right-hand Side: 4
+   80  Label 1  
+   81  Set Event Flag  Event Flag ID: 9201; Flag State: 0
+   82  GOTO Unconditionally  Label: 5
+   83  Label 2  
+   84  Set Event Flag  Event Flag ID: 9202; Flag State: 0
+   85  GOTO Unconditionally  Label: 5
+   86  Label 3  
+   87  Set Event Flag  Event Flag ID: 9203; Flag State: 0
+   88  GOTO Unconditionally  Label: 5
+   89  Label 4  
+   90  Set Event Flag  Event Flag ID: 9204; Flag State: 0
+   91  Label 5  
+   92  IF Character Backread Status  Result Condition Group: 0; Target Entity ID: 1300200 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+   93  END Unconditionally  Execution End Type: 1
+
+== common_func template 20005331, started by:
+     m13_00_00_00 event 0, given 11300200 1300200 1113325568 55 1097859072 1
+     m17_00_00_00 event 0, given 11700520 1700520 1113325568 55 1092616192 1
+     m25_00_00_00 event 0, given 12500580 2500580 1113325568 55 1092616192 1
+     m25_00_52_00 event 0, given 12500580 2500580 1113325568 55 1092616192 1
+   as run by the first of them:
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11300200
+    1  Request Character AI Command  Entity ID: 1300200 (him); Command ID: 55; Slot Number: 2
+    2  SKIP IF Comparison  Number Of Skipped Lines: 2; Comparison Type: 0; Left-hand Side: 1; Right-hand Side: 0
+    3  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 1; Target Entity ID: 1300200 (him); SpEffect ID: 220900 イベント判定_敵戦闘継続中; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  Set SpEffect  Entity ID: 1300200 (him); SpEffect ID: 30200 【会話】投げ無効/体幹ダメージ倍率0（永続）
+    5  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 2; Left-hand Side: 1; Right-hand Side: 0
+    6  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1300200 (him); SpEffect ID: 220900 イベント判定_敵戦闘継続中; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Character Has SpEffect  Result Condition Group: 2; Target Entity ID: 1300200 (him); SpEffect ID: 220900 イベント判定_敵戦闘継続中; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    8  IF Character Has SpEffect  Result Condition Group: 2; Target Entity ID: 10000; SpEffect ID: 110015 復活の術_HP半分回復; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    9  IF Entity In/Outside Radius Of Entity  Result Condition Group: 2; Desired State: 1; Target Entity A ID: 10000; Target Entity B ID: 1300200 (him); Target Distance: 55; Minimum Number of Targets: 1
+   10  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 2
+   11  IF Entity In/Outside Radius Of Entity  Result Condition Group: 3; Desired State: 1; Target Entity A ID: 10000; Target Entity B ID: 1300200 (him); Target Distance: 15; Minimum Number of Targets: 1
+   12  IF Character Has SpEffect  Result Condition Group: 3; Target Entity ID: 10000; SpEffect ID: 110010 復活の術_死んだふり効果; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   13  IF Character Dead/Alive  Result Condition Group: 3; Target Entity ID: 10000; Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+   14  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 3
+   15  IF Character AI State  Result Condition Group: 5; Target Entity ID: 1300200 (him); AI State: 0; Comparison Type: 0; Number of Target Characters: 1
+   16  IF Character Has SpEffect  Result Condition Group: 5; Target Entity ID: 1300200 (him); SpEffect ID: 220020 傀儡忍殺_効果中判定用; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   17  IF Entity In/Outside Radius Of Entity  Result Condition Group: 5; Desired State: 0; Target Entity A ID: 10000; Target Entity B ID: 1300200 (him); Target Distance: 55; Minimum Number of Targets: 1
+   18  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 5
+   19  IF Entity Loaded  Result Condition Group: 6; Target Entity ID: 1300200 (him); Is Loaded: 0; Comparison Type: 0; Number of Target Characters: 1
+   20  IF Character Backread Status  Result Condition Group: 6; Target Entity ID: 1300200 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+   21  IF Character Dead/Alive  Result Condition Group: 6; Target Entity ID: 1300200 (him); Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+   22  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 6
+   23  IF Character Has SpEffect  Result Condition Group: 7; Target Entity ID: 1300200 (him); SpEffect ID: 9045 病毒ダメージ05【PC_小太刀毒】; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   24  IF Condition Group  Result Condition Group: -7; Desired Condition Group State: 1; Target Condition Group: 7
+   25  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
+   26  IF Condition Group  Result Condition Group: -7; Desired Condition Group State: 1; Target Condition Group: 1
+   27  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -7
+   28  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11300200
+   29  IF Character Dead/Alive  Result Condition Group: 8; Target Entity ID: 1300200 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
+   30  END IF Condition Group State (Uncompiled)  Execution End Type: 0; Desired Condition Group State: 1; Target Condition Group: 8
+   31  IF Character AI State  Result Condition Group: 10; Target Entity ID: 1300200 (him); AI State: 0; Comparison Type: 0; Number of Target Characters: 1
+   32  IF Entity In/Outside Radius Of Entity  Result Condition Group: 10; Desired State: 0; Target Entity A ID: 10000; Target Entity B ID: 1300200 (him); Target Distance: 55; Minimum Number of Targets: 1
+   33  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: 10
+   34  IF Entity Loaded  Result Condition Group: 11; Target Entity ID: 1300200 (him); Is Loaded: 0; Comparison Type: 0; Number of Target Characters: 1
+   35  IF Character Backread Status  Result Condition Group: 11; Target Entity ID: 1300200 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
+   36  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: 11
+   37  IF Character Has SpEffect  Result Condition Group: 12; Target Entity ID: 1300200 (him); SpEffect ID: 9045 病毒ダメージ05【PC_小太刀毒】; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   38  IF Character Has SpEffect  Result Condition Group: 12; Target Entity ID: 1300200 (him); SpEffect ID: 220900 イベント判定_敵戦闘継続中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   39  GOTO IF Condition Group State (Uncompiled)  Label: 1; Desired Condition Group State: 1; Target Condition Group: 12
+   40  Force Character Target  Targeter Entity ID: 1300200 (him); Targeted Entity ID: 10000
+   41  Clear SpEffect  Entity ID: 1300200 (him); SpEffect ID: 30200 【会話】投げ無効/体幹ダメージ倍率0（永続）
+   42  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+   43  END Unconditionally  Execution End Type: 1
+   44  Label 0  
+   45  Set SpEffect  Entity ID: 1300200 (him); SpEffect ID: 8010 リフレッシュ_完全回復
+   46  Clear SpEffect  Entity ID: 1300200 (him); SpEffect ID: 220900 イベント判定_敵戦闘継続中
+   47  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 1; Right-hand Side: 0
+   48  Set SpEffect  Entity ID: 1300200 (him); SpEffect ID: 30200 【会話】投げ無効/体幹ダメージ倍率0（永続）
+   49  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+   50  END Unconditionally  Execution End Type: 1
+   51  Label 1  
+   52  Set SpEffect  Entity ID: 1300200 (him); SpEffect ID: 220900 イベント判定_敵戦闘継続中
+   53  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+   54  END Unconditionally  Execution End Type: 1
+
+== common_func template 20005340, started by:
+     m13_00_00_00 event 0, given 11300200 1300200 51300910 10800000 10800005 0 0 0 0 16843009 11307200
+     m17_00_00_00 event 50, given 11700520 1700520 6743 10802000 10802005 0 0 0 0 16843009 11707520
+     m25_00_00_00 event 50, given 12500580 2500580 52500930 10801000 0 0 0 0 0 16843009 12507580
+     m25_00_52_00 event 50, given 12500580 2500580 52500930 10801000 0 0 0 0 0 16843009 12507580
+   as run by the first of them:
+    0  Change Character Enable State  Entity ID: 1300200 (him); Disabled/Enabled: 0
+    1  Set Character Animation State  Entity ID: 1300200 (him); Disabled/Enabled: 0
+    2  Set Character Backread State  Entity ID: 1300200 (him); Removed: 1
+    3  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 11307200; Right-hand Side: 0
+    4  GOTO IF Event Flag  Label: 5; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11307200
+    5  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 11300200; Right-hand Side: 0
+    6  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11300200
+    7  IF Parameter Comparison  Result Condition Group: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 0
+    8  IF Parameter Comparison  Result Condition Group: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 0
+    9  IF Parameter Comparison  Result Condition Group: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 0
+   10  IF Parameter Comparison  Result Condition Group: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 0
+   11  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 0
+   12  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   13  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 0
+   14  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   15  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 0
+   16  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   17  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 0
+   18  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 0
+   19  SKIP IF Condition Group State (Uncompiled)  Number Of Skipped Lines: 1; Desired Condition Group State: 1; Target Condition Group: 1
+   20  SKIP IF Condition Group State (Uncompiled)  Number Of Skipped Lines: 3; Desired Condition Group State: 1; Target Condition Group: -1
+   21  Change Character Enable State  Entity ID: 1300200 (him); Disabled/Enabled: 1
+   22  Set Character Animation State  Entity ID: 1300200 (him); Disabled/Enabled: 1
+   23  Set Character Backread State  Entity ID: 1300200 (him); Removed: 0
+   24  WAIT Fixed Time (Frames)  Time (Frames): 1
+   25  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 11300200; Right-hand Side: 0
+   26  Set SpEffect  Entity ID: 1300200 (him); SpEffect ID: 4800 中ボス_お金＆経験値無し
+   27  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 0
+   28  IF Event Flag  Result Condition Group: -15; Desired Flag State: 2; Target Event Flag Type: 0; Target Event Flag ID: 0
+   29  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 0
+   30  IF Event Flag  Result Condition Group: -15; Desired Flag State: 2; Target Event Flag Type: 0; Target Event Flag ID: 0
+   31  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 0
+   32  IF Event Flag  Result Condition Group: -15; Desired Flag State: 2; Target Event Flag Type: 0; Target Event Flag ID: 0
+   33  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 0
+   34  IF Event Flag  Result Condition Group: -15; Desired Flag State: 2; Target Event Flag Type: 0; Target Event Flag ID: 0
+   35  IF Character HP Ratio New  Result Condition Group: 15; Character Entity ID: 1300200 (him); Comparison Type: 0; Target Amount: 0; Number of Target Characters: 1
+   36  IF Number of Character Health Bars (Other)  Result Condition Group: 15; Target Entity ID: 1300200 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+   37  IF Condition Group  Result Condition Group: -15; Desired Condition Group State: 1; Target Condition Group: 15
+   38  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -15
+   39  GOTO IF Condition Group State (Compiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: 15
+   40  END Unconditionally  Execution End Type: 1
+   41  Label 0  
+   42  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 11300200; Right-hand Side: 0
+   43  Clear SpEffect  Entity ID: 1300200 (him); SpEffect ID: 4800 中ボス_お金＆経験値無し
+   44  IF Character Has SpEffect  Result Condition Group: -5; Target Entity ID: 1300200 (him); SpEffect ID: 220020 傀儡忍殺_効果中判定用; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   45  IF Character DrawGroup State  Result Condition Group: -5; Target Character Entity ID: 1300200 (him); Inside DrawGroup: 1; Comparison Type: 0; Number of Target Characters: 1
+   46  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -5
+   47  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 11307200; Right-hand Side: 0
+   48  Set Event Flag  Event Flag ID: 11307200; Flag State: 1
+   49  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 1; Target Entity ID: 1300200 (him); SpEffect ID: 220020 傀儡忍殺_効果中判定用; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   50  WAIT Fixed Time (Seconds)  Time (Seconds): 3
+   51  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 11300200; Right-hand Side: 0
+   52  Set Event Flag  Event Flag ID: 11300200; Flag State: 1
+   53  END IF Player Is Not In Own World (Excludes Arena)  Execution End Type: 0; Is Not In: 1
+   54  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 51300910; Right-hand Side: 0
+   55  GOTO IF Event Flag  Label: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 51300910
+   56  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 10800000; Right-hand Side: 0
+   57  Award Items (Including Clients)  Item Lot ID: 10800000
+   58  GOTO Unconditionally  Label: 2
+   59  Label 1  
+   60  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 10800005; Right-hand Side: 0
+   61  Award Items (Including Clients)  Item Lot ID: 10800005
+   62  Label 2  
+   63  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 2; Target Entity ID: 1300200 (him); SpEffect ID: 220020 傀儡忍殺_効果中判定用; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   64  Set Event Flag  Event Flag ID: 11307200; Flag State: 0
+   65  END Unconditionally  Execution End Type: 0
+   66  IF Character DrawGroup State  Result Condition Group: 0; Target Character Entity ID: 1300200 (him); Inside DrawGroup: 1; Comparison Type: 0; Number of Target Characters: 1
+   67  Set Event Flag  Event Flag ID: 11307200; Flag State: 0
+   68  Label 5  
+   69  Force Character Death  Entity ID: 1300200 (him); Should Receive Souls: 1
+   70  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 11300200; Right-hand Side: 0
+   71  GOTO IF Event Flag  Label: 12; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11300200
+   72  WAIT Fixed Time (Seconds)  Time (Seconds): 2.8
+   73  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 11300200; Right-hand Side: 0
+   74  Set Event Flag  Event Flag ID: 11300200; Flag State: 1
+   75  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 51300910; Right-hand Side: 0
+   76  GOTO IF Event Flag  Label: 11; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 51300910
+   77  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 10800000; Right-hand Side: 0
+   78  Award Items (Including Clients)  Item Lot ID: 10800000
+   79  GOTO Unconditionally  Label: 12
+   80  Label 11  
+   81  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 10800005; Right-hand Side: 0
+   82  Award Items (Including Clients)  Item Lot ID: 10800005
+   83  Label 12  
+   84  Set Event Flag  Event Flag ID: 11307200; Flag State: 0
+
+== common_func template 20005421, started by:
+     m13_00_00_00 event 0, given 6291 1306291 1300200 0 0 0 0 0 0 0 0
+   as run by the first of them:
+    0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6291
+    1  IF Character AI State  Result Condition Group: 1; Target Entity ID: 1300200 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 1300200 (him); Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 1
+    4  SKIP IF Comparison  Number Of Skipped Lines: 3; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
+    5  IF Character AI State  Result Condition Group: 2; Target Entity ID: 0; AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Character Dead/Alive  Result Condition Group: 2; Target Entity ID: 0; Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+    7  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 2
+    8  SKIP IF Comparison  Number Of Skipped Lines: 3; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
+    9  IF Character AI State  Result Condition Group: 3; Target Entity ID: 0; AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   10  IF Character Dead/Alive  Result Condition Group: 3; Target Entity ID: 0; Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+   11  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 3
+   12  SKIP IF Comparison  Number Of Skipped Lines: 3; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
+   13  IF Character AI State  Result Condition Group: 4; Target Entity ID: 0; AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   14  IF Character Dead/Alive  Result Condition Group: 4; Target Entity ID: 0; Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+   15  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 4
+   16  SKIP IF Comparison  Number Of Skipped Lines: 3; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
+   17  IF Character AI State  Result Condition Group: 5; Target Entity ID: 0; AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   18  IF Character Dead/Alive  Result Condition Group: 5; Target Entity ID: 0; Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+   19  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 5
+   20  SKIP IF Comparison  Number Of Skipped Lines: 3; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
+   21  IF Character AI State  Result Condition Group: 6; Target Entity ID: 0; AI State: 3; Comparison Type: 0; Number of Target Characters: 1
+   22  IF Character Dead/Alive  Result Condition Group: 6; Target Entity ID: 0; Desired Life State: 0; Comparison Type: 0; Number of Target Characters: 1
+   23  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 6
+   24  IF Condition Group  Result Condition Group: 15; Desired Condition Group State: 1; Target Condition Group: -1
+   25  IF Player Has/Doesn't Have Item  Result Condition Group: 15; Item Type: 3; Item ID: 2450; Desired Possession State: 1
+   26  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 15
+   27  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6291
+   28  WAIT Fixed Time (Seconds)  Time (Seconds): 1
+   29  Show Hint Box  Hint Box ID: 1306291; Title Message ID: 10020120; Body Message ID: 10020121
+   30  WAIT Fixed Time (Seconds)  Time (Seconds): 5
+   31  Remove Hint Box  Hint Box ID: 1306291
+   32  Set Event Flag  Event Flag ID: 6291; Flag State: 1
+
+== common_func template 20005440, started by:
+     m13_00_00_00 event 0, given 1300200 5010
+     m17_00_00_00 event 0, given 1700520 5050
+     m25_00_00_00 event 0, given 2500580 5060
+     m25_00_52_00 event 0, given 2500580 5060
+   as run by the first of them:
+    0  Create NPC Part  Entity ID: 1300200 (him); NPC Part ID: 5010; NPC Part Group IDx: 1; NPC Part HP: 100000; Damage Correction: 1; Body Damage Compensation: 1; Is Invincible: 0; Start In Stopped State: 0
+
+== common_func template 20005442, started by:
+     m13_00_00_00 event 0, given 1300200 5010
+     m17_00_00_00 event 0, given 1700520 5050
+     m25_00_00_00 event 0, given 2500580 5060
+     m25_00_52_00 event 0, given 2500580 5060
+   as run by the first of them:
+    0  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1300200 (him); SpEffect ID: 230645 対霊_怨霊バリア消し; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1300200 (him); SpEffect ID: 230646 対霊_怨霊バリア消し_忍殺始動; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: -11; Desired Condition Group State: 0; Target Condition Group: -1
+    3  IF Character Has SpEffect  Result Condition Group: -11; Target Entity ID: 1300200 (him); SpEffect ID: 3108040 【NTC】七面武者_ガード移行アニメ再生中; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -11
+    5  IF Character Has SpEffect  Result Condition Group: 10; Target Entity ID: 1300200 (him); SpEffect ID: 3108040 【NTC】七面武者_ガード移行アニメ再生中; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: 10
+    7  Set NPC Part SE and SFX  Entity ID: 1300200 (him); NPC Part ID: 5010; Defense Material SE ID: 109; Defense Material SFX ID: 109
+    8  Set SpEffect  Entity ID: 1300200 (him); SpEffect ID: 300340 SAダメージ倍率0（永続）
+    9  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1300200 (him); SpEffect ID: 230645 対霊_怨霊バリア消し; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   10  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1300200 (him); SpEffect ID: 230646 対霊_怨霊バリア消し_忍殺始動; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   11  IF Condition Group  Result Condition Group: -12; Desired Condition Group State: 1; Target Condition Group: -2
+   12  IF Character Has SpEffect  Result Condition Group: -12; Target Entity ID: 1300200 (him); SpEffect ID: 3108040 【NTC】七面武者_ガード移行アニメ再生中; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   13  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -12
+   14  IF Character Has SpEffect  Result Condition Group: 9; Target Entity ID: 1300200 (him); SpEffect ID: 3108040 【NTC】七面武者_ガード移行アニメ再生中; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   15  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: 9
+   16  Set NPC Part SE and SFX  Entity ID: 1300200 (him); NPC Part ID: 5010; Defense Material SE ID: 130; Defense Material SFX ID: 130
+   17  Clear SpEffect  Entity ID: 1300200 (him); SpEffect ID: 300340 SAダメージ倍率0（永続）
+   18  END Unconditionally  Execution End Type: 1
+   19  Label 0  
+   20  Set NPC Part SE and SFX  Entity ID: 1300200 (him); NPC Part ID: 5010; Defense Material SE ID: 100; Defense Material SFX ID: 100
+   21  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1300200 (him); SpEffect ID: 3108040 【NTC】七面武者_ガード移行アニメ再生中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   22  END Unconditionally  Execution End Type: 1
+
+== common_func template 20005444, started by:
+     m13_00_00_00 event 0, given 1300200
+     m17_00_00_00 event 0, given 1700520
+     m25_00_00_00 event 0, given 2500580
+     m25_00_52_00 event 0, given 2500580
+   as run by the first of them:
+    0  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 10000; SpEffect ID: 106030 霊エンチャント; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 10000; SpEffect ID: 3451 対霊強化_効果：霊エンチャ; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    2  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
+    3  Set SpEffect  Entity ID: 1300200 (him); SpEffect ID: 3108010 【NTC】七面武者_対空忍殺許可
+    4  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 10000; SpEffect ID: 106030 霊エンチャント; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    5  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 10000; SpEffect ID: 3451 対霊強化_効果：霊エンチャ; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    6  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 0; Target Condition Group: -2
+    7  Clear SpEffect  Entity ID: 1300200 (him); SpEffect ID: 3108010 【NTC】七面武者_対空忍殺許可
+    8  END Unconditionally  Execution End Type: 1
+
+== common_func template 20005446, started by:
+     m13_00_00_00 event 0, given 1300200 1302360 1302361 1302362 1302363 1302364 1302365 1302366 1302367 1302368 1302369
+     m17_00_00_00 event 0, given 1700520 1702540 1702541 1702542 1702543 1702544 1702545 1702546 1702547 1702548 1702549
+     m25_00_00_00 event 0, given 2500580 2502590 2502591 2502592 2502593 2502594 2502595 2502596 0 0 0
+     m25_00_52_00 event 0, given 2500580 2502590 2502591 2502592 2502593 2502594 2502595 2502596 0 0 0
+   as run by the first of them:
+    0  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1300200 (him); Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 1302360
+    2  Shoot Bullet  Bullet Team Entity ID: 1300200 (him); Bullet Producer Entity ID: 1302360; Dummypoly ID: 260; Behavior ID: 210800640; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    3  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 1302361
+    4  Shoot Bullet  Bullet Team Entity ID: 1300200 (him); Bullet Producer Entity ID: 1302361; Dummypoly ID: 260; Behavior ID: 210800640; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    5  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 1302362
+    6  Shoot Bullet  Bullet Team Entity ID: 1300200 (him); Bullet Producer Entity ID: 1302362; Dummypoly ID: 260; Behavior ID: 210800640; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    7  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 1302363
+    8  Shoot Bullet  Bullet Team Entity ID: 1300200 (him); Bullet Producer Entity ID: 1302363; Dummypoly ID: 260; Behavior ID: 210800640; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+    9  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 1302364
+   10  Shoot Bullet  Bullet Team Entity ID: 1300200 (him); Bullet Producer Entity ID: 1302364; Dummypoly ID: 260; Behavior ID: 210800640; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   11  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 1302365
+   12  Shoot Bullet  Bullet Team Entity ID: 1300200 (him); Bullet Producer Entity ID: 1302365; Dummypoly ID: 260; Behavior ID: 210800640; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   13  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 1302366
+   14  Shoot Bullet  Bullet Team Entity ID: 1300200 (him); Bullet Producer Entity ID: 1302366; Dummypoly ID: 260; Behavior ID: 210800640; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   15  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 1302367
+   16  Shoot Bullet  Bullet Team Entity ID: 1300200 (him); Bullet Producer Entity ID: 1302367; Dummypoly ID: 260; Behavior ID: 210800640; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   17  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 1302368
+   18  Shoot Bullet  Bullet Team Entity ID: 1300200 (him); Bullet Producer Entity ID: 1302368; Dummypoly ID: 260; Behavior ID: 210800640; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   19  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 1302369
+   20  Shoot Bullet  Bullet Team Entity ID: 1300200 (him); Bullet Producer Entity ID: 1302369; Dummypoly ID: 260; Behavior ID: 210800640; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
+   21  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1300200 (him); Event Message ID: 10; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+   22  END Unconditionally  Execution End Type: 1
+
+== common_func template 20005448, started by:
+     m13_00_00_00 event 0, given 1300200 1302359 1302351 1302357 1302352 1302356 1302353 1302358 1302354 1302355
+     m17_00_00_00 event 0, given 1700520 1702535 1702520 1702532 1702526 1702535 1702523 1702534 1702527 1702532
+     m25_00_00_00 event 0, given 2500580 2502585 2502580 2502586 2502581 2502585 0 0 0 0
+     m25_00_52_00 event 0, given 2500580 2502585 2502580 2502586 2502581 2502585 0 0 0 0
+   as run by the first of them:
+    0  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 1300200 (him); Event Message ID: 20; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+    1  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1300200 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    2  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1300200 (him); SpEffect ID: 220020 傀儡忍殺_効果中判定用; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
+    3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
+    4  Set SpEffect  Entity ID: 1300200 (him); SpEffect ID: 3108020 【NTC】七面武者_ワープ中透明化
+    5  Set SpEffect  Entity ID: 1300200 (him); SpEffect ID: 6071 【Behavior】爆竹リアクションへ遷移させない_永続
+    6  Request Character AI Re-plan  Entity ID: 1300200 (him)
+    7  WAIT Fixed Time (Seconds)  Time (Seconds): 0.5
+    8  Set Character Animation State  Entity ID: 1300200 (him); Disabled/Enabled: 0
+    9  Clear SpEffect  Entity ID: 1300200 (him); SpEffect ID: 3108030 【NTC】七面武者_霊体SFX
+   10  WAIT Fixed Time (Seconds)  Time (Seconds): 1.5
+   11  Set Lock On Point  Entity ID: 1300200 (him); Lock On Dummypoly ID: 220; Desired State: 0
+   12  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   13  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 1302351
+   14  GOTO IF Player In/Outside Area  Label: 1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1302351; Number of Target Characters: 1
+   15  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 1302352
+   16  GOTO IF Player In/Outside Area  Label: 2; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1302352; Number of Target Characters: 1
+   17  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 1302353
+   18  GOTO IF Player In/Outside Area  Label: 3; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1302353; Number of Target Characters: 1
+   19  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 1302354
+   20  GOTO IF Player In/Outside Area  Label: 4; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1302354; Number of Target Characters: 1
+   21  Warp Character and Copy Floor  Entity ID: 1300200 (him); Warp Type: 1; Warp Destination Entity ID: 1302359; Dummypoly ID: -1; Entity ID to Copy Floor From: 10000
+   22  GOTO Unconditionally  Label: 0
+   23  Label 1  
+   24  Warp Character and Copy Floor  Entity ID: 1300200 (him); Warp Type: 1; Warp Destination Entity ID: 1302357; Dummypoly ID: -1; Entity ID to Copy Floor From: 10000
+   25  GOTO Unconditionally  Label: 0
+   26  Label 2  
+   27  Warp Character and Copy Floor  Entity ID: 1300200 (him); Warp Type: 1; Warp Destination Entity ID: 1302356; Dummypoly ID: -1; Entity ID to Copy Floor From: 10000
+   28  GOTO Unconditionally  Label: 0
+   29  Label 3  
+   30  Warp Character and Copy Floor  Entity ID: 1300200 (him); Warp Type: 1; Warp Destination Entity ID: 1302358; Dummypoly ID: -1; Entity ID to Copy Floor From: 10000
+   31  GOTO Unconditionally  Label: 0
+   32  Label 4  
+   33  Warp Character and Copy Floor  Entity ID: 1300200 (him); Warp Type: 1; Warp Destination Entity ID: 1302355; Dummypoly ID: -1; Entity ID to Copy Floor From: 10000
+   34  GOTO Unconditionally  Label: 0
+   35  Label 0  
+   36  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   37  Request Character AI Command  Entity ID: 1300200 (him); Command ID: 10; Slot Number: 0
+   38  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
+   39  Request Character AI Re-plan  Entity ID: 1300200 (him)
+   40  Clear SpEffect  Entity ID: 1300200 (him); SpEffect ID: 3108020 【NTC】七面武者_ワープ中透明化
+   41  Clear SpEffect  Entity ID: 1300200 (him); SpEffect ID: 6071 【Behavior】爆竹リアクションへ遷移させない_永続
+   42  Set SpEffect  Entity ID: 1300200 (him); SpEffect ID: 3108030 【NTC】七面武者_霊体SFX
+   43  Set Lock On Point  Entity ID: 1300200 (him); Lock On Dummypoly ID: 220; Desired State: 1
+   44  WAIT Fixed Time (Seconds)  Time (Seconds): 0.5
+   45  Set Character Animation State  Entity ID: 1300200 (him); Disabled/Enabled: 1
+   46  WAIT Fixed Time (Seconds)  Time (Seconds): 2
+   47  IF Character Has Event Message  Result Condition Group: 2; Target Entity ID: 1300200 (him); Event Message ID: 20; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
+   48  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 0; Target Condition Group: 2
+   49  Request Character AI Command  Entity ID: 1300200 (him); Command ID: 0; Slot Number: 0
+   50  END Unconditionally  Execution End Type: 1
