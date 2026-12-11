@@ -24,7 +24,14 @@
     ]
    ],
    "poison": 999,
-   "taken": {},
+   "resist": [
+    {
+     "kind": "Divine Confetti",
+     "attacks": "Divine Confetti's extra damage",
+     "damage": 1.5,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Morning",
@@ -687,7 +694,14 @@
     ]
    ],
    "poison": 999,
-   "taken": {},
+   "resist": [
+    {
+     "kind": "Divine Confetti",
+     "attacks": "Divine Confetti's extra damage",
+     "damage": 1.5,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Normal",
@@ -969,7 +983,14 @@
     ]
    ],
    "poison": 999,
-   "taken": {},
+   "resist": [
+    {
+     "kind": "Divine Confetti",
+     "attacks": "Divine Confetti's extra damage",
+     "damage": 1.5,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Normal",

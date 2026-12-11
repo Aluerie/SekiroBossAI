@@ -31,4 +31,4 @@ A page usually has three charts: **picking a normal action** (each time his last
 
 ## 📊 Stats
 
-Each fight's box shows its HP, posture, poise (also divided by an R1's poise damage) and damage multipliers, from a first playthrough (NG) to NG+7. Its buttons pick the story step (time of day, Demon Bell), the checkbox Charmless; **More** folds away posture regeneration and resistances. [[Scaling]] explains where the numbers come from.
+Each fight's box shows its HP, posture, poise (also divided by an R1's poise damage) and damage multipliers, from a first playthrough (NG) to NG+7. A line under its name lists the kinds of attack he takes more or less damage or posture damage from than normal (hover a kind for which of your attacks it covers): Thrust is Kusabimaru's thrusts and the thrusting arts, Blunt your kicks and Praying Strikes, Divine Confetti its extra damage. Its buttons pick the story step (time of day, Demon Bell), the checkbox Charmless; **More** folds away posture regeneration and resistances. [[Scaling]] explains where the numbers come from.

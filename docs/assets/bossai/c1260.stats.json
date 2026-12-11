@@ -24,9 +24,44 @@
     ]
    ],
    "poison": 999,
-   "taken": {
-    "fire": 2.0
-   },
+   "resist": [
+    {
+     "kind": "Blunt",
+     "attacks": "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+     "damage": 1.25,
+     "posture": 1.25
+    },
+    {
+     "kind": "Loaded Axe",
+     "attacks": "the Loaded Axe and Fang and Blade's axe",
+     "damage": 1.25,
+     "posture": 1.25
+    },
+    {
+     "kind": "Anti-air",
+     "attacks": "Dragon Flash, Projected Force",
+     "damage": 1.5,
+     "posture": 1.5
+    },
+    {
+     "kind": "Shuriken",
+     "attacks": "the Loaded Shuriken, Gouging Top, Phantom Kunai",
+     "damage": 2.0,
+     "posture": 8.0
+    },
+    {
+     "kind": "Firecracker",
+     "attacks": "the Loaded Firecracker, on a beast",
+     "damage": null,
+     "posture": 3.0
+    },
+    {
+     "kind": "Fire",
+     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "damage": 2.0,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Morning",
@@ -689,9 +724,44 @@
     ]
    ],
    "poison": 999,
-   "taken": {
-    "fire": 2.0
-   },
+   "resist": [
+    {
+     "kind": "Blunt",
+     "attacks": "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+     "damage": 1.25,
+     "posture": 1.25
+    },
+    {
+     "kind": "Loaded Axe",
+     "attacks": "the Loaded Axe and Fang and Blade's axe",
+     "damage": 1.25,
+     "posture": 1.25
+    },
+    {
+     "kind": "Anti-air",
+     "attacks": "Dragon Flash, Projected Force",
+     "damage": 1.5,
+     "posture": 1.5
+    },
+    {
+     "kind": "Shuriken",
+     "attacks": "the Loaded Shuriken, Gouging Top, Phantom Kunai",
+     "damage": 2.0,
+     "posture": 8.0
+    },
+    {
+     "kind": "Firecracker",
+     "attacks": "the Loaded Firecracker, on a beast",
+     "damage": null,
+     "posture": 3.0
+    },
+    {
+     "kind": "Fire",
+     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "damage": 2.0,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Morning",
@@ -1354,9 +1424,44 @@
     ]
    ],
    "poison": 999,
-   "taken": {
-    "fire": 2.0
-   },
+   "resist": [
+    {
+     "kind": "Blunt",
+     "attacks": "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+     "damage": 1.25,
+     "posture": 1.25
+    },
+    {
+     "kind": "Loaded Axe",
+     "attacks": "the Loaded Axe and Fang and Blade's axe",
+     "damage": 1.25,
+     "posture": 1.25
+    },
+    {
+     "kind": "Anti-air",
+     "attacks": "Dragon Flash, Projected Force",
+     "damage": 1.5,
+     "posture": 1.5
+    },
+    {
+     "kind": "Shuriken",
+     "attacks": "the Loaded Shuriken, Gouging Top, Phantom Kunai",
+     "damage": 2.0,
+     "posture": 8.0
+    },
+    {
+     "kind": "Firecracker",
+     "attacks": "the Loaded Firecracker, on a beast",
+     "damage": null,
+     "posture": 3.0
+    },
+    {
+     "kind": "Fire",
+     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "damage": 2.0,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Morning",
@@ -2019,9 +2124,44 @@
     ]
    ],
    "poison": 999,
-   "taken": {
-    "fire": 2.0
-   },
+   "resist": [
+    {
+     "kind": "Blunt",
+     "attacks": "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+     "damage": 1.25,
+     "posture": 1.25
+    },
+    {
+     "kind": "Loaded Axe",
+     "attacks": "the Loaded Axe and Fang and Blade's axe",
+     "damage": 1.25,
+     "posture": 1.25
+    },
+    {
+     "kind": "Anti-air",
+     "attacks": "Dragon Flash, Projected Force",
+     "damage": 1.5,
+     "posture": 1.5
+    },
+    {
+     "kind": "Shuriken",
+     "attacks": "the Loaded Shuriken, Gouging Top, Phantom Kunai",
+     "damage": 2.0,
+     "posture": 8.0
+    },
+    {
+     "kind": "Firecracker",
+     "attacks": "the Loaded Firecracker, on a beast",
+     "damage": null,
+     "posture": 3.0
+    },
+    {
+     "kind": "Fire",
+     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "damage": 2.0,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Morning",

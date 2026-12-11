@@ -24,9 +24,14 @@
     ]
    ],
    "poison": 25,
-   "taken": {
-    "fire": 0.6
-   },
+   "resist": [
+    {
+     "kind": "Fire",
+     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "damage": 0.6,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Normal",

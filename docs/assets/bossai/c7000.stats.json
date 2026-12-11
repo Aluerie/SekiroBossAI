@@ -24,7 +24,26 @@
     ]
    ],
    "poison": 100,
-   "taken": {},
+   "resist": [
+    {
+     "kind": "Blunt",
+     "attacks": "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+     "damage": 1.15,
+     "posture": 1.15
+    },
+    {
+     "kind": "Loaded Axe",
+     "attacks": "the Loaded Axe and Fang and Blade's axe",
+     "damage": 1.15,
+     "posture": 1.15
+    },
+    {
+     "kind": "Divine Confetti",
+     "attacks": "Divine Confetti's extra damage",
+     "damage": 1.5,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Morning",

@@ -24,7 +24,7 @@
     ]
    ],
    "poison": 500,
-   "taken": {},
+   "resist": [],
    "steps": [
     {
      "label": "Normal",
@@ -306,7 +306,7 @@
     ]
    ],
    "poison": 500,
-   "taken": {},
+   "resist": [],
    "steps": [
     {
      "label": "Normal",

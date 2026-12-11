@@ -27,18 +27,41 @@
     return `<table class="bs-table">${head}${body}</table>`;
   }
 
+  // One line of what he takes more or less than normal from, by kind of attack; hover a kind for its attacks.
+  function resist(list) {
+    const groups = {weak: [], resists: [], immune: []};
+    // The Armored Warrior takes no damage from anything: say so once, then show only posture.
+    const noDamage = list.some(r => r.damage === 0) && list.every(r => r.damage === null || r.damage === 0);
+    for (const r of list) {
+      const d = noDamage ? null : r.damage, p = r.posture;
+      const parts = d !== null && d === p ? [[d, ""]]
+        : [[d, " damage"], [p, " posture"]].filter(([x]) => x !== null && x !== 1);
+      const by = {};
+      for (const [x, what] of parts) {
+        const g = x === 0 ? "immune" : x > 1 ? "weak" : "resists";
+        (by[g] ||= []).push(x === 0 ? what.trim() : `×${+x.toFixed(3)}${what}`);
+      }
+      for (const [g, xs] of Object.entries(by)) {
+        const detail = xs.filter(Boolean).join(", ");
+        groups[g].push(`<span title="${esc(r.attacks)}">${esc(r.kind)}${detail ? " " + detail : ""}</span>`);
+      }
+    }
+    const out = noDamage ? ["<b>Takes no damage.</b>"] : [];
+    for (const [g, title] of [["weak", "Weak to"], ["resists", "Resists"], ["immune", "Immune to"]])
+      if (groups[g].length) out.push(`<b>${title}</b> ${groups[g].join(", ")}`);
+    return out.length ? `<div class="bs-res">${out.join(" · ")}</div>` : "";
+  }
+
   function fight(f, label) {
     const steps = f.steps.length > 1
       ? `<div class="bs-steps" role="group" aria-label="Scaling step">${f.steps.map((s, i) => `<button type="button" data-i="${i}"${i ? "" : ' class="bs-on"'}>${esc(s.label)}</button>`).join("")}</div>`
       : "";
     const notes = [];
     if (f.regenSteps.length) notes.push(`Regeneration slows at low HP: ${f.regenSteps.map(([hp, x]) => `×${x} at ≤${hp}%`).join(", ")}.`);
-    if (f.taken.fire) notes.push(`Takes fire damage ×${f.taken.fire}.`);
-    if (f.taken.lightning) notes.push(`Takes lightning damage ×${f.taken.lightning}.`);
     notes.push(f.poison >= 999 ? "Immune to poison." : `Poison resistance ${f.poison}.`);
     return `<div class="bs-fight"><div class="bs-head"><b>${esc(label)}</b>`
       + (f.area ? `<span title="The area scaling its NpcParam row uses: not always where he stands">scales as ${esc(f.area)}</span>` : "")
-      + `</div><div class="bs-ctl">${steps}<label class="bs-charm"><input type="checkbox"> Charmless</label></div>`
+      + `</div>${resist(f.resist)}<div class="bs-ctl">${steps}<label class="bs-charm"><input type="checkbox"> Charmless</label></div>`
       + `<div class="bs-tw bs-main"></div><details class="bs-more"><summary>More</summary><div class="bs-tw bs-sub"></div>`
       + `<p>${notes.join(" ")}</p></details></div>`;
   }

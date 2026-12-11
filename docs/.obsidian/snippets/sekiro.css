@@ -549,6 +549,8 @@ a[href*="fandom.com"] {
 }
 .bossai-stats .bs-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.8em; font-size: 0.85rem; }
 .bossai-stats .bs-head span { color: var(--md-default-fg-color--light); font-size: 0.7rem; }
+.bossai-stats .bs-res { font-size: 0.72rem; margin: 0.2em 0 0.3em; }
+.bossai-stats .bs-res span[title] { cursor: help; border-bottom: 1px dotted var(--md-default-fg-color--lighter); }
 .bossai-stats .bs-more { margin-top: 0.4em; color: var(--md-default-fg-color--light); }
 .bossai-stats .bs-more summary { cursor: pointer; font-size: 0.68rem; font-weight: 700; }
 .md-typeset .bossai-stats .bs-more p { margin: 0.3em 0 0; }

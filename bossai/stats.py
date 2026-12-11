@@ -9,7 +9,8 @@ How the game scales an enemy (see docs/Scaling.md for what has been checked in g
 
 - NpcParam growthDopingSpEffectID is the area scaling: a SpEffect whose rates multiply HP, posture, attack and so on.
   With isDopingProgressOffset set, its last digit moves with story progress (the names say 0 morning, 1 midday,
-  2 evening, 3 night, 4 night with the Demon Bell). Charmless uses the series 700 higher (7010 -> 7710).
+  2 evening, 3 night, 4 night with the Demon Bell); the Demon Bell moves it one step up. A Charmless first
+  playthrough uses the series 700 higher (7010 -> 7710); Charmless NG+ goes back to the normal one.
 - On NG+ the row's GameClearSpEffectID (same digit) multiplies on top, and so does ClearCountCorrectParam row N
   (N = NG+N; Charmless: 100 + N). That row's SuperArmorDamageRate scales poise damage taken, so poise is divided by it.
 - Charmless also adds HardModeSpEffectID (for bosses: XP only).
@@ -40,6 +41,35 @@ RATES = (
     ("postureAttack", "staminaAttackRate", "StaminaAttackRate"),
 )
 CYCLES = range(8)  # NG, NG+1 ... NG+7
+# What a boss takes from each kind of the player's attacks: (label, the attacks, damage field, posture field). The
+# kind is the attack's AtkParam_Pc atkAttribute (posture: staminaPhysicsAttribute); magic is Divine Confetti's
+# magicAttackPower. Left out: dark (no player attack or buff deals it), the Loaded Spear's pulls (attribute B: no
+# damage, and thrust for posture) and NpcParam damage groups (parts of the model, set outside the params).
+KINDS = (
+    ("Slash", "Kusabimaru's swings and most combat arts", "slashDamageCutRate", "slashStaminaDmgRate"),
+    (
+        "Thrust",
+        "Kusabimaru's thrusts, Spiral Spear, Shadowrush's stab, the Loaded Spear's thrusts",
+        "thrustDamageCutRate",
+        "thrustStaminaDmgRate",
+    ),
+    (
+        "Blunt",
+        "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+        "lightHitDamageCutRate",
+        "lightHitStaminaDmgRate",
+    ),
+    ("Loaded Axe", "the Loaded Axe and Fang and Blade's axe", "heavyHitDamageRate", "heavyHitStaminaDmgRate"),
+    ("Jump kick", "the jump kick", "antiGroundDamageRate", "antiGroundStaminaDmgRate"),
+    ("Anti-air", "Dragon Flash, Projected Force", "antiAirDamageRate", "antiAirStaminaDmgRate"),
+    ("Shuriken", "the Loaded Shuriken, Gouging Top, Phantom Kunai", "lightShootDamageRate", "lightShootStaminaDmgRate"),
+    # Firecrackers do no damage, and posture damage (15) only to beasts.
+    ("Firecracker", "the Loaded Firecracker, on a beast", None, "attriAStaminaDmgRate"),
+    ("Deathblow", "deathblow damage", "ninsatsuDamageRate", "ninsatuStaminaDmgRate"),
+    ("Divine Confetti", "Divine Confetti's extra damage", "magicDamageCutRate", None),
+    ("Fire", "fire damage: Flame Vent, Living Force, burning", "fireDamageCutRate", None),
+    ("Lightning", "Lightning Reversal", "thunderDamageCutRate", None),
+)
 
 
 def area_and_step(name):
@@ -137,11 +167,6 @@ def stats(chr_num):
                 values["poise"] = [floor(r["superArmorDurability"] / x) for x in sa]
                 step["charmless" if charmless else "normal"] = values
             steps.append(step)
-        taken = {
-            k: round(r[f], 3)
-            for k, f in (("fire", "fireDamageCutRate"), ("lightning", "thunderDamageCutRate"))
-            if abs(r[f] - 1) > 1e-6
-        }
         fight = {
             "row": row,
             "name": name,
@@ -153,12 +178,25 @@ def stats(chr_num):
             "regen": r["staminaRecoverBaseVel"],
             "regenSteps": regen_steps(r, effects),
             "poison": r["resist_poison"],
-            "taken": taken,
+            "resist": resistances(r),
             "steps": steps,
         }
         # Two rows the same in all that is shown (Lady Butterfly's 50900000 and 50900001) are one fight here.
         if not any(shown(f) == shown(fight) for f in out):
             out.append(fight)
+    return out
+
+
+def resistances(r):
+    """The kinds of attack this NpcParam row takes more or less than normal from: label, attacks, damage, posture."""
+    out = []
+    for label, attacks, dmg, stam in KINDS:
+        d = round(r[dmg], 3) if dmg else None
+        p = round(r[stam], 3) if stam else None
+        if label == "Firecracker" and p == 0:
+            p = None  # zero on almost every row: only beasts take firecracker posture damage at all
+        if any(x is not None and abs(x - 1) > 1e-6 for x in (d, p)):
+            out.append({"kind": label, "attacks": attacks, "damage": d, "posture": p})
     return out
 
 

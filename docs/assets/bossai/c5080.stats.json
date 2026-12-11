@@ -24,9 +24,20 @@
     ]
    ],
    "poison": 200,
-   "taken": {
-    "fire": 1.25
-   },
+   "resist": [
+    {
+     "kind": "Firecracker",
+     "attacks": "the Loaded Firecracker, on a beast",
+     "damage": null,
+     "posture": 3.0
+    },
+    {
+     "kind": "Fire",
+     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "damage": 1.25,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Morning",

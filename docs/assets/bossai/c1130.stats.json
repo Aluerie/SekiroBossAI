@@ -11,10 +11,74 @@
    "regen": 0,
    "regenSteps": [],
    "poison": 999,
-   "taken": {
-    "fire": 0.0,
-    "lightning": 0.0
-   },
+   "resist": [
+    {
+     "kind": "Slash",
+     "attacks": "Kusabimaru's swings and most combat arts",
+     "damage": 0.0,
+     "posture": 0.75
+    },
+    {
+     "kind": "Thrust",
+     "attacks": "Kusabimaru's thrusts, Spiral Spear, Shadowrush's stab, the Loaded Spear's thrusts",
+     "damage": 0.0,
+     "posture": 0.75
+    },
+    {
+     "kind": "Blunt",
+     "attacks": "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+     "damage": 0.0,
+     "posture": 1.2
+    },
+    {
+     "kind": "Loaded Axe",
+     "attacks": "the Loaded Axe and Fang and Blade's axe",
+     "damage": 0.0,
+     "posture": 1.2
+    },
+    {
+     "kind": "Jump kick",
+     "attacks": "the jump kick",
+     "damage": 0.0,
+     "posture": 1.0
+    },
+    {
+     "kind": "Anti-air",
+     "attacks": "Dragon Flash, Projected Force",
+     "damage": 0.0,
+     "posture": 1.0
+    },
+    {
+     "kind": "Shuriken",
+     "attacks": "the Loaded Shuriken, Gouging Top, Phantom Kunai",
+     "damage": 0.0,
+     "posture": 0.75
+    },
+    {
+     "kind": "Deathblow",
+     "attacks": "deathblow damage",
+     "damage": 0.0,
+     "posture": 1.0
+    },
+    {
+     "kind": "Divine Confetti",
+     "attacks": "Divine Confetti's extra damage",
+     "damage": 0.0,
+     "posture": null
+    },
+    {
+     "kind": "Fire",
+     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "damage": 0.0,
+     "posture": null
+    },
+    {
+     "kind": "Lightning",
+     "attacks": "Lightning Reversal",
+     "damage": 0.0,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Morning",

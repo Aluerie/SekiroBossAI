@@ -24,9 +24,20 @@
     ]
    ],
    "poison": 999,
-   "taken": {
-    "lightning": 3.0
-   },
+   "resist": [
+    {
+     "kind": "Deathblow",
+     "attacks": "deathblow damage",
+     "damage": 5.0,
+     "posture": 1.0
+    },
+    {
+     "kind": "Lightning",
+     "attacks": "Lightning Reversal",
+     "damage": 3.0,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Normal",

@@ -24,9 +24,38 @@
     ]
    ],
    "poison": 999,
-   "taken": {
-    "fire": 0.6
-   },
+   "resist": [
+    {
+     "kind": "Thrust",
+     "attacks": "Kusabimaru's thrusts, Spiral Spear, Shadowrush's stab, the Loaded Spear's thrusts",
+     "damage": 1.35,
+     "posture": 1.35
+    },
+    {
+     "kind": "Blunt",
+     "attacks": "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+     "damage": 0.6,
+     "posture": 0.6
+    },
+    {
+     "kind": "Loaded Axe",
+     "attacks": "the Loaded Axe and Fang and Blade's axe",
+     "damage": 0.6,
+     "posture": 0.6
+    },
+    {
+     "kind": "Divine Confetti",
+     "attacks": "Divine Confetti's extra damage",
+     "damage": 1.5,
+     "posture": null
+    },
+    {
+     "kind": "Fire",
+     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "damage": 0.6,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Normal",
@@ -308,9 +337,38 @@
     ]
    ],
    "poison": 999,
-   "taken": {
-    "fire": 0.6
-   },
+   "resist": [
+    {
+     "kind": "Thrust",
+     "attacks": "Kusabimaru's thrusts, Spiral Spear, Shadowrush's stab, the Loaded Spear's thrusts",
+     "damage": 1.35,
+     "posture": 1.35
+    },
+    {
+     "kind": "Blunt",
+     "attacks": "kicks, Praying Strikes, Senpou Leaping Kicks, Ceramic Shard, Sen Throw",
+     "damage": 0.6,
+     "posture": 0.6
+    },
+    {
+     "kind": "Loaded Axe",
+     "attacks": "the Loaded Axe and Fang and Blade's axe",
+     "damage": 0.6,
+     "posture": 0.6
+    },
+    {
+     "kind": "Divine Confetti",
+     "attacks": "Divine Confetti's extra damage",
+     "damage": 1.5,
+     "posture": null
+    },
+    {
+     "kind": "Fire",
+     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "damage": 0.6,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Normal",

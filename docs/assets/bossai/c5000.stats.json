@@ -24,9 +24,20 @@
     ]
    ],
    "poison": 999,
-   "taken": {
-    "fire": 0.6
-   },
+   "resist": [
+    {
+     "kind": "Divine Confetti",
+     "attacks": "Divine Confetti's extra damage",
+     "damage": 1.5,
+     "posture": null
+    },
+    {
+     "kind": "Fire",
+     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "damage": 0.6,
+     "posture": null
+    }
+   ],
    "steps": [
     {
      "label": "Morning",
@@ -689,7 +700,7 @@
     ]
    ],
    "poison": 200,
-   "taken": {},
+   "resist": [],
    "steps": [
     {
      "label": "Normal",
