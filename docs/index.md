@@ -27,7 +27,7 @@ How Sekiro's bosses and minibosses pick their moves, read from the game's own fi
 - [[Genichiro|⚡ Genichiro Ashina]]
 - [[Folding Screen Monkeys|🙈 Folding Screen Monkeys]]
 - [[Guardian Ape|🦧 Guardian Ape]]
-- [[Ape Duo|🦍 Headless Ape duo]]
+- [[Ape Duo|🦍 Headless Ape (Duo)]]
 - [[Corrupted Monk|🛖 Corrupted Monk]]
 - [[Great Shinobi Owl|🦉 Great Shinobi Owl]]
 - [[Owl Father|🪶 Owl (Father)]]
