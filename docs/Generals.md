@@ -4,7 +4,7 @@ hide:
   - toc
 ---
 
-# 🪖 Generals
+# 🐓 Generals
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 

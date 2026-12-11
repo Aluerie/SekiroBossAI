@@ -42,7 +42,7 @@ How Sekiro's bosses and minibosses pick their moves, read from the game's own fi
 
 ## 👹 Minibosses
 
-- [[Generals|🪖 Generals]]
+- [[Generals|🐓 Generals]]
 - [[Chained Ogre|👹 Chained Ogre]]
 - [[Enshin of Misen|🎯 Enshin of Misen]]
 - [[Drunkards|🍺 Drunkards]]
