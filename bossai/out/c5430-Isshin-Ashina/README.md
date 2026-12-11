@@ -1,6 +1,6 @@
 # 🔥 c5430: Isshin Ashina
 
-Chart and per-move notes: [Fire Isshin: AI](../../../docs/Boss%20AI/Fire%20Isshin%20AI.md).
+Chart and per-move notes: [Fire Isshin](../../../docs/Fire%20Isshin.md).
 
 | File | What |
 |---|---|

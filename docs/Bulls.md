@@ -20,12 +20,7 @@ How the [Blazing Bull](https://aluerie.github.io/SekiroNotes/guides/minibosses/b
 - **He counts his rush passes.** From the 6th, he may pull up (A31), which resets the count, or toss you with a swerve.
 - **Firecrackers stop him.** After 4.23 s he hits back, or with low stamina he flies into a rage (A4).
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
-
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
-- Blue card, <span class="c-orange">Kengeki</span>: counters after a deflect.
-- ↻: recoils when deflected, which starts Kengeki.
-- Teal card: movement, no attack.
+New to these charts? [[How to Read|📖 How to read them]].
 
 ## 🔎 At a glance
 
@@ -38,6 +33,12 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 **Kengeki: after a deflect**
 
 <div class="bossai" data-boss="c1370" data-chart="kengeki" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c1370 c1380"></div>
 
 ## 🤩 Staggers: short, long, final
 

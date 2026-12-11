@@ -1,6 +1,6 @@
 # 🥷 c1470: Lone Shadows
 
-Chart and per-move notes: [Lone Shadows: AI](../../../docs/Boss%20AI/Lone%20Shadows%20AI.md).
+Chart and per-move notes: [Lone Shadows](../../../docs/Lone%20Shadows.md).
 
 Every Lone Shadow runs `147000_battle.lua`, mini-bosses and ordinary ones alike (`147000_logic.lua` is the common jump-off-the-roof and puppet logic). The map files place the bosses as:
 

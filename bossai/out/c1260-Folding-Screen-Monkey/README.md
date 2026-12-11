@@ -1,6 +1,6 @@
 # 🙈 c1260: Folding Screen Monkeys
 
-Chart and per-move notes: [Folding Screen Monkeys: AI](../../../docs/Boss%20AI/Folding%20Screen%20Monkeys%20AI.md). Extracted with `python -m bossai c1260`: the model's anibnd holds no TAE, so the animations come from c1250 (the ordinary monkey); the four play group `a400_` (200034). Model c1000, named after the health bar dummy, is the game's generic dummy, not these.
+Chart and per-move notes: [Folding Screen Monkeys](../../../docs/Folding%20Screen%20Monkeys.md). Extracted with `python -m bossai c1260`: the model's anibnd holds no TAE, so the animations come from c1250 (the ordinary monkey); the four play group `a400_` (200034). Model c1000, named after the health bar dummy, is the game's generic dummy, not these.
 
 | File | What |
 |---|---|

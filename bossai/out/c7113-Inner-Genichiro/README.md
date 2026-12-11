@@ -1,6 +1,6 @@
 # 🏹 c7113: Inner Genichiro, Way of Tomoe
 
-Per-move notes: [Inner Genichiro: AI](../../../docs/Boss%20AI/Inner%20Genichiro%20AI.md), which lists how he differs from [Way of Tomoe](../c7110-Genichiro-Way-of-Tomoe/README.md).
+Per-move notes: [Inner Genichiro](../../../docs/Inner%20Genichiro.md), which lists how he differs from [Way of Tomoe](../c7110-Genichiro-Way-of-Tomoe/README.md).
 
 | File | What |
 |---|---|

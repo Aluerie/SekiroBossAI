@@ -1,6 +1,6 @@
 # 😇 c5400: Isshin, the Sword Saint
 
-Chart and per-move notes: [Sword Saint Isshin: AI](../../../docs/Boss%20AI/Sword%20Saint%20Isshin%20AI.md).
+Chart and per-move notes: [Sword Saint Isshin](../../../docs/Sword%20Saint%20Isshin.md).
 
 | File | What |
 |---|---|

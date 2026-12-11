@@ -17,13 +17,7 @@ How [Lady Butterfly](https://aluerie.github.io/SekiroNotes/guides/memories/lady-
 - **After a leap back, a boost.** For a few seconds after `a3222` (no act plays it; it is most likely the landing of her leap back, `a3220`), the needle rush (A1, 5 s), combo C (A10) and the needle lunge (A18, 3 s) get weights 400, 300 and 500 whenever they are in the roll.
 - **Nightjar Slash and dashing.** Up close, Nightjar Slash makes her answer with a roundhouse kick (A45) or a backstep needle throw (A6). While you dash, her perilous low slash (A9) and zigzag leaps (A19) get ten times the weight, and she won't use the drop throw (A16) or the wire stomp (A37).
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
-
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
-- <span class="c-blue">2nd bar</span>: second health bar only.
-- Blue card, <span class="c-orange">Kengeki</span>: her counters after a deflect.
-- ↻: recoils when deflected.
-- Teal card: movement, no attack.
+New to these charts? [[How to Read|📖 How to read them]].
 
 ## 🔎 At a glance
 
@@ -36,6 +30,12 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 **Kengeki: after a deflect**
 
 <div class="bossai" data-boss="c5090" data-chart="kengeki" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c5090"></div>
 
 ## 🌳 Picking a normal action
 

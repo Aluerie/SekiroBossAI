@@ -19,12 +19,7 @@ How the [Guardian Ape](https://aluerie.github.io/SekiroNotes/guides/memories/ape
 - **Firecrackers.** The first one only arms his counter; from the second on, he slams you out of the flinch (a3031) if you're in front of him.
 - **Some moves are never picked.** His first-bar script still has a branch for a partner ape and another for behaviour pattern 0 (SpEffect 200050). He has neither, and his dung scatter (a3028, A15), a3029 (A19) and circling (A43) are only weighted there. A perilous leap into the passing grab (a3008, A3) isn't weighted anywhere.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
-
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
-- Blue card, <span class="c-orange">Kengeki</span>: counters after a deflect.
-- ↻: recoils when deflected, which starts Kengeki.
-- Teal card: movement, no attack.
+New to these charts? [[How to Read|📖 How to read them]].
 
 ## 🔎 At a glance
 
@@ -41,6 +36,12 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 **Headless: Kengeki**
 
 <div class="bossai" data-boss="c5100" data-chart="kengeki2" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c5100" data-rows="51000000"></div>
 
 ## 🔪 Losing his head
 

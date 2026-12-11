@@ -1,0 +1,34 @@
+---
+hide:
+  - navigation
+---
+
+# 📖 How to read the charts
+
+Every boss page has the same parts: the charts at a glance, the boss's stats, then the full charts with a card for each move. This page explains them once; words in *italics* are in the [[Glossary]].
+
+## 🔎 At a glance
+
+The page's main charts, packed small enough for one screen. Each move is a chip with its share of its roll: `24%` means that move comes about one time in four when that roll happens. A `*` marks a move that is only sometimes in the roll (a distance check, a second bar), so its share is the share when it is in. Click a chip to jump to its card in the full chart.
+
+## 🌳 The full charts
+
+- **Pink hexagons** are checks the AI script makes. Down the left edge, the checks run top to bottom and the first one that matches wins; the arrows to the right are its answers (yes, a distance, a side).
+- **Orange hexagons** are the same, in the *Kengeki* chart.
+- **A dashed box** is a weighted roll: the boss picks one of its cards at random, and a card with a bigger *weight* (the bar under it) comes more often.
+- **Cooldowns.** A move used recently drops to weight 1 for its cooldown: it stays in the roll, but next to weights of 100 or more it all but disappears. A cooldown written in <span class="c-red">red</span> is *hard*: the move can't be picked at all until it runs out.
+
+A page usually has three charts: **picking a normal action** (each time his last action ends), **Kengeki** (right after you deflect him), and **interrupts** (branches that cut into the action he is doing).
+
+## 🃏 The cards
+
+- **The id** in the corner is the script's own name for the move: `A37` is its `Act37`, `K36` its Kengeki 36. A boss whose later bars run a second script numbers those moves `SA`/`SK`; a partner fighting beside him (the Brown ape) `BA`/`BK`; a third script `LA`/`LK`. Interrupts are named by their animation, `a3046`.
+- **Animations** come next, in the order they play: `a3024 → a3082`. Hover an animation id (or tap it) for what the game files call its hits.
+- **Range checks** after an animation, like `a3001 ≤3.3 m · front`: the move only goes on past that animation if it hit you, or if you are that close (and in front of him) as it ends. Otherwise the move stops there and he picks again.
+- **Marks:** a red border and <span class="c-red">Perilous</span> for a *perilous attack*; <span class="c-blue">2nd bar</span> and <span class="c-green">3rd bar</span> for moves only on that health bar; a blue card and <span class="c-orange">Kengeki</span> for a counter after a deflect; ↻ for an attack that *recoils* when deflected, which is what starts Kengeki; a teal card for movement with no attack. A page lists its own extra marks under its introduction.
+- **"only if"** under the weight is a condition for the card to be in that roll at all.
+- **▶ clip** plays a short recording of the move, where one has been cut.
+
+## 📊 Stats
+
+The stats table shows each fight's HP, posture and posture regeneration, and how they grow. Its buttons pick the time of day or the Demon Bell, the checkbox Charmless, and the columns go from a first playthrough (NG) to NG+7. [[Scaling]] explains where the numbers come from.

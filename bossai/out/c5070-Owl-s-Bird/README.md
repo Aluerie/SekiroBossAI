@@ -1,6 +1,6 @@
 # 🦉 c5070: Owl's bird
 
-Owl (Father)'s bird (長の梟, "the chief's owl"), on [Owl Father AI](../../../docs/Boss%20AI/Owl%20Father%20AI.md) as BA. It has no health bar, and its Smithbox rows say "Great Shinobi Owl", so `gamedata/names.py` overrides the folder name.
+Owl (Father)'s bird (長の梟, "the chief's owl"), on [Owl Father](../../../docs/Owl%20Father.md) as BA. It has no health bar, and its Smithbox rows say "Great Shinobi Owl", so `gamedata/names.py` overrides the folder name.
 
 | File | What |
 |---|---|

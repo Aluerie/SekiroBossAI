@@ -1,6 +1,6 @@
 # 🦋 c5090: Lady Butterfly
 
-Chart and per-move notes: [Lady Butterfly: AI](../../../docs/Boss%20AI/Lady%20Butterfly%20AI.md).
+Chart and per-move notes: [Lady Butterfly](../../../docs/Lady%20Butterfly.md).
 
 | File | What |
 |---|---|

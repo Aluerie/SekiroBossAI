@@ -1,6 +1,6 @@
 # 👺 c5005: Corrupted Monk Clone
 
-The True Corrupted Monk's water-hide decoys (entities 2500851, 2500853, 2500854 in m25, NpcParam and think row 50050000). Chart and page: [Corrupted Monk: AI](../../../docs/Boss%20AI/Corrupted%20Monk%20AI.md); her folder: [c5000-Corrupted-Monk](../c5000-Corrupted-Monk/README.md). Extracted with `python -m bossai c5005 --anim c5000`: the model has no animations of its own and plays c5000's `a200_` group (200032).
+The True Corrupted Monk's water-hide decoys (entities 2500851, 2500853, 2500854 in m25, NpcParam and think row 50050000). Chart and page: [Corrupted Monk](../../../docs/Corrupted%20Monk.md); her folder: [c5000-Corrupted-Monk](../c5000-Corrupted-Monk/README.md). Extracted with `python -m bossai c5005 --anim c5000`: the model has no animations of its own and plays c5000's `a200_` group (200032).
 
 ## 🧠 How their AI works
 

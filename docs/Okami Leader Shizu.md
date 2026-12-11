@@ -16,16 +16,19 @@ How [Okami Leader Shizu](https://aluerie.github.io/SekiroNotes/guides/minibosses
 - **Leaps need room.** Without 3 m of room back-left and back-right she doesn't leap at all.
 - **No deflects, no counters.** The script never deflects and has no Kengeki. Hitting her, with room behind her, can make her leap away.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll.
-
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
-- Teal card: movement, no attack.
+New to these charts? [[How to Read|📖 How to read them]].
 
 ## 🔎 At a glance
 
 The charts below at a glance, each small enough for one screen: every roll's moves, with their share of it. Click a move for its card.
 
 <div class="bossai" data-boss="c1310" data-chart="choice" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c1310"></div>
 
 ## 🌳 Picking a normal action
 

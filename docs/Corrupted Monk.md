@@ -16,14 +16,13 @@ How [Corrupted Monk](https://aluerie.github.io/SekiroNotes/guides/memories/corru
 - **Her first pick is an opener** (A27): she walks up, then by distance the rushing slash, the spinning jump slash, or the three-hit combo.
 - **Dash and guard.** While you dash, her jump slash, low sweep and running low sweep weigh 1.5 times as much, the three-hit combo half, and a strafe joins the roll. While you guard, the perilous low sweep (A5) weighs ten times as much.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
+New to these charts? [[How to Read|📖 How to read them]].
 
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
+Marks on this page's cards:
+
 - <span class="c-blue">2nd bar</span>: the True Monk's second bar only.
 - <span class="c-green">3rd bar</span>: the centipede form only.
 - Blue card, <span class="c-orange">Kengeki</span>: her counters after a deflect or a block.
-- ↻: recoils when deflected.
-- Teal card: movement, no attack.
 
 ## 🔎 At a glance
 
@@ -36,6 +35,12 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 **Kengeki: after a deflect or a block**
 
 <div class="bossai" data-boss="c5000" data-chart="kengeki" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c5000"></div>
 
 ## 🌳 Picking a normal action
 

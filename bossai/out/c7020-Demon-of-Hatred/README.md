@@ -1,6 +1,6 @@
 # 😈 c7020: Demon of Hatred
 
-Chart and per-move notes: [Demon of Hatred: AI](../../../docs/Boss%20AI/Demon%20of%20Hatred%20AI.md).
+Chart and per-move notes: [Demon of Hatred](../../../docs/Demon%20of%20Hatred.md).
 
 | File | What |
 |---|---|

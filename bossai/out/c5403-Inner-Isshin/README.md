@@ -1,6 +1,6 @@
 # 😇 c5403: Inner Isshin
 
-Per-move notes: [Inner Isshin: AI](../../../docs/Boss%20AI/Inner%20Isshin%20AI.md), which lists how he differs from [the Sword Saint](../c5400-Isshin-the-Sword-Saint/README.md). There is no c5403 model: he is the Sword Saint (c5400 animations, NpcParam 54000000) with his own think rows, which start with 5403. `python -m bossai c5403` finds him by those.
+Per-move notes: [Inner Isshin](../../../docs/Inner%20Isshin.md), which lists how he differs from [the Sword Saint](../c5400-Isshin-the-Sword-Saint/README.md). There is no c5403 model: he is the Sword Saint (c5400 animations, NpcParam 54000000) with his own think rows, which start with 5403. `python -m bossai c5403` finds him by those.
 
 | File | What |
 |---|---|

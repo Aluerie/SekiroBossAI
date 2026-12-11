@@ -19,10 +19,7 @@ How the [Headless](https://aluerie.github.io/SekiroNotes/guides/minibosses/headl
 - **The Ashina Outskirts one** stays away until you step into his area.
 - **Counters** only come after you deflect him and are within 4 m: slashes and slams, or the all-around attack.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll.
-
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
-- Teal card: movement, no attack.
+New to these charts? [[How to Read|📖 How to read them]].
 
 ## 🔎 At a glance
 
@@ -35,6 +32,12 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 **Kengeki: after a deflect**
 
 <div class="bossai" data-boss="c1350" data-chart="kengeki" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c1350"></div>
 
 ## 🌳 Picking a normal action
 

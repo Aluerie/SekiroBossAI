@@ -13,12 +13,7 @@ How [Isshin, the Sword Saint](https://aluerie.github.io/SekiroNotes/guides/memor
 - `540000_battle.lua` for his first bar: sword only. It is also the base of [[Fire Isshin|Fire Isshin's AI]].
 - `540010_battle.lua` for his last two bars: spear, pistol, and lightning on the last one. His phase change (A40) sets an animation offset (SpEffect 200031), and the map's event script waits for it and swaps his AI. From then on every animation number refers to his second set (`a100_` in the game files): a3007 is the jumping spear strike there, not the Tsubame-gaeshi it is on his first bar. Acts of this script are numbered SA and SK here.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
-
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
-- Blue card, <span class="c-orange">Kengeki</span>: his counters after a deflect.
-- ↻: recoils when deflected, which starts Kengeki.
-- Teal card: movement, no attack.
+New to these charts? [[How to Read|📖 How to read them]].
 
 ## 🔎 At a glance
 
@@ -39,6 +34,12 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 **Spear bars: Kengeki**
 
 <div class="bossai" data-boss="c5400" data-chart="kengeki2" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c7110 c5400" data-rows="71101000 54000000"></div>
 
 ## 🗡️ First bar: picking a normal action
 

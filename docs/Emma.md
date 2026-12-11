@@ -16,11 +16,11 @@ How [Emma](https://aluerie.github.io/SekiroNotes/guides/memories/emma/) (Emma, t
 - **Counters.** After most deflects she counters within 4 m. She counts the exchanges, never resetting the count between strings, and every fifth one is the four-hit whirlwind (K3), at any distance; her own deflects within 4 m count twice.
 - **She always deflects thrusts.** Her parry rank is the top one, so a thrust is deflected every time; in her iai stance it gets the special deflect instead.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
+New to these charts? [[How to Read|📖 How to read them]].
 
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
+Marks on this page's cards:
+
 - Blue card, <span class="c-orange">Kengeki</span>: her counters after a deflect or a block.
-- Teal card: movement, no attack.
 
 ## 🔎 At a glance
 
@@ -33,6 +33,12 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 **Kengeki: after a deflect or a block**
 
 <div class="bossai" data-boss="c7400" data-chart="kengeki" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c7400"></div>
 
 ## 🌳 Picking a normal action
 

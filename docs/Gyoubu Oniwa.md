@@ -8,13 +8,9 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [Gyoubu Oniwa](https://aluerie.github.io/SekiroNotes/guides/memories/gyoubu-oniwa/) picks his next move, read from his decompiled AI script (`508000_battle.lua`) and his animation timelines. Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
+How [Gyoubu Oniwa](https://aluerie.github.io/SekiroNotes/guides/memories/gyoubu-oniwa/) picks his next move, read from his decompiled AI script (`508000_battle.lua`) and his animation timelines.
 
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
-- <span class="c-blue">2nd bar</span>: second health bar only.
-- Blue card, <span class="c-orange">Kengeki</span>: his counters after you deflect him.
-- ↻: recoils when deflected, which starts Kengeki.
-- Teal card: movement, no attack.
+New to these charts? [[How to Read|📖 How to read them]].
 
 ## 🔎 At a glance
 
@@ -27,6 +23,12 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 **Kengeki: after you perfectly deflect him**
 
 <div class="bossai" data-boss="c5080" data-chart="kengeki" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c5080"></div>
 
 ## 🌳 Picking a normal action
 

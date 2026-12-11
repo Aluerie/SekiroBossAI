@@ -1,6 +1,6 @@
 # 🏹 c7100: Genichiro Ashina
 
-Chart and per-move notes: [Genichiro Ashina: AI](../../../docs/Boss%20AI/Genichiro%20AI.md), which covers this script and [Way of Tomoe](../c7110-Genichiro-Way-of-Tomoe/README.md).
+Chart and per-move notes: [Genichiro Ashina](../../../docs/Genichiro.md), which covers this script and [Way of Tomoe](../c7110-Genichiro-Way-of-Tomoe/README.md).
 
 | File | What |
 |---|---|

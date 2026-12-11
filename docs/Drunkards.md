@@ -22,10 +22,7 @@ How the [drunkards](https://aluerie.github.io/SekiroNotes/guides/minibosses/drun
 - **Palm thrusts lead somewhere.** When a palm thrust reaches you, he follows up: a drink (empty mouth, you not guarding), a spit (full mouth), or else a two-handed downswing.
 - **Staggering him.** His longer hit reactions end in a recovery (a3103) that counts as a deflect; with a full mouth his counter is then always the spit into a perilous low sweep (K4).
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll.
-
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
-- Teal card: movement, no attack.
+New to these charts? [[How to Read|📖 How to read them]].
 
 ## 🔎 At a glance
 
@@ -38,6 +35,12 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 **Kengeki: after a deflect**
 
 <div class="bossai" data-boss="c1070" data-chart="kengeki" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c1070"></div>
 
 ## 🌳 Picking a normal action
 

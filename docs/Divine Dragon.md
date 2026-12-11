@@ -15,15 +15,19 @@ How the [Divine Dragon](https://aluerie.github.io/SekiroNotes/guides/memories/di
 - **Two phases.** The main phase lasts until his HP reaches 30%. Then a map event forces a long storm animation, in which the trees around him wither, and he switches to a second roll: the gale or the crush close in, sword-wave combos from afar, and every 30 s the double strike into four strikes (A47), which ends holding the storm; his next pick is then the storm into a rising wind (A18).
 - **His script's first phase never runs.** It has a roll of its own, but the map event gives him the main-phase state as soon as his fight starts.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll.
-
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
+New to these charts? [[How to Read|📖 How to read them]].
 
 ## 🔎 At a glance
 
 The charts below at a glance, each small enough for one screen: every roll's moves, with their share of it. Click a move for its card.
 
 <div class="bossai" data-boss="c5200" data-chart="choice" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c5200"></div>
 
 ## 🌳 Picking a normal action
 

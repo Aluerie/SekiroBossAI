@@ -15,12 +15,7 @@ How [O'Rin of the Water](https://aluerie.github.io/SekiroNotes/guides/minibosses
 - **Jump slash follow-up.** After her jump slash (A7, A10, sometimes A9) she follows up: the perilous low sweep up close, a step-in upswing from further.
 - **She deflects every thrust,** and grabs (a3021) 60% of the time when she breaks your guard.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
-
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
-- Blue card, <span class="c-orange">Kengeki</span>: counters after a deflect.
-- ↻: recoils when deflected, which starts Kengeki.
-- Teal card: movement, no attack.
+New to these charts? [[How to Read|📖 How to read them]].
 
 ## 🔎 At a glance
 
@@ -33,6 +28,12 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 **Kengeki: after a deflect**
 
 <div class="bossai" data-boss="c7000" data-chart="kengeki" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c7000"></div>
 
 ## 🌳 Picking a normal action
 

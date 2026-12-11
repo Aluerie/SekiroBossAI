@@ -1,6 +1,6 @@
 # 🦉 c5063: Inner Father
 
-Differences page: [Inner Father AI](../../../docs/Boss%20AI/Inner%20Father%20AI.md). He is Owl (Father) on the c5060 model; see `c5060-Owl-Father` for the base script.
+Differences page: [Inner Father](../../../docs/Inner%20Father.md). He is Owl (Father) on the c5060 model; see `c5060-Owl-Father` for the base script.
 
 | File | What |
 |---|---|

@@ -1,6 +1,6 @@
 # 🐉 c5200: Divine Dragon
 
-Chart and per-move notes: [Divine Dragon: AI](../../../docs/Boss%20AI/Divine%20Dragon%20AI.md).
+Chart and per-move notes: [Divine Dragon](../../../docs/Divine%20Dragon.md).
 
 | File | What |
 |---|---|

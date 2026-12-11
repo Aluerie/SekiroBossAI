@@ -16,17 +16,24 @@ How the [Chained Ogre](https://aluerie.github.io/SekiroNotes/guides/minibosses/c
 - **Grab after grab.** In the recovery of a grab or the slam, he follows up when you are in front of him: a slam, an elbow drop or a tackle at 1.3 m, a grab or a tackle within 4.8 m, a dropkick or a long tackle within 8.8 m. Only the close follow-up has a 10 s cooldown, so the farther ones can chain grab into grab.
 - **No counters.** He never deflects or blocks, and deflecting his attacks doesn't start counters.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll.
+New to these charts? [[How to Read|📖 How to read them]].
+
+Marks on this page's cards:
 
 - Red border, <span class="c-red">Perilous</span>: perilous attack (all his grabs and tackles).
 - <span class="c-blue">Unchained</span>: only once his chains are off. A card picked in both states shows its chained animation; the unchained rolls show the a100_ version.
-- Teal card: movement, no attack.
 
 ## 🔎 At a glance
 
 The charts below at a glance, each small enough for one screen: every roll's moves, with their share of it. Click a move for its card.
 
 <div class="bossai" data-boss="c5020" data-chart="choice" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c5020"></div>
 
 ## 🌳 Picking a normal action
 

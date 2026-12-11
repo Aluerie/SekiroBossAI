@@ -1,6 +1,6 @@
 # 🏇 c5080: Gyoubu Oniwa
 
-Chart and per-move notes: [Gyoubu Oniwa: AI](../../../docs/Boss%20AI/Gyoubu%20Oniwa%20AI.md).
+Chart and per-move notes: [Gyoubu Oniwa](../../../docs/Gyoubu%20Oniwa.md).
 
 | File | What |
 |---|---|

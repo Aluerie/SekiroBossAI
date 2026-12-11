@@ -18,18 +18,23 @@ How the [Demon of Hatred](https://aluerie.github.io/SekiroNotes/guides/memories/
 - **Room.** The cut-through sweep needs 15 m in front of him, the long backstep 15 m behind, a sidestep 15 m to one side.
 - **No guard, no counters.** He never blocks or deflects your attacks (his script asks for guard animations he doesn't have), and his Kengeki answer is always "do nothing".
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll.
+New to these charts? [[How to Read|📖 How to read them]].
 
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
+Marks on this page's cards:
+
 - <span class="c-blue">2nd bar</span>: from the second bar on.
-- <span class="c-green">3rd bar</span>: third bar only.
-- Teal card: movement, no attack.
 
 ## 🔎 At a glance
 
 The charts below at a glance, each small enough for one screen: every roll's moves, with their share of it. Click a move for its card.
 
 <div class="bossai" data-boss="c7020" data-chart="choice" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c7020"></div>
 
 ## 🌳 Picking a normal action
 

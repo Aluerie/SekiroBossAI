@@ -1,6 +1,6 @@
 # 👹 c5020: Chained Ogre
 
-Chart and per-move notes: [Chained Ogre: AI](../../../docs/Boss%20AI/Chained%20Ogre%20AI.md).
+Chart and per-move notes: [Chained Ogre](../../../docs/Chained%20Ogre.md).
 
 | File | What |
 |---|---|

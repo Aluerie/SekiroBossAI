@@ -1,6 +1,6 @@
 # 🗡️ c7400: Emma, the Gentle Blade
 
-Chart and per-move notes: [Emma: AI](../../../docs/Boss%20AI/Emma%20AI.md).
+Chart and per-move notes: [Emma](../../../docs/Emma.md).
 
 | File | What |
 |---|---|

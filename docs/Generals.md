@@ -23,10 +23,7 @@ How the Ashina [Generals](https://aluerie.github.io/SekiroNotes/guides/minibosse
 - **Kuranosuke answers items.** When you use an item, at most every 10 s: the neck grab within 5.1 m, the advancing thrust within 6 m.
 - **Shigenori is simpler.** Only four attacks. After each one, his next pick is a strafe, a backstep or a back-off (the combo stays in at weight 1). He counters only after he deflects or blocks you, and backsteps from damage at most every 6 s.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll.
-
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
-- Teal card: movement, no attack.
+New to these charts? [[How to Read|📖 How to read them]].
 
 ## 🔎 At a glance
 
@@ -47,6 +44,12 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 **Kengeki: Shigenori Yamauchi**
 
 <div class="bossai" data-boss="c1020" data-chart="kengekiL" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c1020" data-rows="10200000 10200010 10202000 10201000"></div>
 
 ## 🌳 Picking a normal action: the generals
 

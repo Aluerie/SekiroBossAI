@@ -1,6 +1,6 @@
 # 🐂 c1370: Blazing Bull, and c1380: Sakura Bull of the Palace
 
-Chart and per-move notes: [Blazing Bull and Sakura Bull: AI](../../../docs/Boss%20AI/Bulls%20AI.md).
+Chart and per-move notes: [Blazing Bull and Sakura Bull](../../../docs/Bulls.md).
 
 | File | What |
 |---|---|

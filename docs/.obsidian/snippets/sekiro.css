@@ -539,6 +539,29 @@ a[href*="fandom.com"] {
   .bossai .ba-rung { margin-bottom: 40px; }
 }
 
+/* Boss stats tables: drawn by assets/bossai/stats.js. */
+.bossai-stats { margin: 0.8em 0 1.6em; font-size: 0.75rem; }
+.bossai-stats .bs-charm { display: inline-flex; align-items: center; gap: 0.35em; font-weight: 700; cursor: pointer; }
+.bossai-stats .bs-fight {
+  margin-top: 0.8em; padding: 0.6em 0.9em; border-radius: 8px;
+  border: 1.5px solid color-mix(in srgb, var(--md-default-fg-color) 15%, transparent);
+}
+.bossai-stats .bs-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.8em; font-size: 0.85rem; }
+.bossai-stats .bs-head span { color: var(--md-default-fg-color--light); font-size: 0.7rem; }
+.bossai-stats .bs-base { margin: 0.2em 0 0.4em; color: var(--md-default-fg-color--light); }
+.bossai-stats .bs-base b { color: var(--md-default-fg-color); }
+.bossai-stats .bs-steps { display: flex; flex-wrap: wrap; gap: 4px; margin: 0.3em 0; }
+.bossai-stats .bs-steps button {
+  font: inherit; font-size: 0.65rem; font-weight: 700; color: inherit; cursor: pointer;
+  padding: 1px 9px; border-radius: 999px; background: none;
+  border: 1.5px solid color-mix(in srgb, var(--md-default-fg-color) 22%, transparent);
+}
+.bossai-stats .bs-steps button.bs-on { background: var(--md-accent-fg-color); border-color: var(--md-accent-fg-color); color: var(--md-accent-bg-color, #111); }
+.bossai-stats .bs-tw { overflow-x: auto; }
+.md-typeset .bossai-stats .bs-table { display: table; margin: 0.3em 0 0; font-size: 0.7rem; border: 0; }
+.md-typeset .bossai-stats .bs-table :is(th, td) { padding: 0.2em 0.7em; text-align: right; font-variant-numeric: tabular-nums; }
+.md-typeset .bossai-stats .bs-table tr > th:first-child { text-align: left; white-space: nowrap; }
+
 /* "On this page" dropdown in the header, added by assets/page-toc.js on pages with hide: toc. */
 .ptoc { position: relative; align-self: center; }
 .ptoc[hidden] { display: none; }

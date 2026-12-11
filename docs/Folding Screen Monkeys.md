@@ -15,15 +15,19 @@ How the [Folding Screen Monkeys](https://aluerie.github.io/SekiroNotes/guides/me
 - **The howl.** The first time the Speaking monkey spots you, it howls; for 1 s the Seeing and Hearing monkeys then see in every direction within 180 m.
 - **The Invisible monkey** stays within 10 m of you while you look away, holds still while you look at it, and is warped next to you if you get more than 30 m away in one area. Its footsteps show only in two areas.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1.
-
-- Teal card: movement, no attack.
+New to these charts? [[How to Read|📖 How to read them]].
 
 ## 🔎 At a glance
 
 The charts below at a glance, each small enough for one screen: every roll's moves, with their share of it. Click a move for its card.
 
 <div class="bossai" data-boss="c1260" data-chart="choice" data-tldr></div>
+
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c1260"></div>
 
 ## 🌳 Picking an action
 

@@ -1,6 +1,6 @@
 # 🐒 c5100: Guardian Ape, Headless Ape, Brown ape
 
-Charts and per-move notes: [Guardian Ape: AI](../../../docs/Boss%20AI/Guardian%20Ape%20AI.md) (first bar and headless) and [Ape Duo: AI](../../../docs/Boss%20AI/Ape%20Duo%20AI.md) (the Ashina Depths fight).
+Charts and per-move notes: [Guardian Ape](../../../docs/Guardian%20Ape.md) (first bar and headless) and [Ape Duo](../../../docs/Ape%20Duo.md) (the Ashina Depths fight).
 
 All three apes are model c5100, placed in `m17_00_00_00`:
 

@@ -1,6 +1,6 @@
 # 🛡️ c1130: Armored Warrior
 
-Chart and per-move notes: [Armored Warrior: AI](../../../docs/Boss%20AI/Armored%20Warrior%20AI.md).
+Chart and per-move notes: [Armored Warrior](../../../docs/Armored%20Warrior.md).
 
 | File | What |
 |---|---|

@@ -12,8 +12,10 @@ How Sekiro's bosses pick their moves: scripts that read the game files, and a we
 - Headings start with an emoji. Heading links must include it.
 - Styles live only in `docs/.obsidian/snippets/sekiro.css`, which is published as `assets/sekiro.css`. SekiroNotes has its own copy; a fix to shared styles may apply to both.
 - Page order in the navigation comes from `docs/.nav.yml`; add new pages there. Memories go in the order of the Reflection of Strength menu (the game's item names 11000–11170); minibosses in the order an all-bosses run meets them.
-- A boss page is named after the fight, with no "AI" suffix (`Gyoubu Oniwa.md`, title `# 🏇 Gyoubu Oniwa`). The title's emoji is that boss's icon in the author's LiveSplit splits (`C:\_GAMES\Sekiro Helpers\Sekiro ABMB+E Sword.lss`, Fluent emoji), except Isshin, the Sword Saint and Inner Isshin, who get 😇 (the saint) for the splits' 🌾; the home page uses 🧠.
+- A boss page is named after the fight, with no "AI" suffix (`Gyoubu Oniwa.md`, title `# 🏇 Gyoubu Oniwa`). The title's emoji is that boss's icon in the author's LiveSplit splits (`C:\_GAMES\Sekiro Helpers\Sekiro ABMB+E Sword.lss`, Fluent emoji); the home page uses 🧠.
 - Every boss page opens with a `## 🔎 At a glance` section: its `choice` charts again with `data-tldr`, drawn small enough for one screen.
+- Then a `## 📊 Stats` section: `<div class="bossai-stats" data-chr="c5080">` (optional `data-rows` picks NpcParam rows when a model spans pages), drawn from `docs/assets/bossai/cXXXX.stats.json`, which `python -m bossai.stats` writes.
+- What every page would repeat lives in the Guide pages instead (`How to Read`, `Glossary`, `How the AI Works`, `Scaling`); boss pages link to `How to Read` under their introduction and list only their own extra card marks.
 
 ## 🔧 Checking changes
 

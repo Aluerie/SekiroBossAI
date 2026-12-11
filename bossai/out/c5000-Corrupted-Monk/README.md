@@ -1,6 +1,6 @@
 # 👺 c5000: Corrupted Monk
 
-Chart and per-move notes: [Corrupted Monk: AI](../../../docs/Boss%20AI/Corrupted%20Monk%20AI.md). Her water-hide decoys are a model of their own: [c5005-Corrupted-Monk-Clone](../c5005-Corrupted-Monk-Clone/README.md).
+Chart and per-move notes: [Corrupted Monk](../../../docs/Corrupted%20Monk.md). Her water-hide decoys are a model of their own: [c5005-Corrupted-Monk-Clone](../c5005-Corrupted-Monk-Clone/README.md).
 
 | File | What |
 |---|---|

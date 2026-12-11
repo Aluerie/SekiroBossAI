@@ -1,6 +1,6 @@
 # 💦 c7000: O'Rin of the Water
 
-Chart and per-move notes: [O'Rin of the Water: AI](../../../docs/Boss%20AI/O'Rin%20AI.md).
+Chart and per-move notes: [O'Rin of the Water](../../../docs/O'Rin.md).
 
 | File | What |
 |---|---|

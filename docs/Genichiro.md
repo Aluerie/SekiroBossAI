@@ -35,6 +35,12 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 
 <div class="bossai" data-boss="c7100" data-chart="kengeki2" data-tldr></div>
 
+## 📊 Stats
+
+Read from the game's params; [[Scaling]] explains how they grow with the time of day, the Demon Bell, Charmless and NG+.
+
+<div class="bossai-stats" data-chr="c7100 c7110" data-rows="71000000 71001000 71100000"></div>
+
 ## 🗺️ The fights
 
 - **Tutorial (Ashina Outskirts, NpcParam 71000000).** Genichiro's script with SpEffect 200051, which takes out his arrow moves: all he keeps is the arrow out of his rush (a3017) and, on his last bar, the charged arrow when you use an item (a3023). It also takes out the low sweep (A34) and swaps some Kengeki answers: K20 in, K3, K15, K32, K33 and K39 out. He has two deathblows, 1598 HP and 660 posture, with the tutorial's own scaling (SpEffects 7000, 7500). The event makes you both immortal inside the arena. The fight ends with a cutscene when he brings you to 1 HP, or a different one when you empty his bars.
@@ -42,12 +48,7 @@ The charts below at a glance, each small enough for one screen: every roll's mov
 - **Rooftops, third bar: Way of Tomoe (NpcParam 71100000).** One bar, 2556 HP, 900 posture, the lightning moves, and a 0.25× multiplier on the lightning damage he takes (SpEffect 9461). The first time his weak lightning shocks you, a hint about Lightning Reversal pops up. His bar ends in a scripted deathblow.
 - **Before Isshin, the Sword Saint (NpcParam 71101000).** The Tomoe row with SpEffect 3711500 ("third fight, pampas field"): no lightning at all, the Mortal Blade instead, 750 posture, slower posture recovery (30 instead of 40), and its own scaling (SpEffects 7150, 7650). When his bar is gone, the cutscene plays and Isshin steps in.
 
-Each pink hexagon is a condition the script checks; down the left, the first one that matches wins. Dashed boxes are a weighted roll: a bigger weight means a higher chance, and a move on cooldown drops to weight 1, so it only comes when little else is in the roll; a <span class="c-red">hard</span> one takes it out.
-
-- Red border, <span class="c-red">Perilous</span>: perilous attack.
-- Blue card, <span class="c-orange">Kengeki</span>: his counters after a deflect.
-- ↻: recoils when deflected, which starts Kengeki.
-- Teal card: movement, no attack.
+New to these charts? [[How to Read|📖 How to read them]].
 
 ## 🗡️ Genichiro: picking a normal action
 

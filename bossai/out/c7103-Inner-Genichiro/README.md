@@ -1,6 +1,6 @@
 # 🏹 c7103: Inner Genichiro
 
-Per-move notes: [Inner Genichiro: AI](../../../docs/Boss%20AI/Inner%20Genichiro%20AI.md), which lists how he differs from [Genichiro](../c7100-Genichiro-Ashina/README.md).
+Per-move notes: [Inner Genichiro](../../../docs/Inner%20Genichiro.md), which lists how he differs from [Genichiro](../c7100-Genichiro-Ashina/README.md).
 
 | File | What |
 |---|---|
