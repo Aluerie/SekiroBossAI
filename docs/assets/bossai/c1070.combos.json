@@ -1,0 +1,44 @@
+{
+ "107000": {
+  "Act01": {
+   "a3000": "≤4.6 m, in front"
+  },
+  "Act02": {
+   "a3002": "≤4.5 m, in front",
+   "a3020": "≤4.7 m, in front",
+   "a3005": "≤4.5 m, in front"
+  },
+  "Act03": {
+   "a3004": "≤6.4 m, in front"
+  },
+  "Act05": {
+   "a3007": "≤5.7 m, in front"
+  },
+  "Act09": {
+   "a3012": "in front"
+  },
+  "Act12": {
+   "a3016": "≤6.4 m, in front"
+  },
+  "Act20": {
+   "a3012": "in front"
+  },
+  "Act30": {
+   "a3000": "≤4.6 m, in front"
+  },
+  "Act31": {
+   "a3002": "≤4.5 m, in front",
+   "a3020": "≤4.7 m, in front",
+   "a3005": "≤4.5 m, in front"
+  },
+  "Kengeki02": {
+   "a3062": "≤6.4 m, in front"
+  },
+  "Kengeki03": {
+   "a3067": "≤4.7 m, in front"
+  },
+  "Kengeki04": {
+   "a3091": "≤6.2 m, in front"
+  }
+ }
+}

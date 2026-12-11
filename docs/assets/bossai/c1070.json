@@ -1,0 +1,907 @@
+{
+ "boss": "Drunkards",
+ "chr": "c1070",
+ "scripts": {
+  "": "c1070/107000"
+ },
+ "acts": {
+  "A1": {
+   "n": "Diagonal slash → second slash",
+   "m": "a3000 → a3001",
+   "cd": "5 s",
+   "t": [
+    "rc"
+   ],
+   "d": "Runs to about 5.4 m, then a diagonal slash (1.13 s); if you are within 4.6 m in front, a second slash (0.73 s)."
+  },
+  "A2": {
+   "n": "Palm thrusts",
+   "m": "a3002 → a3020 → a3005 → a3020",
+   "cd": "5 s",
+   "d": "Runs to about 3.8 m, then a step-in (0.60 s) and a palm thrust (1.60 s), then up to three more palm thrusts while you stay within about 4.5 m in front (a3020 0.57 s, a3005 0.50 s, a3020 0.57 s). Each palm thrust that reaches you opens his palm-thrust follow-up (see the interrupts)."
+  },
+  "A3": {
+   "n": "One-handed sweep → reverse sweep",
+   "m": "a3004 → a3021",
+   "cd": "5 s (also after K2)",
+   "t": [
+    "rc"
+   ],
+   "d": "Runs to about 5.5 m, then a one-handed sweep (1.33 s); if you are within 6.4 m in front, a reverse sweep (0.73 s)."
+  },
+  "A4": {
+   "n": "Shoulder charge",
+   "m": "a3006",
+   "cd": "7 s",
+   "d": "Runs to about 7 m, then a body charge at 1.83 s."
+  },
+  "A5": {
+   "n": "Feint slap → rising cut",
+   "m": "a3007 → a3008",
+   "cd": "5 s (3 s after K1)",
+   "t": [
+    "rc"
+   ],
+   "d": "Runs to about 5.8 m, then a feinting slap (1.73 s); if you are within 5.7 m in front, a slap into a rising cut (0.77 s)."
+  },
+  "A6": {
+   "n": "Stomp",
+   "m": "a3009",
+   "cd": "7 s",
+   "d": "Runs to about 3.4 m, then a sumo stomp: a kick up (1.07 s) and a stomp down (2.13 s)."
+  },
+  "A7": {
+   "n": "Charging headbutt",
+   "m": "a3010",
+   "cd": "5 s",
+   "d": "Runs to about 6.5 m, then a charging headbutt (1.37 s) into a downswing (2.63 s)."
+  },
+  "A8": {
+   "n": "Takes a drink",
+   "m": "a3011",
+   "cd": "20 s",
+   "d": "Drinks on the spot. At 1.43 s his mouth is full (200051), which opens the spit and the sword coating and shuts off drinking again."
+  },
+  "A9": {
+   "n": "Spits mist twice",
+   "m": "a3012 → a3022",
+   "cd": "8 s",
+   "d": "Closes to about 9.4 m, then spits a mist (2.47 s) and a second one (a3022, 0.90 s): poison for Juzou and Tokujiro, fire for Shigekichi. His mouth is empty again (200050)."
+  },
+  "A10": {
+   "n": "Coats his sword",
+   "m": "a3014",
+   "cd": "10 s",
+   "d": "Spits on his sword at 2.37 s: poison or fire on his attacks for 15 s, and his mouth is empty again. While it lasts, A1, A3, A12 and A13 have triple weight."
+  },
+  "A11": {
+   "n": "Stomp grab",
+   "m": "a3015",
+   "cd": "16 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Runs to about 5.7 m, then a perilous grab at 1.90 s."
+  },
+  "A12": {
+   "n": "Charged downswing → second downswing",
+   "m": "a3016 → a3019",
+   "cd": "8 s",
+   "d": "Runs to about 7.6 m, then a charged downswing (1.63 s); if you are within 6.4 m in front, a second downswing (1.17 s)."
+  },
+  "A13": {
+   "n": "Low sweep",
+   "m": "a3017",
+   "cd": "8 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Runs to about 6.2 m, then a perilous one-handed low sweep at 1.10 s."
+  },
+  "A20": {
+   "n": "Spits mist twice, from where he stands",
+   "m": "a3012 → a3022",
+   "cd": "8 s",
+   "d": "As A9, without closing in: a mist at 2.47 s and a second at 0.90 s."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A23": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "cd": "4 s",
+   "d": "Circles you for 3 s."
+  },
+  "A27": {
+   "n": "Keep his distance",
+   "m": "walk",
+   "mv": 1,
+   "d": "When he can't reach you: moves to where he can look up at you, then circles you for 3 s."
+  },
+  "A30": {
+   "n": "Run in → diagonal slash",
+   "m": "a3000 → a3001",
+   "d": "Runs to 1.6 m, then the A1 slashes."
+  },
+  "A31": {
+   "n": "Run in → palm thrusts",
+   "m": "a3002 → a3020 → a3005 → a3020",
+   "d": "Runs to 1.6 m, then the A2 palm thrusts."
+  },
+  "K1": {
+   "n": "Slap → rising cut",
+   "m": "a3090",
+   "cd": "5 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A slap into a rising cut at 0.93 s."
+  },
+  "K2": {
+   "n": "One-handed sweep → reverse sweep",
+   "m": "a3062 → a3021",
+   "cd": "6 s (also after A3)",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A one-handed sweep (1.13 s); if you are within 6.4 m in front, a reverse sweep (0.73 s)."
+  },
+  "K3": {
+   "n": "Palm thrust → palm thrust",
+   "m": "a3067 → a3005",
+   "cd": "2 s",
+   "t": [
+    "k"
+   ],
+   "d": "A palm thrust (1.37 s); if you are within 4.7 m in front, a second one (0.50 s)."
+  },
+  "K4": {
+   "n": "Spit → low sweep",
+   "m": "a3091 → a3013",
+   "cd": "2 s",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Spits a mist (0.57 s; his mouth is empty again); if you are within 6.2 m in front, a perilous low sweep (1.10 s)."
+  },
+  "K5": {
+   "n": "Reverse diagonal slash",
+   "m": "a3061",
+   "cd": "6 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A reverse diagonal slash at 0.53 s."
+  },
+  "K6": {
+   "n": "Diagonal slash",
+   "m": "a3068",
+   "cd": "6 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A diagonal slash at 0.57 s."
+  },
+  "a3018": {
+   "n": "Takes a drink",
+   "m": "a3018",
+   "d": "Drinks; at 1.60 s his mouth is full (200051)."
+  },
+  "a3022": {
+   "n": "Spits mist",
+   "m": "a3022",
+   "d": "Spits a mist at 0.90 s; his mouth is empty again."
+  },
+  "a3003": {
+   "n": "Two-handed downswing",
+   "m": "a3003",
+   "d": "A two-handed downswing at 1.60 s."
+  },
+  "a3103": {
+   "n": "Recovery",
+   "m": "a3103",
+   "mv": 1,
+   "d": "A recovery; it counts as a weak special deflect (200225), so his Kengeki chart runs next."
+  },
+  "deflect": {
+   "n": "Deflect or block",
+   "m": "a3101 / a3100",
+   "mv": 1,
+   "d": "Deflects (a3101) with a chance of 50% × the number of your hits he blocked in a row, else blocks (a3100)."
+  },
+  "none": {
+   "n": "No counter",
+   "m": "—",
+   "mv": 1,
+   "d": "His normal choice runs."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect or block?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#kengeki\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead or resurrecting?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The shared reaction: waits or turns while you are dead; as you resurrect, a backstep, a sidestep or a wait, then circling"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Can't reach you with an attack?",
+     "kids": [
+      [
+       "no path",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 200
+         },
+         {
+          "a": "A8",
+          "w": 100,
+          "only": "mouth empty"
+         },
+         {
+          "a": "A20",
+          "w": 100,
+          "only": "mouth full"
+         }
+        ]
+       }
+      ],
+      [
+       "you high above",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 200
+         },
+         {
+          "a": "A12",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "you below",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 300
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Given a crowd role by his team?",
+     "kids": [
+      [
+       "a spectator",
+       {
+        "note": "Backs off and watches"
+       }
+      ],
+      [
+       "a surrounder",
+       {
+        "pick": [
+         {
+          "a": "A8",
+          "w": 100,
+          "only": "mouth empty"
+         },
+         {
+          "a": "A9",
+          "w": 100,
+          "only": "mouth full"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him, within 5 m?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Something in the way between you?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A30",
+          "w": 100
+         },
+         {
+          "a": "A31",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You posture-broken?",
+     "kids": [
+      [
+       "≥ 5 m",
+       {
+        "pick": [
+         {
+          "a": "A12",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "How far are you?",
+     "kids": [
+      [
+       "≥ 7 m",
+       {
+        "pick": [
+         {
+          "a": "A7",
+          "w": 200
+         },
+         {
+          "a": "A8",
+          "w": 2000,
+          "only": "mouth empty, both his HP and posture above 25%"
+         },
+         {
+          "a": "A9",
+          "w": 800,
+          "only": "mouth full, both his HP and posture above 25%"
+         },
+         {
+          "a": "A10",
+          "w": 2000,
+          "only": "mouth full, both his HP and posture above 25%"
+         },
+         {
+          "a": "A12",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "5–7 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A3",
+          "w": 100
+         },
+         {
+          "a": "A4",
+          "w": 100
+         },
+         {
+          "a": "A5",
+          "w": 50
+         },
+         {
+          "a": "A6",
+          "w": 50
+         },
+         {
+          "a": "A7",
+          "w": 100
+         },
+         {
+          "a": "A8",
+          "w": 2000,
+          "only": "mouth empty, both his HP and posture above 25%"
+         },
+         {
+          "a": "A9",
+          "w": 500,
+          "only": "mouth full, both his HP and posture above 25%"
+         },
+         {
+          "a": "A10",
+          "w": 500,
+          "only": "mouth full, both his HP and posture above 25%"
+         },
+         {
+          "a": "A12",
+          "w": 100
+         },
+         {
+          "a": "A13",
+          "w": 100
+         },
+         {
+          "a": "A23",
+          "w": 200
+         }
+        ]
+       }
+      ],
+      [
+       "3–5 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A2",
+          "w": 150
+         },
+         {
+          "a": "A3",
+          "w": 100
+         },
+         {
+          "a": "A4",
+          "w": 150
+         },
+         {
+          "a": "A5",
+          "w": 100
+         },
+         {
+          "a": "A6",
+          "w": 150
+         },
+         {
+          "a": "A8",
+          "w": 100,
+          "only": "mouth empty, both his HP and posture above 25%"
+         },
+         {
+          "a": "A11",
+          "w": 100
+         },
+         {
+          "a": "A12",
+          "w": 100
+         },
+         {
+          "a": "A13",
+          "w": 100
+         },
+         {
+          "a": "A23",
+          "w": 200
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 200,
+          "only": "you not crouching"
+         },
+         {
+          "a": "A2",
+          "w": 100
+         },
+         {
+          "a": "A3",
+          "w": 100,
+          "only": "you not crouching"
+         },
+         {
+          "a": "A5",
+          "w": 50,
+          "only": "you not crouching"
+         },
+         {
+          "a": "A6",
+          "w": 50
+         },
+         {
+          "a": "A11",
+          "w": 400
+         },
+         {
+          "a": "A12",
+          "w": 200
+         },
+         {
+          "a": "A13",
+          "w": 200
+         },
+         {
+          "a": "A23",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "note": "Then, in every roll: his sword coated (A10, 15 s) → A1, A3, A12 and A13 ×3; otherwise, you guarding → A2, A4 and A5 ×1.5 and A11 ×3. No strafe (A23) while you are knocked down or collapsing, or when he has no room to the side."
+    }
+   ]
+  },
+  "kengeki": {
+   "start": "A deflect, either way",
+   "ladder": [
+    {
+     "if": "His posture fully broken?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "You deflected him, he recoils right?",
+     "kids": [
+      [
+       "0.2–5 m",
+       {
+        "pick": [
+         {
+          "a": "K2",
+          "w": 200
+         },
+         {
+          "a": "K5",
+          "w": 400
+         },
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "You deflected him, he recoils left?",
+     "kids": [
+      [
+       "0.2–5 m",
+       {
+        "pick": [
+         {
+          "a": "K3",
+          "w": 300
+         },
+         {
+          "a": "K6",
+          "w": 400
+         },
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected or blocked you, right?",
+     "kids": [
+      [
+       "0.2–5 m",
+       {
+        "pick": [
+         {
+          "a": "K2",
+          "w": 200
+         },
+         {
+          "a": "K5",
+          "w": 300
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected or blocked you, left?",
+     "kids": [
+      [
+       "0.2–5 m",
+       {
+        "pick": [
+         {
+          "a": "K3",
+          "w": 200
+         },
+         {
+          "a": "K6",
+          "w": 300
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "After his a3103 recovery (200225)?",
+     "kids": [
+      [
+       "0.2–5 m",
+       {
+        "pick": [
+         {
+          "a": "K4",
+          "w": 10000,
+          "only": "mouth full"
+         },
+         {
+          "a": "K1",
+          "w": 200
+         },
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "K4",
+          "w": 10000,
+          "only": "mouth full; with his mouth empty, no counter"
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You attack him, in front within reach?",
+      "kids": [
+       [
+        "a rushing attack",
+        {
+         "note": "No reaction"
+        }
+       ],
+       [
+        "a thrust",
+        {
+         "note": "He deflects (a3101) every time"
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "pick": [
+          {
+           "a": "deflect"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "His palm thrust (A2, A31, K3) reaches you, within 5 s of it?",
+      "kids": [
+       [
+        "mouth empty, you not guarding",
+        {
+         "pick": [
+          {
+           "a": "a3018"
+          }
+         ]
+        }
+       ],
+       [
+        "mouth full",
+        {
+         "pick": [
+          {
+           "a": "a3022"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "pick": [
+          {
+           "a": "a3003"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "He is staggered (a8010–a8013, his longer hit reactions)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a3103"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You are posture-broken?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He drops the action and picks again"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}
