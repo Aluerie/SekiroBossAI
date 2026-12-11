@@ -27,11 +27,12 @@
    "resist": [
     {
      "kind": "Fire",
-     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "attacks": "Flame Vent, Sparking Axe, Leaping Flame, Great Feather Mist Raven, burning",
      "damage": 0.6,
      "posture": null
     }
    ],
+   "parts": [],
    "steps": [
     {
      "label": "Normal",

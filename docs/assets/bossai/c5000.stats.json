@@ -26,18 +26,19 @@
    "poison": 999,
    "resist": [
     {
-     "kind": "Divine Confetti",
-     "attacks": "Divine Confetti's extra damage",
+     "kind": "Magic",
+     "attacks": "Divine Confetti, Mortal Draw, Bestowal Ninjutsu, the Lazulite Axe, Sacred Flame and Shuriken, the Butterfly Phantom Kunai",
      "damage": 1.5,
      "posture": null
     },
     {
      "kind": "Fire",
-     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "attacks": "Flame Vent, Sparking Axe, Leaping Flame, Great Feather Mist Raven, burning",
      "damage": 0.6,
      "posture": null
     }
    ],
+   "parts": [],
    "steps": [
     {
      "label": "Morning",
@@ -701,6 +702,7 @@
    ],
    "poison": 200,
    "resist": [],
+   "parts": [],
    "steps": [
     {
      "label": "Normal",

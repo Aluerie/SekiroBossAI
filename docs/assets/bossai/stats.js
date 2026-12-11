@@ -52,6 +52,17 @@
     return out.length ? `<div class="bs-res">${out.join(" · ")}</div>` : "";
   }
 
+  // Parts of the model hits on which do more or less (Gyoubu himself, not his horse); parts alike are merged.
+  function parts(list) {
+    const fmt = (d, p) => d === p ? `×${d}` : [[d, "damage"], [p, "posture"]].filter(([x]) => x !== 1).map(([x, w]) => `×${x} ${w}`).join(", ");
+    const merged = {};
+    const big = r => Math.max(r.damage, r.posture);
+    for (const r of [...list].sort((a, b) => big(b) - big(a))) (merged[fmt(r.damage, r.posture)] ||= []).push(r);
+    const out = Object.entries(merged).map(([x, rs]) =>
+      rs.map(r => `<span title="${esc(r.bodies.join(", "))}">${esc(r.part)}</span>`).join(", ") + " " + x);
+    return out.length ? `<div class="bs-res"><b>Hits on</b> ${out.join(" · ")}</div>` : "";
+  }
+
   function fight(f, label) {
     const steps = f.steps.length > 1
       ? `<div class="bs-steps" role="group" aria-label="Scaling step">${f.steps.map((s, i) => `<button type="button" data-i="${i}"${i ? "" : ' class="bs-on"'}>${esc(s.label)}</button>`).join("")}</div>`
@@ -61,8 +72,8 @@
     notes.push(f.poison >= 999 ? "Immune to poison." : `Poison resistance ${f.poison}.`);
     return `<div class="bs-fight"><div class="bs-head"><b>${esc(label)}</b>`
       + (f.area ? `<span title="The area scaling its NpcParam row uses: not always where he stands">scales as ${esc(f.area)}</span>` : "")
-      + `</div>${resist(f.resist)}<div class="bs-ctl">${steps}<label class="bs-charm"><input type="checkbox"> Charmless</label></div>`
-      + `<div class="bs-tw bs-main"></div><details class="bs-more"><summary>More</summary><div class="bs-tw bs-sub"></div>`
+      + `</div><div class="bs-ctl">${steps}<label class="bs-charm"><input type="checkbox"> Charmless</label></div>`
+      + `<div class="bs-tw bs-main"></div><details class="bs-more"><summary>More</summary>${resist(f.resist)}${parts(f.parts)}<div class="bs-tw bs-sub"></div>`
       + `<p>${notes.join(" ")}</p></details></div>`;
   }
 

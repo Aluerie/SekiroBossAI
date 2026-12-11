@@ -38,12 +38,13 @@
      "posture": 1.15
     },
     {
-     "kind": "Divine Confetti",
-     "attacks": "Divine Confetti's extra damage",
+     "kind": "Magic",
+     "attacks": "Divine Confetti, Mortal Draw, Bestowal Ninjutsu, the Lazulite Axe, Sacred Flame and Shuriken, the Butterfly Phantom Kunai",
      "damage": 1.5,
      "posture": null
     }
    ],
+   "parts": [],
    "steps": [
     {
      "label": "Morning",

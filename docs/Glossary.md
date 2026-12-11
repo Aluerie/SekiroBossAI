@@ -10,6 +10,7 @@ Words the boss pages use, in the game's sense or the game files'.
 ## ⚔️ Fighting
 
 - **Deathblow**: the finishing blow that takes one of a boss's health bars. The scripts count the deathblows left (`GetNinsatsuNum`), which is how a boss knows he is on his second or last bar.
+- **Dark damage**: the element the game files give combat arts that spend Spirit Emblems (Ashina Cross, One Mind, Sakura Dance...), Gouging Top and a few other tools. Without emblems, the same arts deal physical damage instead. Some bosses resist it (the Ashina generals, Genichiro: ×0.6) or are weak to it (the Headless, the Guardian Ape: ×1.35).
 - **Deflect**: blocking just as a hit lands. A *perfect* deflect is what can make a boss *recoil*.
 - **Kengeki**: the sword-clash exchange after you deflect a boss. In the scripts, a separate chart runs first after a deflect and picks his counter.
 - **Recoil (↻)**: an attack that, when perfectly deflected, knocks the boss back into a recoil animation (`a8600`/`a8601`), which starts Kengeki. Other attacks only make him flinch, and he carries on.
@@ -27,6 +28,7 @@ Words the boss pages use, in the game's sense or the game files'.
 - **Hard cooldown**: the move's weight drops to 0: it can't be picked until the time runs out. Timer locks in the scripts work the same way.
 - **Interrupt**: a branch that cuts into the current action, at a moment its animation marks or when you do something (use an item, throw a shuriken, step close).
 - **Range check**: the distance (and sometimes angle) a combo checks before its next animation; out of range, the combo stops there.
+- **Part group**: a set of the model's body parts. NpcParam can scale the damage or posture damage a hit on each group does: hits on Gyoubu himself do ×3 posture damage, hits on his horse ×0.7.
 - **Think row**: the NpcThinkParam row that names which AI script an enemy runs. Two enemies on one model can run different scripts.
 
 ## 📂 The game files

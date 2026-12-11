@@ -48,6 +48,46 @@
      "attacks": "the Loaded Firecracker, on a beast",
      "damage": null,
      "posture": 1.25
+    },
+    {
+     "kind": "Dark",
+     "attacks": "combat arts spending Spirit Emblems (Ashina Cross, One Mind, Floating Passage, Spiral Cloud Passage, Sakura Dance, Dragon Flash, Whirlwind Slash, Shadowfall's aerial hits), Gouging Top, Lazulite Shuriken, Spiral Spear, Piercing Sabimaru, Projected Force",
+     "damage": 1.35,
+     "posture": null
+    }
+   ],
+   "parts": [
+    {
+     "part": "head, neck and chest",
+     "bodies": [
+      "Spine2",
+      "L_Clavicle",
+      "Neck",
+      "L_UpperArm",
+      "Neck1",
+      "R_UpperArm",
+      "Neck2",
+      "Head",
+      "torch"
+     ],
+     "damage": 1.2,
+     "posture": 1.2
+    },
+    {
+     "part": "middle of the body and lower front legs",
+     "bodies": [
+      "Spine",
+      "Spine1",
+      "R_Clavicle",
+      "L_Forearm",
+      "R_Forearm",
+      "L_Hand",
+      "R_Hand",
+      "L Finger0",
+      "R Finger0"
+     ],
+     "damage": 0.4,
+     "posture": 0.4
     }
    ],
    "steps": [

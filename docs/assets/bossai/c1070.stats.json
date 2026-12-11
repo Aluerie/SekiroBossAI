@@ -44,6 +44,7 @@
      "posture": 0.6
     }
    ],
+   "parts": [],
    "steps": [
     {
      "label": "Morning",
@@ -726,6 +727,7 @@
      "posture": 0.6
     }
    ],
+   "parts": [],
    "steps": [
     {
      "label": "Normal",
@@ -1028,11 +1030,12 @@
     },
     {
      "kind": "Fire",
-     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "attacks": "Flame Vent, Sparking Axe, Leaping Flame, Great Feather Mist Raven, burning",
      "damage": 0.6,
      "posture": null
     }
    ],
+   "parts": [],
    "steps": [
     {
      "label": "Normal",
@@ -1334,6 +1337,7 @@
      "posture": 0.6
     }
    ],
+   "parts": [],
    "steps": [
     {
      "label": "Morning",

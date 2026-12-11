@@ -25,6 +25,7 @@
    ],
    "poison": 200,
    "resist": [],
+   "parts": [],
    "steps": [
     {
      "label": "Normal",

@@ -25,6 +25,7 @@
    ],
    "poison": 400,
    "resist": [],
+   "parts": [],
    "steps": [
     {
      "label": "Normal",
@@ -307,6 +308,7 @@
    ],
    "poison": 999,
    "resist": [],
+   "parts": [],
    "steps": [
     {
      "label": "Normal",
@@ -589,6 +591,7 @@
    ],
    "poison": 999,
    "resist": [],
+   "parts": [],
    "steps": [
     {
      "label": "Normal",
@@ -871,6 +874,7 @@
    ],
    "poison": 400,
    "resist": [],
+   "parts": [],
    "steps": [
     {
      "label": "Morning",

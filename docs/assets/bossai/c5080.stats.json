@@ -32,10 +32,93 @@
      "posture": 3.0
     },
     {
+     "kind": "Dark",
+     "attacks": "combat arts spending Spirit Emblems (Ashina Cross, One Mind, Floating Passage, Spiral Cloud Passage, Sakura Dance, Dragon Flash, Whirlwind Slash, Shadowfall's aerial hits), Gouging Top, Lazulite Shuriken, Spiral Spear, Piercing Sabimaru, Projected Force",
+     "damage": 0.6,
+     "posture": null
+    },
+    {
      "kind": "Fire",
-     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "attacks": "Flame Vent, Sparking Axe, Leaping Flame, Great Feather Mist Raven, burning",
      "damage": 1.25,
      "posture": null
+    }
+   ],
+   "parts": [
+    {
+     "part": "the horse's head and neck",
+     "bodies": [
+      "c5081_Neck",
+      "c5081_Neck1",
+      "c5081_Neck2",
+      "c5081_Head"
+     ],
+     "damage": 1.0,
+     "posture": 0.7
+    },
+    {
+     "part": "Gyoubu himself",
+     "bodies": [
+      "Spine",
+      "Spine1",
+      "Spine2",
+      "L_Clavicle",
+      "Neck",
+      "R_Clavicle",
+      "L_UpperArm",
+      "Head",
+      "R_UpperArm",
+      "L_Forearm",
+      "R_Forearm",
+      "L_Hand",
+      "R_Hand"
+     ],
+     "damage": 1.0,
+     "posture": 3.0
+    },
+    {
+     "part": "the horse's chest and front legs, Gyoubu's legs",
+     "bodies": [
+      "c5081_Spine",
+      "c5081_Spine1",
+      "c5081_Spine2",
+      "c5081_L_Clavicle",
+      "c5081_R_Clavicle",
+      "L_Thigh",
+      "R_Thigh",
+      "c5081_L_UpperArm",
+      "c5081_R_UpperArm",
+      "L_Calf",
+      "R_Calf",
+      "c5081_L_Forearm",
+      "c5081_R_Forearm",
+      "L_Foot",
+      "R_Foot",
+      "c5081_L_Hand",
+      "c5081_R_Hand",
+      "c5081_L Finger0",
+      "c5081_R Finger0"
+     ],
+     "damage": 1.0,
+     "posture": 0.7
+    },
+    {
+     "part": "the horse's back and hind legs",
+     "bodies": [
+      "c5081_Pelvis",
+      "c5081_L_Thigh",
+      "c5081_R_Thigh",
+      "c5081_Tail",
+      "c5081_L_Calf",
+      "c5081_R_Calf",
+      "c5081_Tail1",
+      "c5081_L_Foot",
+      "c5081_R_Foot",
+      "c5081_L_Toe0",
+      "c5081_R_Toe0"
+     ],
+     "damage": 1.0,
+     "posture": 0.7
     }
    ],
    "steps": [

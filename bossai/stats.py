@@ -25,6 +25,7 @@ from pathlib import Path
 import click
 
 from gamedata.fmg import npc_names
+from gamedata.hkxpwv import part_groups
 from gamedata.msb import placements
 from gamedata.names import health_bars
 from gamedata.params import names, param
@@ -42,9 +43,10 @@ RATES = (
 )
 CYCLES = range(8)  # NG, NG+1 ... NG+7
 # What a boss takes from each kind of the player's attacks: (label, the attacks, damage field, posture field). The
-# kind is the attack's AtkParam_Pc atkAttribute (posture: staminaPhysicsAttribute); magic is Divine Confetti's
-# magicAttackPower. Left out: dark (no player attack or buff deals it), the Loaded Spear's pulls (attribute B: no
-# damage, and thrust for posture) and NpcParam damage groups (parts of the model, set outside the params).
+# kind is the attack's AtkParam_Pc atkAttribute (posture: staminaPhysicsAttribute); the elements are its atkMag/
+# atkFire/atkThun/atkDarkCorrection on the weapon's attackBase. Combat arts spending Spirit Emblems deal dark damage
+# instead of physical (Ashina Cross: dark 200/400, physical 133/267 with no emblems). Left out: the Loaded Spear's
+# pulls (attribute B: no damage, and thrust for posture).
 KINDS = (
     ("Slash", "Kusabimaru's swings and most combat arts", "slashDamageCutRate", "slashStaminaDmgRate"),
     (
@@ -66,10 +68,36 @@ KINDS = (
     # Firecrackers do no damage, and posture damage (15) only to beasts.
     ("Firecracker", "the Loaded Firecracker, on a beast", None, "attriAStaminaDmgRate"),
     ("Deathblow", "deathblow damage", "ninsatsuDamageRate", "ninsatuStaminaDmgRate"),
-    ("Divine Confetti", "Divine Confetti's extra damage", "magicDamageCutRate", None),
-    ("Fire", "fire damage: Flame Vent, Living Force, burning", "fireDamageCutRate", None),
+    (
+        "Dark",
+        "combat arts spending Spirit Emblems (Ashina Cross, One Mind, Floating Passage, Spiral Cloud Passage, "
+        "Sakura Dance, Dragon Flash, Whirlwind Slash, Shadowfall's aerial hits), Gouging Top, Lazulite Shuriken, "
+        "Spiral Spear, Piercing Sabimaru, Projected Force",
+        "darkDamageCutRate",
+        None,
+    ),
+    (
+        "Magic",
+        "Divine Confetti, Mortal Draw, Bestowal Ninjutsu, the Lazulite Axe, Sacred Flame and Shuriken, "
+        "the Butterfly Phantom Kunai",
+        "magicDamageCutRate",
+        None,
+    ),
+    ("Fire", "Flame Vent, Sparking Axe, Leaping Flame, Great Feather Mist Raven, burning", "fireDamageCutRate", None),
     ("Lightning", "Lightning Reversal", "thunderDamageCutRate", None),
 )
+# What the NPC part groups of a model are (gamedata.hkxpwv), for the groups NpcParam gives a multiplier.
+PARTS = {
+    "c5080": {
+        1: "the horse's head and neck",
+        2: "Gyoubu himself",
+        3: "the horse's chest and front legs, Gyoubu's legs",
+        4: "the horse's back and hind legs",
+    },
+    "c1370": {1: "head, neck and chest", 2: "middle of the body and lower front legs", 3: "hindquarters"},
+    "c5100": {1: "head"},
+}
+PARTS["c1380"] = PARTS["c1370"]
 
 
 def area_and_step(name):
@@ -179,11 +207,24 @@ def stats(chr_num):
             "regenSteps": regen_steps(r, effects),
             "poison": r["resist_poison"],
             "resist": resistances(r),
+            "parts": body_parts(f"c{chr_num:04d}", r),
             "steps": steps,
         }
         # Two rows the same in all that is shown (Lady Butterfly's 50900000 and 50900001) are one fight here.
         if not any(shown(f) == shown(fight) for f in out):
             out.append(fight)
+    return out
+
+
+def body_parts(chr_name, r):
+    """The parts of the model that take more or less than normal: label, the ragdoll bodies, damage, posture."""
+    out = []
+    bodies = part_groups(chr_name)
+    for g in sorted({g for _, g in bodies} - {0}):
+        d, p = (round(r.get(f"{k}_DamageGroup{g}", 1), 3) for k in ("damageRate", "staminaDamageRate"))
+        if abs(d - 1) > 1e-6 or abs(p - 1) > 1e-6:
+            label = PARTS.get(chr_name, {}).get(g, f"part group {g}")
+            out.append({"part": label, "bodies": [b for b, x in bodies if x == g], "damage": d, "posture": p})
     return out
 
 

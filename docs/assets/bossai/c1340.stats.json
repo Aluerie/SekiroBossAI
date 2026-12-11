@@ -44,18 +44,25 @@
      "posture": 0.6
     },
     {
-     "kind": "Divine Confetti",
-     "attacks": "Divine Confetti's extra damage",
+     "kind": "Dark",
+     "attacks": "combat arts spending Spirit Emblems (Ashina Cross, One Mind, Floating Passage, Spiral Cloud Passage, Sakura Dance, Dragon Flash, Whirlwind Slash, Shadowfall's aerial hits), Gouging Top, Lazulite Shuriken, Spiral Spear, Piercing Sabimaru, Projected Force",
+     "damage": 1.35,
+     "posture": null
+    },
+    {
+     "kind": "Magic",
+     "attacks": "Divine Confetti, Mortal Draw, Bestowal Ninjutsu, the Lazulite Axe, Sacred Flame and Shuriken, the Butterfly Phantom Kunai",
      "damage": 1.5,
      "posture": null
     },
     {
      "kind": "Fire",
-     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "attacks": "Flame Vent, Sparking Axe, Leaping Flame, Great Feather Mist Raven, burning",
      "damage": 0.6,
      "posture": null
     }
    ],
+   "parts": [],
    "steps": [
     {
      "label": "Normal",
@@ -357,18 +364,25 @@
      "posture": 0.6
     },
     {
-     "kind": "Divine Confetti",
-     "attacks": "Divine Confetti's extra damage",
+     "kind": "Dark",
+     "attacks": "combat arts spending Spirit Emblems (Ashina Cross, One Mind, Floating Passage, Spiral Cloud Passage, Sakura Dance, Dragon Flash, Whirlwind Slash, Shadowfall's aerial hits), Gouging Top, Lazulite Shuriken, Spiral Spear, Piercing Sabimaru, Projected Force",
+     "damage": 1.35,
+     "posture": null
+    },
+    {
+     "kind": "Magic",
+     "attacks": "Divine Confetti, Mortal Draw, Bestowal Ninjutsu, the Lazulite Axe, Sacred Flame and Shuriken, the Butterfly Phantom Kunai",
      "damage": 1.5,
      "posture": null
     },
     {
      "kind": "Fire",
-     "attacks": "fire damage: Flame Vent, Living Force, burning",
+     "attacks": "Flame Vent, Sparking Axe, Leaping Flame, Great Feather Mist Raven, burning",
      "damage": 0.6,
      "posture": null
     }
    ],
+   "parts": [],
    "steps": [
     {
      "label": "Normal",
