@@ -155,7 +155,7 @@ Plays animation group `a000_`.
 | 110030 | him | Enemy AI reference_Shinobi | You are deathblowing someone | observed only |
 | 110060 | you | Death judgment | You are dead | has Activate L51, has Activate L98, has Activate L119 |
 | 110125 | you | Judgment during PC collapse | You are collapsing | has Activate L188 |
-| 200050 | him | Behavior pattern change 0 | Behaviour pattern 0, from his NpcParam row (the Sword Saint) | has Activate L24 |
+| 200050 | him | Behavior pattern change 0 | Behaviour pattern 0: a state flag set by an NpcParam row, an animation or an event; it and 200051 replace each other | has Activate L24 |
 | 3510020 | him | [NTC] Yasha Ape_Battle start can be canceled | He is in his waiting pose (a20005): getting close or hitting him starts the fight | has Interrupt L1100, has Damaged L1121, interrupt Interrupt L1065 |
 
 ### 📜 `510001_battle.lua`
@@ -277,7 +277,7 @@ Plays animation group `a000_`.
 | 110010 | you | Resurrection Technique_Pretending Dead Effect | You are dead and can resurrect | has Activate L50 |
 | 110030 | him | Enemy AI reference_Shinobi | You are deathblowing someone | observed only |
 | 110060 | you | Death judgment | You are dead | has Activate L50 |
-| 200050 | him | Behavior pattern change 0 | Behaviour pattern 0, from his NpcParam row (the Sword Saint) | has Activate L24 |
+| 200050 | him | Behavior pattern change 0 | Behaviour pattern 0: a state flag set by an NpcParam row, an animation or an event; it and 200051 replace each other | has Activate L24 |
 | 200200 | him | AI interrupt judgment_played to the right_strong | Kengeki: you deflected him, strong, he recoils to his right | kengeki Kengeki_Activate L1080 |
 | 200201 | him | AI interrupt judgment_played to the left_strong | Kengeki: you deflected him, strong, he recoils to his left | kengeki Kengeki_Activate L1088 |
 | 200205 | him | AI interrupt judgment_played to the right_weak | Kengeki: you deflected him, weak, right | kengeki Kengeki_Activate L1096 |

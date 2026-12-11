@@ -209,7 +209,7 @@ Plays animation group `a000_`.
 | 110501 | you | Enemy AI reference_Sneak stab |  | has Parry L1452 |
 | 110621 | you | Enemy AI reference_Dedicated response command for Iai slashing | You are doing an iai slash | has Activate L175 |
 | 200004 | him | AI State_Discovery / Combat | AI state: in combat | has Interrupt L1348 |
-| 200050 | him | Behavior pattern change 0 | Behaviour pattern 0, from his NpcParam row (the Sword Saint) | has Damaged L1532 |
+| 200050 | him | Behavior pattern change 0 | Behaviour pattern 0: a state flag set by an NpcParam row, an animation or an event; it and 200051 replace each other | has Damaged L1532 |
 | 200200 | him | AI interrupt judgment_played to the right_strong | Kengeki: you deflected him, strong, he recoils to his right | kengeki Kengeki_Activate L1565 |
 | 200201 | him | AI interrupt judgment_played to the left_strong | Kengeki: you deflected him, strong, he recoils to his left | kengeki Kengeki_Activate L1593 |
 | 200205 | him | AI interrupt judgment_played to the right_weak | Kengeki: you deflected him, weak, right | kengeki Kengeki_Activate L1621 |

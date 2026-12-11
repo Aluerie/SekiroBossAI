@@ -193,7 +193,7 @@ Plays animation group `a000_`.
 | 110623 | you | Enemy AI reference_Dedicated response command for Yoritaka slash |  | has Activate L217 |
 | 200004 | him | AI State_Discovery / Combat | AI state: in combat | has Interrupt L997 |
 | 200030 | him | Anime ID offset [0] 00_000000 |  | has Activate L228 |
-| 200051 | him | Behavior pattern change 1 | Behaviour pattern 1, from his NpcParam row (Isshin Ashina) | has Activate L104, has Activate L112, has Activate L118 |
+| 200051 | him | Behavior pattern change 1 | Behaviour pattern 1: a state flag set by an NpcParam row, an animation or an event; it and 200050 replace each other | has Activate L104, has Activate L112, has Activate L118 |
 | 200060 | him | Behavior pattern change / weapon on |  | has Activate L104, has Activate L118, has Activate L140, interrupt Interrupt L1019 |
 | 200061 | him | Behavior pattern change / weapon off |  | interrupt Interrupt L1027 |
 | 200200 | him | AI interrupt judgment_played to the right_strong | Kengeki: you deflected him, strong, he recoils to his right | kengeki Kengeki_Activate L1274 |

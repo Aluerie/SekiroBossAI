@@ -208,7 +208,7 @@ Plays animation group `a000_`.
 | 110621 | you | Enemy AI reference_Dedicated response command for Iai slashing | You are doing an iai slash | has Activate L116, has Activate L130 |
 | 200004 | him | AI State_Discovery / Combat | AI state: in combat | has Interrupt L703 |
 | 200050 | him | Behavior pattern change 0 | Behaviour pattern 0, from his NpcParam row (the Sword Saint) | has Activate L54, has Interrupt L766, has Kengeki_Activate L848, has Kengeki_Activate L910, has Kengeki_Activate L927 |
-| 200051 | him | Behavior pattern change 1 | Behaviour pattern 1, from his NpcParam row (Isshin Ashina) | has Kengeki_Activate L929 |
+| 200051 | him | Behavior pattern change 1 | Behaviour pattern 1: a state flag set by an NpcParam row, an animation or an event; it and 200050 replace each other | has Kengeki_Activate L929 |
 | 200200 | him | AI interrupt judgment_played to the right_strong | Kengeki: you deflected him, strong, he recoils to his right | kengeki Kengeki_Activate L850 |
 | 200201 | him | AI interrupt judgment_played to the left_strong | Kengeki: you deflected him, strong, he recoils to his left | kengeki Kengeki_Activate L861 |
 | 200205 | him | AI interrupt judgment_played to the right_weak | Kengeki: you deflected him, weak, right | kengeki Kengeki_Activate L850 |

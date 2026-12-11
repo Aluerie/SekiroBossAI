@@ -158,7 +158,7 @@ Plays animation group `a000_`.
 | 110500 | you | Enemy AI reference _ Accumulation sneak stab |  | has Parry L1063 |
 | 110501 | you | Enemy AI reference_Sneak stab |  | has Parry L1063 |
 | 200004 | him | AI State_Discovery / Combat | AI state: in combat | has Interrupt L974 |
-| 200051 | him | Behavior pattern change 1 | Behaviour pattern 1, from his NpcParam row (Isshin Ashina) | has Activate L44, has Activate L47, has Kengeki_Activate L733 |
+| 200051 | him | Behavior pattern change 1 | Tenzen Yamauchi and Kuranosuke Matsumoto (from their NpcParam rows) | has Activate L44, has Activate L47, has Kengeki_Activate L733 |
 | 200200 | him | AI interrupt judgment_played to the right_strong | Kengeki: you deflected him, strong, he recoils to his right | kengeki Kengeki_Activate L738 |
 | 200201 | him | AI interrupt judgment_played to the left_strong | Kengeki: you deflected him, strong, he recoils to his left | kengeki Kengeki_Activate L757 |
 | 200205 | him | AI interrupt judgment_played to the right_weak | Kengeki: you deflected him, weak, right | kengeki Kengeki_Activate L779 |

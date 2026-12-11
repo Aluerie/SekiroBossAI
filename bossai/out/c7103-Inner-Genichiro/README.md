@@ -211,7 +211,7 @@ Plays animation group `a000_`.
 | 110621 | you | Enemy AI reference_Dedicated response command for Iai slashing | You are doing an iai slash | has Activate L167 |
 | 200004 | him | AI State_Discovery / Combat | AI state: in combat | has Interrupt L871 |
 | 200050 | him | Behavior pattern change 0 | Always on: he uses the rooftop row (71001000) | has Activate L43, has Act24 L633, has Interrupt L905, has Damaged L1022, has Kengeki_Activate L1315, has Kengeki02 L1417 |
-| 200051 | him | Behavior pattern change 1 | Behaviour pattern 1, from his NpcParam row (Isshin Ashina) | has Activate L148, has Interrupt L917, has Kengeki_Activate L1306 |
+| 200051 | him | Behavior pattern change 1 | Behaviour pattern 1: a state flag set by an NpcParam row, an animation or an event; it and 200050 replace each other | has Activate L148, has Interrupt L917, has Kengeki_Activate L1306 |
 | 200200 | him | AI interrupt judgment_played to the right_strong | Kengeki: you deflected him, strong, he recoils to his right | kengeki Kengeki_Activate L1055 |
 | 200201 | him | AI interrupt judgment_played to the left_strong | Kengeki: you deflected him, strong, he recoils to his left | kengeki Kengeki_Activate L1121 |
 | 200210 | him | AI interrupt judgment_played to the right_strong | Kengeki: he deflected you, strong, right | kengeki Kengeki_Activate L1174 |

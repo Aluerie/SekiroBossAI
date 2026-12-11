@@ -165,7 +165,7 @@ Plays animation group `a000_`.
 | 110125 | him | Judgment during PC collapse | You are collapsing | observed only |
 | 110450 | you | Enemy AI reference_Invisible Iai continuous attack 1 | You are using One Mind | has Parry L1033 |
 | 200004 | him | AI State_Discovery / Combat | AI state: in combat | has Interrupt L931 |
-| 200051 | him | Behavior pattern change 1 | Behaviour pattern 1, from his NpcParam row (Isshin Ashina) | has Activate L35, has Activate L80, has Interrupt L949 |
+| 200051 | him | Behavior pattern change 1 | Behaviour pattern 1: a state flag set by an NpcParam row, an animation or an event; it and 200050 replace each other | has Activate L35, has Activate L80, has Interrupt L949 |
 | 200200 | him | AI interrupt judgment_played to the right_strong | Kengeki: you deflected him, strong, he recoils to his right | kengeki Kengeki_Activate L1122 |
 | 200201 | him | AI interrupt judgment_played to the left_strong | Kengeki: you deflected him, strong, he recoils to his left | kengeki Kengeki_Activate L1131 |
 | 200210 | him | AI interrupt judgment_played to the right_strong | Kengeki: he deflected you, strong, right | kengeki Kengeki_Activate L1102 |
@@ -304,7 +304,7 @@ Plays animation group `a000_`.
 | 110500 | you | Enemy AI reference _ Accumulation sneak stab |  | has Parry L903 |
 | 110501 | you | Enemy AI reference_Sneak stab |  | has Parry L903 |
 | 200004 | him | AI State_Discovery / Combat | AI state: in combat | has Interrupt L800 |
-| 200051 | him | Behavior pattern change 1 | Behaviour pattern 1, from his NpcParam row (Isshin Ashina) | has Interrupt L826, has Kengeki_Activate L1046 |
+| 200051 | him | Behavior pattern change 1 | Behaviour pattern 1: a state flag set by an NpcParam row, an animation or an event; it and 200050 replace each other | has Interrupt L826, has Kengeki_Activate L1046 |
 | 200200 | him | AI interrupt judgment_played to the right_strong | Kengeki: you deflected him, strong, he recoils to his right | kengeki Kengeki_Activate L1005 |
 | 200201 | him | AI interrupt judgment_played to the left_strong | Kengeki: you deflected him, strong, he recoils to his left | kengeki Kengeki_Activate L999, kengeki Kengeki_Activate L1018 |
 | 200210 | him | AI interrupt judgment_played to the right_strong | Kengeki: he deflected you, strong, right | kengeki Kengeki_Activate L980 |

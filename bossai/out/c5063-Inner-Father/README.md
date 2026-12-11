@@ -169,7 +169,7 @@ Plays animation group `a000_`.
 | 110125 | him | Judgment during PC collapse | You are collapsing | observed only |
 | 110450 | you | Enemy AI reference_Invisible Iai continuous attack 1 | You are using One Mind | has Parry L1499 |
 | 200004 | him | AI State_Discovery / Combat | AI state: in combat | has Interrupt L1395 |
-| 200051 | him | Behavior pattern change 1 | Behaviour pattern 1, from his NpcParam row (Isshin Ashina) | has Activate L40, has Activate L85, has Interrupt L1413 |
+| 200051 | him | Behavior pattern change 1 | Behaviour pattern 1: a state flag set by an NpcParam row, an animation or an event; it and 200050 replace each other | has Activate L40, has Activate L85, has Interrupt L1413 |
 | 200200 | him | AI interrupt judgment_played to the right_strong | Kengeki: you deflected him, strong, he recoils to his right | kengeki Kengeki_Activate L1631 |
 | 200201 | him | AI interrupt judgment_played to the left_strong | Kengeki: you deflected him, strong, he recoils to his left | kengeki Kengeki_Activate L1640 |
 | 200210 | him | AI interrupt judgment_played to the right_strong | Kengeki: he deflected you, strong, right | kengeki Kengeki_Activate L1611 |

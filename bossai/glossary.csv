@@ -18,8 +18,8 @@ speffect:110620,You are in an iai stance
 speffect:110621,You are doing an iai slash
 speffect:200002,"AI state: alerted"
 speffect:200004,"AI state: in combat"
-speffect:200050,"Behaviour pattern 0, from his NpcParam row (the Sword Saint)"
-speffect:200051,"Behaviour pattern 1, from his NpcParam row (Isshin Ashina)"
+speffect:200050,"Behaviour pattern 0: a state flag set by an NpcParam row, an animation or an event; it and 200051 replace each other"
+speffect:200051,"Behaviour pattern 1: a state flag set by an NpcParam row, an animation or an event; it and 200050 replace each other"
 speffect:200200,"Kengeki: you deflected him, strong, he recoils to his right"
 speffect:200201,"Kengeki: you deflected him, strong, he recoils to his left"
 speffect:200205,"Kengeki: you deflected him, weak, right"
@@ -193,3 +193,8 @@ number:711000_battle:10,Act23's circling direction (never read)
 timer:AI_TIMER_PARRY_INTERVAL,"Shared by every enemy: at least 0.1 s between two deflect decisions (his Parry gives up while it runs)"
 number:113000_battle:0,"Kengeki count: +1 per exchange, +3 for a stagger or Mikiri; rage (A7) at 4, which resets it; a posture break sets 0, then 2"
 timer:113000_battle:0,"5 s after A6 or K5 is picked (even when it never plays): no A6 or K5"
+speffect:540000_battle:200050,"Behaviour pattern 0, from his NpcParam row (the Sword Saint)"
+speffect:540300_battle:200050,"Behaviour pattern 0, from his NpcParam row (the Sword Saint)"
+speffect:102000_battle:200051,Tenzen Yamauchi and Kuranosuke Matsumoto (from their NpcParam rows)
+speffect:107000_battle:200050,"Mouth empty: from his NpcParam row, and again when he spits or enchants (a3012, a3014, a3022, a3091)"
+speffect:107000_battle:200051,"Mouth full: he drank (a3011, a3018); replaces 200050"
