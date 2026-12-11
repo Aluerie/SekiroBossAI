@@ -1,0 +1,45 @@
+judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflectable,on_deflect,grab,hits,speffects,note
+0,213400000,attack,Underwater neckless_Lower left,水中首なし_左下薙ぎ払い,20 + 45 magic,18,1,Slash,yes,yes,recoil right,,player,9213,
+10,213400010,attack,Underwater neckless_Lower right,水中首なし_右下薙ぎ払い,20 + 45 magic,18,1,Slash,yes,yes,recoil left,,player,9213,
+40,213400040,attack,Underwater neckless_Slamming,水中首なし_叩きつけ,20 + 45 magic,18,1,Slash,yes,yes,recoil right,,player,9214,
+50,213400050,attack,Underwater neckless_Flying press,水中首なし_フライングプレス,48 + 112 magic,42,6,Slash,yes,yes,flinch only,,player,9215,
+60,213400060,attack,Underwater neckless_All-around attack,水中首なし_全周攻撃,44 + 101 magic,18,4,Slash,yes,yes,flinch only,,player,9214,
+100,213400100,attack,Underwater neckless_Sucking,水中首なし_吸い寄せ,20 + 45 magic,18,3,Slash,yes,yes,flinch only,,player,,
+130,213400130,attack,Underwater neckless_Short-distance suction,水中首なし_近距離吸い寄せ,20 + 45 magic,18,3,Slash,yes,yes,flinch only,,player,,
+150,213400150,attack,Underwater neckless_Front butt Kappa grab,水中首なし_前尻子玉掴み,1,0,3,Light Hit,yes,yes,flinch only,grab start,player,,
+151,213400151,attack,Underwater neckless_Front butt Kappa ball removal,水中首なし_前尻子玉抜き,82 + 191 magic,30,0,Light Hit,yes,yes,flinch only,grab hit,player,,
+500,213400500,bullet,Underwater Neckless_3 Way Bullet,水中首なし_3ウェイ弾丸,,,,,,,,,,,missing AtkParam row: never hits
+510,213400510,bullet,Underwater Neckless_Warp Bullet_Fire from PC,水中首なし_ワープ弾丸_PCから発射,,,,,,,,,,,missing AtkParam row: never hits
+515,213400515,bullet,Underwater Neckless_Warp Bullet_Fire from Neckless,水中首なし_ワープ弾丸_首なしから発射,,,,,,,,,,,missing AtkParam row: never hits
+520,213400520,bullet,Underwater neckless_Machine gun,水中首なし_マシンガン,,,,,,,,,,,missing AtkParam row: never hits
+530,213400530,bullet,Underwater Neckless_Warp Bullet to erase bullets,水中首なし_ワープ弾丸を消す弾丸,,,,,,,,,,,missing AtkParam row: never hits
+540,213400540,bullet,Underwater neckless_Call to the other side,水中首なし_彼方への呼びかけ,,,,,,,,,,,missing AtkParam row: never hits
+550,213400550,bullet,Underwater neckless_Hair bullet fly (fly up a little),水中首なし_髪の毛弾丸飛ばし(ちょっと上に飛ぶ),,,,,,,,,,,missing AtkParam row: never hits
+555,213400555,bullet,Underwater Neckless_Hair Bullet Flying (Right),水中首なし_髪の毛弾丸飛ばし（右）,,,,,,,,,,,missing AtkParam row: never hits
+556,213400556,bullet,Underwater neckless_Hair bullet blown (after),水中首なし_髪の毛弾丸飛ばし（後）,,,,,,,,,,,missing AtkParam row: never hits
+600,213400600,bullet,Underwater neckless_Slashing light wave,水中首なし_斬撃光波,0 + 160 magic,18,4,Neutral,yes,yes,,,player,,
+601,213400601,bullet,Underwater neckless_Slashing light wave_Reverse,水中首なし_斬撃光波_逆,0 + 160 magic,18,4,Neutral,yes,yes,,,player,,
+610,213400610,bullet,Underwater neckless_Slashing light wave For illusion,水中首なし_斬撃光波　幻影用,0 + 160 magic,18,4,Neutral,yes,yes,,,player,,
+620,213400620,bullet,Underwater neckless_Bullet frame,水中首なし_弾丸枠,,,,,,,,,,,missing AtkParam row: never hits
+630,213400630,bullet,Underwater neckless_Bullet frame,水中首なし_弾丸枠,,,,,,,,,,,missing AtkParam row: never hits
+631,213400631,bullet,Underwater neckless_Kappa ball burst,水中首なし_尻子玉破裂,,,,,,,,,,,missing AtkParam row: never hits
+632,213400632,bullet,Underwater neckless_Kappa ball burst,水中首なし_尻子玉破裂,,,,,,,,,,,missing AtkParam row: never hits
+633,213400633,bullet,Underwater neckless_Kappa ball burst,水中首なし_尻子玉破裂,,,,,,,,,,,missing AtkParam row: never hits
+634,213400634,bullet,Underwater neckless_Kappa ball burst,水中首なし_尻子玉破裂,,,,,,,,,,,missing AtkParam row: never hits
+635,213400635,bullet,Underwater neckless_Kappa ball burst,水中首なし_尻子玉破裂,,,,,,,,,,,missing AtkParam row: never hits
+636,213400636,bullet,Underwater neckless_Kappa ball burst,水中首なし_尻子玉破裂,,,,,,,,,,,missing AtkParam row: never hits
+637,213400637,bullet,Underwater neckless_Kappa ball burst,水中首なし_尻子玉破裂,,,,,,,,,,,missing AtkParam row: never hits
+638,213400638,bullet,Underwater neckless_Kappa ball burst,水中首なし_尻子玉破裂,,,,,,,,,,,missing AtkParam row: never hits
+639,213400639,bullet,Underwater neckless_Kappa ball burst,水中首なし_尻子玉破裂,,,,,,,,,,,missing AtkParam row: never hits
+640,213400640,bullet,Underwater neckless_Hair bullet 1,水中首なし_髪の毛弾丸1,0 + 32 magic,0,8,Neutral,yes,yes,flinch only,,player,,
+641,213400641,bullet,Underwater neckless_Hair bullet 2,水中首なし_髪の毛弾丸2,0 + 32 magic,0,8,Neutral,yes,yes,flinch only,,player,,
+642,213400642,bullet,Underwater neckless_Hair bullet 3,水中首なし_髪の毛弾丸3,0 + 32 magic,0,8,Neutral,yes,yes,flinch only,,player,,
+643,213400643,bullet,Underwater neckless_Hair bullet 4,水中首なし_髪の毛弾丸4,0 + 32 magic,0,8,Neutral,yes,yes,flinch only,,player,,
+644,213400644,bullet,Underwater neckless_Hair bullet 5,水中首なし_髪の毛弾丸5,0 + 32 magic,0,8,Neutral,yes,yes,flinch only,,player,,
+645,213400645,bullet,Underwater neckless_Hair bullet 6,水中首なし_髪の毛弾丸6,0 + 32 magic,0,8,Neutral,yes,yes,flinch only,,player,,
+646,213400646,bullet,Underwater neckless_Hair bullet 7,水中首なし_髪の毛弾丸7,0 + 32 magic,0,8,Neutral,yes,yes,flinch only,,player,,
+647,213400647,bullet,Underwater neckless_Hair bullet 8,水中首なし_髪の毛弾丸8,0 + 32 magic,0,8,Neutral,yes,yes,flinch only,,player,,
+648,213400648,bullet,Underwater neckless_Hair bullet 9,水中首なし_髪の毛弾丸9,0 + 32 magic,0,8,Neutral,yes,yes,flinch only,,player,,
+649,213400649,bullet,Underwater neckless_Hair bullet 10,水中首なし_髪の毛弾丸10,0 + 32 magic,0,8,Neutral,yes,yes,flinch only,,player,,
+650,213400650,bullet,Underwater neckless_Bullet frame,水中首なし_弾丸枠,0 + 32 magic,0,8,Neutral,yes,yes,flinch only,,player,,
+980,213400980,bullet,Underwater neckless_Dummy bullet_Dangerous attack sign,水中首なし_ダミー弾丸_危険な攻撃予兆　尻子玉抜き,0,0,0,Neutral,no,no,,,player,,perilous warning

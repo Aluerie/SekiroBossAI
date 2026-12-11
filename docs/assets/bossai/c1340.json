@@ -1,0 +1,269 @@
+{
+ "boss": "Underwater Headless",
+ "chr": "c1340",
+ "scripts": {
+  "": "c1340/134000"
+ },
+ "acts": {
+  "A4": {
+   "n": "Grab",
+   "m": "a100_3015",
+   "cd": "8 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Perilous (kanji at 1.23 s): a grab at 2.80–3.97 s. If it catches you, 82 + 191 magic damage. Resets the all-around counter (slot 5)."
+  },
+  "A5": {
+   "n": "All-around attack",
+   "m": "a100_3016",
+   "d": "An attack all around him (1.13–3.17 s). Adds 7 to slot 5, which unlocks the grab. At 3.63 s, with you 6 m or farther, it can turn into a light wave or hair shots (see the interrupts)."
+  },
+  "A6": {
+   "n": "Light waves",
+   "m": "a100_3020 → a100_3006, or a100_3022",
+   "d": "Half the time: a light wave (1.53–1.97 s), then one the other way (1.63–2.07 s). Otherwise one light wave (1.53–1.97 s). 160 magic damage each."
+  },
+  "A7": {
+   "n": "Hair shots",
+   "m": "a100_3021",
+   "d": "Ten hair shots, 1.03–1.97 s."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A26": {
+   "n": "Wait",
+   "m": "wait",
+   "mv": 1,
+   "d": "Waits 0.5 s."
+  },
+  "none": {
+   "n": "Keeps going",
+   "m": "—",
+   "mv": 1,
+   "d": "A5 plays on."
+  },
+  "a100_3020": {
+   "n": "Light wave",
+   "m": "a100_3020",
+   "d": "A light wave at 1.53–1.97 s."
+  },
+  "a100_3021": {
+   "n": "Hair shots",
+   "m": "a100_3021",
+   "d": "Ten hair shots, 1.03–1.97 s."
+  },
+  "a100_3015": {
+   "n": "Grab",
+   "m": "a100_3015",
+   "t": [
+    "peril"
+   ],
+   "d": "Perilous (kanji at 1.23 s): a grab at 2.80–3.97 s."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "You dead?",
+     "kids": [
+      [
+       "you in front of him",
+       {
+        "pick": [
+         {
+          "a": "A26",
+          "w": 100
+         },
+         {
+          "a": "A6",
+          "w": 100,
+          "only": "the Fountainhead Illusion (5020)"
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         },
+         {
+          "a": "A6",
+          "w": 100,
+          "only": "the Fountainhead Illusion (5020)"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him?",
+     "kids": [
+      [
+       "≤ 6 m",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         },
+         {
+          "a": "A5",
+          "w": 100
+         },
+         {
+          "a": "A4",
+          "w": 1000,
+          "only": "after an all-around attack, until the next grab"
+         },
+         {
+          "a": "A6",
+          "w": 100,
+          "only": "the Fountainhead Illusion (5020)"
+         }
+        ]
+       }
+      ],
+      [
+       "farther",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         },
+         {
+          "a": "A6",
+          "w": 100,
+          "only": "the Fountainhead Illusion (5020)"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "How far are you?",
+     "kids": [
+      [
+       "> 8 m",
+       {
+        "pick": [
+         {
+          "a": "A6",
+          "w": 100
+         },
+         {
+          "a": "A7",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "5–8 m",
+       {
+        "pick": [
+         {
+          "a": "A4",
+          "w": 100
+         },
+         {
+          "a": "A6",
+          "w": 100
+         },
+         {
+          "a": "A7",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A5",
+          "w": 100
+         },
+         {
+          "a": "A4",
+          "w": 10000,
+          "only": "after an all-around attack, until the next grab"
+         },
+         {
+          "a": "A6",
+          "w": 100,
+          "only": "the Fountainhead Illusion (5020)"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "An event warps you to him (3134000 on you)?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a100_3015"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A5 reaches 3.63 s, you 6 m or farther?",
+      "kids": [
+       [
+        "yes",
+        {
+         "pick": [
+          {
+           "a": "a100_3020",
+           "w": 50
+          },
+          {
+           "a": "a100_3021",
+           "w": 25
+          },
+          {
+           "a": "none",
+           "w": 25
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}
