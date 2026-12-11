@@ -1,0 +1,79 @@
+id	japanese	english
+3000	エスト_発動 + 「治」（中） + 効果：HP回復	Healing Gourd
+3020	リジェネ_発動 + 「続治（小）」	Pellet - VFX
+3021	リジェネ_効果：HPリジェネ（小）	Pellet - Effect
+3070	柿_発動 + 「続幹」（中）	Persimmon - VFX
+3071	柿_効果：体幹リジェネ（大）	Persimmon - Effect
+3075	柿（下男）_発動 + 「続幹」（大）	Taro Persimmon - VFX
+5020	ロジック判定用 汎用効果1	General Purpose for Logic
+5026	ロジック判定用 汎用効果7	General Purpose for Logic
+5027	ロジック判定用 汎用効果8	General Purpose for Logic
+5028	ロジック判定用 汎用効果9	General Purpose for Logic
+5029	ロジック判定用 汎用効果10	General Purpose for Logic
+5030	ロジック判定用 汎用効果11	General Purpose for Logic
+5201	戦闘バランス調整テスト_HP75%～50%で体幹性能DOWN	Combat balance adjustment test_HP 75% -50% core performance DOWN
+5202	戦闘バランス調整テスト_HP50%～25%で体幹性能DOWN	Combat balance adjustment test_HP 50% -25% core performance DOWN
+5203	戦闘バランス調整テスト_HP25%～0%で体幹性能DOWN	Combat balance adjustment test _HP 25% to 0%, core performance DOWN
+5210	戦闘バランス調整テスト_ボス_不死解除	Combat balance adjustment test_boss_immortality release
+5211	戦闘バランス調整テスト_ボス_HP全快	Battle balance adjustment test_Boss_HP complete recovery
+5320	常駐ダメージアニメ変化【NTC標準】	Resident damage animation change [NTC standard]
+5353	ダメージアニメ変化【極小・小・中・押し　無効】（瞬間）	Damage animation change [minimal / small / medium / push invalid] (moment)
+5359	ダメージアニメ変化【体幹崩れ時】（瞬間）	Damage animation change [when the trunk collapses] (moment)
+5450	エネミー特殊待機中：イベント処理用	Enemy special standby: For event processing
+5920	【Behavior】落下防止アシストを無効化する	[Behavior] Disable fall prevention assist
+8002	リフレッシュ_状態異常回復全て	Refresh_Abnormal state recovery All
+8300	目眩ましリアクション中	During dizziness reaction
+90011	毒＆炎上無効　（炎上出血）	Poison &amp; flaming invalid (flaming bleeding)
+107710	義手忍具_敵回し_敵回されリアクション	Divine Abduction - AI Sound
+110111	PCジャンプ開始_位置取り_前	PC jump start_positioning_before
+110112	PCジャンプ開始_位置取り_後	After PC jump start_positioning_
+110113	PCジャンプ開始_位置取り_左	PC jump start_positioning_left
+110114	PCジャンプ開始_位置取り_右	PC jump start_positioning_right
+110115	PCジャンプ開始_位置取り_左前	PC jump start_positioning_left front
+110116	PCジャンプ開始_位置取り_右前	PC jump start_positioning_right front
+110117	PCジャンプ開始_位置取り_左後	PC jump start_positioning_left rear
+110118	PCジャンプ開始_位置取り_右後	PC jump start_positioning_right back
+110120	PCジャンプ開始_垂直	PC jump start_vertical
+110121	PCジャンプ開始_前	PC jump start_before
+118000	血煙忍殺タイプ指定_通常_赤血	Blood smoke shinobi type designation_normal_ red blood
+118200	傀儡忍殺タイプ指定_通常	Puppet ninja killing type designation_normal
+118400	付与忍殺タイプ指定_通常_赤血	Granted Ninja Type Designation_Normal_Red Blood
+200000	AI状態_通常	AI state_normal
+200001	AI状態_非戦闘警戒	AI state_non-combat vigilance
+200004	AI状態_発見/戦闘	AI State_Discovery / Combat
+200080	忍殺時体液タイプ_通常	Blood Type During Deathblow - Normal
+200200	AI割り込み判定_右に弾かれた_強	AI interrupt judgment_played to the right_strong
+200201	AI割り込み判定_左に弾かれた_強	AI interrupt judgment_played to the left_strong
+200205	AI割り込み判定_右に弾かれた_弱	AI interrupt judgment_played to the right_weak
+200206	AI割り込み判定_左に弾かれた_弱	AI interrupt judgment_played to the left_weak
+200210	AI割り込み判定_右に弾いた_強	AI interrupt judgment_played to the right_strong
+200211	AI割り込み判定_左に弾いた_強	AI interrupt judgment_played to the left_strong
+200215	AI割り込み判定_右に弾いた_弱	AI interrupt judgment_played to the right_weak
+200216	AI割り込み判定_左に弾いた_弱	AI interrupt judgment_played to the left_weak
+200220	敵のジャストガード_弾き防御力強化	Enemy Just Guard_Playing Defense Strengthening
+200250	AI割り込み判定_弱弾きカウント	AI interrupt judgment_weak play count
+200500	マップ視界タイプ【常に良好】	Map visibility type [always good]
+205060	ロジック判定用_音に対してリアクションしない_永続	For logic judgment_Do not react to sound_Permanent
+220020	傀儡忍殺_効果中判定用	Puppet Shinobi _ For judgment during effect
+220200	疑似小隊AI音	Pseudo platoon AI sound
+220400	発見UI非表示	Discover UI Hide
+220420	体幹FE表示変更_崩れ中	Trunk FE display change_Collapse
+220500	各種リアクション禁止(瞬間)	Various reactions prohibited (moment)
+220700	BGMキック禁止	BGM kick prohibited
+221000	パリィ割り込みランクA	Parry interrupt rank A
+230610	敵回し_敵回しVFX_橙_小	Enemy turn _ Enemy turn VFX_Orange_Small
+230615	敵回し_敵回しVFX_金_小	Enemy Turn_Enemy Turn VFX_Gold_Small
+230630	敵回し_無効（常駐）	Enemy turn_invalid (resident)
+240000	【共通AI分岐】PCの復活の術を感知する	[Common AI branch] Detect the technique of PC revival
+240100	【共通AI分岐】敵回しでPCを見失わない	[Common AI branch] Don&#39;t lose sight of your PC by turning enemies
+241000	【共通AI分岐】雑魚_音反応/探すアニメ有り	[Common AI branch] Small fish_sound reaction / There is an animation to search
+241100	【共通AI分岐】中ボス_音反応/探すアニメ有り	[Common AI branch] Middle boss_sound reaction / There is an animation to search
+241900	【共通AI分岐】基本アニメ無し	[Common AI branch] No basic animation
+300600	HP80%以下で体幹性能DOWN	Lower Posture Recovery When Below 80% HP
+300601	HP60%以下で体幹性能DOWN	Lower Posture Recovery When Below 60% HP
+300602	HP40%以下で体幹性能DOWN	Lower Posture Recovery When Below 40% HP
+300610	HPリセット	HP Reset
+400200	クリティカル_姿勢が低いときジャンプ蹴りが有効	Jump kick is effective when critical _ posture is low
+400400	チーム攻撃影響力0	Team attack influence 0
+3101120	【NTC】チュートリアル落武者 崩され判定	[NTC] Tutorial Ochimusha collapsed judgment
+3102000	【NTC】侍大将_バックステップ直後のステップ制限	[NTC] General Samurai_Step restrictions immediately after backstepping
