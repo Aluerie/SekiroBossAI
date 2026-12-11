@@ -1,0 +1,61 @@
+judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflectable,on_deflect,grab,hits,speffects,note
+100,211900100,bullet,c1190: Valley enemy_Stone fire arrow_Shoot,c1190：谷敵_石火矢_撃つ,80,18,2,Light Shoot,yes,yes,,,player,,
+101,211900101,bullet,c1190: Valley enemy_Stone fire arrow_Shoot_Not accurate,c1190：谷敵_石火矢_撃つ_正確じゃない,80,18,2,Light Shoot,yes,yes,,,player,,
+110,211900110,attack,c1190: Valley enemy _ bayonet thrust _ standing,c1190：谷敵_銃剣突き_立ち,112,30,2,Thrust,no,yes,flinch only,,player,104000,
+111,211900111,attack,c1190: Valley enemy_bayonet thrust_ crouching,c1190：谷敵_銃剣突き_しゃがみ,96,24,2,Thrust,no,yes,flinch only,,player,104000,
+112,211900112,attack,c1190: Valley enemy _ kick off,c1190：谷敵_蹴り飛ばし,1,36,2,Light Hit,yes,yes,flinch only,,player,,
+113,211900113,attack,c1190: Valley enemy_bayonet assault,c1190：谷敵_銃剣突撃,112,30,2,Thrust,no,yes,flinch only,,player,104000,
+900,211900900,attack,c1190: Valley enemy_play / guard,c1190：谷敵_弾き/ガード,0,0,0,Slash,yes,yes,,,player,,
+940,211900940,attack,c1190: Valley enemy_parted dummy,c1190：谷敵_見切られダミー,0,0,0,Thrust,no,no,,,player,,
+941,211900941,attack,c1190: Valley enemy_Stone fire arrow_Shoot_Discontinued dummy_From origin,c1190：谷敵_石火矢_撃つ_見切られダミー_原点から,0,0,0,Thrust,no,no,,,player,,
+980,211900980,bullet,c1190: Valley enemy _ Dummy bullet _ Dangerous attack sign _ Bayonet thrust _ Standing,c1190：谷敵_ダミー弾丸_危険な攻撃予兆_銃剣突き_立ち,0,0,0,Neutral,no,no,,,player,,perilous warning
+981,211900981,bullet,c1190: Valley enemy_Dummy bullet_Dangerous attack sign_Double thrust,c1190：谷敵_ダミー弾丸_危険な攻撃予兆_二段突き,0,0,0,Neutral,no,no,,,player,,perilous warning
+982,211900982,bullet,c1190: Valley enemy _ Dummy bullet _ Dangerous attack sign _ Thrust from left and right weak hits,c1190：谷敵_ダミー弾丸_危険な攻撃予兆_左右弱弾きからの突き,0,0,0,Neutral,no,no,,,player,,perilous warning
+100,211901100,bullet,c1190: Valley enemy_sniper_shoot,c1190：谷敵_狙撃_撃つ,112,30,2,Light Shoot,yes,yes,,,player,,
+101,211901101,bullet,c1190: Valley enemy_sniper_shoot_not accurate,c1190：谷敵_狙撃_撃つ_正確じゃない,112,30,2,Light Shoot,yes,yes,,,player,,
+102,211901102,bullet,c1190: Valley enemy_Sniper_Shoot_Lower shooting,c1190：谷敵_狙撃_撃つ_下段射撃,112,30,2,Light Shoot,yes,yes,,,player,,
+103,211901103,bullet,c1190: Valley enemy_sniper_shoot_strong shooting,c1190：谷敵_狙撃_撃つ_強射撃,58 + 135 dark,30,2,Light Shoot,yes,yes,,,player,,
+110,211901110,attack,c1190: Valley enemy _ bayonet,c1190：谷敵_銃剣払い,128,36,2,Slash,yes,yes,recoil left,,player,,
+111,211901111,attack,c1190: Valley enemy_bayonet left-handed slash,c1190：谷敵_銃剣左袈裟斬り,96,24,2,Slash,yes,yes,recoil right,,player,,
+112,211901112,attack,c1190: Valley enemy _ bayonet right slash,c1190：谷敵_銃剣右斬り上げ,144,42,2,Slash,yes,yes,flinch only,,player,,
+113,211901113,attack,c1190: Valley enemy_anchor hook,c1190：谷敵_アンカー引掛け,48,6,2,Slash,no,yes,flinch only,grab start,player,,
+114,211901114,attack,c1190: Valley enemy_anchor attraction,c1190：谷敵_アンカー引き寄せ,48,12,0,Slash,yes,yes,,grab start,player,,
+115,211901115,attack,c1190: Valley enemy_anchor shooting,c1190：谷敵_アンカー射撃,160,6,0,Light Shoot,yes,yes,,grab hit,player,,
+116,211901116,attack,c1190: Valley enemy _ swing up → lower shooting,c1190：谷敵_振り上げ→下段射撃,112,30,2,Slash,yes,yes,recoil left,,player,,
+117,211901117,attack,c1190: Valley enemy _ sideways swing → kick → shooting 1,c1190：谷敵_横振り→蹴り→射撃１,112,30,2,Slash,yes,yes,recoil right,,player,,
+118,211901118,attack,c1190: Valley enemy _ sideways swing → kick → shooting 2,c1190：谷敵_横振り→蹴り→射撃２,32,36,2,Light Hit,yes,yes,flinch only,,player,,
+120,211901120,attack,c1190: Valley enemy_Right Anchor hook from a weak hit,c1190：谷敵_右弱弾かれからのアンカーひっかけ,48,12,2,Slash,yes,yes,flinch only,,player,,
+121,211901121,attack,c1190: Valley enemy _ left Weakly slashed gun from being hit,c1190：谷敵_左弱弾かれからの銃左袈裟斬り,96,24,3,Slash,yes,yes,recoil right,,player,,
+122,211901122,attack,c1190: Valley enemy_Right bayonet from being hit_Standing,c1190：谷敵_右強弾かれからの銃剣払い_立ち,128,36,2,Slash,yes,yes,recoil left,,player,,
+123,211901123,attack,c1190: Valley enemy _ left bayonet from being hit hard,c1190：谷敵_左強弾かれからの銃剣左袈裟斬り,96,24,3,Slash,yes,yes,recoil right,,player,,
+124,211901124,attack,c1190: Valley enemy_Kicking from a weak right-handed player,c1190：谷敵_右弱弾きからの蹴りとばし,32,36,2,Light Hit,yes,yes,flinch only,,player,,
+125,211901125,attack,c1190: Valley enemy_Anchor attraction_Right attack from weakly hit,c1190：谷敵_アンカー引き寄せ_右弱弾かれからの攻撃,80,18,2,Slash,yes,yes,recoil left,,player,,
+900,211901900,attack,c1190: Valley enemy_play / guard,c1190：谷敵_弾き/ガード,0,0,0,Slash,yes,yes,,,player,,
+980,211901980,bullet,c1190: Valley enemy _ Bayonet assault _ Dummy bullet _ Dangerous attack sign _ Anchor hook,c1190：谷敵_銃剣突撃_ダミー弾丸_危険な攻撃予兆_アンカー引っ掛け,0,0,0,Neutral,no,no,,,player,,perilous warning
+981,211901981,bullet,c1190: Valley enemy _ Bayonet assault _ Dummy bullet _ Dangerous attack sign _ Anchor hook from weakly hit,c1190：谷敵_銃剣突撃_ダミー弾丸_危険な攻撃予兆_弱弾かれからのアンカー引っ掛け,0,0,0,Neutral,no,no,,,player,,perilous warning
+100,211902100,bullet,c1190: Valley enemy_shotgun_side attack,c1190：谷敵_散弾_横撃,48,12,4,Light Shoot,yes,yes,,,player,,
+101,211902101,bullet,c1190: Valley enemy_shotgun_vertical shooting,c1190：谷敵_散弾_縦射撃,48,12,4,Light Shoot,yes,yes,,,player,,
+110,211902110,attack,_ Kicking from playing,_弾きからの蹴りとばし,1,30,2,Light Hit,yes,yes,flinch only,,player,,
+120,211902120,attack,c1190: Valley enemy _ Hitting from playing,c1190：谷敵_弾きからの殴り,64,18,3,Light Hit,yes,yes,flinch only,,player,,
+900,211902900,attack,c1190: Valley enemy_play / guard,c1190：谷敵_弾き/ガード,0,0,0,Slash,yes,yes,,,player,,
+980,211902980,bullet,c1190: Valley enemy_dummy bullet_dangerous attack sign,c1190：谷敵_ダミー弾丸_危険な攻撃予兆,0,0,0,Neutral,no,no,,,player,,perilous warning
+100,211903100,bullet,c1190: Valley enemy_cannon_shooting_far,c1190：谷敵_大砲_射撃_遠,,,,,,,,,,,missing AtkParam row: never hits
+101,211903101,bullet,c1190: Valley enemy_cannon_shooting_medium,c1190：谷敵_大砲_射撃_中,,,,,,,,,,,missing AtkParam row: never hits
+102,211903102,bullet,c1190: Valley enemy_cannon_shooting_near,c1190：谷敵_大砲_射撃_近,,,,,,,,,,,missing AtkParam row: never hits
+103,211903103,bullet,c1190: Valley enemy_cannon_medium range shooting,c1190：谷敵_大砲_中距離射撃,,,,,,,,,,,missing AtkParam row: never hits
+104,211903104,bullet,c1190: Valley enemy_Cannon_Short range shooting,c1190：谷敵_大砲_近距離射撃,,,,,,,,,,,missing AtkParam row: never hits
+108,211903108,bullet,c1190: Valley enemy_cannon_shooting_close,c1190：谷敵_大砲_射撃_至近,,,,,,,,,,,missing AtkParam row: never hits
+109,211903109,bullet,c1190: Valley enemy_cannon_shooting_closest,c1190：谷敵_大砲_射撃_至々近,,,,,,,,,,,missing AtkParam row: never hits
+110,211903110,attack,c1190: Valley enemy_Cannon_Striking 1,c1190：谷敵_大砲_殴り１,96,24,4,Light Hit,yes,yes,recoil right,,player,,
+111,211903111,attack,c1190: Valley enemy_cannon_beat 2,c1190：谷敵_大砲_殴り２,112,30,6,Light Hit,yes,yes,recoil right,,player,,
+112,211903112,attack,c1190: Valley Enemy_Advancing Guard,c1190：谷敵_アドバンシングガード,1,30,4,Light Hit,yes,yes,flinch only,,player,,
+130,211903130,bullet,c1190: Valley enemy_shoot down_far,c1190：谷敵_撃ち下ろし_遠,,,,,,,,,,,missing AtkParam row: never hits
+131,211903131,bullet,c1190: Valley enemy_shoot down_middle,c1190：谷敵_撃ち下ろし_中,,,,,,,,,,,missing AtkParam row: never hits
+132,211903132,bullet,c1190: Valley enemy_shoot down_near,c1190：谷敵_撃ち下ろし_近,,,,,,,,,,,missing AtkParam row: never hits
+190,211903190,bullet,c1190: Valley enemy_cannon_zero range shooting,c1190：谷敵_大砲_零距離射撃,,,,,,,,,,,missing AtkParam row: never hits
+192,211903192,bullet,c1190: Valley enemy_shoot down_close,c1190：谷敵_撃ち下ろし_至近,,,,,,,,,,,missing AtkParam row: never hits
+193,211903193,bullet,c1190: Valley enemy_cannon_medium range shooting,c1190：谷敵_大砲_中距離射撃,,,,,,,,,,,missing AtkParam row: never hits
+194,211903194,bullet,c1190: Valley enemy_Cannon_Short range shooting,c1190：谷敵_大砲_近距離射撃,,,,,,,,,,,missing AtkParam row: never hits
+300,211903300,bullet,c1190: Valley enemy_cannon_shooting,c1190：谷敵_大砲_射撃,0,0,0,Neutral,yes,yes,,,player,,
+900,211903900,attack,c1190: Valley enemy_play / guard,c1190：谷敵_弾き/ガード,0,0,0,Slash,yes,yes,,,player,,
+980,211903980,bullet,c1190: Valley enemy_dummy bullet_dangerous attack sign,c1190：谷敵_ダミー弾丸_危険な攻撃予兆,0,0,0,Neutral,no,no,,,player,,perilous warning

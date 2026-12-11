@@ -1,0 +1,680 @@
+{
+ "boss": "Snake Eyes",
+ "chr": "c1190",
+ "scripts": {
+  "": "c1190/119010"
+ },
+ "acts": {
+  "A1": {
+   "n": "Aimed shot",
+   "m": "a100_3000",
+   "cd": "5 s",
+   "d": "Aims and fires a strong shot at 2.07 s. While he aims, stepping within 4 m in front of him makes him break off (see the interrupts)."
+  },
+  "A2": {
+   "n": "Quick shot",
+   "m": "a100_3001",
+   "d": "A quick, less accurate shot at 1.07 s."
+  },
+  "A10": {
+   "n": "Bayonet combo",
+   "m": "a100_3010 → a100_3011 → a100_3012",
+   "cd": "7 s",
+   "d": "Runs to about 3.6 m, then a sweep (0.60 s); if you are within 3.6 m in front, a diagonal cut (0.60 s) and a rising cut (0.90 s)."
+  },
+  "A11": {
+   "n": "Anchor hook",
+   "m": "a100_3013",
+   "cd": "35 s",
+   "t": [
+    "peril"
+   ],
+   "d": "Runs to about 4.1 m, then a perilous hook at 1.60 s."
+  },
+  "A12": {
+   "n": "Swing up → low shot",
+   "m": "a100_3015 → a100_3016",
+   "cd": "8 s",
+   "d": "Runs to about 4.1 m, then swings his gun up (0.60 s); if you are within 5.1 m in front, a shot low along the ground (0.97 s). 30% of the time, with room behind him, a100_3009 follows."
+  },
+  "A13": {
+   "n": "Swing → kick → shot",
+   "m": "a100_3017 → a100_3018 → a100_3019",
+   "cd": "10 s",
+   "d": "Runs to about 4.1 m, then a swing (0.93 s); if you are within 4.1 m in front, a100_3018 (a kick, 0.60 s) → a100_3019 (a shot, 0.43 s). 30% of the time, with room behind him, a100_3009 follows."
+  },
+  "A21": {
+   "n": "Turn",
+   "m": "turn",
+   "mv": 1,
+   "d": "Turns to face you."
+  },
+  "A23": {
+   "n": "Strafe",
+   "m": "walk",
+   "mv": 1,
+   "d": "Circles you for 3 s."
+  },
+  "A24": {
+   "n": "Leap back",
+   "m": "a5211",
+   "cd": "10 s",
+   "mv": 1,
+   "d": "A long leap back."
+  },
+  "A27": {
+   "n": "Keep his distance",
+   "m": "walk",
+   "mv": 1,
+   "d": "Moves to where he can look at you, then circles you for 3 s."
+  },
+  "A31": {
+   "n": "Aimed shot",
+   "m": "a100_3000",
+   "d": "Aims and fires a strong shot at 2.07 s."
+  },
+  "K1": {
+   "n": "Anchor hook",
+   "m": "a100_3050",
+   "cd": "30 s",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "A perilous hook at 1.60 s."
+  },
+  "K2": {
+   "n": "Diagonal cut",
+   "m": "a100_3055 (→ a100_3018 → a100_3019)",
+   "cd": "10 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A diagonal cut (0.77 s); 40% of the time, with you within 4.1 m in front, a100_3018 (a kick, 0.60 s) → a100_3019 (a shot, 0.43 s)."
+  },
+  "K3": {
+   "n": "Sweep",
+   "m": "a100_3060 (→ a100_3011 → a100_3012)",
+   "cd": "10 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A sweep (0.67 s); 40% of the time, with you within 3.6 m in front, a diagonal cut (0.60 s) and a rising cut (0.90 s)."
+  },
+  "K4": {
+   "n": "Diagonal cut",
+   "m": "a100_3067 (→ a100_3018 → a100_3019)",
+   "cd": "10 s",
+   "t": [
+    "k",
+    "rc"
+   ],
+   "d": "A diagonal cut (1.23 s); 40% of the time, with you within 4.1 m in front, a100_3018 (a kick, 0.60 s) → a100_3019 (a shot, 0.43 s)."
+  },
+  "K5": {
+   "n": "Kick → shot",
+   "m": "a100_3070 → a100_3019",
+   "cd": "10 s",
+   "t": [
+    "k"
+   ],
+   "d": "A kick (0.83 s), then a shot (0.43 s)."
+  },
+  "K9": {
+   "n": "Backstep shot",
+   "m": "a100_3081",
+   "t": [
+    "k"
+   ],
+   "d": "A shot at 0.83 s. Its cooldown is set on a3080, which never plays, so it has none."
+  },
+  "a100_3081": {
+   "n": "Backstep shot",
+   "m": "a100_3081",
+   "d": "A shot at 0.83 s."
+  },
+  "a100_3070": {
+   "n": "Kick",
+   "m": "a100_3070",
+   "d": "A kick at 0.83 s."
+  },
+  "a100_3013": {
+   "n": "Anchor hook",
+   "m": "a100_3013",
+   "t": [
+    "peril"
+   ],
+   "d": "A perilous hook at 1.60 s."
+  },
+  "a100_3017": {
+   "n": "Swing",
+   "m": "a100_3017",
+   "d": "A swing at 0.93 s."
+  },
+  "deflect": {
+   "n": "Deflect or block",
+   "m": "a3101 / a3100",
+   "mv": 1,
+   "d": "Deflects (a3101) with a chance of 50% × the number of your hits he blocked in a row, else blocks (a3100)."
+  },
+  "none": {
+   "n": "No counter",
+   "m": "—",
+   "mv": 1,
+   "d": "His normal choice runs."
+  }
+ },
+ "charts": {
+  "choice": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect or block?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "Go to the <a href=\"#kengeki\">Kengeki chart</a>"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You dead or resurrecting?",
+     "kids": [
+      [
+       "yes",
+       {
+        "note": "The shared reaction: waits or turns while you are dead; as you resurrect, a backstep, a sidestep or a wait, then circling"
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Given a crowd role by his team?",
+     "kids": [
+      [
+       "a spectator",
+       {
+        "note": "Backs off and watches"
+       }
+      ],
+      [
+       "a surrounder",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "No path to you?",
+     "kids": [
+      [
+       "you in sight",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 1
+         },
+         {
+          "a": "A31",
+          "w": 600000
+         }
+        ]
+       }
+      ],
+      [
+       "otherwise",
+       {
+        "pick": [
+         {
+          "a": "A27",
+          "w": 1
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You behind him?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A21",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "You posture-broken?",
+     "kids": [
+      [
+       "≥ 5 m",
+       {
+        "pick": [
+         {
+          "a": "A2",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "How far are you?",
+     "kids": [
+      [
+       "≥ 15 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 150
+         },
+         {
+          "a": "A10",
+          "w": 100
+         },
+         {
+          "a": "A23",
+          "w": 50
+         }
+        ]
+       }
+      ],
+      [
+       "7–15 m",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 200
+         },
+         {
+          "a": "A2",
+          "w": 30
+         },
+         {
+          "a": "A10",
+          "w": 130
+         },
+         {
+          "a": "A11",
+          "w": 200
+         },
+         {
+          "a": "A23",
+          "w": 100
+         }
+        ]
+       }
+      ],
+      [
+       "closer",
+       {
+        "pick": [
+         {
+          "a": "A10",
+          "w": 130
+         },
+         {
+          "a": "A11",
+          "w": 600
+         },
+         {
+          "a": "A12",
+          "w": 130
+         },
+         {
+          "a": "A13",
+          "w": 130
+         },
+         {
+          "a": "A24",
+          "w": 10,
+          "only": "5 m of room behind him"
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  "kengeki": {
+   "start": "A deflect, either way",
+   "ladder": [
+    {
+     "if": "You 3 m or farther away?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "You deflected him, he recoils right?",
+     "kids": [
+      [
+       "strong",
+       {
+        "pick": [
+         {
+          "a": "K1",
+          "w": 10
+         },
+         {
+          "a": "K3",
+          "w": 100
+         },
+         {
+          "a": "K5",
+          "w": 100
+         },
+         {
+          "a": "A24",
+          "w": 10,
+          "only": "4 m of room behind him"
+         }
+        ]
+       }
+      ],
+      [
+       "weak",
+       {
+        "pick": [
+         {
+          "a": "K1",
+          "w": 10
+         },
+         {
+          "a": "K3",
+          "w": 100
+         },
+         {
+          "a": "K5",
+          "w": 100
+         },
+         {
+          "a": "K9",
+          "w": 30
+         },
+         {
+          "a": "A24",
+          "w": 10,
+          "only": "4 m of room behind him"
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "You deflected him, he recoils left?",
+     "kids": [
+      [
+       "strong",
+       {
+        "pick": [
+         {
+          "a": "K2",
+          "w": 100
+         },
+         {
+          "a": "K4",
+          "w": 100
+         },
+         {
+          "a": "A24",
+          "w": 10,
+          "only": "4 m of room behind him"
+         }
+        ]
+       }
+      ],
+      [
+       "weak",
+       {
+        "pick": [
+         {
+          "a": "K2",
+          "w": 100
+         },
+         {
+          "a": "K4",
+          "w": 100
+         },
+         {
+          "a": "K9",
+          "w": 30
+         },
+         {
+          "a": "A24",
+          "w": 10,
+          "only": "4 m of room behind him"
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He deflected you?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K1",
+          "w": 200
+         },
+         {
+          "a": "K5",
+          "w": 700
+         },
+         {
+          "a": "K9",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    },
+    {
+     "if": "He blocked you?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "none",
+          "w": 100
+         }
+        ]
+       }
+      ]
+     ],
+     "ken": true
+    }
+   ]
+  },
+  "interrupts": {
+   "start": "While an action is running",
+   "kids": [
+    [
+     "",
+     {
+      "if": "You attack him, in front within reach?",
+      "kids": [
+       [
+        "a rushing attack",
+        {
+         "note": "Blocks (a3100)"
+        }
+       ],
+       [
+        "a thrust",
+        {
+         "note": "He deflects (a3101) every time"
+        }
+       ],
+       [
+        "unblockable",
+        {
+         "pick": [
+          {
+           "a": "A24"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "pick": [
+          {
+           "a": "deflect"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "A projectile from within 20° in front?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "Blocks (a3100), after 0.3 s from beyond 30 m"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "While he aims a shot (a100_3000 to a100_3005), you step within 4 m in front?",
+      "kids": [
+       [
+        "4 m of room behind him",
+        {
+         "pick": [
+          {
+           "a": "a100_3081"
+          }
+         ]
+        }
+       ],
+       [
+        "otherwise",
+        {
+         "pick": [
+          {
+           "a": "a100_3070"
+          }
+         ]
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You use an item? (at most every 10 s)",
+      "kids": [
+       [
+        "≤ 3 m",
+        {
+         "pick": [
+          {
+           "a": "a100_3013"
+          }
+         ]
+        }
+       ],
+       [
+        "≤ 6 m",
+        {
+         "pick": [
+          {
+           "a": "a100_3017"
+          }
+         ]
+        }
+       ],
+       [
+        "farther",
+        {
+         "note": "He picks again"
+        }
+       ]
+      ]
+     }
+    ],
+    [
+     "",
+     {
+      "if": "You are posture-broken?",
+      "kids": [
+       [
+        "yes",
+        {
+         "note": "He drops the action and picks again"
+        }
+       ]
+      ]
+     }
+    ]
+   ]
+  }
+ }
+}
