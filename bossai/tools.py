@@ -362,7 +362,7 @@ def squeeze(script: Path, first: int, last: int) -> None:
 @click.option("--port", default=8123)
 def shots(pages: tuple[str, ...], out: Path, port: int) -> None:
     """Build the site, serve it and screenshot every chart of PAGES (gyoubu-oniwa, guardian-ape...), with the
-    console's errors. A page is its URL path: the page's name lowercased, with spaces as dashes.
+    console's errors. A page is its URL path, the name of its folder in .site/.
 
     Needs Playwright and Edge: uv run --with playwright python -m bossai.tools shots ...
     """
