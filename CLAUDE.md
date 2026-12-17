@@ -16,6 +16,7 @@ How Sekiro's bosses pick their moves: scripts that read the game files, and a we
 - Every boss page opens with a `## 🔎 At a glance` section: its `choice` charts again with `data-tldr`, drawn small enough for one screen.
 - Then a `## 📊 Stats` section: `<div class="bossai-stats" data-chr="c5080">` (optional `data-rows` picks NpcParam rows when a model spans pages), drawn from `docs/assets/bossai/cXXXX.stats.json`, which `python -m bossai.stats` writes.
 - A card's text (`"d"`) says what happens, in words. No hit or warning times, no HP damage numbers, no "can't be blocked/deflected": the hit strip shows those.
+- A boss's health bars are *phases*: "in phase 2", "the final phase", tags `Phase 2`/`Phase 3`. Say "bar" only for the bar itself ("three bars", "his health bar").
 - Every perilous act names its kind in `"pk"` (thrust, sweep, grab, or something else: lightning, scream...); the build warns when one is missing.
 - What every page would repeat lives in the Guide pages instead (`How to Read`, `Glossary`, `How the AI Works`, `Game Mechanics`, `Scaling`); boss pages link to `How to Read` under their introduction and list only their own extra card marks.
 
