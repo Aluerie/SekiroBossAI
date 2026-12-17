@@ -11,7 +11,7 @@ Without a boss, cut, pick and publish go over every boss that has a chart, so on
 fills every boss it met. Before recording, tick "Log Animations" in SekiroTool's Target tab; it logs the last enemy
 locked on, and stays on through loading screens.
 
-Clips go to D:\\recordings\\clips\\<boss>\\<A37, card_a3046 or a3082>\\, one per take, with a still frame.
+Clips go to D:\\recordings\\sekiro-clips\\<boss>\\<A37, card_a3046 or a3082>\\, one per take, with a still frame.
 Each card's take is listed in picks.json there. A card keeps its take until you delete that take's .mp4 (the next
 best is picked) or name the card in `pick`, so a new recording only fills cards that had none.
 """

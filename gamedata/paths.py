@@ -31,7 +31,7 @@ EMEDF = Path(r"C:\_GAMES\Modding\Darkscript3_6_3\Resources\sekiro-common.emedf.j
 # from them. The OBS WebSocket password is read from OBS_PASSWORD_FILE, never from the repo.
 ANIMATION_LOGS = Path.home() / "AppData" / "Roaming" / "SekiroTool" / "AnimationLogs"
 RECORDINGS = Path(r"D:\recordings")
-CLIPS = RECORDINGS / "clips"
+CLIPS = RECORDINGS / "sekiro-clips"
 OBS_PASSWORD_FILE = Path.home() / ".obs-websocket-password"
 # Local checkout of the SekiroClips repo: the published clips, served by its GitHub Pages site.
 CLIPS_REPO = Path(r"D:\CODE\SekiroClips")

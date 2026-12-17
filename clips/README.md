@@ -43,7 +43,7 @@ uv run python -m clips publish
 uv run python -m clips cut c5080
 ```
 
-This cuts every logged move that has a recording into `D:\recordings\clips\c5080-Gyoubu-Oniwa\`:
+This cuts every logged move that has a recording into `D:\recordings\sekiro-clips\c5080-Gyoubu-Oniwa\`:
 
 - `A37\`, `K36\`: one clip per take of a card, from its first animation to the end of its last one (`a3082 → a3083 → a3084`), plus its recovery. A second script's acts (`SA12`, `SK5`) and a partner's (`BA12`) need the chart's `prefixes` rules (see `bossai/README.md`); without them they'd be filed under the `A`/`K` card with the same number.
 - `card_a3046\`, `card_back\`: one clip per take of a card that isn't an act: an interrupt or reaction named by its animation (`a3046`), or a move named by a word (`back`, `defl`). It starts at the card's first animation (any of them, for `a3101 / a3100`) and goes on through its later ones. Its act number doesn't matter: interrupts cut into whatever act he was in. Cards that show no animation (`none`, `circle`) get no clip.
@@ -77,7 +77,7 @@ uv run python -m clips cut c5080
 uv run python -m clips pick c5080 A37 K36
 ```
 
-To reject one take instead, delete its `.mp4` in `D:\recordings\clips\c5080-Gyoubu-Oniwa\A37\` and run `pick c5080`: the next best take is picked. `pick c5080 --all` re-picks every card.
+To reject one take instead, delete its `.mp4` in `D:\recordings\sekiro-clips\c5080-Gyoubu-Oniwa\A37\` and run `pick c5080`: the next best take is picked. `pick c5080 --all` re-picks every card.
 
 Then `publish` (below) encodes only the cards whose take changed.
 
