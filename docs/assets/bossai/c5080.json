@@ -12,13 +12,13 @@
    "t": [
     "rc"
    ],
-   "d": "Two wide spear sweeps, hits at 0.80 s and 2.07 s."
+   "d": "Two wide spear sweeps."
   },
   "A2": {
    "n": "Knock-away",
    "m": "a3070",
    "cd": "5 s",
-   "d": "A launching blow, 112 damage, sends you flying."
+   "d": "A launching blow that sends you flying."
   },
   "A3": {
    "n": "Run-through sweep → combo 1",
@@ -33,13 +33,13 @@
    "n": "Left backhand swing",
    "m": "a3003",
    "cd": "none",
-   "d": "Swing to his left side, hit at 0.80 s."
+   "d": "A backhand swing to his left side."
   },
   "A8": {
    "n": "Hind-leg kick",
    "m": "a3007",
    "cd": "10 s",
-   "d": "The horse kicks backwards, hit at 0.63 s."
+   "d": "The horse kicks backwards."
   },
   "A9": {
    "n": "Two sweeps, slow wind-up",
@@ -48,7 +48,7 @@
    "t": [
     "rc"
    ],
-   "d": "Same two sweeps from mid range, hits at 1.27 s and 2.30 s."
+   "d": "The same two sweeps from mid range, with a slower wind-up."
   },
   "A10": {
    "n": "Perilous thrust",
@@ -58,13 +58,13 @@
    "t": [
     "peril"
    ],
-   "d": "Warning at 0.50 s, hit at 1.53 s, 160 damage. Can’t be blocked: deflect or Mikiri. His helmet is grapple-able right after."
+   "d": "A spear thrust. His helmet is grapple-able right after."
   },
   "A11": {
    "n": "Spear sweep + spin",
    "m": "a3010",
    "cd": "60 s",
-   "d": "A sweep, then three spinning hits with super armor. His helmet is grapple-able from 0.9 s to 4.7 s."
+   "d": "A sweep, then three spinning hits with super armor. His helmet is grapple-able for nearly all of it."
   },
   "A12": {
    "n": "Swinging Assault",
@@ -82,7 +82,7 @@
    "t": [
     "rc"
    ],
-   "d": "Hits at 0.77 s and 2.63 s; the second is 144 damage."
+   "d": "Two hits; the second is a heavy one."
   },
   "A16": {
    "n": "Downward slash",
@@ -91,7 +91,7 @@
    "t": [
     "rc"
    ],
-   "d": "Overhead chop, hit at 1.33 s."
+   "d": "An overhead chop."
   },
   "A22": {
    "n": "Gallop free",
@@ -155,7 +155,7 @@
    "n": "Brush attack → stab",
    "m": "a3029 → a3066",
    "cd": "8 s",
-   "d": "A low brushing swing (hit 0.87 s) into a stab (1.50 s)."
+   "d": "A low brushing swing into a stab."
   },
   "A37": {
    "n": "Combo 1",
@@ -164,7 +164,7 @@
    "t": [
     "rc"
    ],
-   "d": "Three hits; the finisher is a heavy 128-damage blow."
+   "d": "Three hits, ending in a heavy blow."
   },
   "A42": {
    "n": "Thrust → slam → rising slash",
@@ -173,7 +173,7 @@
    "t": [
     "rc"
    ],
-   "d": "Hits at 1.07 s and 1.80 s, then a 144-damage rising slash at 0.83 s into a3043. Only the first hit recoils."
+   "d": "A thrust and a slam, then a heavy rising slash (a3043)."
   },
   "A46": {
    "n": "Jumping combo → sweep",
@@ -247,7 +247,7 @@
    "n": "Big travelling attack",
    "m": "a3097",
    "cd": "10 s",
-   "d": "Rides to 8 m, then a 128-damage lunge."
+   "d": "Rides to 8 m, then a heavy lunge."
   },
   "a3019": {
    "n": "Extended grab → drift",
@@ -261,7 +261,7 @@
   "a3046": {
    "n": "Spear spin",
    "m": "a3046",
-   "d": "Four spinning hits; his helmet is grapple-able from 0.4 s to 3.8 s."
+   "d": "Four spinning hits; his helmet is grapple-able for nearly all of it."
   },
   "a3018": {
    "n": "Grab",
@@ -270,7 +270,7 @@
    "t": [
     "peril"
    ],
-   "d": "Warning at 0.40 s, grab from 1.40 s to 3.23 s. Can’t be blocked or deflected. Drags you, then throws you for 112 damage."
+   "d": "He reaches out for you; if he catches you, he drags you along and throws you."
   },
   "a20000": {
    "n": "Wire stagger",
