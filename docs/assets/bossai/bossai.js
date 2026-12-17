@@ -202,6 +202,14 @@
     return `<button type="button" class="${cls}" data-a="${esc(item.a)}" title="${esc(title)}">${id}${esc(o.n)}${phase}${share}</button>`;
   }
 
+  // Chips at a glance go in act order: the main script's acts (A3 before A11), then its Kengeki acts, then a later
+  // phase's or a partner's (S, B, L), and interrupts (a3046) last.
+  function actOrder(key) {
+    const m = /^([SBL]?)([AK])(\d+)$/.exec(key);
+    if (!m) return "9" + key;
+    return `${" SBL".indexOf(m[1] || " ")}${m[2]}${m[3].padStart(4, "0")}`;
+  }
+
   // How many times each card is drawn in a chart, {A30: 7, ...}: at a glance counts the different moves.
   function uses(spec) {
     const count = {};
@@ -225,7 +233,8 @@
       if (x.note !== undefined) return {id, html: `<span class="ba-note" id="${id}">${x.note}</span>`};
       if (tldr) {
         const total = x.pick.reduce((sum, i) => sum + (i.w || 0), 0);
-        return {id, html: `<div class="ba-chips" id="${id}">${x.pick.map(i => chip(data, i, total)).join("")}</div>`};
+        const chips = [...x.pick].sort((p, q) => actOrder(p.a).localeCompare(actOrder(q.a))).map(i => chip(data, i, total));
+        return {id, html: `<div class="ba-chips" id="${id}">${chips.join("")}</div>`};
       }
       const total = x.pick.reduce((sum, i) => sum + (i.w || 0), 0);
       const cards = x.pick.map(i => card(data, i, total)).join("");
