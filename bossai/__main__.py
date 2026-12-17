@@ -308,8 +308,11 @@ def hit_marks(a, jp, bullet):
     x can't be deflected, n can't be blocked, g grab, b a projectile fired; ! alone for the perilous warning."""
     if bullet and "危険" in jp:
         return "!"
-    marks = {1: "r", 2: "l", 11: "f"}.get(a["justDeflectedAction"], "")
-    marks += "x" if a["disableJustGuard_vsGuardAttribute0"] else ""
+    # Hits that can't be deflected often still name a deflect result in AtkParam; it never happens, so drop it.
+    if a["disableJustGuard_vsGuardAttribute0"]:
+        marks = "x"
+    else:
+        marks = {1: "r", 2: "l", 11: "f"}.get(a["justDeflectedAction"], "")
     marks += "n" if a["disableGuard_vsGuardAttribute0"] else ""
     marks += "g" if a["throwFlag"] else ""
     return marks + ("b" if bullet else "")
