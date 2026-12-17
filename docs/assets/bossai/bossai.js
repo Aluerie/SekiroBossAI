@@ -174,6 +174,9 @@
     if (item.w) {
       meta = `<div class="ba-meta"><span class="ba-w"><i style="width:${Math.max(4, item.w / max * 100)}%"></i></span>`
         + `<b class="ba-wn" title="Weight ${item.w}: the bigger, the more often he picks it">${icon("weight")}${item.w}</b>${extra}</div>`;
+    } else if (item.p) {  // a fixed chance in percent instead of a weight
+      meta = `<div class="ba-meta"><span class="ba-w"><i style="width:${Math.max(4, item.p)}%"></i></span>`
+        + `<b class="ba-wn" title="${item.p}% chance">${item.p}%</b>${extra}</div>`;
     } else if (extra) {
       meta = `<div class="ba-meta">${extra}</div>`;
     }
@@ -184,13 +187,13 @@
   }
 
   // The at-a-glance chart's chip: name, tags and the move's share of its roll ("*" marks a move that is only
-  // sometimes in it).
+  // sometimes in it), or its fixed chance (`p`, in percent: a roll like `random <= 30` rather than a weight).
   function chip(data, item, total) {
     const o = Object.assign({}, data.acts[item.a], item);
     const t = o.t || [];
     const cls = ["ba-chip", t.includes("peril") ? "ba-peril" : "", o.mv ? "ba-mv" : "", t.includes("k") ? "ba-kk" : ""].join(" ");
     const phase = ["p2", "p3"].filter(x => t.includes(x)).map(x => tag(data, x)).join("");
-    const share = item.w && total > item.w ? `<b>${Math.round(item.w / total * 100) || "<1"}%${item.only ? "*" : ""}</b>` : "";
+    const share = item.p ? `<b>${item.p}%</b>` : item.w && total > item.w ? `<b>${Math.round(item.w / total * 100) || "<1"}%${item.only ? "*" : ""}</b>` : "";
     const kind = t.includes("peril") ? `perilous ${o.pk || ""}`.trim() : "";
     const title = [item.a, kind, item.only ? `only if ${item.only}` : "", item.also || ""].filter(Boolean).join(" · ");
     return `<button type="button" class="${cls}" data-a="${esc(item.a)}" title="${esc(title)}">${esc(o.n)}${phase}${share}</button>`;
@@ -224,7 +227,7 @@
       const max = Math.max(0, ...x.pick.map(i => i.w || 0));
       const cards = x.pick.map(i => card(data, i, max, counts)).join("");
       if (x.pick.length === 1) return {id, html: `<div id="${id}">${cards}</div>`};
-      return {id, html: `<div class="ba-grp" id="${id}"><div class="ba-gh">One of these, by weight</div><div class="ba-cards">${cards}</div></div>`};
+      return {id, html: `<div class="ba-grp" id="${id}"><div class="ba-gh">One of these, ${x.pick.some(i => i.p) ? "by chance" : "by weight"}</div><div class="ba-cards">${cards}</div></div>`};
     }
     function tree(x) {
       const me = node(x);
