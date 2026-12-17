@@ -150,7 +150,7 @@
       }).join("");
       return `<div class="ba-hrow"><span class="ba-hid">${id}</span><span class="ba-hl">${marks}${labels.join("")}</span></div>`;
     }).join("");
-    return `<div class="ba-hits" style="--ba-sec:${(100 / span).toFixed(3)}%" title="Hits over time, a tick per second">${rows}</div>`;
+    return `<div class="ba-hits" style="--ba-sec:${(100 / span).toFixed(3)}%" title="Timeline: when each hit comes out, in seconds from the start of its animation">${rows}</div>`;
   }
 
   // A chart can rename a phase tag for its boss: "tags": {"p2": "Unchained"}. The perilous tag names the attack's kind
