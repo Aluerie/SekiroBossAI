@@ -15,7 +15,7 @@ The page's main charts, packed small enough for one screen. Each move is a chip 
 
 - **Pink hexagons** are checks the AI script makes. Down the left edge, the checks run top to bottom and the first one that matches wins; the arrows to the right are its answers (yes, a distance, a side).
 - **Orange hexagons** are the same, in the *Kengeki* chart.
-- **A dashed box** is a weighted roll: the boss picks one of its cards at random, and a card with a bigger *weight* (the bar under it) comes more often.
+- **A dashed box** is a weighted roll: the boss picks one of its cards at random, and a card with a bigger *weight* (the bar and the number by the scales icon under it) comes more often.
 - **Cooldowns.** A move used recently drops to weight 1 for its cooldown: it stays in the roll, but next to weights of 100 or more it all but disappears. On a card, ⏳ marks a cooldown; <span class="c-red">🔒</span> marks a *hard* one: the move can't be picked at all until it runs out.
 
 A page usually has three charts: **picking a normal action** (each time his last action ends), **Kengeki** (right after you deflect him), and **interrupts** (branches that cut into the action he is doing).
@@ -30,7 +30,7 @@ A made-up chart with every mark a card can have. Hover the marks, the animation 
 - **Animations** come next, in the order they play: `a3024 → a3082`. Hover an animation id (or tap it) for what the game files call its hits.
 - **Range checks** after an animation, like `a3001 ≤3.3 m · front`: the move only goes on past that animation if it hit you, or if you are that close (and in front of him) as it ends. Otherwise the move stops there and he picks again.
 - **Marks:** a red border and <span class="c-red">Perilous</span> for a *perilous attack*, with its kind (thrust, sweep, grab, or something else, like lightning); <span class="c-blue">2nd bar</span> and <span class="c-green">3rd bar</span> for moves only on that health bar; a blue card and <span class="c-orange">Kengeki</span> for a counter after a deflect; ↻ for an attack that *recoils* when deflected, which is what starts Kengeki; a teal card for movement with no attack. A page lists its own extra marks under its introduction.
-- **"only if"** under the weight is a condition for the card to be in that roll at all.
+- **A funnel icon** under the weight comes before a condition for the card to be in that roll at all, like "second bar".
 - **Hit strips** under the animations, one line per animation that hits, with a tick every second: each bar is a hitbox while it is out, with the time it comes out under it. A <span class="c-gold">gold</span> bar *recoils* when deflected, and the R or L above it is the side he recoils to; a white bar can be deflected, but he only flinches; a <span class="c-red">red</span> bar can't be deflected. Icons above a bar: a <span class="c-red">crossed-out shield</span> when it can't be blocked, a hand for a grab, an arrow for a projectile. A red diamond is the *perilous* warning, its time in red. Hover a mark for the details.
 - **▶ clip** plays a short recording of the move, where one has been cut.
 - **Links:** click a card's id to link to that card; the page then opens scrolled to it.

@@ -7,6 +7,8 @@
 (() => {
   const BASE = new URL(".", document.currentScript.src).href;
   const cache = {};
+  // GitHub Pages lets a browser reuse a file for 10 minutes without asking; ask every time, so an edit shows at once.
+  const FRESH = {cache: "no-cache"};
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
   // A card's cooldown, "15 s; hard 10 s after K30": ⏳ for a soft part (the move drops to weight 1), 🔒 in red for a
   // hard one (it can't be picked).
@@ -26,6 +28,8 @@
   const ICON = {
     n: ["can't be blocked", "M1 4.27 2.28 3 20.5 21.22l-1.27 1.28L17 20.25c-1.43 1.32-3.13 2.29-5 2.75-5.16-1.26-9-6.45-9-12V6.27zM12 1l9 4v6c0 2.28-.65 4.5-1.77 6.41L5.65 3.82z"],
     g: ["grab", "M13 24c-3.26 0-6.19-2-7.4-5l-3.03-7.63a1 1 0 0 1 1.24-1.32l.79.26c.56.19 1.02.61 1.24 1.16L7.25 15H8V3.25a1.25 1.25 0 0 1 2.5 0V12h1V1.25a1.25 1.25 0 0 1 2.5 0V12h1V2.75a1.25 1.25 0 0 1 2.5 0V12h1V5.75a1.25 1.25 0 0 1 2.5 0V16c0 4.42-3.58 8-8 8"],
+    weight: ["weight", "M12 3c-1.27 0-2.4.8-2.82 2H3v2h1.95L2 14c-.47 2 1 3 3.5 3s4.06-1 3.5-3L6.05 7h3.12c.33.85.98 1.5 1.83 1.83V20H2v2h20v-2h-9V8.82c.85-.32 1.5-.97 1.82-1.82h3.13L15 14c-.47 2 1 3 3.5 3s4.06-1 3.5-3l-2.95-7H21V5h-6.17C14.4 3.8 13.27 3 12 3m0 2a1 1 0 0 1 1 1 1 1 0 0 1-1 1 1 1 0 0 1-1-1 1 1 0 0 1 1-1m-6.5 5.25L7 14H4zm13 0L20 14h-3z"],
+    only: ["only if", "M15 19.88c.04.3-.06.62-.29.83a.996.996 0 0 1-1.41 0L9.29 16.7a.99.99 0 0 1-.29-.83v-5.12L4.21 4.62a1 1 0 0 1 .17-1.4c.19-.14.4-.22.62-.22h14c.22 0 .43.08.62.22a1 1 0 0 1 .17 1.4L15 10.75zM7.04 5 11 10.06v5.52l2 2v-7.53L16.96 5z"],
     b: ["projectile fired", "m22 2-2 5-.97-.97L8 17.06V19l-3 3-1-2-2-1 3-3h1.94L17.97 4.97 17 4z"],
   };
   const icon = c => `<svg class="ba-ic ba-ic-${c}" viewBox="0 0 24 24"><path d="${ICON[c][1]}"/></svg>`;
@@ -162,13 +166,14 @@
     const cls = ["ba-card", t.includes("peril") ? "ba-peril" : "", o.mv ? "ba-mv" : "", t.includes("k") ? "ba-kk" : ""].join(" ");
     const id = /^[SBL]?[AK]\d/.test(item.a) ? `<a class="ba-id" href="#${esc(item.a)}" title="Link to this card">${esc(item.a)}</a>` : "";
     // "only if" is a condition for the move to be in the roll; "also" is any other remark (another weight, say).
-    const extra = (item.only ? `<span>only if ${esc(item.only)}</span>` : "") + (item.also ? `<span>${esc(item.also)}</span>` : "");
+    const extra = (item.only ? `<span class="ba-only" title="Only in this roll if ${esc(item.only)}">${icon("only")}${esc(item.only)}</span>` : "")
+      + (item.also ? `<span>${esc(item.also)}</span>` : "");
     const n = uses && uses[item.a];
     const repeat = n > 1 ? `<span class="ba-rep" title="This move is in ${n} places in this chart: hover the card (or tap this) to light them all up">×${n}</span>` : "";
     let meta = "";
     if (item.w) {
       meta = `<div class="ba-meta"><span class="ba-w"><i style="width:${Math.max(4, item.w / max * 100)}%"></i></span>`
-        + `<b>weight ${item.w}</b>${extra}</div>`;
+        + `<b class="ba-wn" title="Weight ${item.w}: the bigger, the more often he picks it">${icon("weight")}${item.w}</b>${extra}</div>`;
     } else if (extra) {
       meta = `<div class="ba-meta">${extra}</div>`;
     }
@@ -340,16 +345,16 @@
       const boss = el.dataset.boss;
       // The chart, plus its clips when the boss has any (cXXXX.clips.json, written by `python -m clips publish`)
       // and the game files' attack names (cXXXX.names.json, written by `python -m bossai`).
-      const optional = name => fetch(BASE + boss + name).then(r => (r.ok ? r.json() : null)).catch(() => null);
+      const optional = name => fetch(BASE + boss + name, FRESH).then(r => (r.ok ? r.json() : null)).catch(() => null);
       cache[boss] = cache[boss] || Promise.all([
-        fetch(BASE + boss + ".json").then(r => r.json()),
+        fetch(BASE + boss + ".json", FRESH).then(r => r.json()),
         optional(".clips.json"),
         optional(".names.json"),
       ]).then(([data, media, names]) => {
         // Range checks come from each model the chart's scripts belong to (a chart can borrow another's script).
         const chrs = [...new Set(Object.values(data.scripts || {}).map(s => s.split("/")[0]))];
         // Hit timings too (cXXXX.hits.json): an interrupt or a partner's card times its hits with its own model's.
-        const each = file => Promise.all(chrs.map(c => fetch(BASE + c + file).then(r => (r.ok ? r.json() : null)).catch(() => null)))
+        const each = file => Promise.all(chrs.map(c => fetch(BASE + c + file, FRESH).then(r => (r.ok ? r.json() : null)).catch(() => null)))
           .then(found => Object.fromEntries(chrs.map((c, i) => [c, found[i]])));
         return Promise.all([each(".combos.json"), each(".hits.json")])
           .then(([combos, hits]) => Object.assign(data, {media, names, combos, hits}));

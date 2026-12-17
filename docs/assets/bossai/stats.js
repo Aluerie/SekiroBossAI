@@ -89,7 +89,7 @@
     for (const el of document.querySelectorAll(".bossai-stats[data-chr]")) {
       let fights;
       try {
-        const files = await Promise.all(el.dataset.chr.split(/\s+/).map(c => fetch(BASE + c + ".stats.json").then(r => r.json())));
+        const files = await Promise.all(el.dataset.chr.split(/\s+/).map(c => fetch(BASE + c + ".stats.json", {cache: "no-cache"}).then(r => r.json())));
         fights = files.flatMap(d => d.fights);
       } catch (e) {
         el.textContent = "Could not load the stats.";

@@ -504,6 +504,9 @@ a[href*="fandom.com"] {
 .bossai .ba-hm b { font: 800 0.5rem/1 var(--md-text-font-family); color: var(--ba-gold); }
 .bossai .ba-ic { width: 12px; height: 12px; fill: var(--md-default-fg-color); }
 .bossai .ba-ic-n { fill: var(--ba-red); }
+/* The weight and "only if" under a card: an icon before the number or the condition. */
+.bossai .ba-wn, .bossai .ba-only { display: inline-flex; align-items: center; gap: 3px; cursor: help; }
+.bossai .ba-meta .ba-ic { fill: var(--ba-soft); }
 /* A hit's start time, under its bar; the perilous warning's in red. */
 .bossai .ba-ht {
   position: absolute; top: calc(100% + 1px); transform: translateX(-1px);
