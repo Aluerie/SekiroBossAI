@@ -263,8 +263,6 @@
     if (!svg || getComputedStyle(svg).display === "none") return;
     const inner = svg.parentElement;
     const R = inner.getBoundingClientRect();
-    svg.setAttribute("width", inner.scrollWidth);
-    svg.setAttribute("height", inner.scrollHeight);
     let s = "";
     for (const [f, t, l, kind] of el._edges) {
       const fa = document.getElementById(f), tb = document.getElementById(t);

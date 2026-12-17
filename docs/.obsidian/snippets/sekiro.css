@@ -407,7 +407,7 @@ a[href*="fandom.com"] {
   --ba-green: #8fcf7e;
   container: bossai / inline-size;
   position: relative;
-  overflow-x: auto;
+  overflow: auto hidden;
   margin: 1em 0 2em;
   padding: 6px 4px 10px;
   font-size: 0.75rem;
@@ -416,7 +416,7 @@ a[href*="fandom.com"] {
 .bossai * { box-sizing: border-box; min-width: 0; }
 .bossai > .ba-index { display: none; } /* the moves for the search index, until the chart is drawn */
 .bossai > .ba-inner { position: relative; }
-.bossai .ba-edges { position: absolute; left: 0; top: 0; pointer-events: none; overflow: visible; }
+.bossai .ba-edges { position: absolute; left: 0; top: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; } /* a box sized in whole pixels poked out by a fraction: a scrollbar in Firefox */
 .bossai .ba-edges path { fill: none; stroke: var(--ba-edge); stroke-width: 1.6; }
 .bossai .ba-edges marker path { fill: var(--ba-edge); stroke: none; }
 .bossai .ba-edges text {
