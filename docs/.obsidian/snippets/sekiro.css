@@ -570,6 +570,20 @@ a[href*="fandom.com"] {
 /* The act id before a chip's name, A37. */
 .bossai .ba-chip i { font-style: normal; font-weight: 800; color: var(--ba-soft); margin-right: 4px; }
 .bossai .ba-chip .ba-tag { padding: 0 4px; font-size: 0.55rem; }
+.bossai .ba-chip.ba-flash { animation: ba-flash 1.6s ease-out; }
+/* Hovering a chip lights up every chip of the same move and dims the rest. */
+.bossai.ba-lit .ba-chip { transition: opacity 0.12s; }
+.bossai.ba-lit .ba-chip:not(.ba-same) { opacity: 0.3; }
+.bossai.ba-lit .ba-chip.ba-same { outline: 2px solid var(--md-accent-fg-color); outline-offset: 1px; }
+/* After a chip's jump: back to where you were in the chart. */
+.ba-back {
+  position: fixed; right: 1.2rem; bottom: 1.2rem; z-index: 4;
+  padding: 0.4rem 0.9rem; border-radius: 999px; cursor: pointer;
+  font: inherit; font-size: 0.7rem; font-weight: 700;
+  color: var(--md-default-bg-color); background: var(--md-accent-fg-color);
+  box-shadow: 0 2px 8px rgb(0 0 0 / 30%);
+}
+.ba-back[hidden] { display: none; }
 @container bossai (max-width: 860px) {
   .bossai.ba-tldr .ba-rung { margin-bottom: 30px; }
   .bossai.ba-tldr .ba-no { margin: -24px 0 8px 70px; }

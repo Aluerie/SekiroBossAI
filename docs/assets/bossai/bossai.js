@@ -3,7 +3,8 @@
    assets/bossai/c5080.json and draws that chart. Notes written under the page's "My notes" heading,
    one ### heading per move whose text contains the move id (A37, K36, a3046), are moved into the
    matching cards. Add data-tldr for the chart at a glance: each roll as a row of chips with its share of the roll,
-   which jump to the full card when clicked. A card's id links to it: page/#A37 scrolls to that card and flashes it. */
+   which jump to the full card when clicked (a "Back to the chart" button then returns), and hovering a chip lights up
+   every chip of the same move. A card's id links to it: page/#A37 scrolls to that card and flashes it. */
 (() => {
   const BASE = new URL(".", document.currentScript.src).href;
   const cache = {};
@@ -313,10 +314,48 @@
   }
 
   // A chip in the at-a-glance chart scrolls to its move's card in the full chart, and flashes it.
-  function jump(chart, act) {
+  function jump(chip, chart, act) {
     const a = CSS.escape(act);
     const sel = `.bossai[data-chart="${CSS.escape(chart)}"]:not([data-tldr]) .ba-card[data-a="${a}"]`;
-    flash(document.querySelector(sel) || document.querySelector(`.bossai:not([data-tldr]) .ba-card[data-a="${a}"]`));
+    const target = document.querySelector(sel) || document.querySelector(`.bossai:not([data-tldr]) .ba-card[data-a="${a}"]`);
+    if (!target) return;
+    offerReturn(chip);
+    flash(target);
+  }
+
+  // After a chip's jump, a button brings you back to where you were in the chart, and flashes the chip. It goes away
+  // once used, or once you scroll back there yourself.
+  let back = null;
+  function offerReturn(chip) {
+    if (!back) {
+      back = document.createElement("button");
+      back.type = "button";
+      back.className = "ba-back";
+      back.textContent = "↑ Back to the chart";
+      back.addEventListener("click", () => {
+        window.scrollTo({top: back._y, behavior: "smooth"});
+        flash(back._chip, false);
+        hideReturn();
+      });
+      window.addEventListener("scroll", () => {
+        if (!back || back.hidden) return;
+        const away = Math.abs(window.scrollY - back._y) > window.innerHeight / 2;
+        if (away) back._left = true;
+        else if (back._left) hideReturn();
+      }, {passive: true});
+    }
+    Object.assign(back, {_y: window.scrollY, _chip: chip, _left: false, hidden: false});
+    document.body.appendChild(back);
+  }
+  function hideReturn() {
+    if (back) back.hidden = true;
+  }
+
+  // At a glance, hovering (or focusing) a chip lights up every chip of the same move and dims the rest.
+  function lightUp(el, chip) {
+    el.querySelectorAll(".ba-chip.ba-same").forEach(c => c.classList.remove("ba-same"));
+    el.classList.toggle("ba-lit", !!chip);
+    if (chip) el.querySelectorAll(`.ba-chip[data-a="${CSS.escape(chip.dataset.a)}"]`).forEach(c => c.classList.add("ba-same"));
   }
 
   // A link to a card, page/#A37: once the charts are drawn, and whenever the hash changes.
@@ -325,15 +364,16 @@
     if (key) flash(document.querySelector(`.bossai:not([data-tldr]) .ba-card[data-a="${CSS.escape(key)}"]`));
   }
 
-  function flash(target) {
+  function flash(target, scroll = true) {
     if (!target) return;
-    target.scrollIntoView({behavior: "smooth", block: "center"});
+    if (scroll) target.scrollIntoView({behavior: "smooth", block: "center"});
     target.classList.remove("ba-flash");
     void target.offsetWidth;
     target.classList.add("ba-flash");
   }
 
   async function render() {
+    hideReturn();  // from the last page, under instant navigation
     const charts = [...document.querySelectorAll(".bossai[data-boss][data-chart]")];
     if (!charts.length) return;
     const article = charts[0].closest("article") || document.body;
@@ -389,8 +429,14 @@
         const link = e.target.closest("a.ba-id");
         if (link && link.hash === location.hash) jumpToHash();  // no hashchange when the hash is already this card's
         const chipped = e.target.closest(".ba-chip");
-        if (chipped) jump(el.dataset.chart, chipped.dataset.a);
+        if (chipped) jump(chipped, el.dataset.chart, chipped.dataset.a);
       });
+      if (tldr) {
+        el.addEventListener("mouseover", e => lightUp(el, e.target.closest(".ba-chip")));
+        el.addEventListener("mouseleave", () => lightUp(el, null));
+        el.addEventListener("focusin", e => lightUp(el, e.target.closest(".ba-chip")));
+        el.addEventListener("focusout", () => lightUp(el, null));
+      }
       new ResizeObserver(() => draw(el)).observe(el.firstElementChild);
       draw(el);
     }
