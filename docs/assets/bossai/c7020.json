@@ -9,37 +9,37 @@
    "n": "Claw → arm slams",
    "m": "a3000 → a3001 → a3002 (→ a3092)",
    "cd": "20 s",
-   "d": "Right-hand claw (0.77 s), flaming arm slam (1.70 s), right-hand slam and a flaming sweep left to right (0.63 s, 1.77 s). After phase 1 a two-hit flaming slam (a3092, 0.63 s and 1.73 s) ends it. Adds 1 to the close-attack count."
+   "d": "Right-hand claw, flaming arm slam, right-hand slam and a flaming sweep left to right. After phase 1 a two-hit flaming slam (a3092) ends it. Adds 1 to the close-attack count."
   },
   "A2": {
    "n": "Headbutt → double headbutt",
    "m": "a3005 → a3006",
    "cd": "15 s",
-   "d": "A headbutt at 1.03 s, then, if it hit or you are within 5.2 m in front, two more. Adds 1 to the close-attack count."
+   "d": "A headbutt, then, if it hit or you are within 5.2 m in front, two more. Adds 1 to the close-attack count."
   },
   "A3": {
    "n": "Leaping slam",
    "m": "a3007",
    "cd": "20 s",
-   "d": "A long jump onto you, landing with a right-hand slam and a shockwave at 2.00 s."
+   "d": "A long jump onto you, landing with a right-hand slam and a shockwave."
   },
   "A5": {
    "n": "Flaming sweep → stomp → upswing",
    "m": "a3010 → a3011",
    "cd": "20 s",
-   "d": "Flaming sweep (0.83 s), right-arm sweep (2.07 s), stomp (2.93 s), then, if you are within 8.2 m in front, a flaming upswing (0.63 s). Within 3 m at 3.63 s he stops after the stomp."
+   "d": "Flaming sweep, right-arm sweep, stomp, then, if you are within 8.2 m in front, a flaming upswing. If you are within 3 m after the stomp, he stops there."
   },
   "A6": {
    "n": "Shove → flaming sweep",
    "m": "a3015 → a3016",
    "cd": "20 s",
-   "d": "A right-hand shove (0.93 s), then, if you are within 7.3 m in front, a flaming sweep right to left (1.90 s)."
+   "d": "A right-hand shove, then, if you are within 7.3 m in front, a flaming sweep right to left."
   },
   "A8": {
    "n": "Stomp",
    "m": "a3019",
    "cd": "25 s",
-   "d": "A single right-foot stomp at 1.40 s. Adds 1 to the close-attack count."
+   "d": "A single right-foot stomp. Adds 1 to the close-attack count."
   },
   "A9": {
    "n": "Lunging grab",
@@ -48,7 +48,7 @@
    "t": [
     "p2"
    ],
-   "d": "Lunges and grabs at 0.80 s."
+   "d": "Lunges and grabs."
   },
   "A10": {
    "n": "Cut-through sweep",
@@ -58,13 +58,13 @@
    "t": [
     "peril"
    ],
-   "d": "A perilous low sweep that carries him through and past you (1.30 s to 2.23 s). Sets the close-attack count to 1 and starts the 15 s lock. At 3.00 s it can chain into a follow-up (see the interrupts)."
+   "d": "A perilous low sweep that carries him through and past you. Sets the close-attack count to 1 and starts the 15 s lock. At its end it can chain into a follow-up (see the interrupts)."
   },
   "A11": {
    "n": "Flaming sweeps ×3",
    "m": "a3032 → a3033 → a3034",
    "cd": "20 s",
-   "d": "Two wide flaming sweeps (1.20 s, 0.43 s) and a slam (1.40 s). On the first two phases he stops after the first sweep if you are within 6 m at 1.87 s, and after the second if you are within 10 m at 1.17 s; in phase 3 he goes into the cut-through sweep there instead, once the lock is over."
+   "d": "Two wide flaming sweeps and a slam. On the first two phases he stops after the first sweep if you are within 6 m, and after the second if you are within 10 m; in phase 3 he goes into the cut-through sweep there instead, once the lock is over."
   },
   "A12": {
    "n": "Fire ring",
@@ -75,25 +75,25 @@
     "peril",
     "p3"
    ],
-   "d": "Steps back first when you are within 3 m and there is 8 m of room. A perilous attack: three laps of flame around him (1.97 s, 3.07 s, 4.47 s) that leave burning ground, then a wall of fire (5.67 s). Starts a 20 s window in which he favours the lunging grab and the leaping slam from afar, and the cut-through sweep chains into the flaming one."
+   "d": "Steps back first when you are within 3 m and there is 8 m of room. A perilous attack: three laps of flame around him that leave burning ground, then a wall of fire. Starts a 20 s window in which he favours the lunging grab and the leaping slam from afar, and the cut-through sweep chains into the flaming one."
   },
   "A13": {
    "n": "Flaming slam",
    "m": "a3037",
    "cd": "15 s",
-   "d": "A forward flaming arm slam at 1.70 s."
+   "d": "A forward flaming arm slam."
   },
   "A17": {
    "n": "Jump → shockwaves",
    "m": "a3047",
    "cd": "15 s",
-   "d": "A big jump (1.67 s to 3.43 s), a landing shockwave at 3.40 s and a wider one at 4.53 s. Starts the 15 s lock."
+   "d": "A big jump, a landing shockwave and a wider one. Starts the 15 s lock."
   },
   "A19": {
    "n": "Foot stomps",
    "m": "a3046",
    "cd": "30 s",
-   "d": "Left foot (0.80 s), right foot (1.80 s). Weighted only while you are by his feet. Adds 2 to the close-attack count."
+   "d": "Left foot, right foot. Weighted only while you are by his feet. Adds 2 to the close-attack count."
   },
   "A21": {
    "n": "Turn",
@@ -146,24 +146,24 @@
    "t": [
     "p2"
    ],
-   "d": "After the first deathblow: he takes no damage for 10 s, his HP refills, and an explosion goes off around him at 5.73 s. From here he uses his phase 2 moves."
+   "d": "After the first deathblow: he takes no damage for 10 s, his HP refills, and an explosion goes off around him. From here he uses his phase 2 moves."
   },
   "A32": {
    "n": "Pre-fight pose",
    "m": "a20010",
-   "d": "Before the fight (the map event's command 20): a 1.5 s animation toward a point the event sets, or a wait while it's still playing."
+   "d": "Before the fight (the map event's command 20): a short animation toward a point the event sets, or a wait while it's still playing."
   },
   "A34": {
    "n": "Upswing → slam → fire breath",
    "m": "a3048",
    "cd": "20 s",
-   "d": "A flaming upswing (0.77 s) and a slam (1.93 s), then a breath of fire at 2.13 s."
+   "d": "A flaming upswing and a slam, then a breath of fire."
   },
   "A35": {
    "n": "Fireball",
    "m": "a3049",
    "cd": "15 s",
-   "d": "Backs off to 23 m if you are within 21 m, then throws a fireball at 0.97 s. From 10 to 18 m a second one follows (a3039), and in phase 3, from 5 to 14 m, a three-hit shove (a3052)."
+   "d": "Backs off to 23 m if you are within 21 m, then throws a fireball. From 10 to 18 m a second one follows (a3039), and in phase 3, from 5 to 14 m, a three-hit shove (a3052)."
   },
   "A36": {
    "n": "Jump → explosion",
@@ -172,13 +172,13 @@
    "t": [
     "p3"
    ],
-   "d": "A big jump (1.67 s to 3.43 s), an explosion around him on landing (3.47 s) and a wide shockwave (4.50 s). Sets the close-attack count to 1 and starts the 15 s lock."
+   "d": "A big jump, an explosion around him on landing and a wide shockwave. Sets the close-attack count to 1 and starts the 15 s lock."
   },
   "A37": {
    "n": "Fire orbs",
    "m": "a3042",
    "cd": "30 s",
-   "d": "Walks to 35 m first if you are 40 m or more away, or steps back within 15 m. Then sends out fire orbs (from 0.17 s to 6.17 s)."
+   "d": "Walks to 35 m first if you are 40 m or more away, or steps back within 15 m. Then sends out fire orbs."
   },
   "A40": {
    "n": "Stomp",
@@ -207,17 +207,17 @@
   "A45": {
    "n": "Opener: three swipes",
    "m": "a3056",
-   "d": "Steps back first if you are within 5 m and there is 15 m of room. Three swipes (0.43 s, 0.87 s, 2.43 s) with a flaming sweep on the last."
+   "d": "Steps back first if you are within 5 m and there is 15 m of room. Three swipes with a flaming sweep on the last."
   },
   "a3011": {
    "n": "Flaming upswing",
    "m": "a3011",
-   "d": "A flaming upswing at 0.63 s."
+   "d": "A flaming upswing."
   },
   "a3019": {
    "n": "Stomp",
    "m": "a3019",
-   "d": "A right-foot stomp at 1.40 s."
+   "d": "A right-foot stomp."
   },
   "a3025": {
    "n": "Cut-through sweep",
@@ -226,7 +226,7 @@
    "t": [
     "peril"
    ],
-   "d": "A perilous low sweep that carries him past you (1.30 s). Starts the 15 s lock."
+   "d": "A perilous low sweep that carries him past you. Starts the 15 s lock."
   },
   "a3026": {
    "n": "Flaming cut-through sweep",
@@ -235,12 +235,12 @@
    "t": [
     "peril"
    ],
-   "d": "The flaming version of the cut-through sweep, at 1.03 s."
+   "d": "The flaming version of the cut-through sweep."
   },
   "a3039": {
    "n": "Second fireball",
    "m": "a3039",
-   "d": "Another fireball, at 0.13 s."
+   "d": "Another fireball, straight away."
   },
   "a3048": {
    "n": "Upswing → slam → fire breath",
@@ -250,12 +250,12 @@
   "a3049": {
    "n": "Fireball",
    "m": "a3049",
-   "d": "A fireball at 0.97 s."
+   "d": "A fireball."
   },
   "a3052": {
    "n": "Three-hit shove",
    "m": "a3052",
-   "d": "Three right-hand shoves (0.53 s, 1.40 s, 2.40 s)."
+   "d": "Three right-hand shoves."
   },
   "a5201": {
    "n": "Backstep",
@@ -1642,7 +1642,7 @@
          "pick": [
           {
            "a": "a3011",
-           "d": "Swaps the rest of the combo for a flaming upswing at 0.63 s."
+           "d": "Swaps the rest of the combo for a flaming upswing."
           }
          ]
         }

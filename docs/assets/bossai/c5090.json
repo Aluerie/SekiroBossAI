@@ -14,13 +14,13 @@
     "peril",
     "p2"
    ],
-   "d": "Backsteps if there is room, then seven needle and kick hits (0.83 s to 3.67 s) and a perilous low sweep at 4.97 s (warning at 4.07 s, 96 damage, can't be blocked or deflected). In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "Backsteps if there is room, then seven needle and kick hits and a perilous low sweep. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A2": {
    "n": "Somersault onto the wires → needles",
    "m": "a3022 → a3025 / a3026 / a3027 → a3200",
    "cd": "10 s",
-   "d": "Runs in, a somersault kick at 0.87 s that carries her up onto the wires, a move along them, then a spread of needles at 0.77 s into a3200."
+   "d": "Runs in, a somersault kick that carries her up onto the wires, a move along them, then a spread of needles (a3200)."
   },
   "A3": {
    "n": "Combo A",
@@ -29,7 +29,7 @@
    "t": [
     "rc"
    ],
-   "d": "A slash (0.77 s), two roundhouse kicks (0.37 s, 0.70 s), a rising slash (0.73 s), then a lunging slash off the wire (0.93 s into a3003, 64 damage). The second kick and the lunge recoil. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "A slash, two roundhouse kicks, a rising slash, then a lunging slash off the wire (a3003). In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A4": {
    "n": "Combo B",
@@ -38,7 +38,7 @@
    "t": [
     "rc"
    ],
-   "d": "Runs in to 3 m: a sweep (1.17 s), a slash (0.23 s), a heel drop (0.67 s, 80 damage) and a strong slash (1.60 s, 80 damage). The heel drop and the last slash recoil. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "Runs in to 3 m: a sweep, a slash, a heel drop and a strong slash. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A5": {
    "n": "Onto the wires → dive → spin kick",
@@ -47,12 +47,12 @@
    "t": [
     "rc"
    ],
-   "d": "Leaps up onto the wires, dives down at you, then a sweep (0.30 s) and a charged spin kick (0.23 s into a3012, 80 damage) that recoils. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "Leaps up onto the wires, dives down at you, then a sweep and a charged spin kick (a3012). In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A6": {
    "n": "Backstep needle throw",
    "m": "a3017",
-   "d": "Hops back throwing needles at 0.53 s. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "Hops back throwing needles. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A7": {
    "n": "Illusion",
@@ -61,7 +61,7 @@
    "t": [
     "p2"
    ],
-   "d": "Casts her illusion at 0.60 s. A map event then brings out eight phantoms, and brings each back 4 to 5 s after you kill it, for as long as the illusion lasts."
+   "d": "Casts her illusion. A map event then brings out eight phantoms, and brings each back 4 to 5 s after you kill it, for as long as the illusion lasts."
   },
   "A8": {
    "n": "Butterfly change",
@@ -70,7 +70,7 @@
    "t": [
     "p2"
    ],
-   "d": "Ends the illusion: at 1.27 s (0.93 s from the wires, a3020, then she jumps off with a3210) her phantoms turn into butterflies that fly at you (a bullet that lives 12 s)."
+   "d": "Ends the illusion: her phantoms turn into butterflies that fly at you (a bullet that lives 12 s). From the wires she uses a3020, then jumps off with a3210."
   },
   "A9": {
    "n": "Perilous low slash → somersault",
@@ -80,7 +80,7 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to 7 m, then a perilous slash low through you: warning at 0.00 s, hit at 0.93 s, 192 damage, can't be blocked or deflected. Then, half the time, a somersault up onto the wires (0.40 s) and needles from there; otherwise a plain somersault kick (0.47 s)."
+   "d": "Runs to 7 m, then a perilous slash low through you. Then, half the time, a somersault up onto the wires and needles from there; otherwise a plain somersault kick."
   },
   "A10": {
    "n": "Combo C",
@@ -89,7 +89,7 @@
    "t": [
     "rc"
    ],
-   "d": "Two roundhouse kicks (0.77 s, 1.10 s), two sweeps (0.40 s, 0.77 s), then two needle throws as she leaps onto the wires (0.83 s, 1.27 s). The second kick and the second sweep recoil. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "Two roundhouse kicks, two sweeps, then two needle throws as she leaps onto the wires. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A11": {
    "n": "Backstep → illusion",
@@ -103,7 +103,7 @@
    "n": "Spread needles",
    "m": "a3016",
    "cd": "10 s",
-   "d": "Throws a spread of needles at 1.00 s and 1.07 s. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "Throws a spread of needles. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A14": {
    "n": "Backstep → butterfly change",
@@ -127,7 +127,7 @@
    "t": [
     "peril"
    ],
-   "d": "Leaps up onto the wires, then drops onto you: warning at 0.00 s, grab from 0.97 s to 1.70 s, then a throw for 208 damage. Not while you dash, nor within 0.8 s of her taking damage."
+   "d": "Leaps up onto the wires, then drops onto you in a perilous grab; if it catches you, she throws you. Not while you dash, nor within 0.8 s of her taking damage."
   },
   "A18": {
    "n": "Needle → lunging slash",
@@ -136,7 +136,7 @@
    "t": [
     "rc"
    ],
-   "d": "Throws a needle (0.53 s), then lunges with a slash (1.40 s, 96 damage) that recoils."
+   "d": "Throws a needle, then lunges with a slash."
   },
   "A19": {
    "n": "Zigzag wire leaps",
@@ -145,7 +145,7 @@
    "t": [
     "rc"
    ],
-   "d": "Zigzags forward along the wires throwing four needles (1.60 s to 2.10 s), then two hits at 2.97 s and 3.30 s (112 damage); the last recoils. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "Zigzags forward along the wires throwing four needles, then two hits. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A20": {
    "n": "Approach",
@@ -194,7 +194,7 @@
    "n": "Along the wires",
    "m": "a3034 / a3035, then a3026 / a3027",
    "mv": 1,
-   "d": "Moves along the wires: a long move (a3034 or a3035, 5.3 s) the first time, a short one the next. If you come within 8 m meanwhile, she dives at you (interrupts)."
+   "d": "Moves along the wires: a long move (a3034 or a3035) the first time, a short one the next. If you come within 8 m meanwhile, she dives at you (interrupts)."
   },
   "A32": {
    "n": "Onto the wires",
@@ -210,7 +210,7 @@
    "t": [
     "rc"
    ],
-   "d": "Hooks a foot over the wire and stomps down at 2.10 s, 96 damage; recoils."
+   "d": "Hooks a foot over the wire and stomps down."
   },
   "A38": {
    "n": "Drop from the Buddha",
@@ -237,7 +237,7 @@
    "n": "Needles from the wires",
    "m": "a3200",
    "cd": "20 s; also 5 s after a3030",
-   "d": "From the wires, throws a spread of needles (0.77 s) as she comes down. For 10 s after, A3, A4, A18 and A37 join her rolls."
+   "d": "From the wires, throws a spread of needles as she comes down. For 10 s after, A3, A4, A18 and A37 join her rolls."
   },
   "A45": {
    "n": "Roundhouse kick",
@@ -245,7 +245,7 @@
    "t": [
     "rc"
    ],
-   "d": "A roundhouse kick at 0.57 s, 80 damage; recoils."
+   "d": "A roundhouse kick."
   },
   "K1": {
    "n": "Backstep needle throw",
@@ -254,7 +254,7 @@
    "t": [
     "k"
    ],
-   "d": "Hops back throwing needles at 0.53 s."
+   "d": "Hops back throwing needles."
   },
   "K2": {
    "n": "Roundhouse kick",
@@ -263,7 +263,7 @@
     "k",
     "rc"
    ],
-   "d": "A roundhouse kick at 0.57 s, 80 damage. Adds 3 to her special-recoil count."
+   "d": "A roundhouse kick. Adds 3 to her special-recoil count."
   },
   "K3": {
    "n": "Spinning back kick",
@@ -272,7 +272,7 @@
     "k",
     "rc"
    ],
-   "d": "A spinning back kick at 0.57 s, 80 damage. Adds 3 to her special-recoil count."
+   "d": "A spinning back kick. Adds 3 to her special-recoil count."
   },
   "K4": {
    "n": "Perilous low slash",
@@ -283,7 +283,7 @@
     "k",
     "peril"
    ],
-   "d": "Kicks off and slashes low through you: warning at 0.00 s, hit at 0.93 s, 192 damage, can't be blocked or deflected."
+   "d": "Kicks off and slashes low through you (perilous)."
   },
   "K5": {
    "n": "Three-hit combo",
@@ -293,7 +293,7 @@
     "k",
     "rc"
    ],
-   "d": "Hits at 0.77 s, 1.17 s and 1.57 s; the last (96 damage) recoils."
+   "d": "Three hits."
   },
   "K6": {
    "n": "Onto the wires → needle lunge",
@@ -302,7 +302,7 @@
    "t": [
     "k"
    ],
-   "d": "Jumps up onto the wires, leaps back, then a needle and a lunging slash (1.40 s into a3033)."
+   "d": "Jumps up onto the wires, leaps back, then a needle and a lunging slash (a3033)."
   },
   "K9": {
    "n": "Backstep → wire stomp",
@@ -312,7 +312,7 @@
     "k",
     "rc"
    ],
-   "d": "Steps back, then the wire stomp (2.10 s, 96 damage)."
+   "d": "Steps back, then the wire stomp."
   },
   "K10": {
    "n": "Back kick → combo B",
@@ -322,7 +322,7 @@
     "k",
     "rc"
    ],
-   "d": "A spinning back kick (0.57 s), then the end of combo B: a slash, the heel drop and the strong slash."
+   "d": "A spinning back kick, then the end of combo B: a slash, the heel drop and the strong slash."
   },
   "a3240": {
    "n": "Wire drop throw",
@@ -331,12 +331,12 @@
    "t": [
     "peril"
    ],
-   "d": "Drops onto you from the wires: warning at 0.00 s, grab from 0.97 s to 1.70 s, 208 damage."
+   "d": "Drops onto you from the wires in a perilous grab."
   },
   "a3200": {
    "n": "Needles from the wires",
    "m": "a3200",
-   "d": "A spread of needles at 0.77 s as she comes down."
+   "d": "A spread of needles as she comes down."
   },
   "a3230": {
    "n": "Dive",
@@ -364,7 +364,7 @@
   "a3022": {
    "n": "Somersault onto the wires",
    "m": "a3022",
-   "d": "A somersault kick at 0.87 s that carries her up onto the wires."
+   "d": "A somersault kick that carries her up onto the wires."
   },
   "a3008": {
    "n": "Combo C",
@@ -380,7 +380,7 @@
    "t": [
     "rc"
    ],
-   "d": "Zigzags forward along the wires throwing needles, then two hits at 2.97 s and 3.30 s."
+   "d": "Zigzags forward along the wires throwing needles, then two hits."
   },
   "a5201": {
    "n": "Backstep",
@@ -690,7 +690,7 @@
          {
           "a": "A5",
           "m": "a3011 → a3012",
-          "d": "Straight into the sweep (0.30 s) and the charged spin kick (0.23 s into a3012, 80 damage)."
+          "d": "Straight into the sweep and the charged spin kick (a3012)."
          }
         ]
        }
@@ -1098,7 +1098,7 @@
            "pick": [
             {
              "a": "K4",
-             "d": "Kicks off and slashes low through you: warning at 0.00 s, hit at 0.93 s, 192 damage. The count goes back to 0."
+             "d": "Kicks off and slashes low through you (perilous). The count goes back to 0."
             }
            ]
           }

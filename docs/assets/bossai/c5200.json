@@ -9,25 +9,25 @@
    "n": "Slam → low sweeps ×2",
    "m": "a3000 → a3029 → a3029",
    "cd": "15 s",
-   "d": "A slam with a vertical sword wave (1.77 s), then twice a low sweep left and right (1.87 s) with a vertical sword wave."
+   "d": "A slam with a vertical sword wave, then twice a low sweep left and right with a vertical sword wave."
   },
   "A5": {
    "n": "Gale",
    "m": "a3006",
    "cd": "40 s",
-   "d": "A strong wind at 3.00 s that blows you back."
+   "d": "A strong wind that blows you back."
   },
   "A6": {
    "n": "Crush → shove",
    "m": "a3007 → a3008",
    "cd": "30 s",
-   "d": "Crushes down (0.83 s), then shoves you away (1.13 s)."
+   "d": "Crushes down, then shoves you away."
   },
   "A8": {
    "n": "Figure-eight slashes",
    "m": "a3035",
    "cd": "30 s",
-   "d": "Two slashes (2.40 s, 3.47 s), each with a diagonal sword wave."
+   "d": "Two slashes, each with a diagonal sword wave."
   },
   "A9": {
    "n": "Low sweep → low sweeps",
@@ -37,34 +37,34 @@
    "t": [
     "peril"
    ],
-   "d": "A perilous low sweep with a horizontal sword wave (2.90 s), then a low sweep left and right (1.73 s)."
+   "d": "A perilous low sweep with a horizontal sword wave, then a low sweep left and right."
   },
   "A11": {
    "n": "Rising diagonal slash",
    "m": "a3014 (→ a3025)",
    "cd": "30 s",
-   "d": "A rising diagonal slash with a sword wave (2.13 s); in the main phase it goes on into a slam and a bite (0.53 s)."
+   "d": "A rising diagonal slash with a sword wave; in the main phase it goes on into a slam and a bite."
   },
   "A12": {
    "n": "Diagonal slash",
    "m": "a3013 (→ a3024)",
-   "d": "A diagonal slash with a sword wave (2.03 s); in the main phase it goes on into a slam and a bite (1.20 s)."
+   "d": "A diagonal slash with a sword wave; in the main phase it goes on into a slam and a bite."
   },
   "A13": {
    "n": "Low sweep → low sweeps",
    "m": "a3011 → a3012",
-   "d": "A low sweep (2.90 s), then a low sweep left and right (1.73 s)."
+   "d": "A low sweep, then a low sweep left and right."
   },
   "A14": {
    "n": "Rushing bites",
    "m": "a3003",
    "cd": "15 s",
-   "d": "Rushes forward biting (0.43 s to 4.20 s), with lightning around you from 3.73 s."
+   "d": "Rushes forward biting, with lightning around you near the end."
   },
   "A18": {
    "n": "Storm → rising wind",
    "m": "a3038 ×3 → a3039",
-   "d": "Holds the storm three times (3.5 s each), then a rising wind (2.00 s) and, at 2.23 s, a wide attack from a map event, unless you are in a Storm Jump."
+   "d": "Holds the storm three times, then a rising wind and a wide attack from a map event, unless you are in a Storm Jump."
   },
   "A26": {
    "n": "Wait",
@@ -76,13 +76,13 @@
    "n": "Low sweeps → slam",
    "m": "a3011 → a3012 → a3027",
    "cd": "30 s",
-   "d": "A low sweep (2.90 s), a low sweep left and right (1.73 s), then a slam with a vertical sword wave (1.77 s)."
+   "d": "A low sweep, a low sweep left and right, then a slam with a vertical sword wave."
   },
   "A40": {
    "n": "Slam ×4",
    "m": "a3040 → a3049 ×3",
    "cd": "10 s",
-   "d": "Four slams, each with a vertical sword wave (2.00 s, then 0.93 s each)."
+   "d": "Four slams, each with a vertical sword wave."
   },
   "A41": {
    "n": "Low sweep → low sweeps",
@@ -92,19 +92,19 @@
    "t": [
     "peril"
    ],
-   "d": "A perilous low sweep with a horizontal sword wave (1.57 s), then a low sweep left and right (1.33 s)."
+   "d": "A perilous low sweep with a horizontal sword wave, then a low sweep left and right."
   },
   "A43": {
    "n": "Diagonal slash",
    "m": "a3044",
    "cd": "10 s",
-   "d": "A diagonal slash with a sword wave at 1.20 s."
+   "d": "A diagonal slash with a sword wave."
   },
   "A44": {
    "n": "Rising diagonal slash",
    "m": "a3045",
    "cd": "10 s",
-   "d": "A rising diagonal slash with a sword wave at 1.30 s."
+   "d": "A rising diagonal slash with a sword wave."
   },
   "A47": {
    "n": "Double strike → four strikes → storm",
@@ -113,27 +113,27 @@
    "t": [
     "peril"
    ],
-   "d": "A perilous double strike (3.57 s, 4.73 s), four strikes with sword waves (1.27 s to 4.27 s), then he holds the storm (a3034, from 1.90 s), which makes his next pick A18."
+   "d": "A perilous double strike, four strikes with sword waves, then he holds the storm (a3034), which makes his next pick A18."
   },
   "a3017": {
    "n": "Right sweep → neck attack",
    "m": "a3017",
-   "d": "A right sweep into a neck attack (0.83 s)."
+   "d": "A right sweep into a neck attack."
   },
   "a3018": {
    "n": "Left sweep → neck attack",
    "m": "a3018",
-   "d": "A left sweep into a neck attack (0.30 s)."
+   "d": "A left sweep into a neck attack."
   },
   "a3032": {
    "n": "Neck attack",
    "m": "a3032",
-   "d": "Turns the camera to the top of your Storm Jump; a left sweep into a neck attack at 5.23 s."
+   "d": "Turns the camera to the top of your Storm Jump; a left sweep into a neck attack."
   },
   "a3039": {
    "n": "Rising wind",
    "m": "a3039",
-   "d": "A rising wind at 2.00 s; the wide attack at 2.23 s is skipped while you are in a Storm Jump."
+   "d": "A rising wind; the wide attack is skipped while you are in a Storm Jump."
   }
  },
  "charts": {

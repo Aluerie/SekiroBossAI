@@ -73,7 +73,7 @@ Weights and cooldowns are the script's raw numbers. Defined but unreachable acts
 ## 🗺️ Map events: outside the AI script
 
 - **Entrances.** The Illusion waits until you are within 20 m, then comes in (`a20005`). The True Monk waits until you enter the arena, then opens with a blow-away swing (`a20006`).
-- **Water hide and decoys.** While she is hidden she is invisible, unless you stand in area 2502854, and 1.2 s after she goes under she is moved to a set point. Three decoys (a model of their own, c5005) come up at random points around you, chosen by where you stand; each gets a command that makes it attack once: a rising slash, a slash, then the spinning jump slash. They keep coming in waves while she is hidden.
+- **Water hide and decoys.** While she is hidden she is invisible, unless you stand in area 2502854, and shortly after she goes under she is moved to a set point. Three decoys (a model of their own, c5005) come up at random points around you, chosen by where you stand; each gets a command that makes it attack once: a rising slash, a slash, then the spinning jump slash. They keep coming in waves while she is hidden.
 - **Phase 3.** When the final phase starts, an event plays `a20010` (she takes no damage and no posture damage while it runs).
 - **The end.** When her bars run out, the final deathblow is an event; during it, another Corrupted Monk without AI (entity 2500852) is placed on her and plays its own animation (`a20000`).
 

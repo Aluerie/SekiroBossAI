@@ -9,13 +9,13 @@
    "n": "Jump slash",
    "m": "a3000",
    "cd": "8 s",
-   "d": "Closes to about 12 m, then leaps in with a slash at 1.97 s, 144 damage."
+   "d": "Closes to about 12 m, then leaps in with a slash."
   },
   "A2": {
    "n": "Rushing rising slash",
    "m": "a3001",
    "cd": "8 s",
-   "d": "From far away (she closes to about 18 m first), rushes in with a rising slash at 3.30 s. If you come within 5 m during the rush, she cuts it short with a quicker rising slash into a slam (interrupts)."
+   "d": "From far away (she closes to about 18 m first), rushes in with a rising slash. If you come within 5 m during the rush, she cuts it short with a quicker rising slash into a slam (interrupts)."
   },
   "A3": {
    "n": "Three-hit combo",
@@ -26,7 +26,7 @@
     "peril",
     "rc"
    ],
-   "d": "Two slashes (1.20 s, then 0.70 s into a3004), then a random ending. Before phase 3, half the time a slash that recoils (a3006, 0.97 s), half the time a perilous sweep (a3005: warning 0.07 s, hit 0.90 s, can't be blocked or deflected). In phase 3, a quarter each: a3007 (a perilous second hit, 0.63 s) into a3008; a3004 into the centipede spray (a3040); a3007 into a3040; a3004 into a3005."
+   "d": "Two slashes (the second in a3004), then a random ending. Before phase 3, half the time a slash (a3006), half the time a perilous sweep (a3005). In phase 3, a quarter each: a3007 (a perilous second hit) into a3008; a3004 into the centipede spray (a3040); a3007 into a3040; a3004 into a3005."
   },
   "A4": {
    "n": "Slam",
@@ -35,7 +35,7 @@
    "t": [
     "p3"
    ],
-   "d": "Closes to about 5 m, then slams the naginata down at 0.93 s."
+   "d": "Closes to about 5 m, then slams the naginata down."
   },
   "A5": {
    "n": "Perilous low sweep → rising slash",
@@ -46,7 +46,7 @@
     "peril",
     "rc"
    ],
-   "d": "A perilous sweep at your feet (warning 0.53 s, hit 1.37 s, 112 damage, can't be blocked or deflected), then a rising slash at 1.10 s that recoils."
+   "d": "A perilous sweep at your feet, then a rising slash."
   },
   "A6": {
    "n": "Close rising slash",
@@ -55,7 +55,7 @@
    "t": [
     "rc"
    ],
-   "d": "Up close, a rising slash at 1.17 s; recoils."
+   "d": "Up close, a rising slash."
   },
   "A7": {
    "n": "Downward slash → perilous sweep",
@@ -65,7 +65,7 @@
    "t": [
     "peril"
    ],
-   "d": "A downward slash at 0.77 s, then a perilous sweep (warning 0.20 s, hit 1.10 s, can't be blocked or deflected)."
+   "d": "A downward slash, then a perilous sweep."
   },
   "A8": {
    "n": "Perilous thrust",
@@ -75,12 +75,12 @@
    "t": [
     "peril"
    ],
-   "d": "Closes to about 5 m, then a fast thrust: warning at 0.00 s, hit at 0.97 s, 112 damage. A thrust: it can't be blocked but can be deflected, and it carries the Mikiri dummy hit."
+   "d": "Closes to about 5 m, then a fast perilous thrust. It carries the Mikiri dummy hit."
   },
   "A11": {
    "n": "Upward thrust",
    "m": "a3018",
-   "d": "Closes to about 6 m, then thrusts upward at 0.73 s."
+   "d": "Closes to about 6 m, then thrusts upward."
   },
   "A13": {
    "n": "Mid-range rising slash",
@@ -89,13 +89,13 @@
    "t": [
     "rc"
    ],
-   "d": "A rising slash from a few metres away at 1.13 s; recoils."
+   "d": "A rising slash from a few metres away."
   },
   "A14": {
    "n": "Spinning jump slash",
    "m": "a3023 / a3038",
    "cd": "8 s (after either)",
-   "d": "Closes to about 10 m, then a spinning jump slash at 1.33 s (160 damage). In phase 3, the strengthened version (a3038) at 1.37 s."
+   "d": "Closes to about 10 m, then a spinning jump slash. In phase 3, the strengthened version (a3038)."
   },
   "A16": {
    "n": "Water hide",
@@ -103,27 +103,27 @@
    "t": [
     "p2"
    ],
-   "d": "Steps back first if you are within 5 m and there is floor behind her. She sinks (a3032); at 1.73 s she is hidden and a map event moves her to a set point 1.2 s later. While she waits (a3033), three decoys come up around you (about 2 s, 3 s and 4.5 s after she goes under), each attacks once, and they come again in waves for as long as she is hidden. She comes back up (a3034) at the third decoy's first swing after 20 s (any of its swings while you stand in area 2502854), or when her ten a3033 loops run out. Her next one is 70 s later (timer 0)."
+   "d": "Steps back first if you are within 5 m and there is floor behind her. She sinks (a3032); once she is hidden, a map event moves her to a set point. While she waits (a3033), three decoys come up around you one after another, each attacks once, and they come again in waves for as long as she is hidden. She comes back up (a3034) at the third decoy's first swing after 20 s (any of its swings while you stand in area 2502854), or when her ten a3033 loops run out. Her next one is 70 s later (timer 0)."
   },
   "A17": {
    "n": "Vertical jump slash",
    "m": "a3024",
-   "d": "Jumps straight up and slashes down at 1.13 s."
+   "d": "Jumps straight up and slashes down."
   },
   "A18": {
    "n": "Jumping spin slash",
    "m": "a3025",
-   "d": "Jumps and spins with a horizontal slash, hitting from 1.40 s to 2.20 s."
+   "d": "Jumps and spins with a horizontal slash."
   },
   "A19": {
    "n": "Anti-air spinning jump slash",
    "m": "a3026",
-   "d": "Closes to about 11 m, then a spinning jump slash aimed up at 1.17 s."
+   "d": "Closes to about 11 m, then a spinning jump slash aimed up."
   },
   "A20": {
    "n": "Rising dragon slash",
    "m": "a3027",
-   "d": "Closes to about 10 m, then a leaping rising slash, hitting from 0.80 s to 1.33 s."
+   "d": "Closes to about 10 m, then a leaping rising slash."
   },
   "A21": {
    "n": "Leaping back sweep",
@@ -131,12 +131,12 @@
    "t": [
     "rc"
    ],
-   "d": "Two sweeps as she leaps back, at 0.73 s and 1.30 s; the second recoils."
+   "d": "Two sweeps as she leaps back."
   },
   "A22": {
    "n": "Spinning slashes",
    "m": "a3035 → a3036 ×2 → a3037",
-   "d": "Closes to about 5 m, then spins: hits at 1.67 s, 2.33 s and 2.90 s, two more spins (0.53 s into each a3036) and a last slash (0.47 s into a3037, 128 damage). Her next one is 50 s later (timer 2)."
+   "d": "Closes to about 5 m, then spins: three hits, two more spins (a3036) and a last, heavy slash (a3037). Her next one is 50 s later (timer 2)."
   },
   "A24": {
    "n": "Running low sweep",
@@ -147,7 +147,7 @@
     "p3",
     "peril"
    ],
-   "d": "Runs in and sweeps low: warning 0.27 s, hit 1.17 s, 144 damage, can't be blocked or deflected."
+   "d": "Runs in and sweeps low (perilous)."
   },
   "A26": {
    "n": "Centipede spray",
@@ -158,7 +158,7 @@
     "p3",
     "peril"
    ],
-   "d": "Warning at 0.00 s, then three bursts of centipedes from 0.83 s to 1.47 s (16 damage each, can't be blocked or deflected)."
+   "d": "Perilous: three bursts of centipedes."
   },
   "A27": {
    "n": "Opener",
@@ -211,7 +211,7 @@
     "k",
     "rc"
    ],
-   "d": "A sweep at 0.53 s; recoils."
+   "d": "A sweep."
   },
   "K2": {
    "n": "Left sweep",
@@ -220,7 +220,7 @@
     "k",
     "rc"
    ],
-   "d": "A sweep at 0.50 s; recoils."
+   "d": "A sweep."
   },
   "K5": {
    "n": "Left sweep",
@@ -229,7 +229,7 @@
     "k",
     "rc"
    ],
-   "d": "A sweep at 0.53 s; recoils."
+   "d": "A sweep."
   },
   "K6": {
    "n": "Right sweep",
@@ -238,7 +238,7 @@
     "k",
     "rc"
    ],
-   "d": "A sweep at 0.57 s; recoils."
+   "d": "A sweep."
   },
   "K9": {
    "n": "Right sweep",
@@ -247,7 +247,7 @@
     "k",
     "rc"
    ],
-   "d": "A sweep at 0.73 s; recoils."
+   "d": "A sweep."
   },
   "K10": {
    "n": "Perilous thrust",
@@ -257,7 +257,7 @@
     "k",
     "peril"
    ],
-   "d": "Warning at 0.00 s, thrust at 0.77 s: can't be blocked, can be deflected, carries the Mikiri dummy hit."
+   "d": "A perilous thrust. It carries the Mikiri dummy hit."
   },
   "K11": {
    "n": "Spinning retreat sweep",
@@ -266,7 +266,7 @@
     "k",
     "rc"
    ],
-   "d": "Spins back with a sweep at 0.90 s; recoils."
+   "d": "Spins back with a sweep."
   },
   "K12": {
    "n": "Leaping back sweep",
@@ -275,7 +275,7 @@
     "k",
     "rc"
    ],
-   "d": "Two sweeps as she leaps back, at 0.77 s and 1.30 s; the second recoils."
+   "d": "Two sweeps as she leaps back."
   },
   "K13": {
    "n": "Shove → big slash",
@@ -284,7 +284,7 @@
    "t": [
     "k"
    ],
-   "d": "A shove at 0.87 s (1 damage), then a big slash at 2.27 s, 144 damage."
+   "d": "A shove, then a big slash."
   },
   "K14": {
    "n": "Left sweep",
@@ -293,7 +293,7 @@
     "k",
     "rc"
    ],
-   "d": "A sweep at 0.63 s; recoils."
+   "d": "A sweep."
   },
   "K15": {
    "n": "Rising diagonal slash",
@@ -302,7 +302,7 @@
     "k",
     "rc"
    ],
-   "d": "A rising slash at 0.67 s; recoils."
+   "d": "A rising slash."
   },
   "K16": {
    "n": "Perilous spinning low sweep",
@@ -312,7 +312,7 @@
     "k",
     "peril"
    ],
-   "d": "Warning at 0.27 s, a spinning low sweep at 1.13 s that can't be blocked or deflected."
+   "d": "A perilous spinning low sweep."
   },
   "K17": {
    "n": "Three-hit blow-away",
@@ -321,7 +321,7 @@
     "k",
     "p3"
    ],
-   "d": "Hits at 0.77 s, 1.47 s and 2.60 s; the last, 144 damage, knocks you away."
+   "d": "Three hits; the last knocks you away."
   },
   "K18": {
    "n": "Rising slash → perilous low → slash",
@@ -332,7 +332,7 @@
     "peril",
     "rc"
    ],
-   "d": "A rising slash at 1.17 s, a perilous low sweep at 2.37 s (warning 1.40 s, can't be blocked or deflected), then a slash at 3.13 s that recoils."
+   "d": "A rising slash, a perilous low sweep, then a slash."
   },
   "K20": {
    "n": "Left sweep",
@@ -341,7 +341,7 @@
     "k",
     "rc"
    ],
-   "d": "A sweep at 0.67 s; recoils."
+   "d": "A sweep."
   },
   "K21": {
    "n": "Spinning rising slash",
@@ -351,7 +351,7 @@
     "k",
     "rc"
    ],
-   "d": "Spins into a rising slash at 0.90 s; recoils."
+   "d": "Spins into a rising slash."
   },
   "K24": {
    "n": "Right sweep",
@@ -360,7 +360,7 @@
     "k",
     "rc"
    ],
-   "d": "A sweep at 0.73 s; recoils."
+   "d": "A sweep."
   },
   "K25": {
    "n": "Spinning slam",
@@ -370,7 +370,7 @@
     "k",
     "rc"
    ],
-   "d": "Spins and slams down at 0.90 s; recoils."
+   "d": "Spins and slams down."
   },
   "K30": {
    "n": "Centipede spray",
@@ -381,12 +381,12 @@
     "p3",
     "peril"
    ],
-   "d": "Warning at 0.00 s, then three bursts of centipedes from 0.83 s to 1.47 s (can't be blocked or deflected)."
+   "d": "Perilous: three bursts of centipedes."
   },
   "a3021": {
    "n": "Rushing slash → slam",
    "m": "a3021 → a3002",
-   "d": "A quick rising slash at 0.37 s, then a slam at 1.77 s into a3002."
+   "d": "A quick rising slash, then a slam into a3002."
   },
   "a3034": {
    "n": "Come up out of the water",
@@ -1599,7 +1599,7 @@
          "pick": [
           {
            "a": "A21",
-           "d": "She cuts the reaction short with the leaping back sweep: two sweeps at 0.73 s and 1.30 s."
+           "d": "She cuts the reaction short with the leaping back sweep: two sweeps."
           }
          ]
         }

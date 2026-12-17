@@ -8,7 +8,7 @@
   "A1": {
    "n": "Three-hit combo",
    "m": "a3000 → a3001 → a3002",
-   "d": "Three slashes (a3000, a3001, a3002); every hit makes him recoil when deflected.",
+   "d": "Three slashes (a3000, a3001, a3002).",
    "cd": "15 s",
    "t": [
     "rc"
@@ -17,7 +17,7 @@
   "A2": {
    "n": "Tsubame-gaeshi",
    "m": "a3006",
-   "d": "Walks to 8 m, then: A long iai stance, then two cuts at 3.13 s and 3.43 s (Tsubame-gaeshi, 燕返し); the second recoils.",
+   "d": "Walks to 8 m, then: A long iai stance, then two cuts (Tsubame-gaeshi, 燕返し).",
    "cd": "15 s; also after K4",
    "t": [
     "rc"
@@ -26,7 +26,7 @@
   "A4": {
    "n": "Flowing slash → Dragon Flash",
    "m": "a3083 → a3041",
-   "d": "A left flowing slash (0.67 s), then a hair's-breadth dodge to the left into Dragon Flash (龍巻閃), hit at 0.53 s, 128 damage.",
+   "d": "A left flowing slash, then a hair's-breadth dodge to the left into Dragon Flash (龍巻閃), a heavy blow.",
    "cd": "15 s",
    "t": [
     "rc"
@@ -36,7 +36,7 @@
    "n": "Two cuts → low sweep",
    "pk": "sweep",
    "m": "a3004 → a3005",
-   "d": "Two quick cuts (0.83 s, 1.53 s), then a perilous low sweep at 1.13 s into a3005.",
+   "d": "Two quick cuts, then a perilous low sweep (a3005).",
    "cd": "15 s",
    "t": [
     "peril",
@@ -46,7 +46,7 @@
   "A7": {
    "n": "Dash slash",
    "m": "a3029 → a3016 or a3001 → a3002",
-   "d": "Closes in from 10 m with a dash slash (1.10 s). Then half the time a left slash (which always leads into Dragon Flash, see interrupts), otherwise the end of the three-hit combo.",
+   "d": "Closes in from 10 m with a dash slash. Then half the time a left slash (which always leads into Dragon Flash, see interrupts), otherwise the end of the three-hit combo.",
    "cd": "15 s",
    "t": [
     "rc"
@@ -56,7 +56,7 @@
    "n": "Right sweep → perilous thrust",
    "pk": "thrust",
    "m": "a3013 → a3003",
-   "d": "A right sweep (0.70 s), then A light cut (0.30 s), then a perilous thrust at 1.43 s.",
+   "d": "A right sweep, then a light cut and a perilous thrust.",
    "cd": "15 s; also after K9",
    "t": [
     "peril",
@@ -66,7 +66,7 @@
   "A11": {
    "n": "180° turn slash",
    "m": "a3076",
-   "d": "Spins round to hit you behind him (0.57 s).",
+   "d": "Spins round to hit you behind him.",
    "cd": "none",
    "t": [
     "rc"
@@ -75,7 +75,7 @@
   "A16": {
    "n": "Left 90° turn slash",
    "m": "a3025",
-   "d": "Turns to his left and cuts (0.67 s).",
+   "d": "Turns to his left and cuts.",
    "cd": "15 s (shared with A1)",
    "t": [
     "rc"
@@ -125,7 +125,7 @@
   "A41": {
    "n": "Two flowing slashes",
    "m": "a3084",
-   "d": "Walks to 3 m and cuts twice (0.80 s); may go straight into the grab, see interrupts.",
+   "d": "Walks to 3 m and cuts twice; may go straight into the grab, see interrupts.",
    "cd": "45 s, but it is set on the grab (a3104), so it only applies after he grabs",
    "t": [
     "rc"
@@ -134,7 +134,7 @@
   "A42": {
    "n": "Double iai: sets his sword on fire",
    "m": "a3032 → a3080",
-   "d": "Two iai cuts at 2.63 s and 2.90 s that start the flame phase (the first time, the map's event also sets the arena on fire), then the invisible iai combo a3080: cuts at 1.50 s, four delayed cuts 2.50–3.10 s, a last one at 3.77 s.",
+   "d": "Two iai cuts that start the flame phase (the first time, the map's event also sets the arena on fire), then the invisible iai combo a3080: a cut, four delayed cuts and a last one.",
    "cd": "30 s",
    "t": [
     "p2",
@@ -144,7 +144,7 @@
   "A44": {
    "n": "Backstep → fire fan",
    "m": "a5201 → a3034 → a3035",
-   "d": "Steps back, then sweeps a fan of flame and slashes upwards (1.30 s).",
+   "d": "Steps back, then sweeps a fan of flame and slashes upwards.",
    "cd": "15 s",
    "t": [
     "p2"
@@ -153,7 +153,7 @@
   "A45": {
    "n": "Fire overhead → low fire combo",
    "m": "a3030 → a3031",
-   "d": "Walks to 5 m; an overhead that lights the ground (1.50 s), then a low cut (0.60 s) with a fire sweep (0.80 s).",
+   "d": "Walks to 5 m; an overhead that lights the ground, then a low cut with a fire sweep.",
    "cd": "30 s",
    "t": [
     "p2"
@@ -163,7 +163,7 @@
    "n": "Low fire cut → perilous return slash",
    "pk": "sweep",
    "m": "a3017",
-   "d": "A low cut (0.97 s), warning at 1.70 s, then a return slash at 2.23 s that can’t be blocked or deflected.",
+   "d": "A low cut, then a perilous return slash.",
    "cd": "none",
    "t": [
     "peril",
@@ -173,7 +173,7 @@
   "K1": {
    "n": "Right sweep",
    "m": "a3070",
-   "d": "A sweep straight out of his weak deflect (0.43 s).",
+   "d": "A sweep straight out of his weak deflect.",
    "cd": "8 s after K9 (set on a3071), not after itself",
    "t": [
     "k",
@@ -183,7 +183,7 @@
   "K2": {
    "n": "Slash → combo end",
    "m": "a3060 → a3001 → a3002",
-   "d": "A slash out of the recoil (0.93 s), then the end of the three-hit combo.",
+   "d": "A slash out of the recoil, then the end of the three-hit combo.",
    "cd": "8 s",
    "t": [
     "k",
@@ -193,7 +193,7 @@
   "K4": {
    "n": "Tsubame-gaeshi",
    "m": "a3007",
-   "d": "A long iai stance, then two cuts at 3.13 s and 3.43 s (Tsubame-gaeshi, 燕返し); the second recoils.",
+   "d": "A long iai stance, then two cuts (Tsubame-gaeshi, 燕返し).",
    "cd": "8 s",
    "t": [
     "k",
@@ -203,7 +203,7 @@
   "K6": {
    "n": "Overhead",
    "m": "a3037, or a3030 → a3031 once on fire",
-   "d": "An overhead cut (1.50 s) with follow-ups (see interrupts). In the flame phase it is the fire overhead and low fire combo instead.",
+   "d": "An overhead cut with follow-ups (see interrupts). In the flame phase it is the fire overhead and low fire combo instead.",
    "cd": "8 s",
    "t": [
     "k",
@@ -214,7 +214,7 @@
    "n": "Step → perilous turning thrust",
    "pk": "thrust",
    "m": "a3018 → a3026",
-   "d": "Steps, then turns right into a perilous thrust at 0.73 s.",
+   "d": "Steps, then turns right into a perilous thrust.",
    "cd": "8 s",
    "t": [
     "k",
@@ -234,7 +234,7 @@
   "K9": {
    "n": "Body slash → combo end",
    "m": "a3071 → a3001 → a3002",
-   "d": "A body slash (0.47 s, 112 damage), then the end of the three-hit combo.",
+   "d": "A heavy body slash, then the end of the three-hit combo.",
    "cd": "15 s",
    "t": [
     "k",
@@ -245,7 +245,7 @@
    "n": "Perilous thrust",
    "pk": "thrust",
    "m": "a3003",
-   "d": "A light cut (0.30 s), then a perilous thrust at 1.43 s.",
+   "d": "A light cut, then a perilous thrust.",
    "cd": "15 s",
    "t": [
     "k",
@@ -255,7 +255,7 @@
   "K20": {
    "n": "Body slash",
    "m": "a3009",
-   "d": "A drawing body slash (1.00 s, 112 damage), with follow-ups (see interrupts).",
+   "d": "A heavy drawing body slash, with follow-ups (see interrupts).",
    "cd": "15 s after a backstep (a5201: A44, K8, K42), not after itself",
    "t": [
     "k"
@@ -296,7 +296,7 @@
   "a3041": {
    "n": "Dodge → Dragon Flash",
    "m": "a3041",
-   "d": "A hair's-breadth dodge to the left, then Dragon Flash at 0.53 s, 128 damage.",
+   "d": "A hair's-breadth dodge to the left, then Dragon Flash, a heavy blow.",
    "t": [
     "rc"
    ]
@@ -305,7 +305,7 @@
    "n": "Grab",
    "pk": "grab",
    "m": "a3104",
-   "d": "Warning at 0.33 s, grab at 1.33 s. Can’t be blocked or deflected: jump or dodge.",
+   "d": "He reaches out for you in a perilous grab.",
    "t": [
     "peril"
    ]
@@ -313,7 +313,7 @@
   "a3007": {
    "n": "Tsubame-gaeshi",
    "m": "a3007",
-   "d": "A long iai stance, then two cuts at 3.13 s and 3.43 s (Tsubame-gaeshi, 燕返し); the second recoils.",
+   "d": "A long iai stance, then two cuts (Tsubame-gaeshi, 燕返し).",
    "t": [
     "rc"
    ]
@@ -321,7 +321,7 @@
   "a3032": {
    "n": "Double iai",
    "m": "a3032",
-   "d": "Two iai cuts at 2.63 s and 2.90 s.",
+   "d": "Two iai cuts.",
    "t": [
     "p2"
    ]
@@ -329,7 +329,7 @@
   "a3080": {
    "n": "Invisible iai combo",
    "m": "a3080",
-   "d": "A cut at 1.50 s, four delayed cuts 2.50–3.10 s, a last one at 3.77 s.",
+   "d": "A cut, four delayed cuts, then a last one.",
    "t": [
     "p2",
     "rc"
@@ -338,7 +338,7 @@
   "a3038": {
    "n": "Follow-up overhead",
    "m": "a3038",
-   "d": "A second overhead at 0.40 s, 128 damage.",
+   "d": "A second, heavy overhead.",
    "t": [
     "rc"
    ]
@@ -346,7 +346,7 @@
   "a3023": {
    "n": "Spinning cut",
    "m": "a3023",
-   "d": "Spins to cut you behind him (0.53 s).",
+   "d": "Spins to cut you behind him.",
    "t": [
     "rc"
    ]
@@ -359,7 +359,7 @@
   "a3029": {
    "n": "Dash slash",
    "m": "a3029",
-   "d": "Dashes at you, hit at 1.10 s.",
+   "d": "Dashes at you with a slash.",
    "t": [
     "rc"
    ]
@@ -381,7 +381,7 @@
    "t": [
     "peril"
    ],
-   "d": "Cuts the Tsubame-gaeshi stance short: a rising cut (0.37 s) with a perilous warning at 0.50 s, then a low sweep (1.27 s)."
+   "d": "Cuts the Tsubame-gaeshi stance short: a rising cut, then a perilous low sweep."
   }
  },
  "charts": {
