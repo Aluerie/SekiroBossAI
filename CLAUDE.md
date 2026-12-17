@@ -25,7 +25,7 @@ How Sekiro's bosses pick their moves: scripts that read the game files, and a we
 
 ## 🧠 Boss AI
 
-`python -m bossai cXXXX` extracts a boss's decompiled AI scripts, attacks and animation timelines into `bossai/out/cXXXX-Name/` (e.g. `c5080-Gyoubu-Oniwa`, named by `gamedata.names.chr_folder`), which is committed together with a hand-written `README.md` summing up that boss's AI. `bossai/README.md` explains how to read them; charts are drawn on the website from `docs/assets/bossai/cXXXX.json` (see "Charts on the website" in that README). Shared game-file readers live in `gamedata/`, with all game and tool paths in `gamedata/paths.py`.
+`python -m bossai cXXXX` extracts a boss's decompiled AI scripts, attacks and animation timelines into `bossai/out/cXXXX-Name/` (e.g. `c5080-Gyoubu-Oniwa`, named by `gamedata.names.chr_folder`), which is committed together with a hand-written `README.md` summing up that boss's AI. `bossai/README.md` explains how to read them; charts are drawn on the website from `docs/assets/bossai/cXXXX.json` (see "Charts on the website" in that README). Shared game-file readers live in `gamedata/`, with all game and tool paths in `gamedata/paths.py`. Take a chart's weights and follow-ups from the simulator (`bossai.sim`, "Running a script" in `bossai/README.md`) rather than adding them up by hand.
 
 ## 🎞️ Boss clips
 

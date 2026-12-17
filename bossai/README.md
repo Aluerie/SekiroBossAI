@@ -167,6 +167,25 @@ The block animations also send 200215/200216, his weak deflect of you, and the d
 
 `Goal.Interrupt` reacts during an action, mostly to SpEffects the TAE adds at a set moment: `5026` to `5039` are generic "logic judgment" signals. Find which animation adds one in `timeline.txt` to know when the branch can fire. `Goal.Damaged` runs when he takes damage.
 
+### 🧪 Running a script
+
+`bossai.sim` runs a battle script against a fake AI and prints what it does, so weights, cooldowns and follow-ups come from the script itself instead of being added up by hand. It loads the shared scripts in `out/common/` first (run `python -m bossai common` once), so helpers like `SpaceCheck` and `ReturnKengekiSpecialEffect` behave as in the game. `lupa` has no wheels for the project's Python yet, so it runs on 3.13 outside the project:
+
+```sh
+uv run --no-project --python 3.13 --with lupa --with click python -m bossai.sim weights c5080 --d 1.5,3,8 --ang 50
+```
+
+A script is given as a model (`c5080`, its first script), a script id (`540010`) or a path.
+
+- `weights`: every act's weight at each distance, with its share. `--ken 200200` puts a deflect SpEffect on him, so `Activate` goes through `Kengeki_Activate` and prints Kengeki weights (`K3`).
+- `act c5080 3,36 --d 2`: what each act queues, and the signals it watches for. With `--ken`, the Kengeki acts.
+- `signal c5080 5026`: what `Interrupt` does when an animation sends that SpEffect, by distance band. `--off` for one that goes off (`INTERUPT_InactivateSpecialEffect`).
+- `interrupt c5080 ParryTiming,ShootImpact`: the reactions to other interrupts, by distance band.
+
+Every command takes the same state: `--me` SpEffects on him (phase flags, cooldown flags), `--you` on you, `--hp` his HP rate, `--ns`/`--nsmax` the deathblows he has taken and can take, `--sp` his posture left (0: broken), `--ang` your angle (0 in front, 90 his right, 180 behind), `--num 0=1` his numbered slots, `--timers 2=5` running timers, `--region` and `--flags` map regions you stand in and event flags that are on, `--role` and `--fd` for group fights. Random rolls are spread evenly over the runs (`--runs`, 1,000 by default), so the shares are exact to about 0.1%.
+
+Script errors show up as `ERROR` with their message: a few scripts read globals nothing sets (`fata1` in the Guardian Ape's, `targetDist` in Inner Genichiro's): bugs in the script, not in the simulator. `weights` also lists undefined globals and the `ai:` methods the mock doesn't answer (they answer false).
+
 ## 🗺️ Reading the map events
 
 The AI script only picks moves. The map's event script (`event/*.emevd.dcx`) changes the boss from outside, and a lot of a fight's mechanics live there: stagger sizes, HP thresholds, AI swaps, immortality between bars, getting stuck on terrain. Read `events.txt` for every boss, not only the scripts.
