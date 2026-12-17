@@ -50,7 +50,7 @@ Plays animation group `a000_`.
 
 | # | Function | Lines | Animations | Weights | Cooldown | Notes |
 |---|---|---|---|---|---|---|
-| 1 | `Act01` | 251–264 | a3011 (in front), a3012 | 100 (L46), 100 (L54), 100 (L68), 50 (L119), 10 (L132), 5 (L142) | a3011, 10 s, soft (L205) | set to 0 at L166, L181 |
+| 1 | `Act01` | 251–264 | a3011 (in front), a3001 (in front), a3012 | 100 (L46), 100 (L54), 100 (L68), 50 (L119), 10 (L132), 5 (L142) | a3011, 10 s, soft (L205) | set to 0 at L166, L181 |
 | 2 | `Act02` | 265–276 | a3015 (≤2.6 m, in front), a3016 (≤1.6 m, in front), a3017 | 50 (L133), 50 (L143) | a3015, 4 s, soft (L206) | set to 0 at L120, L167 |
 | 3 | `Act03` | 277–286 | a3001 | 100 (L55), 100 (L69), 100 (L121), 10 (L134), 5 (L144) | a3001, 8 s, soft (L207); a3003, 8 s, soft (L208) | cooldown is on a3003, which the script never plays; set to 0 at L75, L168 |
 | 4 | `Act04` | 287–294 | a3005 | 80 (L89), 15 (L104), 50 (L122) | a3005, 8 s, soft (L209); a3006, 8 s, soft (L210); a3073, 8 s, soft (L211) | also cools down after a3006 (`Act09`, `Kengeki13`); also cools down after a3073 (`Kengeki09`); set to 0 at L169, L185, L203 |
@@ -67,7 +67,7 @@ Plays animation group `a000_`.
 | 20 | `Act20` | 397–402 | a9910 | 30 (L113), 70 (L125), 1 (L140), 100 (L179) |  | set to 0 at L93, L182 |
 | 21 | `Act21` | 403–413 |  | 100 (L72) |  |  |
 | 23 | `Act23` | 437–471 |  | 100 (L79), 15 (L108), 20 (L114), 10 (L124), 30 (L129), 1 (L138) |  | set to 0 at L177, L189 |
-| 24 | `Act24` | 472–488 | a5211 | 1000 (L81), 1000 (L85), 15 (L115), 15 (L126), 75 (L128), 100 (L139) | a5201, 1 s, soft (L218); a5211, 1 s, soft (L219) | also cools down after a5201 (`Damaged`); set to 0 at L178, L192 |
+| 24 | `Act24` | 472–488 | a5201, a5211 | 1000 (L81), 1000 (L85), 15 (L115), 15 (L126), 75 (L128), 100 (L139) | a5201, 1 s, soft (L218); a5211, 1 s, soft (L219) | set to 0 at L178, L192 |
 | 25 | `Act25` | 489–499 |  | 10 (L83), 100 (L86), 10 (L116) |  | set to 0 at L196 |
 | 26 | `Act26` | 500–505 |  | 30 (L109), 10 (L117) |  |  |
 | 27 | `Act27` | 506–534 |  | 100 (L39), 100 (L41), 100 (L43), 100 (L48), 100 (L50), 100 (L57), 100 (L59), 100 (L62) |  |  |
@@ -97,7 +97,7 @@ Plays animation group `a000_`.
 | 13 | `Kengeki13` | 924–932 | a3008 (in front), a3006 | 100 (L796), probabilities[13] * 2 (L804) | a3006, 10 s, soft (L822) | set to 0 at L807, L820 |
 | 21 | `Act21` | 403–413 |  |  |  | never weighted, never called |
 | 23 | `Act23` | 437–471 |  |  |  | never weighted, never called |
-| 24 | `Act24` | 472–488 | a5211 | 100 (L816) |  |  |
+| 24 | `Act24` | 472–488 | a5201, a5211 | 100 (L816) |  |  |
 | 25 | `Act25` | 489–499 |  |  |  | never weighted, never called |
 | 50 | `NoAction` | 933–936 |  | 100 (L744), 100 (L751), 100 (L758), 100 (L765), 100 (L772), 100 (L779), 100 (L786), 100 (L793), +1 more |  |  |
 
@@ -173,7 +173,7 @@ Plays animation group `a000_`.
 
 | # | Function | Lines | Animations | Weights | Cooldown | Notes |
 |---|---|---|---|---|---|---|
-| 1 | `Act01` | 235–255 | a3011 (≤4 m, in front), a3012, a3012 (≤3 m, in front), a3013 (in front), a3014 | 100 (L43), 100 (L50), 100 (L63), 100 (L98) | a3011, 10 s, soft (L190) | set to 0 at L153 |
+| 1 | `Act01` | 235–255 | a3011 (≤4 m, in front), a3001 (≤4 m, in front), a3012, a3012 (≤3 m, in front), a3013 (in front), a3014 | 100 (L43), 100 (L50), 100 (L63), 100 (L98) | a3011, 10 s, soft (L190) | set to 0 at L153 |
 | 2 | `Act02` | 256–268 | a3015 (≤2.6 m, in front), a3016 (≤1.6 m, in front), a3017 | 40 (L111) | a3015, 4 s, soft (L191) | set to 0 at L99, L154 |
 | 3 | `Act03` | 269–286 | a3001, a3001 (≤6 m), a3005 | 100 (L51), 100 (L64), 100 (L100) | a3001, 8 s, soft (L192); a3003, 8 s, soft (L193) | cooldown is on a3003, which the script never plays; set to 0 at L123, L155, L168 |
 | 4 | `Act04` | 287–294 | a3005 | 30 (L74), 100 (L101) | a3005, 8 s, soft (L194); a3006, 8 s, soft (L195); a3073, 8 s, soft (L196) | also cools down after a3006 (`Act09`, `Kengeki13`); also cools down after a3073 (`Kengeki09`); set to 0 at L156, L188 |
@@ -191,7 +191,7 @@ Plays animation group `a000_`.
 | 20 | `Act20` | 417–423 | a9910 | 1 (L116), 100 (L166) |  | set to 0 at L124 |
 | 21 | `Act21` | 424–437 |  | 100 (L67) |  |  |
 | 23 | `Act23` | 438–472 |  | 15 (L77), 20 (L82), 5 (L84), 70 (L91), 5 (L103), 40 (L108), 1 (L114) |  | set to 0 at L164, L173 |
-| 24 | `Act24` | 473–489 | a5211 | 10 (L87), 20 (L92), 15 (L109), 100 (L115), 20 (L118), probabilities[24] * 0.1 (L132) | a5201, 1 s, soft (L204); a5211, 1 s, soft (L205) | also cools down after a5201 (`Damaged`); set to 0 at L165, L176 |
+| 24 | `Act24` | 473–489 | a5201, a5211 | 10 (L87), 20 (L92), 15 (L109), 100 (L115), 20 (L118), probabilities[24] * 0.1 (L132) | a5201, 1 s, soft (L204); a5211, 1 s, soft (L205) | set to 0 at L165, L176 |
 | 25 | `Act25` | 490–503 |  | 10 (L88), 20 (L93) |  | set to 0 at L133, L181 |
 | 26 | `Act26` | 504–509 |  | 10 (L78), 10 (L89) |  |  |
 | 27 | `Act27` | 510–538 |  | 100 (L36), 100 (L38), 100 (L40), 100 (L46), 100 (L54), 100 (L57) |  |  |
@@ -218,7 +218,7 @@ Plays animation group `a000_`.
 | 13 | `Kengeki13` | 918–926 | a3008 (in front), a3006 | 100 (L778), probabilities[13] * 2 (L786) | a3006, 10 s, soft (L804) | set to 0 at L789, L802 |
 | 21 | `Act21` | 424–437 |  |  |  | never weighted, never called |
 | 23 | `Act23` | 438–472 |  |  |  | never weighted, never called |
-| 24 | `Act24` | 473–489 | a5211 | 100 (L798) |  |  |
+| 24 | `Act24` | 473–489 | a5201, a5211 | 100 (L798) |  |  |
 | 25 | `Act25` | 490–503 |  |  |  | never weighted, never called |
 | 50 | `NoAction` | 927–930 |  | 100 (L726), 100 (L733), 100 (L740), 100 (L747), 100 (L754), 100 (L761), 100 (L768), 100 (L775), +1 more |  |  |
 
@@ -323,10 +323,10 @@ Plays animation group `a000_`.
 | 11 | `Kengeki11` | 1218–1223 | a3073 | 20 (L901) |  | set to 0 at L938 |
 | 12 | `Kengeki12` | 1224–1229 | a3076 | 100 (L918), 100 (L963) |  | hard while timer 7 runs (L926; 20 s in Kengeki12); set to 0 at L927, L939, L971 |
 | 13 | `Kengeki13` | 1196–1211 | a3077 (in front), a3017, a3077 | 100 (L914) |  | hard while timer 6 runs (L922; 8 s in Kengeki16, 8 s in Kengeki02, 8 s in Kengeki06, 8 s in Kengeki13); set to 0 at L924, L940 |
-| 14 | `Kengeki14` | 994–1008 | a3087 | 100 (L945), 100 (L950), 100 (L956), 100 (L964), probabilities[14] * 5 (L972) |  | set to 0 at L941, L960 |
+| 14 | `Kengeki14` | 994–1008 | a3066, a3087, a3083 | 100 (L945), 100 (L950), 100 (L956), 100 (L964), probabilities[14] * 5 (L972) |  | set to 0 at L941, L960 |
 | 15 | `Kengeki15` | 1009–1028 | a3031, a3066 | 100 (L951), 50 (L961) |  | set to 0 at L942, L946, L957 |
 | 16 | `Kengeki16` | 1029–1044 | a3057 (in front), a3017, a3077 |  |  | never weighted, never called |
-| 17 | `Kengeki17` | 1045–1064 | a3035 | 20 (L952), 100 (L965) |  | set to 0 at L968 |
+| 17 | `Kengeki17` | 1045–1064 | a3035, a3034 | 20 (L952), 100 (L965) |  | set to 0 at L968 |
 | 24 | `Act24` | 399–416 | a5201 | 20 (L891) |  |  |
 | 50 | `NoAction` | 1230–1233 |  | 100 (L854), 100 (L858), 100 (L860), 100 (L863), 1 (L868), 1 (L871), 1 (L876), 80 (L879), +11 more |  |  |
 
@@ -454,6 +454,15 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 |---|---|---|---|
 | 15 (`AI_TIMER_TEKIMAWASHI_REACTION`) | **never set** | 140000_logic Main L19 |  |
 
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `firstHpRead` | 1 in 140000_logic Main L13 | 140000_logic Main L11 |  |
+| `firstSpRead` | 1 in 140000_logic Main L9 | 140000_logic Main L7 |  |
+| `maxHp` | ai:GetHpRate(TARGET_SELF) in 140000_logic Main L12 | never read |  |
+| `maxSp` | ai:GetSp(TARGET_SELF) in 140000_logic Main L8 | never read |  |
+
 ### 🔢 Slots: `140010_battle.lua`, `140000_logic.lua`
 
 One table for these scripts: one enemy runs them all, and they share its AI's slots.
@@ -472,6 +481,15 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | Slot | Set to | Read in | Meaning |
 |---|---|---|---|
 | 15 (`AI_TIMER_TEKIMAWASHI_REACTION`) | **never set** | 140000_logic Main L19 |  |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `firstHpRead` | 1 in 140000_logic Main L13 | 140000_logic Main L11 |  |
+| `firstSpRead` | 1 in 140000_logic Main L9 | 140000_logic Main L7 |  |
+| `maxHp` | ai:GetHpRate(TARGET_SELF) in 140000_logic Main L12 | never read |  |
+| `maxSp` | ai:GetSp(TARGET_SELF) in 140000_logic Main L8 | never read |  |
 
 ### 🔢 Slots: `140020_battle.lua`, `140000_logic.lua`
 
@@ -500,5 +518,15 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 9 | 4 s in 140020_battle Act10 L241, 0.1 s in 140020_battle Interrupt L558, 0.1 s in 140020_battle Interrupt L560, 0.1 s in 140020_battle Interrupt L562, 0.1 s in 140020_battle Interrupt L569, 0.1 s in 140020_battle Interrupt L575, 4 s in 140020_battle Interrupt L619, 4 s in 140020_battle Interrupt L626 | 140020_battle Interrupt L623, 140020_battle Interrupt L628 |  |
 | 14 (`AI_TIMER_PARRY_INTERVAL`) | 0.1 s in 140020_battle Parry L666 | 140020_battle Parry L654 | Shared by every enemy: at least 0.1 s between two deflect decisions (his Parry gives up while it runs) |
 | 15 (`AI_TIMER_TEKIMAWASHI_REACTION`) | **never set** | 140000_logic Main L19 |  |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `firstHpRead` | 1 in 140000_logic Main L13 | 140000_logic Main L11 |  |
+| `firstSpRead` | 1 in 140000_logic Main L9 | 140000_logic Main L7 |  |
+| `maxHp` | ai:GetHpRate(TARGET_SELF) in 140000_logic Main L12 | never read |  |
+| `maxSp` | ai:GetSp(TARGET_SELF) in 140000_logic Main L8 | never read |  |
+| `spFlag` | **never set** | 140020_battle Kengeki16 L1035, 140020_battle Kengeki02 L1097, 140020_battle Kengeki06 L1151, 140020_battle Kengeki13 L1202 |  |
 
 <!-- /bossai:generated -->

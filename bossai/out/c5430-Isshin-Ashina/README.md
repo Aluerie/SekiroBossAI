@@ -92,7 +92,7 @@ Plays animation group `a000_`.
 | 21 | `Act21` | 508–515 |  | 1 (L47), 100 (L50), 50 (L59), 100 (L61), 50 (L69), 100 (L72), 100 (L78), 1 (L83), +2 more |  |  |
 | 22 | `Act22` | 516–541 | a5202 | 50 (L58), 100 (L62), 50 (L70), 100 (L73), 100 (L79), 50 (L84), 100 (L87), 100 (L93) |  | set to 0 at L153 |
 | 23 | `Act23` | 542–571 |  | 10 (L105), 10 (L115), 100000 (L150) | a405002, 15 s, soft (L181); a405003, 15 s, soft (L182) | set to 0 at L156 |
-| 24 | `Act24` | 572–588 | a5211 |  |  | never weighted, never called; set to 0 at L159 |
+| 24 | `Act24` | 572–588 | a5201, a5211 |  |  | never weighted, never called; set to 0 at L159 |
 | 25 | `Act25` | 589–598 |  |  |  | never weighted, never called; set to 0 at L162 |
 | 26 | `Act26` | 599–604 |  |  |  | never weighted, never called |
 | 27 | `Act27` | 605–621 |  |  |  | never weighted, never called |
@@ -135,7 +135,7 @@ Plays animation group `a000_`.
 | 17 | `Kengeki17` |  |  |  | a3009, 8 s, soft (L1209) | `Kengeki17` is not defined, never weighted |
 | 18 | `Kengeki18` |  |  |  |  | `Kengeki18` is not defined, never weighted |
 | 19 | `Kengeki19` |  |  |  |  | `Kengeki19` is not defined, never weighted |
-| 20 | `Kengeki20` | 1338–1342 | a3009 | 200 (L1116), 200 (L1137), 200 (L1150) | a5201, 15 s, soft (L1210) | also cools down after a5201 (`Act39`, `Act44`, `Parry`, `Kengeki08`, `Kengeki42`); set to 0 at L1181 |
+| 20 | `Kengeki20` | 1338–1342 | a3009 | 200 (L1116), 200 (L1137), 200 (L1150) | a5201, 15 s, soft (L1210) | also cools down after a5201 (`Act24`, `Act39`, `Act44`, `Parry`, `Kengeki08`, `Kengeki42`); set to 0 at L1181 |
 | 21 | `Kengeki21` |  |  |  | a3050, 15 s, soft (L1211) | `Kengeki21` is not defined, never weighted |
 | 22 | `Kengeki22` |  |  |  | a3044, 15 s, soft (L1212) | `Kengeki22` is not defined, never weighted; set to 0 at L1189 |
 | 23 | `Kengeki23` |  |  |  |  | `Kengeki23` is not defined, never weighted |
@@ -274,5 +274,12 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 6 | 1 s in 543000_battle Parry L1041 | 543000_battle Interrupt L918, 543000_battle Kengeki_Activate L1126, 543000_battle Kengeki_Activate L1142, 543000_battle Kengeki_Activate L1153 | 1 s after he answers your One Mind in Parry; his Kengeki answers change while it runs |
 | 7 | 2 s in 543000_battle Interrupt L891 | 543000_battle Activate L64 | 2 s after you start One Mind; within 5 m he circles with his guard up (Act31) |
 | 14 (`AI_TIMER_PARRY_INTERVAL`) | 0.1 s in 543000_battle Parry L1032 | 543000_battle Parry L1026 | Shared by every enemy: at least 0.1 s between two deflect decisions (his Parry gives up while it runs) |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `TargetDeadFlag` | 0 in 540000_logic Main L25, 0 in 540000_logic Interrupt L45 | never read |  |
+| `targetDeadFlag` | 1 in 540000_logic Interrupt L40, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
 
 <!-- /bossai:generated -->

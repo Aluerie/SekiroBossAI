@@ -166,4 +166,11 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 |---|---|---|---|
 | 1 | 30 s in 520000_battle Activate L105, 30 s in 520000_battle Activate L111 | 520000_battle Activate L109 |  |
 
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `targetDist` | ai:GetDist(TARGET_ENE_0) in 520000_battle Activate L15 | never read |  |
+| `targetDistY` | ai:GetDistYSigned(TARGET_ENE_0) in 520000_battle Activate L16 | never read |  |
+
 <!-- /bossai:generated -->

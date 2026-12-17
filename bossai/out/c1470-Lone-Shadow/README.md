@@ -96,7 +96,7 @@ Plays animation group `a000_`.
 | 19 | `Act19` | 713–735 | a5201, a3090 | 100 (L52), 10000 (L238) | a3090, 3 s, soft (L289) |  |
 | 20 | `Act20` | 736–748 | a5201, a3091 | 100 (L50), 100 (L132) |  |  |
 | 21 | `Act21` | 981–988 |  | 10 (L134) |  |  |
-| 22 | `Act22` | 989–1011 | a5203 | 10000 (L135) | a5202, 3 s, soft (L290); a5203, 3 s, soft (L291) | cooldown is on a5202, which no subgoal plays (movement may); set to 0 at L251 |
+| 22 | `Act22` | 989–1011 | a5202, a5203 | 10000 (L135) | a5202, 3 s, soft (L290); a5203, 3 s, soft (L291) | set to 0 at L251 |
 | 23 | `Act23` | 1012–1043 |  | 200 (L90), 20 (L94), 10000 (L168), 100 (L196), 100 (L209) | a5010, 2 s, soft (L292) | set to 0 at L254 |
 | 24 | `Act24` | 1044–1059 | a5201 | 300 (L154), 50 (L160), 50 (L164), 100 (L222) | a5010, 2 s, soft (L293) | cooldown is on a5010, which no subgoal plays (movement may); hard while timer 3 runs (L246; 10 s in Act19, 10 s in Act20, 5 s in Act32, 6 s in Act40, 10 s in Act24, 5 s in Act25, 6 s in Damaged, 3 s in Kengeki13, +1 more); set to 0 at L247, L257 |
 | 25 | `Act25` | 1060–1071 |  | 20 (L91), 200 (L95), 50 (L211), 50 (L224) | a5010, 2 s, soft (L294) | hard while timer 3 runs (L246; 10 s in Act19, 10 s in Act20, 5 s in Act32, 6 s in Act40, 10 s in Act24, 5 s in Act25, 6 s in Damaged, 3 s in Kengeki13, +1 more); set to 0 at L248, L260 |
@@ -271,5 +271,11 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 7 | 5 s in 147000_battle Act19 L731, 5 s in 147000_battle Act32 L783, 8 s in 147000_battle Kengeki41 L1573 | 147000_battle Activate L236, 147000_battle Kengeki_Activate L1319 | Until the next dog order |
 | 8 | 8 s in 147000_battle Act43 L943, 8 s in 147000_battle Act43 L945 | 147000_battle Activate L53 | 8 s after the candy |
 | 15 (`AI_TIMER_TEKIMAWASHI_REACTION`) | **never set** | 147000_logic Main L20 |  |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `heatUpMode` | 1 in 147000_battle Activate L30 | 147000_battle Act01 L361, 147000_battle Act02 L384, 147000_battle Act03 L409, 147000_battle Act04 L429, 147000_battle Act05 L456, 147000_battle Act06 L478, 147000_battle Act07 L497, 147000_battle Act09 L533, +15 more |  |
 
 <!-- /bossai:generated -->

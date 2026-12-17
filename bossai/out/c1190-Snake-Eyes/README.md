@@ -59,7 +59,7 @@ Plays animation group `a000_`.
 | 15 | `Act15` | 231–240 | a3009 | 1000 (L79) |  |  |
 | 21 | `Act21` | 241–248 |  | 100 (L49) |  |  |
 | 23 | `Act23` | 249–277 |  | 10 (L59), 50 (L65), 50 (L72) |  | set to 0 at L82 |
-| 24 | `Act24` | 278–294 | a5211 | 20 (L66), 100 (L73), 50 (L76) | a5201, 3 s, soft (L100); a5211, 3 s, soft (L101) | also cools down after a5201 (`Damaged`); set to 0 at L85 |
+| 24 | `Act24` | 278–294 | a5201, a5211 | 20 (L66), 100 (L73), 50 (L76) | a5201, 3 s, soft (L100); a5211, 3 s, soft (L101) | set to 0 at L85 |
 | 25 | `Act25` | 295–309 |  |  |  | never weighted, never called; set to 0 at L88 |
 | 26 | `Act26` | 310–315 |  | 100 (L36), 100 (L42) |  |  |
 | 27 | `Act27` | 316–344 |  | 10 (L60) |  | set to 0 at L52 |
@@ -77,7 +77,7 @@ Plays animation group `a000_`.
 | 21 | `Act21` | 241–248 |  |  |  | never weighted, never called |
 | 22 | `Act22` |  |  |  |  | `Act22` is not defined, never weighted |
 | 23 | `Act23` | 249–277 |  |  |  | never weighted, never called |
-| 24 | `Act24` | 278–294 | a5211 |  | a5201, 5 s, soft (L480); a5211, 5 s, soft (L481) | never weighted, never called; also cools down after a5201 (`Damaged`) |
+| 24 | `Act24` | 278–294 | a5201, a5211 |  | a5201, 5 s, soft (L480); a5211, 5 s, soft (L481) | never weighted, never called |
 | 25 | `Act25` | 295–309 |  |  |  | never weighted, never called |
 | 26 | `NoAction` | 510–513 |  | 100 (L458), 100 (L461), 100 (L463), 1 (L466), 100 (L470), 100 (L472), 1 (L475) |  |  |
 
@@ -413,6 +413,13 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 3 | 6 s in 119000_battle Damaged L422 | never read |  |
 | 15 (`AI_TIMER_TEKIMAWASHI_REACTION`) | **never set** | 119000_logic Main L11 |  |
 
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `Dist_Step_Large` | 5 in 119000_battle Activate L10 | shared common_func_NTC Common_ActivateAct L212 |  |
+| `Dist_Step_Small` | 4 in 119000_battle Activate L9 | shared common_func_NTC Common_ActivateAct L211 |  |
+
 ### 🔢 Slots: `119010_battle.lua`, `119000_logic.lua`
 
 One table for these scripts: one enemy runs them all, and they share its AI's slots.
@@ -433,6 +440,14 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 1 | **never set** | 119010_battle Activate L28 |  |
 | 2 | 4 s in 119010_battle Act29 L454 | never read |  |
 | 15 (`AI_TIMER_TEKIMAWASHI_REACTION`) | **never set** | 119000_logic Main L11 |  |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `Dist_Step_Large` | 5 in 119010_battle Activate L10 | shared common_func_NTC Common_ActivateAct L212 |  |
+| `Dist_Step_Small` | 4 in 119010_battle Activate L9 | shared common_func_NTC Common_ActivateAct L211 |  |
+| `KaihukuSp` | 30 in 119010_battle Activate L11 | never read |  |
 
 ### 🔢 Slots: `119020_battle.lua`, `119000_logic.lua`
 

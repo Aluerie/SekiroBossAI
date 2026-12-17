@@ -77,4 +77,13 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 |---|---|---|---|
 | 11 | 0 in 500005_battle Activate L23 | never read |  |
 
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `Dist_BackStep` | 0 in 500005_battle Activate L10, 5 in shared common_func_FDP Init_Pseudo_Global L166 | shared after_attack_act Activate L37, shared after_attack_act Activate L43, shared after_attack_act Activate L46 |  |
+| `Dist_SideStep` | 0 in 500005_battle Activate L9, 5 in shared common_func_FDP Init_Pseudo_Global L165 | shared after_attack_act Activate L39, shared after_attack_act Activate L47 |  |
+| `TargetDeadFlag` | 0 in 500000_logic Main L23, 1 in 500000_logic Interrupt L32, 0 in 500000_logic Interrupt L37 | never read |  |
+| `targetDeadFlag` | 1 in 500000_logic Interrupt L42, 0 in 500000_logic Interrupt L46, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
+
 <!-- /bossai:generated -->

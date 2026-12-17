@@ -71,7 +71,7 @@ Plays animation group `a000_`.
 | # | Function | Lines | Animations | Weights | Cooldown | Notes |
 |---|---|---|---|---|---|---|
 | 1 | `Act01` | 347–357 | a5201, a3021 | 150 (L97), 30 (L158), 150 (L185), 150 (L200), 150 (L210) | a3021, 15 s, soft (L275); a3222, 5 s, boost to weight 400 (L276) | boost after a3222, which the script never plays (the behaviour may); set to 0 at L229, L232 |
-| 2 | `Act02` | 358–394 | a3022 (in front), a3025 (in front), a3200 | 100 (L172) | a3022, 10 s, soft (L277) |  |
+| 2 | `Act02` | 358–394 | a3022 (in front), a3026 (in front), a3027 (in front), a3025 (in front), a3200 | 100 (L172) | a3022, 10 s, soft (L277) |  |
 | 3 | `Act03` | 395–416 | a3000 (≤1.6 m, in front), a3001 (≤2.6 m, in front), a3002 (in front), a3003 | 100 (L81), 50 (L159), 100 (L178), 150 (L186), 150 (L201), 200 (L211) | a3000, 13 s, soft (L278) | set to 0 at L233 |
 | 4 | `Act04` | 417–439 | a3004 (≤2.6 m, in front), a3005 (≤2.6 m, in front), a3006 (≤2.6 m, in front), a3007 | 100 (L82), 200 (L98), 50 (L160), 150 (L187), 150 (L202), 200 (L212) | a3004, 13 s, soft (L279) | set to 0 at L234 |
 | 5 | `Act05` | 440–455 | a3011 (≤5 m, in front), a3012, a3024 (in front), a3230 (in front) | 200 (L92), 100 (L125), 100 (L173), 150 (L188), 1 (L203), 1 (L213) | a3024, 13 s, soft (L280) |  |
@@ -91,7 +91,7 @@ Plays animation group `a000_`.
 | 19 | `Act19` | 623–631 | a3032 | 100 (L90), 100 (L155), 100 * ai:GetNumber(6) (L182), 100 * ai:GetNumber(6) (L191) | a3032, 10 s, soft (L291) |  |
 | 20 | `Act20` | 632–652 |  | 100 (L128), 100 (L170) |  | set to 0 at L239 |
 | 21 | `Act21` | 653–663 |  | 100 (L72), 1 (L76), 1 (L133), 1 (L136), 1 (L152), 1 (L162) |  | set to 0 at L240 |
-| 22 | `Act22` | 664–689 | a5203 | 1 (L130), 1 (L148) | a5202, 5 s, soft (L294); a5203, 5 s, soft (L295) | also cools down after a5202 (`Act29`); set to 0 at L241, L257 |
+| 22 | `Act22` | 664–689 | a5202, a5203 | 1 (L130), 1 (L148) | a5202, 5 s, soft (L294); a5203, 5 s, soft (L295) | set to 0 at L241, L257 |
 | 23 | `Act23` | 690–719 |  | 100 (L101), 100 (L131), 100 (L149), 100 (L153), 450 (L183), 150 (L192), 1 (L205), 1 (L216), +2 more |  | set to 0 at L242, L260 |
 | 24 | `Act24` | 720–735 | a5201 | 100 (L77), 1 (L137), 200 (L163), 100 (L194) |  | set to 0 at L224, L243, L263 |
 | 25 | `Act25` | 736–748 |  | 100 (L134), 10 (L138), 1 (L154), 100 (L164) |  | set to 0 at L266 |
@@ -99,10 +99,10 @@ Plays animation group `a000_`.
 | 27 | `Act27` | 755–782 |  |  |  | never weighted, never called |
 | 28 | `Act28` | 783–800 |  | 100 (L70) |  |  |
 | 29 | `Act29` | 801–813 | a5202, a5203 |  |  | never weighted, never called; set to 0 at L78 |
-| 30 | `Act30` | 814–860 | a3035, a3027 | 100 (L142) |  | set to 0 at L247 |
+| 30 | `Act30` | 814–860 | a3035, a3034, a3026, a3027 | 100 (L142) |  | set to 0 at L247 |
 | 32 | `Act32` | 861–866 | a3030 | 300 (L150), 500 (L156), 300 (L165) |  | hard while timer 3 runs (L253; 15 s in Act32); set to 0 at L244, L254 |
 | 34 | `Act34` | 867–882 | a3010 |  | a3010, 5 s, soft (L296) | never weighted, never called |
-| 35 | `Act35` | 883–904 | a5201, a3029 |  | a3028, 15 s, soft (L297); a3029, 15 s, soft (L298) | never weighted, never called; also cools down after a3028 (`Act36`) |
+| 35 | `Act35` | 883–904 | a5201, a3028, a3029 |  | a3028, 15 s, soft (L297); a3029, 15 s, soft (L298) | never weighted, never called |
 | 36 | `Act36` | 905–913 | a3028 (in front), a3028 |  |  | never weighted, never called |
 | 37 | `Act37` | 914–921 | a3023 | 100 (L85), 100 (L93), 100 (L175) | a3023, 20 s, soft (L299) | set to 0 at L273 |
 | 38 | `Act38` | 922–929 | a3290 | 100 (L59) |  |  |
@@ -128,7 +128,7 @@ Plays animation group `a000_`.
 | 10 | `Kengeki10` | 1398–1406 | a3066 (in front), a3005 (≤2.6 m, in front), a3006 (≤6.6 m, in front), a3007 | 80 (L1287), 100 (L1291), 60 (L1298), 60 (L1302) | a3005, 10 s, soft (L1317) |  |
 | 11 | `Kengeki11` | 1407–1414 | a3061 (in front), a3009 (in front), a3010 |  |  | never weighted, never called |
 | 21 | `Act21` | 653–663 |  |  |  | never weighted, never called |
-| 22 | `Act22` | 664–689 | a5203 |  |  | never weighted, never called |
+| 22 | `Act22` | 664–689 | a5202, a5203 |  |  | never weighted, never called |
 | 23 | `Act23` | 690–719 |  |  |  | never weighted, never called |
 | 24 | `Act24` | 720–735 | a5201 |  |  | never weighted, never called |
 | 25 | `Act25` | 736–748 |  |  |  | never weighted, never called |
@@ -145,7 +145,7 @@ Plays animation group `a000_`.
 | 5028 | a100_3290 @0.00, a100_21000 @0.00 | has L58 |  |
 | 5029 | a3007 @0.00, a8602 @0.00, a8603 @0.00 | has L1157 |  |
 | 5030 | a3010 @1.57, a3015 @1.40, a3020 @0.00, a3022 @1.87, a3024 @1.27, a3025 @0.00, a3026 @0.00, a3027 @0.00, +10 more | has L1000, has L1161, has L1193, has L1209, has L1222 |  |
-| 5031 | a3024 @1.27, a3025 @0.00, a3026 @0.00, a3027 @0.00, a3030 @0.00, a3034† @0.00, a3035 @0.00, a3036† @0.00, +6 more | has L105, has L141, has L231, has L246, has L479, has L1014, has L1161, has L1209, +1 more |  |
+| 5031 | a3024 @1.27, a3025 @0.00, a3026 @0.00, a3027 @0.00, a3030 @0.00, a3034 @0.00, a3035 @0.00, a3036† @0.00, +6 more | has L105, has L141, has L231, has L246, has L479, has L1014, has L1161, has L1209, +1 more |  |
 | 5032 | **a3232† @0.00** | has L124, has L443 |  |
 | 5033 | a8502 @0.00, a8503 @0.00 | has L60, interrupt L1049 |  |
 | 5900 | a3001 @0.43, a3002 @0.87, a3003 @0.00, a3008 @0.77, a3010 @0.70, a3014 @0.57, a3015 @0.50, a3022 @0.83, +11 more | has L1209 |  |
@@ -261,5 +261,12 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 7 | 0.8 s in 509000_battle Damaged L1192 | 509000_battle Activate L268 |  |
 | 10 | 10 s in 509000_battle Act43 L972, 10 s in 509000_battle Interrupt L1108, 10 s in 509000_battle Interrupt L1115 | 509000_battle Activate L80 |  |
 | 14 (`AI_TIMER_PARRY_INTERVAL`) | 0.1 s in 509000_battle Parry L1137 | 509000_battle Parry L1131 | Shared by every enemy: at least 0.1 s between two deflect decisions (his Parry gives up while it runs) |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `TargetDeadFlag` | 0 in 509000_logic Interrupt L29 | never read |  |
+| `targetDeadFlag` | 1 in 509000_logic Interrupt L24, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
 
 <!-- /bossai:generated -->

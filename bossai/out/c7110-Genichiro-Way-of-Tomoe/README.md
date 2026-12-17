@@ -264,4 +264,11 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 8 | 15 s in 711000_battle Act15 L439, 15 s in 711000_battle Act40 L718, 15 s in 711000_battle Act41 L737, 15 s in 711000_battle Act48 L828, 8 s in 711000_battle Kengeki22 L1375, 15 s in 711000_battle Kengeki22 L1376 | 711000_battle Activate L135, 711000_battle Act15 L438, 711000_battle Act48 L827, 711000_battle Kengeki_Activate L1193 | Mortal Blade lock (15 s): Act09, Act40, Act41 off |
 | 14 (`AI_TIMER_PARRY_INTERVAL`) | 0.1 s in 711000_battle Parry L944 | 711000_battle Parry L938 | Shared by every enemy: at least 0.1 s between two deflect decisions (his Parry gives up while it runs) |
 
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `TargetDeadFlag` | 0 in 711000_logic Main L25, 0 in 711000_logic Interrupt L45 | never read |  |
+| `targetDeadFlag` | 1 in 711000_logic Interrupt L40, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
+
 <!-- /bossai:generated -->

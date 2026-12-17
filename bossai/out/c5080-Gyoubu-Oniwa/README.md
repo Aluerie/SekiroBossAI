@@ -84,7 +84,7 @@ Plays animation group `a000_`.
 | 21 | `Act21` | 881–888 |  |  |  | never weighted, never called |
 | 22 | `Act22` | 574–583 | a3030 | 100 (L55) |  |  |
 | 23 | `Act23` | 889–922 |  |  |  | never weighted, never called |
-| 24 | `Act24` | 923–943 | a5211 |  |  | never weighted, never called |
+| 24 | `Act24` | 923–943 | a5201, a5211 |  |  | never weighted, never called |
 | 25 | `Act25` | 944–967 | a3041, a3042, a3015, a3016, a3021, a3017 | 120 (L79) | a5010, 45 s, soft (L161) | cooldown is on a5010, which no subgoal plays (movement may); hard while timer 10 runs (L135; 75 s in Interrupt); set to 0 at L76, L136 |
 | 26 | `Act26` | 968–973 |  |  |  | never weighted, never called |
 | 27 | `Act27` | 974–1001 |  |  |  | never weighted, never called |
@@ -137,7 +137,7 @@ Plays animation group `a000_`.
 | 21 | `Act21` | 881–888 |  |  |  | never weighted, never called |
 | 22 | `Act22` | 574–583 | a3030 |  |  | never weighted, never called |
 | 23 | `Act23` | 889–922 |  |  |  | never weighted, never called |
-| 24 | `Act24` | 923–943 | a5211 |  |  | never weighted, never called |
+| 24 | `Act24` | 923–943 | a5201, a5211 |  |  | never weighted, never called |
 | 25 | `Act25` | 944–967 | a3041, a3042, a3015, a3016, a3021, a3017 |  |  | never weighted, never called |
 | 26 | `NoAction` | 1464–1467 |  | 100 (L1173), 100 (L1176), 100 (L1184), 100 (L1192) |  |  |
 | 30 | `Kengeki30` | 1402–1408 | a3030 | 50 (L1196) |  |  |
@@ -257,5 +257,13 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 7 | 4 s in 508000_battle Act34 L669 | 508000_battle Act34 L671 | Act34: 4 s to reach the event point |
 | 8 | 15 s in 508000_battle Act34 L677 | 508000_battle Activate L68, 508000_battle Interrupt L1067 | 15 s after the event move; blocks Act30/Act31 and the 5032 spear spin |
 | 10 | 75 s in 508000_battle Interrupt L1099 | 508000_battle Activate L135 | 75 s after he gallops past you; blocks Act25 (the charging passes) |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `TargetDeadFlag` | 0 in 508000_logic Interrupt L51 | never read |  |
+| `findFlag` | 1 in 508000_logic Main L21, 0 in 508000_logic Main L23, 0 in 508000_logic Main L31 | 508000_logic Main L13 |  |
+| `targetDeadFlag` | 1 in 508000_logic Interrupt L46, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
 
 <!-- /bossai:generated -->

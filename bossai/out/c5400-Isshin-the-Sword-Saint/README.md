@@ -97,7 +97,7 @@ Plays animation group `a000_`.
 | 21 | `Act21` | 487–494 |  | 1 (L48), 100 (L51), 50 (L61), 100 (L63), 50 (L69), 100 (L72), 50 (L77), 100 (L80) |  |  |
 | 22 | `Act22` | 495–521 | a5202 | 50 (L60), 100 (L64), 50 (L70), 100 (L73), 50 (L78), 100 (L81) |  | hard while timer 4 runs (L158; 8 s in Act22, 30 s in Act30); set to 0 at L147, L159 |
 | 23 | `Act23` | 522–551 |  | 10 (L104), 10 (L112), 100000 (L139) | a405002, 15 s, soft (L178); a405003, 15 s, soft (L179) | set to 0 at L150 |
-| 24 | `Act24` | 552–569 | a5211 |  |  | never weighted, never called; set to 0 at L153 |
+| 24 | `Act24` | 552–569 | a5201, a5211 |  |  | never weighted, never called; set to 0 at L153 |
 | 25 | `Act25` | 570–579 |  |  |  | never weighted, never called; set to 0 at L156 |
 | 26 | `Act26` | 580–585 |  |  |  | never weighted, never called |
 | 27 | `Act27` | 586–602 |  |  |  | never weighted, never called |
@@ -132,7 +132,7 @@ Plays animation group `a000_`.
 | 17 | `Kengeki17` |  |  |  | a3009, 8 s, soft (L954) | `Kengeki17` is not defined, never weighted |
 | 18 | `Kengeki18` |  |  |  |  | `Kengeki18` is not defined, never weighted |
 | 19 | `Kengeki19` |  |  |  |  | `Kengeki19` is not defined, never weighted |
-| 20 | `Kengeki20` | 1068–1072 | a3009 | 200 (L856), 200 (L866), 200 (L879), 200 (L892) | a5201, 10 s, soft (L955) | also cools down after a5201 (`Act39`, `Kengeki08`); set to 0 at L928 |
+| 20 | `Kengeki20` | 1068–1072 | a3009 | 200 (L856), 200 (L866), 200 (L879), 200 (L892) | a5201, 10 s, soft (L955) | also cools down after a5201 (`Act24`, `Act39`, `Kengeki08`); set to 0 at L928 |
 | 21 | `Kengeki21` | 1073–1077 | a3050 |  | a3050, 15 s, soft (L956) | never weighted, never called |
 | 22 | `Kengeki22` |  |  |  | a3044, 15 s, soft (L957) | `Kengeki22` is not defined, never weighted; set to 0 at L933 |
 | 23 | `Kengeki23` |  |  |  |  | `Kengeki23` is not defined, never weighted |
@@ -266,7 +266,7 @@ Plays animation group `a100_`.
 | 16 | `Act16` | 533–549 | a100_3000 (in front), a100_3027 | 50 (L82), 10 (L92) | a100_3000, 20 s, soft (L151) |  |
 | 17 | `Act17` | 550–565 | a100_3023 | 100 (L65) |  | hard while timer 7 runs (L98; 20 s in Act13, 20 s in Act17, 20 s in Kengeki04, 20 s in Kengeki32); set to 0 at L99 |
 | 21 | `Act21` | 566–573 |  | 1 (L39), 100 (L42), 100 (L55) |  |  |
-| 22 | `Act22` | 574–596 | a100_5203 | 100 (L56) |  | set to 0 at L124 |
+| 22 | `Act22` | 574–596 | a100_5202, a100_5203 | 100 (L56) |  | set to 0 at L124 |
 | 23 | `Act23` | 597–625 |  | 100000 (L118) |  | set to 0 at L127 |
 | 24 | `Act24` | 626–643 | a100_5201 |  |  | never weighted, never called; set to 0 at L130 |
 | 25 | `Act25` | 644–653 |  |  |  | never weighted, never called; set to 0 at L133 |
@@ -428,5 +428,12 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 6 | 60 s in 540010_battle Act14 L511, 30 s in 540010_battle Kengeki08 L1251, 30 s in 540010_battle Kengeki11 L1276 | 540010_battle Activate L104, 540010_battle Activate L107, 540010_battle Kengeki_Activate L1105 | Act14 lock: 60 s after Act14, 30 s after Kengeki08/11 |
 | 7 | 20 s in 540010_battle Act13 L481, 20 s in 540010_battle Act13 L489, 20 s in 540010_battle Act17 L561, 20 s in 540010_battle Kengeki04 L1200, 20 s in 540010_battle Kengeki04 L1208, 20 s in 540010_battle Kengeki32 L1301 | 540010_battle Activate L98, 540010_battle Act13 L474, 540010_battle Kengeki_Activate L1109, 540010_battle Kengeki04 L1192 | 20 s after a3018 moves; blocks Act17 and some Kengeki answers |
 | 11 | 30 s in 540000_battle Activate L137, 8 s in 540010_battle Act06 L331, 8 s in 540010_battle Act06 L338, 8 s in 540010_battle Act13 L479, 8 s in 540010_battle Act13 L487, 8 s in 540010_battle Act13 L496, 8 s in 540010_battle Act42 L872, 8 s in 540010_battle Kengeki10 L1268 | 540000_battle Activate L135, 540010_battle Activate L31, 540010_battle Act06 L328, 540010_battle Act06 L335, 540010_battle Act13 L476, 540010_battle Act13 L484, 540010_battle Act13 L493, 540010_battle Act42 L869, +1 more | 540000_battle: 30 s between forced Act15s; 540010_battle: 8 s between lightning moves |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `TargetDeadFlag` | 0 in 540000_logic Main L25, 0 in 540000_logic Interrupt L45 | never read |  |
+| `targetDeadFlag` | 1 in 540000_logic Interrupt L40, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
 
 <!-- /bossai:generated -->

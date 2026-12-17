@@ -161,4 +161,12 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 1 | 10 s in 502000_battle Interrupt L720, 10 s in 502000_battle Interrupt L723, 10 s in 502000_battle Interrupt L726 | 502000_battle Interrupt L716 |  |
 | 15 (`AI_TIMER_TEKIMAWASHI_REACTION`) | **never set** | 502000_logic Main L12 |  |
 
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `Dist_Step_Large` | 4 in 502000_battle Activate L11 | shared common_func_NTC Common_ActivateAct L212 |  |
+| `Dist_Step_Small` | 2 in 502000_battle Activate L10 | 502000_battle Activate L175, 502000_battle Activate L181, shared common_func_NTC Common_ActivateAct L211 |  |
+| `KengekiID` | 0 in 502000_battle Activate L12 | never read |  |
+
 <!-- /bossai:generated -->

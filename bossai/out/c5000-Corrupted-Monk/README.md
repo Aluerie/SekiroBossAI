@@ -70,7 +70,7 @@ Plays animation group `a000_`.
 |---|---|---|---|---|---|---|
 | 1 | `Act01` | 317–342 | a3000 | 100 (L115), 150 (L131), 50 (L147), probabilities[1] * 1.5 (L235) | a3000, 8 s, soft (L242) | set to 0 at L162, L178, L195, L221 |
 | 2 | `Act02` | 343–371 | a3001 | 200 (L116) | a3001, 8 s, soft (L243) | set to 0 at L132, L148, L163, L179, L196 |
-| 3 | `Act03` | 372–450 | a3003, a3004, a3005 | 100 (L98), 200 (L149), 150 (L164), 100 (L180), 50 (L197), probabilities[3] * 0.5 (L236) | a3003, 10 s, soft (L244) | set to 0 at L117, L133 |
+| 3 | `Act03` | 372–450 | a3003, a3004, a3007, a3006, a3005, a3008, a3040 | 100 (L98), 200 (L149), 150 (L164), 100 (L180), 50 (L197), probabilities[3] * 0.5 (L236) | a3003, 10 s, soft (L244) | set to 0 at L117, L133 |
 | 4 | `Act04` | 451–476 | a3009 | 100 (L113), 200 (L150), 150 (L165), 100 (L181), 50 (L198) | a3009, 8 s, soft (L245) | set to 0 at L118, L134, L216 |
 | 5 | `Act05` | 477–504 | a3010, a3011 | 100 (L151), 100 (L166), 150 (L182), 20 (L199), probabilities[5] * 10 (L213), probabilities[5] * 1.5 (L237) | a3010, 8 s, soft (L246) | set to 0 at L119, L135, L222 |
 | 6 | `Act06` | 505–530 | a3012 | 150 (L200) | a3012, 8 s, soft (L247) | set to 0 at L120, L136, L152, L167, L183, L223 |
@@ -81,7 +81,7 @@ Plays animation group `a000_`.
 | 11 | `Act11` | 631–652 | a3018 | 100 (L74), 300 (L92) |  | set to 0 at L62, L68, L81, L125, L141, L157, L172, L188, +2 more |
 | 12 | `Act12` | 653–677 | a3019 (≤5.1 m, in front), a3020 |  |  | never weighted, never called; set to 0 at L126, L142, L158, L173, L189, L206, L228 |
 | 13 | `Act13` | 678–703 | a3022 | 100 (L174), 100 (L190) | a3022, 8 s, soft (L250) | set to 0 at L127, L143, L159, L207 |
-| 14 | `Act14` | 704–740 | a3038 | 200 (L128), 300 (L144) | a3023, 8 s, soft (L251); a3038, 8 s, soft (L252) | also cools down after a3023 (`Interrupt`); set to 0 at L160, L175, L191, L208 |
+| 14 | `Act14` | 704–740 | a3038, a3023 | 200 (L128), 300 (L144) | a3023, 8 s, soft (L251); a3038, 8 s, soft (L252) | set to 0 at L160, L175, L191, L208 |
 | 15 | `Act15` | 741–758 | a3030 |  |  | never weighted, never called |
 | 16 | `Act16` | 759–799 | a5210, a5201, a3032, a3033, a3034 | 100 (L101) |  |  |
 | 17 | `Act17` | 800–821 | a3024 | 100 (L63), 300 (L75), 300 (L88), 100 (L93), 300 (L108) |  | set to 0 at L69 |
@@ -94,10 +94,10 @@ Plays animation group `a000_`.
 | 24 | `Act24` | 960–981 | a3039 | 300 (L129), 200 (L145), probabilities[24] * 1.5 (L238) | a3039, 8 s, soft (L253) | set to 0 at L217 |
 | 25 | `Act25` | 982–992 | a3034 | 100 (L59) |  |  |
 | 26 | `Act26` | 993–1002 | a3040 | 50 (L176), 100 (L193), 100 (L210) | a3040, 10 s, soft (L254) | set to 0 at L218 |
-| 27 | `Act27` | 1003–1042 | a3003 (in front), a3004, a3005 | 100 (L106) |  |  |
+| 27 | `Act27` | 1003–1042 | a3001 (in front), a3023 (in front), a3003 (in front), a3004, a3005, a3006 | 100 (L106) |  |  |
 | 28 | `Act28` | 1043–1064 | a3024 |  |  | never weighted, never called |
-| 30 | `Act30` | 1065–1138 | a3003, a3004, a3005 | 100 (L111) |  |  |
-| 31 | `Act31` | 1139–1217 | a3003, a3004, a3005 | 100 (L109) |  |  |
+| 30 | `Act30` | 1065–1138 | a3003, a3004, a3007, a3006, a3005, a3008, a3040 | 100 (L111) |  |  |
+| 31 | `Act31` | 1139–1217 | a3003, a3004, a3007, a3006, a3005, a3008, a3040 | 100 (L109) |  |  |
 | 39 | `Act39` | 1218–1239 |  | 100 (L56) |  |  |
 | 40 | `Act40` | 1240–1260 | a5210, a5201, a3030 |  |  | never weighted, never called |
 | 41 | `Act41` | 1261–1268 |  |  |  | never weighted, never called |
@@ -159,7 +159,7 @@ Plays animation group `a000_`.
 | 5026 | no a000_ animation | observed only |  |
 | 5027 | a3001 @3.77, a3002 @2.87, a3009 @1.07, a3021 @0.80, a3022 @1.43, a3023 @1.50, a3024 @1.50, a3025 @2.23, +24 more | interrupt L1396 |  |
 | 5028 | a3032 @0.00, a20010 @0.00 | observed only |  |
-| 5029 | a3007† @0.03, a3008† @0.03 | observed only |  |
+| 5029 | a3007 @0.03, a3008 @0.03 | observed only |  |
 | 5035 | **no a000_ animation** | interrupt L1382 |  |
 | 5038 | a8120 @0.00 | observed only |  |
 | 200031 | a20015 @0.53 | has L31, has L32, has L384, has L716, has L772, has L1013, has L1077, has L1151, +4 more |  |
@@ -243,5 +243,15 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 0 | 70 s in 500000_battle Act16 L783 | 500000_battle Activate L100, 500000_battle Kengeki_Activate L1587, 500000_battle Kengeki_Activate L1606 |  |
 | 2 | 50 s in 500000_battle Act22 L925 | 500000_battle Activate L102 |  |
 | 3 | 6 s in 500000_battle Damaged L1453 | never read |  |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `Dist_BackStep` | 0 in 500000_battle Activate L10, 5 in shared common_func_FDP Init_Pseudo_Global L166 | shared after_attack_act Activate L37, shared after_attack_act Activate L43, shared after_attack_act Activate L46 |  |
+| `Dist_SideStep` | 0 in 500000_battle Activate L9, 5 in shared common_func_FDP Init_Pseudo_Global L165 | shared after_attack_act Activate L39, shared after_attack_act Activate L47 |  |
+| `IsHU2` | ai:HasSpecialEffectId(TARGET_SELF, 200031) in 500000_battle Activate L32 | never read |  |
+| `TargetDeadFlag` | 0 in 500000_logic Main L23, 1 in 500000_logic Interrupt L32, 0 in 500000_logic Interrupt L37 | never read |  |
+| `targetDeadFlag` | 1 in 500000_logic Interrupt L42, 0 in 500000_logic Interrupt L46, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
 
 <!-- /bossai:generated -->

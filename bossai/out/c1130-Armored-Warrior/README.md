@@ -156,4 +156,10 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 2 | 4 s in 113000_battle Act23 L361 | never read |  |
 | 15 (`AI_TIMER_TEKIMAWASHI_REACTION`) | **never set** | 113000_logic Main L7 |  |
 
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `Dist_Step_Small` | **never set** | 113000_battle Activate L95, 113000_battle Activate L101, shared common_func_NTC Common_ActivateAct L211 |  |
+
 <!-- /bossai:generated -->

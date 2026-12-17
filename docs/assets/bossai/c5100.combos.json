@@ -4,7 +4,7 @@
    "a3003": "≤7 m, in front"
   },
   "Act03": {
-   "a3023": "≤SuccessDist1"
+   "a3023": "≤? m"
   },
   "Act07": {
    "a3019": "≤stopDist+2.6, in front"
@@ -37,7 +37,7 @@
    "a3009": "in front"
   },
   "Act03": {
-   "a3023": "≤SuccessDist1"
+   "a3023": "≤? m"
   },
   "Act07": {
    "a3019": "≤stopDist+2.6, in front"

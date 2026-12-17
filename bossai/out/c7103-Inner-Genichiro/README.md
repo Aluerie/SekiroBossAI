@@ -279,4 +279,11 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 7 | **never set** | 710300_battle Activate L106 |  |
 | 14 (`AI_TIMER_PARRY_INTERVAL`) | 0.1 s in 710300_battle Parry L946 | 710300_battle Parry L940 | Shared by every enemy: at least 0.1 s between two deflect decisions (his Parry gives up while it runs) |
 
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `TargetDeadFlag` | 0 in 710300_logic Main L25, 0 in 710300_logic Interrupt L45 | never read |  |
+| `targetDeadFlag` | 1 in 710300_logic Interrupt L40, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
+
 <!-- /bossai:generated -->

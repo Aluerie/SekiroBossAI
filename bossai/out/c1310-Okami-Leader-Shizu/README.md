@@ -65,9 +65,9 @@ Plays animation group `a000_`.
 | 19 | `Act19` | 417–425 | a3031 | 100 (L28), 100 (L36), 100 (L53) |  |  |
 | 20 | `Act20` | 426–435 | a3044 (in front), a3031 | 500 (L121) |  | set to 0 at L119 |
 | 21 | `Act21` | 436–443 |  | 100 (L66) |  |  |
-| 22 | `Act22` | 444–466 | a5203 |  |  | never weighted, never called; set to 0 at L133 |
+| 22 | `Act22` | 444–466 | a5202, a5203 |  |  | never weighted, never called; set to 0 at L133 |
 | 23 | `Act23` | 467–496 |  | 100 (L70), 9999 (L111) |  | set to 0 at L136 |
-| 24 | `Act24` | 497–513 | a5211 |  |  | never weighted, never called; set to 0 at L143 |
+| 24 | `Act24` | 497–513 | a5201, a5211 |  |  | never weighted, never called; set to 0 at L143 |
 | 25 | `Act25` | 514–524 |  |  |  | never weighted, never called; set to 0 at L146 |
 | 26 | `Act26` | 525–530 |  |  |  | never weighted, never called |
 | 27 | `Act27` | 531–559 |  | 100 (L31), 100 (L33), 100 (L38), 100 (L43), 100 (L47), 100 (L49), 100 (L55) |  |  |
@@ -276,9 +276,9 @@ Plays animation group `a200_`.
 | 4 | `Act04` | 141–157 | a200_3020 | 100 (L25), 100 (L38), 100 (L43) | a200_3020, 5 s, soft (L94) |  |
 | 5 | `Act05` | 158–174 | a200_3021 | 1 (L48), 1 (L53), 100 (L57) | a200_3021, 5 s, soft (L95) |  |
 | 21 | `Act21` | 216–223 |  | 100 (L31) |  |  |
-| 22 | `Act22` | 224–246 | a200_5203 |  |  | never weighted, never called; set to 0 at L70 |
+| 22 | `Act22` | 224–246 | a200_5202, a200_5203 |  |  | never weighted, never called; set to 0 at L70 |
 | 23 | `Act23` | 247–278 |  |  |  | never weighted, never called; set to 0 at L73 |
-| 24 | `Act24` | 279–295 | a200_5211 |  |  | never weighted, never called; set to 0 at L84 |
+| 24 | `Act24` | 279–295 | a200_5201, a200_5211 |  |  | never weighted, never called; set to 0 at L84 |
 | 25 | `Act25` | 296–305 |  |  |  | never weighted, never called; set to 0 at L88 |
 | 26 | `Act26` | 306–311 |  |  |  | never weighted, never called |
 | 27 | `Act27` | 312–345 |  |  |  | never weighted, never called |
@@ -343,9 +343,9 @@ Plays animation group `a300_`.
 | 10 | `Act10` | 261–291 | a300_3044 (in front), a300_3045 (in front), a300_3010 (in front), a300_3005, a300_3000 | 50 (L39), 100 (L43), 50 (L60), 100 (L64) | a300_3044, 10 s, soft (L93) | set to 0 at L84 |
 | 11 | `Act11` | 292–299 | a300_3007 | 100000000000 (L27) |  |  |
 | 21 | `Act21` | 300–307 |  | 100 (L20) |  |  |
-| 22 | `Act22` | 308–330 | a300_5203 |  |  | never weighted, never called; set to 0 at L67 |
+| 22 | `Act22` | 308–330 | a300_5202, a300_5203 |  |  | never weighted, never called; set to 0 at L67 |
 | 23 | `Act23` | 331–359 |  | 100 (L35), 10 (L40), 100 (L48), 100 (L52), 100 (L56), 10 (L61) |  | set to 0 at L70 |
-| 24 | `Act24` | 360–376 | a300_5211 |  |  | never weighted, never called; set to 0 at L73 |
+| 24 | `Act24` | 360–376 | a300_5201, a300_5211 |  |  | never weighted, never called; set to 0 at L73 |
 | 25 | `Act25` | 377–386 |  |  |  | never weighted, never called; set to 0 at L76 |
 | 26 | `Act26` | 387–392 |  | 1 (L25), 1 (L30) |  |  |
 | 27 | `Act27` | 393–424 |  |  |  | never weighted, never called |
@@ -453,5 +453,11 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | Slot | Set to | Read in | Meaning |
 |---|---|---|---|
 | 15 (`AI_TIMER_TEKIMAWASHI_REACTION`) | **never set** | 131000_logic Main L11 |  |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `hassouDisable_Flg` | 0 in 131030_battle Activate L16, 1 in 131030_battle Activate L79, 0 in 131030_battle Activate L81 | 131030_battle Activate L83, 131030_battle Act07 L229, 131030_battle Act10 L267, 131030_battle Act10 L274, 131030_battle Damaged L460 |  |
 
 <!-- /bossai:generated -->

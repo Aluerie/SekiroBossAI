@@ -91,7 +91,7 @@ Plays animation group `a000_`.
 | 21 | `Act21` | 540–550 |  | 100 (L83) |  |  |
 | 22 | `Act22` |  |  |  |  | `Act22` is not defined, never weighted |
 | 23 | `Act23` | 551–590 |  | 1 (L150), 1 (L199), 10000 (L204) |  | set to 0 at L208 |
-| 24 | `Act24` | 591–606 | a5211 | 50 (L129), 50 (L140), 50 (L152) |  | set to 0 at L211 |
+| 24 | `Act24` | 591–606 | a5201, a5211 | 50 (L129), 50 (L140), 50 (L152) |  | set to 0 at L211 |
 | 25 | `Act25` | 607–617 |  | 100 (L155) |  | set to 0 at L214 |
 | 26 | `Act26` | 618–622 |  |  |  | never weighted, never called |
 | 27 | `Act27` | 623–650 |  | 100 (L53), 100 (L55), 100 (L57), 100 (L63), 100 (L65), 100 (L70), 100 (L72), 100 (L75) |  |  |
@@ -122,7 +122,7 @@ Plays animation group `a000_`.
 | 21 | `Act21` | 540–550 |  |  |  | never weighted, never called |
 | 22 | `Act22` |  |  |  |  | `Act22` is not defined, never weighted |
 | 23 | `Act23` | 551–590 |  |  |  | never weighted, never called |
-| 24 | `Act24` | 591–606 | a5211 | 100 (L781), 100 (L784), 100 (L796), 100 (L800) |  |  |
+| 24 | `Act24` | 591–606 | a5201, a5211 | 100 (L781), 100 (L784), 100 (L796), 100 (L800) |  |  |
 | 25 | `Act25` | 607–617 |  |  |  | never weighted, never called |
 | 50 | `NoAction` | 960–963 |  | 1 (L737) |  |  |
 
@@ -212,7 +212,7 @@ Plays animation group `a000_`.
 | 5 | | | |  | | a cooldown for a number no act has |
 | 21 | `Act21` | 230–237 |  |  |  | never weighted, never called |
 | 23 | `Act23` | 238–268 |  | 100 (L49) |  | set to 0 at L77, L86 |
-| 24 | `Act24` | 269–310 | a5211 | 200 (L51) | a5201, 6 s, soft (L94); a5211, 6 s, soft (L95) | also cools down after a5201 (`Damaged`); set to 0 at L80, L87 |
+| 24 | `Act24` | 269–310 | a5201, a5211 | 200 (L51) | a5201, 6 s, soft (L94); a5211, 6 s, soft (L95) | set to 0 at L80, L87 |
 | 25 | `Act25` | 311–325 |  | 300 (L52) |  | set to 0 at L83 |
 | 26 | `Act26` | 326–331 |  |  |  | never weighted, never called |
 | 27 | `Act27` | 332–361 |  | 100 (L27), 100 (L29), 100 (L31), 100 (L38) |  |  |
@@ -236,7 +236,7 @@ Plays animation group `a000_`.
 | 17 | `Kengeki17` | 625–630 | a3063 | 100 (L532) | a3063, 5 s, soft (L544) |  |
 | 21 | `Act21` | 230–237 |  |  |  | never weighted, never called |
 | 23 | `Act23` | 238–268 |  |  |  | never weighted, never called |
-| 24 | `Act24` | 269–310 | a5211 |  |  | never weighted, never called |
+| 24 | `Act24` | 269–310 | a5201, a5211 |  |  | never weighted, never called |
 | 25 | `Act25` | 311–325 |  |  |  | never weighted, never called |
 | 50 | `NoAction` | 631–634 |  |  |  | never weighted, never called |
 
@@ -319,9 +319,9 @@ Plays animation group `a100_`.
 | 11 | `Act11` | 339–346 | a100_3008 | 100 (L75), 100 (L85) | a100_3008, 10 s, soft (L112); a100_3081, 10 s, soft (L113) | cooldown is on a100_3081, which the script never plays |
 | 20 | `Act20` | 318–338 | a100_3090 (≤3.5 m, in front), a100_3091 (in front), a100_3092 |  |  | never weighted, never called |
 | 21 | `Act21` | 347–354 |  |  |  | never weighted, never called |
-| 22 | `Act22` | 355–377 | a100_5203 |  |  | never weighted, never called; set to 0 at L88 |
+| 22 | `Act22` | 355–377 | a100_5202, a100_5203 |  |  | never weighted, never called; set to 0 at L88 |
 | 23 | `Act23` | 378–406 |  | 100 (L66), 100 (L76) |  | set to 0 at L91 |
-| 24 | `Act24` | 407–423 | a100_5211 |  |  | never weighted, never called; set to 0 at L94 |
+| 24 | `Act24` | 407–423 | a100_5201, a100_5211 |  |  | never weighted, never called; set to 0 at L94 |
 | 25 | `Act25` | 424–433 |  |  |  | never weighted, never called; set to 0 at L97 |
 | 26 | `Act26` | 434–439 |  |  |  | never weighted, never called |
 | 27 | `Act27` | 440–473 |  | 100 (L28), 100 (L30), 100 (L32), 100 (L40) |  |  |
@@ -427,6 +427,14 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 14 (`AI_TIMER_PARRY_INTERVAL`) | 0.1 s in 102000_battle Parry L1066 | 102000_battle Parry L1054 | Shared by every enemy: at least 0.1 s between two deflect decisions (his Parry gives up while it runs) |
 | 15 (`AI_TIMER_TEKIMAWASHI_REACTION`) | **never set** | 102000_logic Main L12 |  |
 
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `findFlag` | 1 in 102000_logic Main L29 | never read |  |
+| `firstSpRead` | 1 in 102000_logic Main L18 | 102000_logic Main L16 |  |
+| `maxSp` | ai:GetSp(TARGET_SELF) in 102000_logic Main L17 | never read |  |
+
 ### 🔢 Slots: `102010_battle.lua`, `102000_logic.lua`
 
 One table for these scripts: one enemy runs them all, and they share its AI's slots.
@@ -448,6 +456,15 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 14 (`AI_TIMER_PARRY_INTERVAL`) | 0.1 s in 102010_battle Parry L429 | 102010_battle Parry L417 | Shared by every enemy: at least 0.1 s between two deflect decisions (his Parry gives up while it runs) |
 | 15 (`AI_TIMER_TEKIMAWASHI_REACTION`) | **never set** | 102000_logic Main L12 |  |
 
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `FirstAttackFlag` | 1 in 102010_battle Activate L10 | 102010_battle Act01 L121, 102010_battle Act02 L151, 102010_battle Act03 L171, 102010_battle Act04 L190, 102010_battle Act05 L210 |  |
+| `findFlag` | 1 in 102000_logic Main L29 | never read |  |
+| `firstSpRead` | 1 in 102000_logic Main L18 | 102000_logic Main L16 |  |
+| `maxSp` | ai:GetSp(TARGET_SELF) in 102000_logic Main L17 | never read |  |
+
 ### 🔢 Slots: `102020_battle.lua`, `102000_logic.lua`
 
 One table for these scripts: one enemy runs them all, and they share its AI's slots.
@@ -464,5 +481,13 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 |---|---|---|---|
 | 0 | 12 s in 102020_battle Act06 L250, 12 s in 102020_battle Kengeki05 L732, 12 s in 102020_battle Kengeki09 L753, 12 s in 102020_battle Kengeki10 L759 | 102020_battle Activate L99 |  |
 | 15 (`AI_TIMER_TEKIMAWASHI_REACTION`) | **never set** | 102000_logic Main L12 |  |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `findFlag` | 1 in 102000_logic Main L29 | never read |  |
+| `firstSpRead` | 1 in 102000_logic Main L18 | 102000_logic Main L16 |  |
+| `maxSp` | ai:GetSp(TARGET_SELF) in 102000_logic Main L17 | never read |  |
 
 <!-- /bossai:generated -->

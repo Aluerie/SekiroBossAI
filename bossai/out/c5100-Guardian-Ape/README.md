@@ -68,7 +68,7 @@ Plays animation group `a000_`.
 |---|---|---|---|---|---|---|
 | 1 | `Act01` | 255–279 | a3000, a3001 | 50 (L123), 50 (L128), 100 (L133), 75 (L142), 50 (L155) | a3000, 15 s, soft (L197) |  |
 | 2 | `Act02` | 280–303 | a3003 (≤7 m, in front), a3004 | 150 (L156) | a3003, 15 s, soft (L198) | set to 0 at L143 |
-| 3 | `Act03` | 304–331 | a3023 (≤SuccessDist1), a5211, a3023, a3008 |  | a3008, 15 s, soft (L199) | never weighted, never called |
+| 3 | `Act03` | 304–331 | a3023 (≤? m), a5211, a3023, a3008 |  | a3008, 15 s, soft (L199) | never weighted, never called |
 | 4 | `Act04` | 332–343 | a3013 | 300 (L113) |  |  |
 | 5 | `Act05` | 344–383 | a3009, a5211, a3023 | 100 (L61), 50 (L129), 50 (L135), 100 (L144), 50 (L157), 1 (L189) | a3009, 20 s, soft (L200) | alone in its roll at L61, so its soft cooldown can't hold it back there |
 | 6 | `Act06` | 384–394 | a3018 | 50 (L65), 50 (L71), 50 (L77), 100 (L134), 200 (L145) | a3012, 5 s, soft (L201) | cooldown is on a3012, which the script never plays; hard while timer 4 runs (L169; 30 s in Act06, 30 s in Interrupt); set to 0 at L170 |
@@ -187,7 +187,7 @@ Plays animation group `a000_`.
 |---|---|---|---|---|---|---|
 | 1 | `Act01` | 133–157 | a3000, a3001 |  | a3000, 15 s, soft (L73) | never weighted, never called |
 | 2 | `Act02` | 158–181 | a3009 (in front), a3023 | 1000000 (L64) | a3003, 15 s, soft (L74) | cooldown is on a3003, which the script never plays; alone in its roll at L64, so its soft cooldown can't hold it back there |
-| 3 | `Act03` | 182–209 | a3023 (≤SuccessDist1), a5211, a3023, a3008 |  | a3008, 15 s, soft (L75) | never weighted, never called |
+| 3 | `Act03` | 182–209 | a3023 (≤? m), a5211, a3023, a3008 |  | a3008, 15 s, soft (L75) | never weighted, never called |
 | 4 | `Act04` | 210–221 | a3013 |  |  | never weighted, never called |
 | 5 | `Act05` | 222–260 | a3009, a5211, a3023 |  | a3009, 20 s, soft (L76) | never weighted, never called |
 | 6 | `Act06` | 261–271 | a3012 |  | a3012, 5 s, soft (L77) | never weighted, never called |
@@ -336,7 +336,7 @@ Plays animation group `a100_`.
 | 11 | `Act11` | 398–413 | a100_3013 |  |  | never weighted, never called |
 | 12 | `Act12` | 414–433 | a100_3007 | 500 (L98) |  |  |
 | 21 | `Act21` | 477–484 |  | 100 (L46), 50 (L87) |  |  |
-| 22 | `Act22` | 485–508 | a100_5203 | 200 (L65), 200 (L70), 200 (L74), 50 (L80), 100 (L84), 100 (L90), 100 (L93), 100 (L131), +3 more |  |  |
+| 22 | `Act22` | 485–508 | a100_5202, a100_5203 | 200 (L65), 200 (L70), 200 (L74), 50 (L80), 100 (L84), 100 (L90), 100 (L93), 100 (L131), +3 more |  |  |
 | 23 | `Act23` | 509–540 |  | 1 (L57), 400 (L66), 300 (L71), 100 (L75) |  | set to 0 at L169 |
 | 24 | `Act24` | 541–551 | a100_5211 | 200 (L58), 500 (L76), 400 (L81), 100 (L94), 100 (L132), 100 (L150), 1 (L154), 1 (L161) |  |  |
 | 25 | `Act25` | 552–561 |  |  |  | never weighted, never called |
@@ -449,6 +449,16 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 5 | 14 s in 510010_battle Interrupt L629 | 510010_battle Activate L27 | Holding back lasts at most 14 s |
 | 6 | 50 s in 510010_battle Initialize L5, 50 s in 510010_battle Act06 L324, 50 s in 510010_battle Act12 L428, 50 s in 510010_battle Kengeki11 L832 | never read |  |
 
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `Dist_BackStep` | 0 in 510000_battle Activate L10, 5 in shared common_func_FDP Init_Pseudo_Global L166 | shared after_attack_act Activate L37, shared after_attack_act Activate L43, shared after_attack_act Activate L46 |  |
+| `Dist_SideStep` | 0 in 510000_battle Activate L9, 5 in shared common_func_FDP Init_Pseudo_Global L165 | shared after_attack_act Activate L39, shared after_attack_act Activate L47 |  |
+| `KengekiID` | **never set** | 510000_battle Kengeki_Activate L1141, 510000_battle Kengeki_Activate L1149, 510000_battle Kengeki_Activate L1157, 510000_battle Kengeki_Activate L1165, 510000_battle Kengeki_Activate L1173, 510000_battle Kengeki_Activate L1181, 510000_battle Kengeki_Activate L1189, 510000_battle Kengeki_Activate L1197 |  |
+| `TargetDeadFlag` | 1 in 510000_logic Interrupt L45, 0 in 510000_logic Interrupt L50 | never read |  |
+| `targetDeadFlag` | 1 in 510000_logic Interrupt L55, 0 in 510000_logic Interrupt L59, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
+
 ### 🔢 Slots: `510001_battle.lua`, `510000_logic.lua`
 
 One table for these scripts: one enemy runs them all, and they share its AI's slots.
@@ -472,5 +482,14 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 3 | 5 s in 510001_battle Act32 L655, 5 s in 510001_battle Act33 L678, 5 s in 510001_battle Act34 L702 | never read |  |
 | 4 | 8 s in 510001_battle Interrupt L1011 | 510001_battle Interrupt L1010 | No a3029 answer while it runs (8 s) |
 | 5 | 8 s in 510001_battle Act43 L873, 0 s in 510001_battle Act43 L894 | 510001_battle Act43 L871 | BA43 count window: the count restarts when it runs out (8 s) |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `Dist_BackStep` | 0 in 510001_battle Activate L10, 5 in shared common_func_FDP Init_Pseudo_Global L166 | shared after_attack_act Activate L37, shared after_attack_act Activate L43, shared after_attack_act Activate L46 |  |
+| `Dist_SideStep` | 0 in 510001_battle Activate L9, 5 in shared common_func_FDP Init_Pseudo_Global L165 | shared after_attack_act Activate L39, shared after_attack_act Activate L47 |  |
+| `TargetDeadFlag` | 1 in 510000_logic Interrupt L45, 0 in 510000_logic Interrupt L50 | never read |  |
+| `targetDeadFlag` | 1 in 510000_logic Interrupt L55, 0 in 510000_logic Interrupt L59, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
 
 <!-- /bossai:generated -->

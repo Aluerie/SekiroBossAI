@@ -94,9 +94,9 @@ Plays animation group `a000_`.
 | 19 | `Act19` | 387–394 | a3010 (≤10 m, in front), a5201 (in front), a3024 |  | a3010, 10 s, soft (L119) | never weighted, never called |
 | 20 | `Act20` | 395–400 | a3002 |  |  | never weighted, never called |
 | 21 | `Act21` | 401–408 |  | 1 (L43), 100 (L46), 100 (L52) |  |  |
-| 22 | `Act22` | 409–431 | a5203 |  |  | never weighted, never called; set to 0 at L90 |
+| 22 | `Act22` | 409–431 | a5202, a5203 |  |  | never weighted, never called; set to 0 at L90 |
 | 23 | `Act23` | 432–459 |  | 10000 (L95) |  | set to 0 at L93 |
-| 24 | `Act24` | 460–476 | a5211 |  |  | never weighted, never called; set to 0 at L98 |
+| 24 | `Act24` | 460–476 | a5201, a5211 |  |  | never weighted, never called; set to 0 at L98 |
 | 25 | `Act25` | 477–486 |  |  |  | never weighted, never called; set to 0 at L101 |
 | 26 | `Act26` | 487–492 |  |  |  | never weighted, never called |
 | 27 | `Act27` | 493–524 |  | 100 (L50) |  |  |
@@ -228,5 +228,12 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 1 | 30 s in 740000_battle Kengeki09 L1028 | 740000_battle Kengeki09 L1027 |  |
 | 2 | 10 s in 740000_battle Activate L56 | 740000_battle Activate L55 |  |
 | 14 (`AI_TIMER_PARRY_INTERVAL`) | 0.1 s in 740000_battle Parry L759 | 740000_battle Parry L753 | Shared by every enemy: at least 0.1 s between two deflect decisions (his Parry gives up while it runs) |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `TargetDeadFlag` | 0 in 740000_logic Interrupt L26 | never read |  |
+| `targetDeadFlag` | 1 in 740000_logic Interrupt L21, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
 
 <!-- /bossai:generated -->

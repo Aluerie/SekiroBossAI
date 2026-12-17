@@ -60,9 +60,9 @@ Plays animation group `a000_`.
 | 14 | `Act14` | 374–391 | a3007 (≤7.1 m, in front), a3004 | 100 (L93) | a3007, 8 s, soft (L138) |  |
 | 15 | `Act15` | 392–409 | a3008 (≤7.1 m, in front), a3003 | 100 (L94) | a3008, 8 s, soft (L139) |  |
 | 21 | `Act21` | 410–417 |  | 100 (L55) |  |  |
-| 22 | `Act22` | 418–440 | a5203 |  |  | never weighted, never called; set to 0 at L115 |
+| 22 | `Act22` | 418–440 | a5202, a5203 |  |  | never weighted, never called; set to 0 at L115 |
 | 23 | `Act23` | 441–469 |  | 100 (L37) |  | set to 0 at L118 |
-| 24 | `Act24` | 470–486 | a5211 |  |  | never weighted, never called; set to 0 at L121 |
+| 24 | `Act24` | 470–486 | a5201, a5211 |  |  | never weighted, never called; set to 0 at L121 |
 | 25 | `Act25` | 487–496 |  | 10000 (L36), 10000 (L44) |  | set to 0 at L124 |
 | 26 | `Act26` | 497–502 |  | 100 (L34) |  |  |
 | 27 | `Act27` | 503–534 |  | 1 (L38), 10 (L42), 100 (L45) |  |  |

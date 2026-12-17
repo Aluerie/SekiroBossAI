@@ -20,7 +20,7 @@ FUNC = re.compile(r"^(?:Goal|Logic)\.(\w+) = function|^function (\w+)|^(\w+) = f
 REGIST = re.compile(r"acts\[(\d+)\] = REGIST_FUNC\(ai, goal, self\.(\w+)\)")
 # SetCoolTime's last argument is the weight while the animation is on cooldown: 1 keeps the act in the roll at
 # weight 1 (soft), 0 takes it out (hard).
-COOL = re.compile(r"probabilities\[(\d+)\] = SetCoolTime\(ai, goal, (\w+), ([^,]+), probabilities\[(\d+)\], ([^,)]+)\)")
+COOL = re.compile(r"probabilities\[(\d+)\] = SetCoolTime\(ai, goal, (\w+), (.+?), probabilities\[(\d+)\], ([^,)]+)\)")
 WEIGHT = re.compile(r"probabilities\[(\d+)\] = (?!SetCoolTime)(.+?)\s*$")
 SUBGOAL = re.compile(r"AddSubGoal\((\w+), [^,]+, (\w+)")
 CALL = re.compile(r"self\.(\w+)\(")
@@ -32,13 +32,17 @@ TIM_SET = re.compile(rf"(?:\b\w+:SetTimer|:TimingSetTimer)\({SLOT}, ")
 TIMER_SET = re.compile(rf"(?:\b\w+:SetTimer|:TimingSetTimer)\({SLOT}, ([\d.]+)")
 # A block that runs while a timer is still going: what it zeroes is locked until the timer ends.
 TIMER_LOCK = re.compile(
-    rf"^\s*if (?:not \w+:IsFinishTimer\({SLOT}\)|\w+:IsFinishTimer\({SLOT}\) == false)(?: or .*)? then\s*$"
+    rf"^\s*if (?:not \w+:IsFinishTimer\({SLOT}\)|\w+:IsFinishTimer\({SLOT}\) == false|\w+:GetTimer\({SLOT}\) > 0)"
+    r"(?: or .*)? then\s*$"
 )
 WEIGHT_ANY = re.compile(r"probabilities\[(\d+)\] = (?!SetCoolTime)(.+?)\s*$")
 TIM_GET = re.compile(rf"\b\w+:(?:IsFinishTimer|GetTimer)\({SLOT}\)")
+# Slots with a name of their own instead of a number: ai:SetStringIndexedNumber("Dist_SideStep", 5).
+NAMED_SET = re.compile(r'\b\w+:SetStringIndexedNumber\("(\w+)", ')
+NAMED_GET = re.compile(r'\b\w+:GetStringIndexedNumber\("(\w+)"\)')
 CONST = re.compile(r"^(?:local )?([A-Za-z_]\w*) = (-?\d+)\s*$")
-HAS = re.compile(r"ai:HasSpecialEffectId\((TARGET_\w+), (\d+)\)")
-OBSERVE = re.compile(r"ai:AddObserveSpecialEffectAttribute\((TARGET_\w+), (\d+)\)")
+HAS = re.compile(r"\b\w+:HasSpecialEffectId\((TARGET_\w+), (\d+)\)")
+OBSERVE = re.compile(r"\b\w+:AddObserveSpecialEffectAttribute\((TARGET_\w+), (\d+)\)")
 # The event target is the character a map event pairs him with (Set Character Event Target), e.g. a duo partner.
 WHO = {"TARGET_SELF": "him", "TARGET_ENE_0": "you", "TARGET_EVENT": "event target"}
 # AI state SpEffects (in combat, alerted) the game adds on its own; they aren't signals from animations.
@@ -73,6 +77,8 @@ ATTACK_GOALS = {
 # Scripts write 999 or 9999 for "no range check".
 NO_RANGE = 999
 RADIUS = re.compile(r"\b\w+:GetMapHitRadius\(TARGET_SELF\)")
+# A named slot read inside a distance: ai:GetStringIndexedNumber("Dist_Rush").
+SLOT_READ = re.compile(r'\b\w+:GetStringIndexedNumber\("(\w+)"\)')
 # With this failure option a failed goal lets the next subgoal play anyway.
 GO_ON = "AI_GOAL_FAILED_END_OPT__PARENT_NEXT_SUB_GOAL"
 
@@ -80,7 +86,8 @@ GO_ON = "AI_GOAL_FAILED_END_OPT__PARENT_NEXT_SUB_GOAL"
 def load_glossary():
     """Return {key: meaning} from glossary.csv: speffect:110450 for every script, speffect:540000_battle:5025
     for one script, number:508000_battle:5 and timer:508000_battle:3 for a script's slots (any script of the
-    group that shares them), timer:AI_TIMER_PARRY_INTERVAL for a named slot in every script."""
+    group that shares them), timer:AI_TIMER_PARRY_INTERVAL for a slot named by a constant in every script, and
+    named:508000_battle:Dist_Rush for a slot with a name of its own (SetStringIndexedNumber)."""
     if not GLOSSARY.exists():
         return {}
     with open(GLOSSARY, newline="", encoding="utf-8") as f:
@@ -224,15 +231,40 @@ class Reference:
     # Animations ---------------------------------------------------------------------------------------------
 
     def resolve(self, name, token, n):
-        """An animation argument is a number or a local set to one earlier in the function."""
+        """The animations an argument can stand for on line n: a number, or every number a local may hold there.
+        The function runs forward to line n, keeping the values each branch of an if can leave: a default that
+        every branch below it overwrites drops out, one an if without else may keep stays."""
         if token.isdigit():
-            return int(token)
-        for i, line in reversed(self.s.body(name)):
-            if i < n:
-                m = re.match(rf"\s*(?:local )?{re.escape(token)} = (\d+)\s*$", line)
-                if m:
-                    return int(m[1])
-        return None
+            return [int(token)]
+        assign = re.compile(rf"(?:local )?{re.escape(token)} = (.+)$")
+        cur: list[int] = []
+        # Open blocks: [kind, values on entering, values each finished branch left, whether there is an else].
+        stack: list[list] = []
+        for i, line in self.s.body(name)[1:]:
+            if i >= n:
+                break
+            text = line.strip()
+            if re.match(r"if\b.*\bthen$", text):
+                stack.append(["if", cur, [], False])
+            elif re.match(r"elseif\b.*\bthen$", text) or text == "else":
+                if stack and stack[-1][0] == "if":
+                    stack[-1][2].append(cur)
+                    stack[-1][3] |= text == "else"
+                    cur = stack[-1][1]
+            elif re.match(r"(for|while)\b.*\bdo$", text) or text == "do":
+                stack.append(["loop" if text != "do" else "do", cur, [], False])
+            elif text == "end" and stack:
+                kind, entry, done, has_else = stack.pop()
+                if kind == "if":
+                    branches = [*done, cur] + ([] if has_else else [entry])
+                    cur = list(dict.fromkeys(v for b in branches for v in b))
+                elif kind == "loop":  # it may run no times
+                    cur = list(dict.fromkeys([*entry, *cur]))
+            elif text.startswith("return"):
+                cur = []  # this path never reaches line n
+            elif m := assign.match(text):
+                cur = [int(m[1])] if m[1].isdigit() else []
+        return cur
 
     def expr(self, name, token, n):
         """A local's value as written where it was set, for a cell (a random cooldown, say)."""
@@ -250,9 +282,10 @@ class Reference:
         the attack or it has no checks."""
         out = []
         for n, m in self.s.find(SUBGOAL, name):
-            aid = self.resolve(name, m[2], n)
-            if aid is not None and aid >= 3000:
-                out.append((aid, self.condition(name, n, m)))
+            aids = [aid for aid in self.resolve(name, m[2], n) if aid >= 3000]
+            if aids:
+                cond = self.condition(name, n, m)
+                out += [(aid, cond) for aid in aids]
         return out
 
     def own_anims(self, name):
@@ -265,14 +298,21 @@ class Reference:
             return ""
         # [goal, life, animation, target, successDist, ...]
         args = call_args(line, m.start() + len("AddSubGoal"))
-        parts = []
+        parts, ranges = [], []
         if len(args) > 4:
             dist = RADIUS.sub("r", self.expr(name, args[4], n).strip("`"))
             # 9999, or 999 - r: no range check either way.
             lead = re.match(r"\d+(?:\.\d+)?", dist)
             if not (lead and float(lead[0]) >= NO_RANGE):
-                value = arith(dist, self.radius)
-                parts.append(f"≤{value:g} m" if value is not None else "≤" + re.sub(r"\s*([-+])\s*", r"\1", dist))
+                values = [arith(case, self.radius) for case in self.slot_cases(dist)]
+                if None not in values:
+                    ranges = [f"≤{v:g} m" for v in dict.fromkeys(values)]
+                elif re.fullmatch(r"[A-Za-z_]\w*", dist) and not any(
+                    re.search(rf"\b{dist}\s*=[^=]", t) for t in self.s.lines
+                ):
+                    ranges = ["≤? m"]  # a global nothing sets: the check gets nil
+                else:
+                    ranges = ["≤" + re.sub(r"\s*([-+])\s*", r"\1", dist)]
         angle = ATTACK_GOALS[goal]
         if angle is None:
             angle = self.expr(name, args[7], n).strip("`") if len(args) > 7 else "0"
@@ -281,7 +321,23 @@ class Reference:
             parts.append("in front")
         elif angle not in ("180", "360"):
             parts.append(f"within {angle}° of his front")
-        return ", ".join(parts)
+        # A range that depends on a named slot is one check per value the slot can hold, as alternatives.
+        return " / ".join(", ".join([rng, *parts]) for rng in ranges) if ranges else ", ".join(parts)
+
+    def slot_cases(self, dist):
+        """The distance text once per value of the named slot it reads, when the script only ever sets that slot
+        to plain numbers; else the text as it is."""
+        m = SLOT_READ.search(dist)
+        if not m:
+            return [dist]
+        values = []
+        for line in self.s.lines:
+            for v in re.finditer(rf'SetStringIndexedNumber\("{re.escape(m[1])}",\s*([^)]*)\)', line):
+                if not re.fullmatch(r"-?\d+(?:\.\d+)?", v[1].strip()):
+                    return [dist]
+                values.append(v[1].strip())
+        cases = [SLOT_READ.sub(value, dist, count=1) for value in dict.fromkeys(values)]
+        return [c for case in cases for c in self.slot_cases(case)] or [dist]
 
     def followed(self, name, n):
         """Whether another subgoal plays after the one on line n: one later in its block, or after the block,
@@ -469,7 +525,7 @@ class Reference:
                 notes.append(f"never weighted; called from {cell(by)}" if by else "never weighted, never called")
             cds = []
             for n, m in cool[i]:
-                aid = self.resolve(reg, m[2], n)
+                aid = next(iter(self.resolve(reg, m[2], n)), None)
                 to = m[5].strip()
                 # A last argument above 1 raises the weight instead: a boost after that animation, not a cooldown.
                 boost = to.isdigit() and int(to) > 1
@@ -520,7 +576,7 @@ class Reference:
             uses[int(m[2])].append((n, "has", WHO.get(m[1], m[1])))
         # The interrupt type and the kengeki SpEffect are read into locals, or compared directly.
         for kind, src in (
-            ("interrupt", r"ai:GetSpecialEffectActivateInterruptType\(\d\)"),
+            ("interrupt", r"\b\w+:GetSpecialEffectActivateInterruptType\(\d\)"),
             ("kengeki", r"ReturnKengekiSpecialEffect\(ai\)"),
         ):
             names_ = {m[1] for _, line in enumerate(s.lines) for m in re.finditer(rf"local (\w+) = {src}", line)}
@@ -629,17 +685,22 @@ class Slots:
     """Number slots and timers of the scripts one enemy runs. Slots belong to the enemy's AI, not to a script:
     its logic script and its battle scripts (one per phase) share them."""
 
-    def __init__(self, scripts, glossary, constants):
+    def __init__(self, scripts, glossary, constants, shared=()):
         self.scripts, self.g = scripts, glossary
         self.many = len(scripts) > 1
         self.consts = constants
+        # The shared scripts (out/common/): Init_Pseudo_Global sets named slots such as Dist_SideStep for every
+        # enemy, and shared goals read them.
+        self.shared = shared
 
     def where(self, s, n):
         return f"{s.stem} {s.where(n)}" if self.many else s.where(n)
 
-    def key(self, s, token):
-        """The slot a call names: its number, the number a constant stands for, or the bare name if no script
-        defines it (the call then passes nil)."""
+    def key(self, s, token, kind):
+        """The slot a call names: its number, the number a constant stands for, its own name (kind "named"), or the
+        bare name of a constant if no script defines it (the call then passes nil)."""
+        if kind == "named":
+            return (-1, token)
         if token.isdigit():
             return int(token)
         value = s.consts.get(token, self.consts.get(token))
@@ -649,7 +710,7 @@ class Slots:
         if isinstance(key, int):
             return str(key)
         if isinstance(key, tuple):
-            return f"{key[0]} (`{key[1]}`)"
+            return f"`{key[1]}`" if key[0] < 0 else f"{key[0]} (`{key[1]}`)"
         return f"**`{key}`**"
 
     def meaning(self, kind, key):
@@ -657,7 +718,7 @@ class Slots:
         use a slot its other phase doesn't)."""
         if isinstance(key, str):
             return "**not defined anywhere: the call passes nil**"
-        i = key[0] if isinstance(key, tuple) else key
+        i = key if isinstance(key, int) else key[1] if key[0] < 0 else key[0]
         found = {s.stem: self.g[k] for s in self.scripts if (k := f"{kind}:{s.stem}:{i}") in self.g}
         if len(set(found.values())) > 1:
             return "; ".join(f"{stem}: {m}" for stem, m in found.items())
@@ -669,11 +730,19 @@ class Slots:
         sets, gets = defaultdict(list), defaultdict(list)
         for s in self.scripts:
             for n, m in s.find(set_re):
-                sets[self.key(s, m[1])].append(f"{arg_at(s.lines[n - 1], m.end())} in {self.where(s, n)}")
+                sets[self.key(s, m[1], kind)].append(f"{arg_at(s.lines[n - 1], m.end())} in {self.where(s, n)}")
             for n, m in s.find(get_re):
-                gets[self.key(s, m[1])].append(self.where(s, n))
+                gets[self.key(s, m[1], kind)].append(self.where(s, n))
         if not sets and not gets:
             return []
+        if kind == "named":  # only slots the boss's own scripts use, as every enemy's are in the shared ones
+            mine = set(sets) | set(gets)
+            for s in self.shared:
+                for found, pattern in ((sets, set_re), (gets, get_re)):
+                    for n, m in s.find(pattern):
+                        if (k := self.key(s, m[1], kind)) in mine:
+                            arg = f"{arg_at(s.lines[n - 1], m.end())} in " if found is sets else ""
+                            found[k].append(f"{arg}shared {s.stem} {s.where(n)}")
         unit = " s" if kind == "timer" else ""
         rows = ["| Slot | Set to | Read in | Meaning |", "|---|---|---|---|"]
 
@@ -691,6 +760,7 @@ class Slots:
         for title, kind, a, b in (
             ("🔢 Number slots", "number", NUM_SET, NUM_GET),
             ("⏱️ Timers", "timer", TIM_SET, TIM_GET),
+            ("🏷️ Named slots", "named", NAMED_SET, NAMED_GET),
         ):
             t = self.table(kind, a, b)
             if t:
@@ -776,8 +846,10 @@ def write(out, pairs, anims, title, constants, runs, radii=None):
         body += ref.render()
         if ref.acts:
             combos[s.stem.split("_")[0]] = ref.combos()
+    common = out.parent / "common"
+    shared = [Script(p) for p in sorted(common.glob("*.lua"))] if common != out else []
     for group in slot_groups(scripts, pairs, runs):
-        body += Slots(group, glossary, constants).render()
+        body += Slots(group, glossary, constants, shared).render()
     body += [END]
     readme = out / "README.md"
     text = (

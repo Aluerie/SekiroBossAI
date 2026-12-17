@@ -57,9 +57,9 @@ Plays animation group `a000_`.
 | 7 | `Act07` | 246–267 | a5211 (in front), a3020 | 800 (L80), 300 (L88), 500 (L96) | a3020, 40 s, soft (L125) | set to 0 at L104 |
 | 10 | `Act10` | 268–283 | a3010 |  |  | never weighted, never called |
 | 21 | `Act21` | 284–291 |  | 100 (L66) |  |  |
-| 22 | `Act22` | 292–314 | a5213 |  |  | never weighted, never called; set to 0 at L108 |
+| 22 | `Act22` | 292–314 | a5212, a5213, a5202 |  |  | never weighted, never called; set to 0 at L108 |
 | 23 | `Act23` | 315–344 |  | 20 (L81), 50 (L89), 50 (L97) |  | set to 0 at L111 |
-| 24 | `Act24` | 345–361 | a5211 |  | a5201, 7 s, soft (L126); a5211, 7 s, soft (L127) | never weighted, never called; cooldown is on a5201, which no subgoal plays (movement may); set to 0 at L105, L114 |
+| 24 | `Act24` | 345–361 | a5201, a5211 |  | a5201, 7 s, soft (L126); a5211, 7 s, soft (L127) | never weighted, never called; set to 0 at L105, L114 |
 | 25 | `Act25` | 362–371 |  |  |  | never weighted, never called; set to 0 at L117 |
 | 26 | `Act26` | 372–377 |  |  |  | never weighted, never called |
 | 27 | `Act27` | 378–406 |  | 100 (L38), 100 (L40), 100 (L42), 100 (L47), 100 (L53), 100 (L56) |  |  |
@@ -77,9 +77,9 @@ Plays animation group `a000_`.
 | 10 | `Kengeki10` |  |  |  |  | `Kengeki10` is not defined, never weighted |
 | 20 | `Act02` | 164–179 | a3001 |  |  | never weighted, never called |
 | 21 | `Act21` | 284–291 |  |  |  | never weighted, never called |
-| 22 | `Act22` | 292–314 | a5213 |  |  | never weighted, never called; set to 0 at L656 |
+| 22 | `Act22` | 292–314 | a5212, a5213, a5202 |  |  | never weighted, never called; set to 0 at L656 |
 | 23 | `Act23` | 315–344 |  |  |  | never weighted, never called |
-| 24 | `Act24` | 345–361 | a5211 |  |  | never weighted, never called; set to 0 at L659 |
+| 24 | `Act24` | 345–361 | a5201, a5211 |  |  | never weighted, never called; set to 0 at L659 |
 | 25 | `Act25` | 362–371 |  |  |  | never weighted, never called |
 | 50 | `NoAction` | 710–713 |  | 100 (L598), 100 (L601), 20 (L605), 100 (L609), 20 (L612), 100 (L616), 100 (L618), 100 (L622), +8 more |  |  |
 

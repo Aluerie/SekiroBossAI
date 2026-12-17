@@ -360,6 +360,12 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 2 | 25 s in 506000_battle Act18 L549 | never read |  |
 | 14 (`AI_TIMER_PARRY_INTERVAL`) | 0.1 s in 506000_battle Parry L1036 | 506000_battle Parry L1030 | Shared by every enemy: at least 0.1 s between two deflect decisions (his Parry gives up while it runs) |
 
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `targetDeadFlag` | 1 in 506000_logic Interrupt L20, 0 in 506000_logic Interrupt L24, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
+
 ### 🔢 Slots: `506001_battle.lua`, `506000_logic.lua`
 
 One table for these scripts: one enemy runs them all, and they share its AI's slots.
@@ -380,5 +386,11 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 1 | 10 s in 506001_battle Act25 L570, 20 s in 506001_battle Interrupt L821 | 506001_battle Interrupt L813 |  |
 | 2 | 2 s in 506001_battle ShootReaction L961 | 506001_battle Act01 L170, 506001_battle Act02 L198, 506001_battle Act03 L219, 506001_battle Act04 L240, 506001_battle Act05 L261, 506001_battle Act06 L283, 506001_battle Act07 L306, 506001_battle Act08 L328, +3 more |  |
 | 14 (`AI_TIMER_PARRY_INTERVAL`) | 0.1 s in 506001_battle Parry L906 | 506001_battle Parry L900 | Shared by every enemy: at least 0.1 s between two deflect decisions (his Parry gives up while it runs) |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `targetDeadFlag` | 1 in 506000_logic Interrupt L20, 0 in 506000_logic Interrupt L24, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
 
 <!-- /bossai:generated -->

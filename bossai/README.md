@@ -51,11 +51,11 @@ Each folder has a `README.md` in two parts:
 - **Hand-written, at the top:** how that boss's AI works and what is odd in it. Write it for every new boss; the command never touches it.
 - **🧾 Reference, generated:** everything between `<!-- bossai:generated -->` and `<!-- /bossai:generated -->` is rewritten on every run (the command creates the README with a stub heading if there is none). It has, for each fight script and the logic script paired with it:
   - **Landmarks:** line ranges of `Activate`, `Interrupt`, `Kengeki_Activate`, `Parry` and the other non-act functions, and where the weights, cooldowns and act table start.
-  - **Acts:** every act with its lines, the animations it plays (following calls to other functions), the weights it gets and where, its cooldowns (animation, seconds, soft or hard), and what keeps it from happening: never weighted, not defined, a cooldown that also waits after another act's animation (or an interrupt's) or on one the script never plays, a cooldown that reads another act's weight, timers that lock it (with what sets them, for how long), places that zero it. "Alone in its roll" marks a weight no other act shares on any line that can run with it, so a soft cooldown doesn't hold it back there.
+  - **Acts:** every act with its lines, the animations it plays (following calls to other functions; an animation kept in a local lists every value the branches above can leave in it, so `a3004, a3007` for a roll between two), the weights it gets and where, its cooldowns (animation, seconds, soft or hard), and what keeps it from happening: never weighted, not defined, a cooldown that also waits after another act's animation (or an interrupt's) or on one the script never plays, a cooldown that reads another act's weight, timers that lock it (with what sets them, for how long), places that zero it. "Alone in its roll" marks a weight no other act shares on any line that can run with it, so a soft cooldown doesn't hold it back there.
   - **Signals from animations:** each SpEffect the script reads that animations send (logic signals 5025 to 5039, Kengeki recoils, boss states). It lists which animations of the script's group send it and when, and where the script reads it. An attack animation the script never plays gets a `†`.
   - **SpEffect checks:** every SpEffect the script tests, on whom, its name in the game files, and where.
 
-  - **Slots, once per enemy:** every `SetNumber`/`GetNumber` and `SetTimer`/`IsFinishTimer`/`GetTimer` slot, what sets it to what, and where it is read. Slots belong to the enemy's AI, so one table covers every script one placed enemy runs: its logic script and each phase's battle script (the think rows the map gives it and the ones its events switch it to). Two enemies that share a logic script, like the Ape Duo's apes, get a table each. A named slot shows its number from `ai_define.lua` (`14 (AI_TIMER_PARRY_INTERVAL)`); a name nothing defines is bold.
+  - **Slots, once per enemy:** every `SetNumber`/`GetNumber` and `SetTimer`/`IsFinishTimer`/`GetTimer` slot, what sets it to what, and where it is read. Slots belong to the enemy's AI, so one table covers every script one placed enemy runs: its logic script and each phase's battle script (the think rows the map gives it and the ones its events switch it to). Two enemies that share a logic script, like the Ape Duo's apes, get a table each. A slot given by a constant shows its number from `ai_define.lua` (`14 (AI_TIMER_PARRY_INTERVAL)`); a name nothing defines is bold. Named slots (`SetStringIndexedNumber("Dist_SideStep", 5)`) get a table of their own, with the sets and reads in the shared scripts (`shared common_func_FDP Init_Pseudo_Global L165`) of the slots the boss's scripts use.
 
   **Bold** marks something that can't work as written: a signal nothing (or only animations the script never plays) sends, a weighted act that isn't defined, a slot read but never set or named by an undefined constant, a weight overwritten by another act's cooldown.
 
@@ -67,7 +67,9 @@ The Meaning columns come from `bossai/glossary.csv` (`key,meaning`). Write a mea
 | `speffect:540000_battle:5025` | A SpEffect in one script (logic signals mean something different in each boss) |
 | `number:508000_battle:7` | Number slot 7 of one script (its table shows the line of each script that has one, labelled when they differ) |
 | `timer:508000_battle:3` | Timer 3 of one script |
-| `timer:AI_TIMER_PARRY_INTERVAL` | A named slot, in every script |
+| `timer:AI_TIMER_PARRY_INTERVAL` | A slot given by a constant, in every script |
+| `named:510000_battle:KengekiID` | A named slot of one script |
+| `named:Dist_SideStep` | A named slot, in every script |
 
 Fill in the slots and signals while working out a new boss, then rerun the command.
 
@@ -136,7 +138,7 @@ What `CommonAttack` does with them comes from [ERAiAPI](https://eladidu.github.i
 
 SekiroTool's log writes a row only when the animation changes. When a failed a3000 is picked again it plays a3000 straight away, so the log shows `a3000 → a3001` 2.44 s apart (1.34 + 1.10) instead of two a3000 rows.
 
-The reference's act table writes these checks after the animation: `a3001 (≤3.3 m, in front)`. It shows them only where a later subgoal can still play. The distance has his collision radius already subtracted: `ai:GetMapHitRadius(TARGET_SELF)` reads NpcParam `hitRadius` (対マップあたりの半径), taken from the rows of the enemies that run the script.
+The reference's act table writes these checks after the animation: `a3001 (≤3.3 m, in front)`. It shows them only where a later subgoal can still play. The distance has his collision radius already subtracted: `ai:GetMapHitRadius(TARGET_SELF)` reads NpcParam `hitRadius` (対マップあたりの半径), taken from the rows of the enemies that run the script. A distance that reads a named slot the script only sets to plain numbers is one check per value, joined with ` / `. `≤? m` is a distance held in a global nothing sets (the Guardian Ape's `SuccessDist1`): the check gets nil.
 
 The same site documents most `ai:`/`goal:` functions (`AiFunc`, `GoalFunc`) and the `INTERUPT_*` types `Goal.Interrupt` branches on. Sekiro-only functions such as `GetNinsatsuNum` and `GetSpRate` are not on it.
 

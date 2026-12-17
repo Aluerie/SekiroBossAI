@@ -96,14 +96,14 @@ Plays animation group `a000_`.
 | 18 | `Act18` | 743–748 | a3045 |  | a3045, 10 s, soft (L408) | never weighted, never called |
 | 19 | `Act19` | 749–754 | a3046 | 200 (L116), 200 (L128), 300 (L139), 200 (L222), 200 (L234), 200 (L245), 100 (L333), 100 (L346), +1 more | a3046, 30 s, soft (L409) |  |
 | 21 | `Act21` | 755–762 |  | 1 (L49), 100 (L52), 1 (L60) |  |  |
-| 22 | `Act22` | 763–785 | a5203 | 500 (L61), 50 (L123), 100 (L134), 150 (L144), 400 (L157), 400 (L163), 30 * ai:GetNumber(4) (L229), 50 (L240), +5 more | a5202, 10 s, soft (L410); a5203, 10 s, soft (L411) | cooldown is on a5202, which no subgoal plays (movement may); set to 0 at L370 |
+| 22 | `Act22` | 763–785 | a5202, a5203 | 500 (L61), 50 (L123), 100 (L134), 150 (L144), 400 (L157), 400 (L163), 30 * ai:GetNumber(4) (L229), 50 (L240), +5 more | a5202, 10 s, soft (L410); a5203, 10 s, soft (L411) | set to 0 at L370 |
 | 23 | `Act23` | 786–814 |  | 50 (L35) |  | set to 0 at L373 |
-| 24 | `Act24` | 815–824 | a5201 | 1 (L62), 150 (L113), 150 (L124), 200 (L135), 150 (L145), 999 (L153), 100 (L158), 100 (L164), +9 more | a5201, 20 s, soft (L412); a5211, 10 s, soft (L413); a5202, 5 s, soft (L414); a5203, 5 s, soft (L415) | also cools down after a5211 (`Act29`); cooldown is on a5202, which no subgoal plays (movement may); also cools down after a5203 (`Act22`) |
+| 24 | `Act24` | 815–824 | a5201 | 1 (L62), 150 (L113), 150 (L124), 200 (L135), 150 (L145), 999 (L153), 100 (L158), 100 (L164), +9 more | a5201, 20 s, soft (L412); a5211, 10 s, soft (L413); a5202, 5 s, soft (L414); a5203, 5 s, soft (L415) | also cools down after a5211 (`Act29`); also cools down after a5202 (`Act22`); also cools down after a5203 (`Act22`) |
 | 25 | `Act25` | 825–834 |  |  |  | never weighted, never called; set to 0 at L379 |
 | 26 | `Act26` | 835–840 |  | 100 (L36) |  |  |
 | 27 | `Act27` | 841–872 |  |  |  | never weighted, never called |
 | 28 | `Act28` | 873–903 |  | 100 (L50) |  |  |
-| 29 | `Act29` | 904–915 | a5211 | 150 * ai:GetNumber(4) (L125), 150 * ai:GetNumber(4) (L136), 150 * ai:GetNumber(4) (L146), 500 (L159), 500 (L165), 150 * ai:GetNumber(4) (L231), 150 * ai:GetNumber(4) (L242), 150 * ai:GetNumber(4) (L252), +3 more | a5201, 10 s, soft (L416); a5211, 20 s, soft (L417); a5202, 5 s, soft (L418); a5203, 5 s, soft (L419) | also cools down after a5201 (`Act12`, `Act24`, `Act30`, `Act37`, `Act45`, `Damaged`); cooldown is on a5202, which no subgoal plays (movement may); also cools down after a5203 (`Act22`); hard while timer 5 runs (L381; 20 s in Act12); set to 0 at L376, L383 |
+| 29 | `Act29` | 904–915 | a5211 | 150 * ai:GetNumber(4) (L125), 150 * ai:GetNumber(4) (L136), 150 * ai:GetNumber(4) (L146), 500 (L159), 500 (L165), 150 * ai:GetNumber(4) (L231), 150 * ai:GetNumber(4) (L242), 150 * ai:GetNumber(4) (L252), +3 more | a5201, 10 s, soft (L416); a5211, 20 s, soft (L417); a5202, 5 s, soft (L418); a5203, 5 s, soft (L419) | also cools down after a5201 (`Act12`, `Act24`, `Act30`, `Act37`, `Act45`, `Damaged`); also cools down after a5202 (`Act22`); also cools down after a5203 (`Act22`); hard while timer 5 runs (L381; 20 s in Act12); set to 0 at L376, L383 |
 | 30 | `Act30` | 916–944 | a5201 |  |  | never weighted, never called |
 | 31 | `Act31` | 945–950 | a20001 | 100 (L58) |  |  |
 | 32 | `Act32` | 951–973 | a20010 | 100 (L46) |  |  |
@@ -233,5 +233,14 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 4 | 50 s in 702000_battle Act14 L719, 50 s in 702000_battle Act37 L1039 | never read |  |
 | 5 | 20 s in 702000_battle Act12 L688 | 702000_battle Activate L263, 702000_battle Activate L273, 702000_battle Activate L283, 702000_battle Activate L295, 702000_battle Activate L381, 702000_battle Interrupt L1240 |  |
 | 6 | 20 s in 702000_battle Act08 L622, 20 s in 702000_battle Act41 L1108, 20 s in 702000_battle Interrupt L1192 | 702000_battle Act41 L1107, 702000_battle Interrupt L1190 |  |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `TargetDeadFlag` | 0 in 702000_logic Interrupt L37 | never read |  |
+| `firstSpRead` | 1 in 702000_logic Main L15 | 702000_logic Main L13 |  |
+| `maxSp` | ai:GetSp(TARGET_SELF) in 702000_logic Main L14 | never read |  |
+| `targetDeadFlag` | 1 in 702000_logic Interrupt L32, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
 
 <!-- /bossai:generated -->

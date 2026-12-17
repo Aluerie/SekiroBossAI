@@ -62,9 +62,9 @@ Plays animation group `a000_`.
 | 14 | `Act14` |  |  |  |  | `Act14` is not defined, never weighted |
 | 15 | `Act15` |  |  |  |  | `Act15` is not defined, never weighted |
 | 21 | `Act21` | 185–192 |  | 100 (L26), 100 (L29) |  |  |
-| 22 | `Act22` | 193–215 | a5203 |  |  | never weighted, never called; set to 0 at L50 |
+| 22 | `Act22` | 193–215 | a5202, a5203 |  |  | never weighted, never called; set to 0 at L50 |
 | 23 | `Act23` | 216–244 |  |  |  | never weighted, never called; set to 0 at L53 |
-| 24 | `Act24` | 245–261 | a5211 |  |  | never weighted, never called; set to 0 at L56 |
+| 24 | `Act24` | 245–261 | a5201, a5211 |  |  | never weighted, never called; set to 0 at L56 |
 | 25 | `Act25` | 262–271 |  |  |  | never weighted, never called; set to 0 at L59 |
 | 26 | `Act26` | 272–277 |  | 100 (L24) |  |  |
 | 27 | `Act27` | 278–309 |  |  |  | never weighted, never called |

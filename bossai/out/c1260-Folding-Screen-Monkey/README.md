@@ -78,7 +78,7 @@ Plays animation group `a000_`.
 | 21 | `Act21` | 1498–1505 |  | 100 (L41), 100 (L91) |  |  |
 | 22 | `Act22` | 1506–1535 | a5212, a5202, a5213, a5203 | 1 (L92), 200 (L107), 200 (L114), 10 (L119) |  | set to 0 at L143 |
 | 23 | `Act23` | 1536–1564 |  | 100 (L45), 300 (L108), 100 (L115), 1 (L120) |  | set to 0 at L146 |
-| 24 | `Act24` | 1565–1581 | a5211 | 10000 (L44), 200 (L116), 1000 (L121) |  | set to 0 at L149 |
+| 24 | `Act24` | 1565–1581 | a5211, a5201 | 10000 (L44), 200 (L116), 1000 (L121) |  | set to 0 at L149 |
 | 25 | `Act25` | 1582–1594 |  |  |  | never weighted, never called; set to 0 at L152 |
 | 26 | `Act26` | 1595–1600 |  | 100 (L32), 100 (L39), 1 (L46), 100 (L94) |  |  |
 | 27 | `Act27` | 1601–1628 |  | 100 (L69) |  |  |
@@ -157,5 +157,14 @@ One table for these scripts: one enemy runs them all, and they share its AI's sl
 | 0 | 7 s in 126000_battle Act17 L1474, 7 s in 126000_battle Act17 L1484, 7 s in 126000_logic Main L84, 7 s in 126000_logic Main L87, 7 s in 126000_logic Main L106 | 126000_battle Act17 L1486 |  |
 | 2 | 4 s in 126000_battle Act23 L1560 | never read |  |
 | 15 (`AI_TIMER_TEKIMAWASHI_REACTION`) | **never set** | 126000_logic Main L29 |  |
+
+#### 🏷️ Named slots
+
+| Slot | Set to | Read in | Meaning |
+|---|---|---|---|
+| `FirstSight` | 1 in 126000_logic Main L93, 0 in 126000_logic Main L96, 0 in 126000_logic Main L99, 1 in 126000_logic Main L112, 0 in 126000_logic Main L115 | 126000_logic Main L81, 126000_logic Main L103 |  |
+| `TargetDeadFlag` | 0 in 126000_logic Interrupt L139 | never read |  |
+| `targetDeadFlag` | 1 in 126000_logic Interrupt L134, 1 in shared table_ai_common InterruptTableLogic_Common L164 | never read |  |
+| `timerRestart` | 1 in 126000_battle Act17 L1476, 1 in 126000_battle Act17 L1481, 0 in 126000_battle Act17 L1485 | 126000_battle Act17 L1483 |  |
 
 <!-- /bossai:generated -->
