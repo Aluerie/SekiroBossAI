@@ -73,7 +73,7 @@ Fill in the slots and signals while working out a new boss, then rerun the comma
 
 ### 🔀 Bosses with phases or shared models
 
-- **Shared animations.** A model without its own `anibnd` (Fire Isshin, `c5430`) plays another one's. The command then reads the model its BehaviorParam rows point to (`c5400`), or the one given with `--anim c5400`.
+- **Shared animations.** A model without its own `anibnd` (Isshin Ashina, `c5430`) plays another one's. The command then reads the model its BehaviorParam rows point to (`c5400`), or the one given with `--anim c5400`.
 - **Animation groups.** One TAE can hold several sets: `a000_` (ids 3000+) and `a100_` (ids 100003000+). A SpEffect with `animIdOffset` (200031 is `100000000`) moves the boss onto the second set, and from then on the scripts' numbers mean those animations. `timeline.txt` lists them as `a100_3007`.
 - **AI swaps.** The map's event script can switch an enemy to another think row mid-fight, with `2004[19] (entity, NpcThinkParam id)` in its EMEVD. The command also decompiles every think row that starts with the character's number (Sword Saint: 54000000 for his first bar, 54000100 after the swap). `events.txt` shows what triggers the swap (`Set Character AI ID`).
 - **Dead branches.** An interrupt that waits for a logic signal (`5025` to `5039`) only fires if one of the animations that script plays sends it: check `timeline.txt`. Watch for copy-paste slips such as `probabilities[31] = SetCoolTime(..., probabilities[22], ...)`.
@@ -108,7 +108,7 @@ A card's id links to it: `gyoubu-oniwa/#A37` scrolls to that card and flashes it
 - `ai:GetNinsatsuNum()` most likely counts the deathblows the boss has left, so `<= 1` means his last health bar. Most bosses' scripts compare it with `<= 1`.
 - `SetCoolTime(ai, goal, anim, seconds, weight, cooldownWeight)` replaces the weight with `cooldownWeight` if that animation played within the last `seconds` (`common_func_FDP.lua` in `aicommon.luabnd.dcx`). The pick is a plain weighted roll, so the last argument matters:
   - **Soft cooldown** (`1`, almost every one in Sekiro): the act stays in the roll at weight 1. Next to weights of 100 or more it all but disappears, but when everything else in that roll is 0 it is the only choice and comes every time.
-  - **Hard cooldown** (`0`): the act can't be picked. Only the headless Guardian Ape's screams (SA6, SK11), Sword Saint Isshin's double light wave (SA45) and Isshin Ashina's unused A49 use one.
+  - **Hard cooldown** (`0`): the act can't be picked. Only the headless Guardian Ape's screams (SA6, SK11), the Sword Saint's double light wave (SA45) and Isshin Ashina's unused A49 use one.
   - **Boost** (above 1, rare): the weight is *raised* to that number while the animation is recent. Lady Butterfly's A1, A10 and A18 get 400, 300 and 500 after `a3222`, probably the landing of her leap back.
 
   An act can have several cooldowns, one per animation; often one is on another act's animation, so the two share a wait. When the animation doesn't exist, that cooldown never applies. A cooldown on a walk, run or step animation (a5xxx) can apply even though no subgoal names it: movement goals play those.

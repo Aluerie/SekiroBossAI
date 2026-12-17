@@ -1,6 +1,6 @@
 # 🔥 c5430: Isshin Ashina
 
-Chart and per-move notes: [Fire Isshin](../../../docs/Fire%20Isshin.md).
+Chart and per-move notes: [Isshin Ashina](../../../docs/Isshin%20Ashina.md).
 
 | File | What |
 |---|---|

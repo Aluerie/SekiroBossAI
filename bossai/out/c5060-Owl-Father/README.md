@@ -1,6 +1,6 @@
 # 🦉 c5060: Owl (Father) and Great Shinobi Owl
 
-Charts and per-move notes: [Owl Father](../../../docs/Owl%20Father.md), [Great Shinobi Owl](../../../docs/Great%20Shinobi%20Owl.md) and [Inner Father](../../../docs/Inner%20Father.md). In `docs/assets/bossai/c5060.json`, Father's acts are A/K, his bird's BA, and the Great Shinobi's SA/SK.
+Charts and per-move notes: [Owl (Father)](../../../docs/Owl%20%28Father%29.md), [Great Shinobi - Owl](../../../docs/Great%20Shinobi%20-%20Owl.md) and [Inner Father](../../../docs/Inner%20Father.md). In `docs/assets/bossai/c5060.json`, Father's acts are A/K, his bird's BA, and the Great Shinobi's SA/SK.
 
 | File | What |
 |---|---|

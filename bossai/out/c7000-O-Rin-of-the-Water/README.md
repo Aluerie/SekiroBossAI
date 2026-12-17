@@ -1,6 +1,6 @@
 # 💦 c7000: O'Rin of the Water
 
-Chart and per-move notes: [O'Rin of the Water](../../../docs/O'Rin.md).
+Chart and per-move notes: [O'Rin of the Water](../../../docs/O%27Rin%20of%20the%20Water.md).
 
 | File | What |
 |---|---|

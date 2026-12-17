@@ -17,6 +17,7 @@ hooks:
   - website/hooks/obsidian.py
   - website/hooks/clips.py
   - website/hooks/bossai.py  # chart moves in the search index
+  - website/hooks/redirects.py  # old page URLs
 
 extra_css:
   - assets/sekiro.css

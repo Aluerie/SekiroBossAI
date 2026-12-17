@@ -8,7 +8,7 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [Fire Isshin](https://aluerie.github.io/SekiroNotes/guides/memories/fire-isshin/) (Isshin Ashina, the Shura ending) picks his next move, read from his decompiled AI script (`543000_battle.lua`) and his animation timelines. The game files call him the Sword Saint on his sickbed (病床の剣聖): he is the Sword Saint's first bar with flame moves added for his second bar.
+How [Isshin Ashina](https://aluerie.github.io/SekiroNotes/guides/memories/fire-isshin/) (the Shura ending) picks his next move, read from his decompiled AI script (`543000_battle.lua`) and his animation timelines. The game files call him the Sword Saint on his sickbed (病床の剣聖): he is the Sword Saint's first bar with flame moves added for his second bar.
 
 New to these charts? [[How to Read|📖 How to read them]].
 

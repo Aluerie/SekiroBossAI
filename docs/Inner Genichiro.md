@@ -6,7 +6,7 @@ hide:
 
 # ⚡ Inner Genichiro
 
-Inner Genichiro, the Reflection of Strength refight added in the 2020 update, is [[Genichiro|Genichiro's AI]] with changes. His scripts are copies of the rooftop fight's: `710300_battle.lua` for his first two bars (model c7103), `711300_battle.lua` for Way of Tomoe on his last bar (model c7113). This page only lists what differs. The move ids (A14, K12, SA35) are the scripts' numbers, as on Genichiro's page.
+Inner Genichiro, the Reflection of Strength refight added in the 2020 update, is [[Genichiro Ashina|Genichiro's AI]] with changes. His scripts are copies of the rooftop fight's: `710300_battle.lua` for his first two bars (model c7103), `711300_battle.lua` for Way of Tomoe on his last bar (model c7113). This page only lists what differs. The move ids (A14, K12, SA35) are the scripts' numbers, as on Genichiro's page.
 
 ## 🗺️ The fight
 

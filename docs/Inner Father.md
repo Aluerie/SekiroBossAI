@@ -6,7 +6,7 @@ hide:
 
 # 🪶 Inner Father
 
-Inner Father, the Reflection of Strength refight, is [[Owl Father|Owl (Father)'s AI]] with additions. His script (`506300_battle.lua`) is a copy of Father's, and so is his bird's (`507300_battle.lua`), so this page only lists what differs. The move ids (A35, K12, BA20) are the scripts' numbers, as on Father's page. His Kengeki and his interrupts are unchanged, except for how he answers your attacks and your shuriken.
+Inner Father, the Reflection of Strength refight, is [[Owl (Father)|Owl (Father)'s AI]] with additions. His script (`506300_battle.lua`) is a copy of Father's, and so is his bird's (`507300_battle.lua`), so this page only lists what differs. The move ids (A35, K12, BA20) are the scripts' numbers, as on Father's page. His Kengeki and his interrupts are unchanged, except for how he answers your attacks and your shuriken.
 
 ## 🗺️ The fight
 

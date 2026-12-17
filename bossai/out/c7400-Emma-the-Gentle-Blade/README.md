@@ -1,6 +1,6 @@
 # 🗡️ c7400: Emma, the Gentle Blade
 
-Chart and per-move notes: [Emma](../../../docs/Emma.md).
+Chart and per-move notes: [Emma, the Gentle Blade](../../../docs/Emma%2C%20the%20Gentle%20Blade.md).
 
 | File | What |
 |---|---|

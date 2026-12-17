@@ -707,7 +707,7 @@ class Slots:
 def slot_groups(scripts, pairs, runs):
     """Groups of scripts that share slots: those one enemy runs (runs: per enemy, its (battle, logic) pairs, phases
     included), and the battle and logic script of each think row no placed enemy runs. A logic script two enemies
-    run goes in both groups (the Ape Duo's apes share 510000_logic, not their slots)."""
+    run goes in both groups (the Headless Ape fight's apes share 510000_logic, not their slots)."""
     by_id = defaultdict(list)
     for s in scripts:
         by_id[int(s.stem.split("_")[0]), s.stem.split("_")[1]].append(s)

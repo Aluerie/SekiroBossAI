@@ -10,7 +10,7 @@ hide:
 
 How [Isshin, the Sword Saint](https://aluerie.github.io/SekiroNotes/guides/memories/sword-saint-isshin/) picks his next move, read from his decompiled AI scripts and his animation timelines. He runs two scripts:
 
-- `540000_battle.lua` for his first bar: sword only. It is also the base of [[Fire Isshin|Fire Isshin's AI]].
+- `540000_battle.lua` for his first bar: sword only. It is also the base of [[Isshin Ashina|Isshin Ashina's AI]].
 - `540010_battle.lua` for his last two bars: spear, pistol, and lightning on the last one. His phase change (A40) sets an animation offset (SpEffect 200031), and the map's event script waits for it and swaps his AI. From then on every animation number refers to his second set (`a100_` in the game files): a3007 is the jumping spear strike there, not the Tsubame-gaeshi it is on his first bar. Acts of this script are numbered SA and SK here.
 
 New to these charts? [[How to Read|📖 How to read them]].
@@ -76,7 +76,7 @@ Lightning replaces two moves on his last bar: the jumping spear strike a3009 bec
 ## 🔍 Quirks in the scripts
 
 - **SA14 never happens.** The script gives it weight only after one of his perilous spear thrusts and once timer 6 has run out, and the very next line sets its weight back to 0 whenever timer 6 has run out. It was a100_3008, a 240-damage slash (脱力斬り) with a delayed explosion.
-- **K31 never happens** on his first bar, for the same copy-paste reason as Fire Isshin's: its weight comes from slot 22.
+- **K31 never happens** on his first bar, for the same copy-paste reason as Isshin Ashina's: its weight comes from slot 22.
 - **A6's cooldown is set on a3019**, which his first-bar script never plays, so A6 has no cooldown; and A9's is set on a3004, A6's animation.
 - His first bar never grabs: the grab interrupt waits for a timing signal that none of his sword animations send.
 - Inner Isshin, his Reflection of Strength refight, runs copies of these scripts with changes: see [[Inner Isshin]].

@@ -11,7 +11,7 @@ hide:
 How the [Guardian Ape](https://aluerie.github.io/SekiroNotes/guides/memories/ape/) (Sunken Valley) picks his moves, read from his decompiled AI scripts and his animation timelines. He runs two scripts:
 
 - `510000_battle.lua` for his first bar.
-- `510010_battle.lua` once he's headless. It's the same script the Headless Ape in Ashina Depths runs; that fight, with the Brown ape, is on [[Ape Duo|its own page]]. The headless moves are a separate animation set (`a100_` in the game files), so a3007 here is his scream, not the jump of his first bar. Acts of this script are numbered SA and SK here.
+- `510010_battle.lua` once he's headless. It's the same script the Headless Ape in Ashina Depths runs; that fight, with the Brown ape, is on [[Headless Ape|its own page]]. The headless moves are a separate animation set (`a100_` in the game files), so a3007 here is his scream, not the jump of his first bar. Acts of this script are numbered SA and SK here.
 
 - **His first bar has no Kengeki.** None of his hits make him recoil when deflected, and the counters his script names (a3050 to a3085) aren't among his first-bar animations.
 - **Below 60% HP every charge ends in a grab.** His charge (a3026) sends a signal at 1.53 s, and from then on the interrupt swaps whatever follows for the perilous passing grab (a3027).

@@ -58,7 +58,7 @@ def decompile(chr_num, npcs, placed, out):
     # 54000100), so take every think row that starts with the character's number too, and the ones the maps give.
     rows = {i for i in npcs if i // 10000 == chr_num} | {i for i in param("NpcThinkParam") if i // 10000 == chr_num}
     rows |= {t for _, _, t, _ in placed}
-    # A think row names a battle script and a logic script; fetch only those (Fire Isshin borrows the Sword
+    # A think row names a battle script and a logic script; fetch only those (Isshin Ashina borrows the Sword
     # Saint's logic, not his battle script).
     wanted, pairs = set(), set()
     for i in sorted(rows):

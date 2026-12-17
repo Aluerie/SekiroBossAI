@@ -1,6 +1,6 @@
 # 😇 c5400: Isshin, the Sword Saint
 
-Chart and per-move notes: [Sword Saint Isshin](../../../docs/Sword%20Saint%20Isshin.md).
+Chart and per-move notes: [Isshin, the Sword Saint](../../../docs/Isshin%2C%20the%20Sword%20Saint.md).
 
 | File | What |
 |---|---|

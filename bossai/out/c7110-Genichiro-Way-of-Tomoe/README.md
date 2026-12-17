@@ -1,6 +1,6 @@
 # 🏹 c7110: Genichiro, Way of Tomoe
 
-Chart and per-move notes: [Genichiro Ashina](../../../docs/Genichiro.md), where this script's acts are numbered SA and SK.
+Chart and per-move notes: [Genichiro Ashina](../../../docs/Genichiro%20Ashina.md), where this script's acts are numbered SA and SK.
 
 | File | What |
 |---|---|
