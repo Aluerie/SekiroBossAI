@@ -33,9 +33,9 @@ Read from the game's params; [[Scaling]] explains how they grow with the time of
 From the map's event script (`m17_00_00_00`):
 
 1. **He's alone at first.** He waits (a21005) until you enter area 1702870, then rises into a20005 with his AI on; his health bar shows 2 s later.
-2. **She arrives for the final phase.** Once he's down to one health bar, the event sends him AI command 10: he walks to point 1702871. There, command 11 makes him howl (a100_3018). 3 s later she drops in (a20020: lands at 1.63 s, sweeps at 3.87 s, slams at 4.50 s), and 2 s after that he goes back to his normal choice. Each is made the other's event target, which is how they watch each other's moves.
+2. **She arrives for the final phase.** Once he's down to one health bar, the event sends him AI command 10: he walks to point 1702871. There, command 11 makes him howl (a100_3018). 3 s later she drops in (a20020: she lands, sweeps and slams), and 2 s after that he goes back to his normal choice. Each is made the other's event target, which is how they watch each other's moves.
 3. **Event message 10 from you.** Each time you send it, the event makes her play 20200 and you 710203. The Sunken Valley ape gets the same pair when you send it with his bars at 0, which points to a deathblow.
-4. **His death ends the fight.** His death animation (a100_12090) sends 5035 at 7.60 s: she gets AI command 10 and turns to him (BA20). At 9.50 s (message 30) the boss counts as defeated, and the event changes the team of him, her and his centipede (1700851).
+4. **His death ends the fight.** His death animation (a100_12090) sends 5035: she gets AI command 10 and turns to him (BA20). Then (message 30) the boss counts as defeated, and the event changes the team of him, her and his centipede (1700851).
 
 ## 🤝 How they work together
 
@@ -43,10 +43,10 @@ His moves send her orders (3510900 to 3510905 are on him, and her script watches
 
 | His move | Sends | She answers |
 |---|---|---|
-| Scream (SA6, a3007) at 3.43 s; short scream (SK11, a3050) at 1.27 s | 3510904 | Runs to 5 m: drumming rush (a3019 → a3020), then sweep and hop back (BA2) |
-| Sword slam or thrust (end of SA1); leap sweep (SA4, SA41) at 2.43 s; dive (SA10) at 2.03 s; slide-cut Kengeki (SK8) at 1.00 s; his a100_8010 stagger | 3510905 | 80%: runs to 5 m and uppercuts (a3006); 20%: leaps on you from up to 25 m (a3007) |
-| Slide cut (SA7) at 0.63 s; writhing (SA9) at 1.37 s; your deflect knocking him into a recoil (a100_8600–8603) at 0.63 s | 3510902 | a3029, at most once every 8 s |
-| a100_8605 at 1.97 s (his script never plays it) | 3510903 | Leaps on you (a3007) |
+| Scream (SA6, a3007); short scream (SK11, a3050) | 3510904 | Runs to 5 m: drumming rush (a3019 → a3020), then sweep and hop back (BA2) |
+| Sword slam or thrust (end of SA1); leap sweep (SA4, SA41); dive (SA10); slide-cut Kengeki (SK8); his a100_8010 stagger | 3510905 | 80%: runs to 5 m and uppercuts (a3006); 20%: leaps on you from up to 25 m (a3007) |
+| Slide cut (SA7); writhing (SA9); your deflect knocking him into a recoil (a100_8600–8603) | 3510902 | a3029, at most once every 8 s |
+| a100_8605 (his script never plays it) | 3510903 | Leaps on you (a3007) |
 | His sword slam or thrust, scream, leap sweep and dive hold 3510900 the whole time | 3510900 | She keeps circling instead of attacking (BA43) |
 
 Her moves send two orders back:

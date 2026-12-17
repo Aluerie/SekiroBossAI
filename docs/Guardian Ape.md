@@ -14,7 +14,7 @@ How the [Guardian Ape](https://aluerie.github.io/SekiroNotes/guides/memories/ape
 - `510010_battle.lua` once he's headless. It's the same script the Headless Ape in Ashina Depths runs; that fight, with the Brown ape, is on [[Headless Ape|its own page]]. The headless moves are a separate animation set (`a100_` in the game files), so a3007 here is his scream, not the jump of phase 1. Acts of this script are numbered SA and SK here.
 
 - **Phase 1 has no Kengeki.** None of his hits make him recoil when deflected, and the counters his script names (a3050 to a3085) aren't among his phase 1 animations.
-- **Below 60% HP every charge ends in a grab.** His charge (a3026) sends a signal at 1.53 s, and from then on the interrupt swaps whatever follows for the perilous passing grab (a3027).
+- **Below 60% HP every charge ends in a grab.** His charge (a3026) sends a signal partway through, and from then on the interrupt swaps whatever follows for the perilous passing grab (a3027).
 - **The water.** While you swim or dive, a map event sends him AI command 20: he throws dung from phase 1, and screams from his spot once headless.
 - **Firecrackers.** The first one only arms his counter; from the second on, he slams you out of the flinch (a3031) if you're in front of him.
 - **Some moves are never picked.** His phase 1 script still has a branch for a partner ape and another for behaviour pattern 0 (SpEffect 200050). He has neither, and his dung scatter (a3028, A15), a3029 (A19) and circling (A43) are only weighted there. A perilous leap into the passing grab (a3008, A3) isn't weighted anywhere.
@@ -47,9 +47,9 @@ Read from the game's params; [[Scaling]] explains how they grow with the time of
 
 Phase 2 is a map event (11705821), not the AI:
 
-1. Your first deathblow plays a13700, where you cut his neck. At 6.13 s it sends event message 20; his health bar goes away 7.5 s after the cut.
+1. Your first deathblow plays a13700, where you cut his neck. Near its end it sends event message 20, and his health bar goes away.
 2. 12 s after the message, the event makes him stand up (a20000) and swaps his AI to think row 51000100, the headless script. It also moves his lock-on point and resets him to small staggers.
-3. a20000 moves him onto the `a100_` animations, restores his HP, changes his HP and posture totals (275100), makes him immune to poison and stops his burn and firecracker reactions. At 3.80 s it sends message 60, and his health bar comes back.
+3. a20000 moves him onto the `a100_` animations, restores his HP, changes his HP and posture totals (275100), makes him immune to poison and stops his burn and firecracker reactions. Near its end it sends message 60, and his health bar comes back.
 
 ## 🤕 Staggers
 
@@ -58,10 +58,10 @@ His stagger size isn't fixed: a map event (11705827 in phase 1) steps it through
 | Step | Waits for message | Sent by |
 |---|---|---|
 | small → medium | 70 | a20010 (at the start) |
-| medium → large | 80 | a20011 (start), a20015 / a20016 (0.10 s) |
-| large → small | 90 | a20011 (3.90 s), a20015 / a20016 (start), his posture breaks a8300–a8330 (start) |
+| medium → large | 80 | a20011 (start), a20015 / a20016 (just after the start) |
+| large → small | 90 | a20011 (partway in), a20015 / a20016 (start), his posture breaks a8300–a8330 (start) |
 
-- **A 240 HP body part** (11705829, phase 1 only): when it's emptied, he plays a20016, the long flinch, and the part refills. During a posture break it stays at 1 HP instead. a20015 and a20016 send 5027 at about 2.65 s, and a choice made while it lasts is the charge (A48).
+- **A 240 HP body part** (11705829, phase 1 only): when it's emptied, he plays a20016, the long flinch, and the part refills. During a posture break it stays at 1 HP instead. a20015 and a20016 send 5027 partway through, and a choice made while it lasts is the charge (A48).
 - **The Loaded Spear** (11705830) is the only thing that hurts a second, 1 HP part. Breaking it plays a20010 (it starts over each time).
 - **Headless**, he starts on small staggers again (event 11705821), and event 11705833 flips small and medium each time a100_8000 or a100_8010 sends message 100.
 

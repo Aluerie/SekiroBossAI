@@ -75,7 +75,7 @@ Lightning replaces two moves in the final phase: the jumping spear strike a3009 
 
 ## 🔍 Quirks in the scripts
 
-- **SA14 never happens.** The script gives it weight only after one of his perilous spear thrusts and once timer 6 has run out, and the very next line sets its weight back to 0 whenever timer 6 has run out. It was a100_3008, a 240-damage slash (脱力斬り) with a delayed explosion.
+- **SA14 never happens.** The script gives it weight only after one of his perilous spear thrusts and once timer 6 has run out, and the very next line sets its weight back to 0 whenever timer 6 has run out. It was a100_3008, a heavy slash (脱力斬り) with a delayed explosion.
 - **K31 never happens** in phase 1, for the same copy-paste reason as Isshin Ashina's: its weight comes from slot 22.
 - **A6's cooldown is set on a3019**, which his phase 1 script never plays, so A6 has no cooldown; and A9's is set on a3004, A6's animation.
 - Phase 1 never grabs: the grab interrupt waits for a timing signal that none of his sword animations send.

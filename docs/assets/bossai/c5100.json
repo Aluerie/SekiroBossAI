@@ -1,70 +1,88 @@
 {
  "boss": "Guardian Ape, Headless Ape and the Brown ape",
  "chr": "c5100",
- "scripts": {"": "c5100/510000", "B": "c5100/510001", "S": "c5100/510010"},
- "prefixes": [{"p": "B", "npc": [51000010]}, {"p": "S", "npc": [51000100], "group": 100}],
+ "scripts": {
+  "": "c5100/510000",
+  "B": "c5100/510001",
+  "S": "c5100/510010"
+ },
+ "prefixes": [
+  {
+   "p": "B",
+   "npc": [
+    51000010
+   ]
+  },
+  {
+   "p": "S",
+   "npc": [
+    51000100
+   ],
+   "group": 100
+  }
+ ],
  "acts": {
   "A1": {
    "n": "Rush",
-   "m": "a3000 \u2192 a3001",
+   "m": "a3000 → a3001",
    "cd": "15 s",
-   "d": "Runs up to about 9.6 m. Two arm swipes (0.67 s, 1.50 s; 96 each), then pounds the floor with his left arm as he turns, and swipes: 0.67, 1.00, 1.73 s (64, 64, 80)."
+   "d": "Runs up to about 9.6 m. Two arm swipes, then pounds the floor with his left arm as he turns, and swipes."
   },
   "A2": {
-   "n": "Low sweep \u2192 uppercut",
-   "m": "a3003 \u2192 a3004",
+   "n": "Low sweep → uppercut",
+   "m": "a3003 → a3004",
    "cd": "15 s",
-   "d": "A low sweep at 0.67 s (96), then a high sweep (0.33 s, 80) and a left uppercut (1.93 s, 160)."
+   "d": "A low sweep, then a high sweep and a heavy left uppercut."
   },
   "A4": {
    "n": "Backhands",
    "m": "a3013",
-   "d": "Two backhands at you behind him: 0.60 s and 1.67 s (48 each)."
+   "d": "Two backhands at you behind him."
   },
   "A5": {
-   "n": "Sweep \u2192 leap or hop",
+   "n": "Sweep → leap or hop",
    "m": "a3009, then a5211 or a3023",
    "cd": "20 s",
-   "d": "Runs to about 12 m and sweeps at 1.10 s (96). Then a big leap forward (a5211) or a drumming hop back (a3023: two small hits at 0.53 s, 48 each). With 70% HP or more he then circles you for 3.5 s."
+   "d": "Runs to about 12 m and sweeps. Then a big leap forward (a5211) or a drumming hop back (a3023: two small hits). With 70% HP or more he then circles you for 3.5 s."
   },
   "A6": {
    "n": "a3018 (no hit)",
    "m": "a3018",
    "cd": "hard 30 s",
-   "d": "No hitbox in its timeline; 10.1 s long. From 1.23 to 2.90 s you can grapple to the sword in his neck (3510050). Not below 60% HP, and not within 30 s of the last a3018."
+   "d": "No hitbox in its timeline; a long animation. Early in it you can grapple to the sword in his neck (3510050). Not below 60% HP, and not within 30 s of the last a3018."
   },
   "A7": {
    "n": "Drumming rush",
-   "m": "a3019 \u2192 a3020",
+   "m": "a3019 → a3020",
    "cd": "10 s",
-   "d": "Runs to about 12 m. Drums his chest, then swipes left and right (0.97 s, 1.67 s; 96 each). 90% of the time he goes on: spins on his rear into slams (0.07 s 192, 0.30 s 96, 1.20 s 192) and pounces (2.80 s, 192)."
+   "d": "Runs to about 12 m. Drums his chest, then swipes left and right. 90% of the time he goes on: spins on his rear into heavy slams and pounces."
   },
   "A9": {
-   "n": "Sweep \u2192 flailing fall",
+   "n": "Sweep → flailing fall",
    "m": "a3021",
    "cd": "10 s",
-   "d": "Runs to about 7.6 m. A high sweep at 1.80 s (80), then he falls over and flails: four hits from 3.30 to 4.80 s (64 each)."
+   "d": "Runs to about 7.6 m. A high sweep, then he falls over and flails: four hits."
   },
   "A10": {
-   "n": "Charge \u2192 rush",
-   "m": "a3026, then a3000 \u2192 a3001 \u2192 a3002",
-   "d": "Bounds in from up to about 30 m (a3026). At 1.53 s the charge interrupt may replace the rest. Otherwise 50%: the whole rush, ending as he falls on you and flails (a3002: four hits from 2.30 to 3.80 s, 64 each); 30%: swipes and floor pounding (a3000 \u2192 a3001); 20%: the charge alone."
+   "n": "Charge → rush",
+   "m": "a3026, then a3000 → a3001 → a3002",
+   "d": "Bounds in from up to about 30 m (a3026). Partway through, the charge interrupt may replace the rest. Otherwise 50%: the whole rush, ending as he falls on you and flails (a3002: four hits); 30%: swipes and floor pounding (a3000 → a3001); 20%: the charge alone."
   },
   "A11": {
-   "n": "Charge \u2192 sweep",
-   "m": "a3026 \u2192 a3009",
-   "d": "Bounds in, then the sweep at 1.10 s (96). The charge interrupt at 1.53 s applies here too."
+   "n": "Charge → sweep",
+   "m": "a3026 → a3009",
+   "d": "Bounds in, then the sweep. The charge interrupt applies here too."
   },
   "A12": {
    "n": "Dung throw",
    "m": "a3014",
-   "d": "Throws dung at 3.17 s: 144 damage, 84 posture and a big stagger."
+   "d": "Throws dung: a heavy hit that staggers you."
   },
   "A13": {
    "n": "Swipes, watching his back",
    "m": "a3000",
    "cd": "15 s (on a3015)",
-   "d": "Two arm swipes (0.67 s, 1.50 s; 96 each). If you get behind him within 8 m meanwhile, he leaps back and throws dung (see interrupts)."
+   "d": "Two arm swipes. If you get behind him within 8 m meanwhile, he leaps back and throws dung (see interrupts)."
   },
   "A14": {
    "n": "Grab",
@@ -74,18 +92,18 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to about 9.6 m, then grabs at 1.80 s (64 on the catch)."
+   "d": "Runs to about 9.6 m, then grabs."
   },
   "A18": {
    "n": "a3018 (no hit)",
    "m": "a3018",
    "cd": "5 s",
-   "d": "The same a3018 as A6: no hitbox in its timeline, and you can grapple to his sword from 1.23 to 2.90 s."
+   "d": "The same a3018 as A6: no hitbox in its timeline, and early in it you can grapple to his sword."
   },
   "A33": {
    "n": "Drumming sideways",
    "m": "a3024 / a3025",
-   "d": "Drums towards a side with 15 m of room: two pairs of small hits (0.53 s, 1.33 s; 48 each). Goes left (a3024) when both sides have room. Then no A33 or A34 for 5 s, and no A36 or A42 for 25 s."
+   "d": "Drums towards a side with 15 m of room: two pairs of small hits. Goes left (a3024) when both sides have room. Then no A33 or A34 for 5 s, and no A36 or A42 for 25 s."
   },
   "A34": {
    "n": "Drumming sideways",
@@ -93,10 +111,10 @@
    "d": "Like A33, but goes right (a3025) when both sides have room."
   },
   "A36": {
-   "n": "Side spin \u2192 drumming",
+   "n": "Side spin → drumming",
    "m": "a5202 / a5203, then a3022 / a3023",
    "cd": "hard 25 s after it, A29, A30, A33 or A34; 3 s after A42",
-   "d": "Spins to a side with room, then drums forward at you (a3022) if you're 10 m+ away and a coin flip says so, otherwise drums back (a3023). Two small hits at 0.53 s (48 each). Then no A36 or A42 for 25 s."
+   "d": "Spins to a side with room, then drums forward at you (a3022) if you're 10 m+ away and a coin flip says so, otherwise drums back (a3023). Two small hits. Then no A36 or A42 for 25 s."
   },
   "A39": {
    "n": "Back off",
@@ -114,7 +132,7 @@
   "A48": {
    "n": "Charge",
    "m": "a3026",
-   "d": "Bounds in; at 1.53 s the charge interrupt decides what follows."
+   "d": "Bounds in; partway through, the charge interrupt decides what follows."
   },
   "a3027": {
    "n": "Passing grab",
@@ -123,22 +141,22 @@
    "t": [
     "peril"
    ],
-   "d": "Leaps past you and catches you at 1.77 s (32 on the catch). The game calls it \u3059\u308c\u9055\u3044\u306a\u304e\u6255\u3044, a passing sweep, but the hit is a grab."
+   "d": "Leaps past you and catches you. The game calls it すれ違いなぎ払い, a passing sweep, but the hit is a grab."
   },
   "a3018": {
    "n": "a3018 (no hit)",
    "m": "a3018",
-   "d": "No hitbox in its timeline; you can grapple to his sword from 1.23 to 2.90 s. Then no a3018 from this interrupt or A6 for 30 s."
+   "d": "No hitbox in its timeline; early in it you can grapple to his sword. Then no a3018 from this interrupt or A6 for 30 s."
   },
   "a3015": {
-   "n": "Leap back \u2192 dung throw",
-   "m": "a3015 \u2192 a3014",
-   "d": "A big backstep with a fart (0.83 s, no damage), then the dung throw (3.17 s, 144)."
+   "n": "Leap back → dung throw",
+   "m": "a3015 → a3014",
+   "d": "A big backstep with a fart (no damage), then the dung throw."
   },
   "a3031": {
    "n": "Firecracker counter",
    "m": "a3031",
-   "d": "Out of his firecracker reaction: slams you at 1.63 s (160)."
+   "d": "Out of his firecracker reaction: a heavy slam."
   },
   "a20006": {
    "n": "Starts the fight",
@@ -147,23 +165,23 @@
    "d": "Leaves his waiting pose (a20005)."
   },
   "SA1": {
-   "n": "Sword cuts \u2192 slam or thrust",
-   "m": "a3000 \u2192 a3001 / a3002",
+   "n": "Sword cuts → slam or thrust",
+   "m": "a3000 → a3001 / a3002",
    "cd": "8 s",
    "t": [
     "rc"
    ],
-   "d": "Runs to about 9.8 m. Two cuts (1.23 s, 1.77 s; 80 each), then 40% a slam (a3001: 1.00 s, 80), 60% a thrust (a3002: 0.47 s, 80). Either one calls the Brown ape in (3510905)."
+   "d": "Runs to about 9.8 m. Two cuts, then 40% a slam (a3001), 60% a thrust (a3002). Either one calls the Brown ape in (3510905)."
   },
   "SA4": {
-   "n": "Leap \u2192 upside-down sweep",
+   "n": "Leap → upside-down sweep",
    "pk": "sweep",
    "m": "a3005",
    "cd": "8 s",
    "t": [
     "peril"
    ],
-   "d": "Runs to about 12 m, leaps and comes down head first, sweeping the ground at 2.93 s (192). Calls the Brown ape in at 2.43 s (3510905)."
+   "d": "Runs to about 12 m, leaps and comes down head first, sweeping the ground. Just before the sweep it calls the Brown ape in (3510905)."
   },
   "SA5": {
    "n": "Advancing cuts",
@@ -172,7 +190,7 @@
    "t": [
     "rc"
    ],
-   "d": "Runs to about 8 m, plants his left hand and advances with four cuts: 1.27, 1.80, 3.43, 4.43 s (80 each)."
+   "d": "Runs to about 8 m, plants his left hand and advances with four cuts."
   },
   "SA6": {
    "n": "Scream",
@@ -182,7 +200,7 @@
    "t": [
     "peril"
    ],
-   "d": "Unblockable hits every 0.17 s from 2.57 to 5.37 s (8 damage each, with knockback). At 3.43 s it sends the Brown ape into her drumming rush (3510904)."
+   "d": "A long scream: rapid hits that push you back. Partway through it sends the Brown ape into her drumming rush (3510904)."
   },
   "SA7": {
    "n": "Slide cut",
@@ -192,7 +210,7 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to about 8.6 m, stretches sideways and slides a low cut at 1.20 s (128). At 0.63 s the Brown ape may answer with a3029 (3510902)."
+   "d": "Runs to about 8.6 m, stretches sideways and slides a low cut. Early in it the Brown ape may answer with a3029 (3510902)."
   },
   "SA8": {
    "n": "Foot slashes",
@@ -201,7 +219,7 @@
    "t": [
     "rc"
    ],
-   "d": "Two low cuts: 0.80 s and 1.43 s (80 each)."
+   "d": "Two low cuts."
   },
   "SA9": {
    "n": "Writhing",
@@ -210,17 +228,17 @@
    "t": [
     "rc"
    ],
-   "d": "Runs to about 7.2 m, then thrashes on the ground: 1.17, 1.83, 3.00, 3.60, 4.13 s (80, 96, 96, 96, 160). At 2.53 s, with you within 3 m, he goes on (a3016)."
+   "d": "Runs to about 7.2 m, then thrashes on the ground: five hits, the last a heavy one. Midway, with you within 3 m, he goes on (a3016)."
   },
   "SA10": {
    "n": "Dive",
    "m": "a3012",
    "cd": "14 s",
-   "d": "Runs to about 20 m and dives at you at 2.30 s (160). Calls the Brown ape in at 2.03 s (3510905)."
+   "d": "Runs to about 20 m and dives at you. Just before the dive it calls the Brown ape in (3510905)."
   },
   "SA12": {
-   "n": "To his spot \u2192 scream",
-   "m": "walk \u2192 a3007",
+   "n": "To his spot → scream",
+   "m": "walk → a3007",
    "d": "Walks to point 1702821 and screams (a3007)."
   },
   "SA21": {
@@ -260,28 +278,28 @@
    "d": "Walks to within 8 m of her."
   },
   "SA40": {
-   "n": "Writhing \u2192 slam",
-   "m": "a3015 \u2192 a3016 \u2192 a3067",
+   "n": "Writhing → slam",
+   "m": "a3015 → a3016 → a3067",
    "cd": "8 s",
    "t": [
     "rc"
    ],
-   "d": "Writhing (a3015), more writhing (a3016: 0.57, 1.10, 1.57 s; 96, 96, 160), then he gets up and slams at 2.13 s (96)."
+   "d": "Writhing (a3015), more writhing (a3016), then he gets up and slams."
   },
   "SA41": {
-   "n": "Upside-down sweep \u2192 slam",
+   "n": "Upside-down sweep → slam",
    "pk": "sweep",
-   "m": "a3005 \u2192 a3067",
+   "m": "a3005 → a3067",
    "cd": "14 s",
    "t": [
     "peril"
    ],
-   "d": "The perilous upside-down sweep (2.93 s, 192), then the standing slam (2.13 s, 96)."
+   "d": "The perilous upside-down sweep, then the standing slam."
   },
   "a100_3018": {
    "n": "Calls the Brown ape",
    "m": "a3018",
-   "d": "A long howl from 2.33 to 5.43 s (1 damage, 42 posture, unblockable), then he waits 3 s."
+   "d": "A long howl that pushes on your posture, then he waits 3 s."
   },
   "a100_3016": {
    "n": "More writhing",
@@ -289,12 +307,12 @@
    "t": [
     "rc"
    ],
-   "d": "Three more hits: 0.57, 1.10, 1.57 s (96, 96, 160)."
+   "d": "Three more hits, the last a heavy one."
   },
   "a100_3012": {
    "n": "Dive",
    "m": "a3012",
-   "d": "Dives at you at 2.30 s (160)."
+   "d": "Dives at you."
   },
   "SK1": {
    "n": "Two cuts",
@@ -304,7 +322,7 @@
     "k",
     "rc"
    ],
-   "d": "1.07 s and 1.60 s (80 each)."
+   "d": "Two cuts."
   },
   "SK2": {
    "n": "Slam",
@@ -314,7 +332,7 @@
     "k",
     "rc"
    ],
-   "d": "1.00 s (80)."
+   "d": "A slam."
   },
   "SK3": {
    "n": "Foot slashes",
@@ -324,7 +342,7 @@
     "k",
     "rc"
    ],
-   "d": "0.63 s and 1.27 s (80 each)."
+   "d": "Two low cuts."
   },
   "SK4": {
    "n": "Five cuts",
@@ -334,7 +352,7 @@
     "k",
     "rc"
    ],
-   "d": "1.77, 2.57, 3.63, 4.23, 6.23 s (80, 80, 64, 64, 80); the last is a big stagger and recoils. Resets his Kengeki count."
+   "d": "Five cuts; the last staggers you. Resets his Kengeki count."
   },
   "SK5": {
    "n": "Cut",
@@ -344,7 +362,7 @@
     "k",
     "rc"
    ],
-   "d": "0.80 s (80)."
+   "d": "A cut."
   },
   "SK6": {
    "n": "Writhing",
@@ -354,17 +372,17 @@
     "k",
     "rc"
    ],
-   "d": "0.20, 1.20, 1.77, 2.20 s (96, 96, 96, 160). At 0.73 s, with you within 3 m, he goes on (a3016)."
+   "d": "Four hits on the ground, the last a heavy one. Early on, with you within 3 m, he goes on (a3016)."
   },
   "SK7": {
-   "n": "Gets up \u2192 slam",
+   "n": "Gets up → slam",
    "m": "a3067",
    "cd": "8 s",
    "t": [
     "k",
     "rc"
    ],
-   "d": "2.13 s (96). Resets his Kengeki count."
+   "d": "Gets up and slams. Resets his Kengeki count."
   },
   "SK8": {
    "n": "Slide cut",
@@ -375,7 +393,7 @@
     "k",
     "peril"
    ],
-   "d": "Low slide at 1.13 s (128). Calls the Brown ape in at 1.00 s (3510905)."
+   "d": "A low slide cut. Just before it, it calls the Brown ape in (3510905)."
   },
   "SK9": {
    "n": "Cut",
@@ -385,7 +403,7 @@
     "k",
     "rc"
    ],
-   "d": "0.63 s (80)."
+   "d": "A cut."
   },
   "SK10": {
    "n": "a3064 (no hit)",
@@ -404,22 +422,22 @@
     "k",
     "peril"
    ],
-   "d": "An unblockable scream at 1.37 s (8). At 1.27 s it sends the Brown ape into her drumming rush (3510904)."
+   "d": "A short scream. It sends the Brown ape into her drumming rush (3510904)."
   },
   "BA2": {
-   "n": "Sweep \u2192 hop back",
-   "m": "a3009 \u2192 a3023",
-   "d": "The sweep (1.10 s, 96), then the drumming hop back (two small hits at 0.53 s, 48 each). The hop tells the Headless Ape to stop holding back (3510901)."
+   "n": "Sweep → hop back",
+   "m": "a3009 → a3023",
+   "d": "The sweep, then the drumming hop back (two small hits). The hop tells the Headless Ape to stop holding back (3510901)."
   },
   "BA11": {
    "n": "Sweep",
    "m": "a3009",
-   "d": "Runs to about 12 m and sweeps at 1.10 s (96)."
+   "d": "Runs to about 12 m and sweeps."
   },
   "BA20": {
    "n": "Turns to him",
    "m": "a20025",
-   "d": "Plays a20025 (10.7 s) facing the Headless Ape."
+   "d": "Plays a20025, a long animation, facing the Headless Ape."
   },
   "BA21": {
    "n": "Back to him",
@@ -454,7 +472,7 @@
   "BA43": {
    "n": "Circle, circle, attack",
    "m": "walk, then a3012 / a3018",
-   "d": "Counts her picks of BA43 (the count restarts 8 s after the first one). The first two times she circles for 2.5\u20133.5 s; the third time she plays a3012 (70%) or a3018 (30%), neither of which has a hitbox in its timeline. While the Headless Ape is in a move that holds 3510900 (his sword combo, scream, leap sweep, dive), she keeps circling."
+   "d": "Counts her picks of BA43 (the count restarts 8 s after the first one). The first two times she circles for 2.5–3.5 s; the third time she plays a3012 (70%) or a3018 (30%), neither of which has a hitbox in its timeline. While the Headless Ape is in a move that holds 3510900 (his sword combo, scream, leap sweep, dive), she keeps circling."
   },
   "BA44": {
    "n": "Leap back",
@@ -464,18 +482,18 @@
   },
   "a3019": {
    "n": "Drumming rush",
-   "m": "a3019 \u2192 a3020",
-   "d": "Runs to within 5 m. Drums, swipes left and right (0.97 s, 1.67 s; 96 each), spins on her rear into slams (0.07 s 192, 0.30 s 96, 1.20 s 192) and pounces (2.80 s, 192). a3019 tells the Headless Ape to hold back; her next action is BA2."
+   "m": "a3019 → a3020",
+   "d": "Runs to within 5 m. Drums, swipes left and right, spins on her rear into slams and pounces. a3019 tells the Headless Ape to hold back; her next action is BA2."
   },
   "a3006": {
    "n": "Uppercut",
    "m": "a3006",
-   "d": "Runs to within 5 m, then a left uppercut at 1.40 s (160)."
+   "d": "Runs to within 5 m, then a heavy left uppercut."
   },
   "a3007": {
    "n": "Leaping attack",
    "m": "a3007",
-   "d": "Runs to within 25 m and leaps on you at 1.30 s (160)."
+   "d": "Runs to within 25 m and leaps on you."
   },
   "a3029": {
    "n": "a3029 (no hit)",
@@ -554,7 +572,7 @@
      ]
     },
     {
-     "if": "You behind him? (90\u00b0)",
+     "if": "You behind him? (90°)",
      "kids": [
       [
        "7 m+",
@@ -627,7 +645,7 @@
        }
       ],
       [
-       "18\u201322 m",
+       "18–22 m",
        {
         "pick": [
          {
@@ -650,7 +668,7 @@
        }
       ],
       [
-       "12\u201318 m",
+       "12–18 m",
        {
         "pick": [
          {
@@ -684,7 +702,7 @@
        }
       ],
       [
-       "8\u201312 m",
+       "8–12 m",
        {
         "pick": [
          {
@@ -844,7 +862,7 @@
       "if": "A firecracker makes him flinch (a20110 sends 5039 at 1.33 s)?",
       "kids": [
        [
-        "the second time on, you in front (150\u00b0)",
+        "the second time on, you in front (150°)",
         {
          "pick": [
           {
@@ -921,7 +939,7 @@
      "if": "You dead?",
      "kids": [
       [
-       "in front (90\u00b0)",
+       "in front (90°)",
        {
         "pick": [
          {
@@ -1011,7 +1029,7 @@
        }
       ],
       [
-       "5\u201320 m",
+       "5–20 m",
        {
         "pick": [
          {
@@ -1026,7 +1044,7 @@
        }
       ],
       [
-       "3\u20135 m",
+       "3–5 m",
        {
         "pick": [
          {
@@ -1062,7 +1080,7 @@
      ]
     },
     {
-     "if": "You behind him? (90\u00b0)",
+     "if": "You behind him? (90°)",
      "kids": [
       [
        "10 m+",
@@ -1084,7 +1102,7 @@
        }
       ],
       [
-       "3\u201310 m",
+       "3–10 m",
        {
         "pick": [
          {
@@ -1157,7 +1175,7 @@
        }
       ],
       [
-       "10\u201320 m",
+       "10–20 m",
        {
         "pick": [
          {
@@ -1181,7 +1199,7 @@
        }
       ],
       [
-       "3\u201310 m",
+       "3–10 m",
        {
         "pick": [
          {
@@ -1263,7 +1281,7 @@
    ]
   },
   "kengeki2": {
-   "start": "You perfectly deflect a \u21bb move",
+   "start": "You perfectly deflect a ↻ move",
    "ladder": [
     {
      "if": "Recoil to his right? (a8600, a8602)",
@@ -1304,7 +1322,7 @@
              }
             ],
             [
-             "1\u20133 m",
+             "1–3 m",
              {
               "pick": [
                {
@@ -1544,7 +1562,7 @@
      "if": "You dead?",
      "kids": [
       [
-       "in front (90\u00b0)",
+       "in front (90°)",
        {
         "pick": [
          {
@@ -1566,7 +1584,7 @@
      ]
     },
     {
-     "if": "You behind her? (90\u00b0)",
+     "if": "You behind her? (90°)",
      "kids": [
       [
        "yes",

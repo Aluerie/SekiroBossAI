@@ -11,8 +11,8 @@ hide:
 How [Owl (Father)](https://aluerie.github.io/SekiroNotes/guides/memories/father/) in the Hirata Estate picks his moves, read from his decompiled AI script (`506000_battle.lua`), his bird's (`507000_battle.lua`, model c5070), the map's event script and their animation timelines. The [[Great Shinobi - Owl|Great Shinobi]] at Ashina Castle runs another script on the same model; [[Inner Father|Inner Father]] runs a copy of this one with additions.
 
 - **An attack counter.** Almost every attack raises a counter by 5 to 25. At 30 or more he takes a breather: he circles you from 3 m out, or throws firecrackers or backsteps up close. Circling resets it. At 27 or more, after a deflect, he answers with a kick or a backstep.
-- **He answers your thrusts with a throw** (a3041, 32 + 208), and your rushing attacks with a special deflect.
-- **Explosion slash and shuriken dash slash knock you down** (stagger 10). The explosion slash also burns (104 + 104 fire).
+- **He answers your thrusts with a throw** (a3041), and your rushing attacks with a special deflect.
+- **Explosion slash and shuriken dash slash knock you down.** The explosion slash also burns.
 - **Phase 2 brings his bird.** Its own script and the map's events make it attack in his place and swap places with him (below).
 
 New to these charts? [[How to Read|📖 How to read them]].
@@ -55,17 +55,17 @@ Checked every time his previous action ends, top to bottom. "Attack counter" is 
 
 The owl is a second enemy (entity 1000901, think row 50709000) with 9999 HP that the map's events (`m10_00_00_00`) bring in and move around. How it works:
 
-1. **The phase change.** Your first deathblow plays one of his revive animations (a12000, a12110, a13110, a13510). At 2.83 s it sends event message 20, and the event gives him SpEffect 200051, his phase 2 flag. His HP and posture totals change a moment later (SpEffects 275060 and 275061).
-2. **The owl comes out (A42).** His first move in phase 2 is a backstep. At its 0.73 s he turns invisible and vanishes in a puff (bullet 250600990), and the owl appears where he stood and attacks. Until then he has no Kengeki.
+1. **The phase change.** Your first deathblow plays one of his revive animations (a12000, a12110, a13110, a13510). It sends event message 20, and the event gives him SpEffect 200051, his phase 2 flag. His HP and posture totals change a moment later (SpEffects 275060 and 275061).
+2. **The owl comes out (A42).** His first move in phase 2 is a backstep. Partway through it he turns invisible and vanishes in a puff (bullet 250600990), and the owl appears where he stood and attacks. Until then he has no Kengeki.
 3. **The owl takes over.** After that, whenever one of his attacks ends with his warp signal (3506021: the end of the jump slash, the firecrackers, the curving rush, the explosion slash, the charged downswings and the perilous thrust), the event makes him vanish the same way and sends the owl in. He waits, invisible, until the owl swaps him back in. This can happen once every 20–30 s.
 4. **The swap.** Each swoop of the owl has a moment where it swaps with him (SpEffects 3507000–3507002). He appears at the owl's position:
     - **In the air** (the owl's BA7): he drops into a falling slash (a3035, 176, recoils).
     - **On the ground:** he plays a20001, and his next pick is the warp charge slash (A39) from 8 m out, the low falling slash (A37) closer.
-5. **The call (A20).** Every 30 s, at 3–12 m, he calls the owl to him: it dives along the ground (perilous, unblockable), and he follows with his perilous thrust.
+5. **The call (A20).** Every 30 s, at 3–12 m, he calls the owl to him: it dives along the ground (perilous), and he follows with his perilous thrust.
 
 <div class="bossai" data-boss="c5060" data-chart="bird"></div>
 
-The owl's other acts are copies of these swoops that nothing triggers. It also flags 11005933 when it swaps, which no event reads. The owl's swoops have no hitboxes in its own animation timeline; only the low rush (BA20, 128) and two unused moves do.
+The owl's other acts are copies of these swoops that nothing triggers. It also flags 11005933 when it swaps, which no event reads. The owl's swoops have no hitboxes in its own animation timeline; only the low rush (BA20) and two unused moves do.
 
 ## 🗺️ Map events
 

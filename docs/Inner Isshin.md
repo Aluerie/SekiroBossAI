@@ -16,7 +16,7 @@ Inner Isshin, the Reflection of Strength refight added in the 2020 update, is [[
 
 ## 🗡️ Phase 1
 
-**New: double-wave horizontal iai (A33, a3042).** A strong horizontal iai that sends a wave out twice (2.37 s and 2.63 s), then a second, wider wave twice (3.73 s and 4.00 s). It is:
+**New: double-wave horizontal iai (A33, a3042).** A strong horizontal iai that sends a wave out twice, then a second, wider wave twice. It is:
 
 - **his first move**, wherever you stand: he runs up to 3.6 m and draws. Until he has started it once, it is the only thing in his roll.
 - in the roll from 5 m out, with weight 130 against Tsubame-gaeshi's 100. The side dash (A8) drops from 100 to 50.
@@ -32,7 +32,7 @@ Inner Isshin, the Reflection of Strength refight added in the 2020 update, is [[
 **In the files but never used:**
 
 - **A vertical iai with trailing waves (a3043, A15/A34).** It has a cooldown but no weight anywhere.
-- **A fast Tsubame-gaeshi from the strong iai stance (a3091).** While he holds the Tsubame-gaeshi stance (a3006, a3007, a3072) with you 10 m or more away, he cuts it short with a3091, whose two cuts come at 1.13 s and 1.43 s instead of 3.13 s and 3.43 s. Once per stance. Within 2.5 m he does the rising cut (a3077) instead, as Sword Saint Isshin does.
+- **A fast Tsubame-gaeshi from the strong iai stance (a3091).** While he holds the Tsubame-gaeshi stance (a3006, a3007, a3072) with you 10 m or more away, he cuts it short with a3091, whose two cuts come much sooner. Once per stance. Within 2.5 m he does the rising cut (a3077) instead, as Sword Saint Isshin does.
 - **An unseen iai chain (a3080) and a double hit after a deflect (a3081), as K13 and K14.** They have cooldowns but no weight.
 
 **Kengeki:**
@@ -40,17 +40,17 @@ Inner Isshin, the Reflection of Strength refight added in the 2020 update, is [[
 - **He recoils right (you deflected him):** his first Kengeki is K2 or the perilous turning thrust K7, not K2 alone.
 - **He recoils left:** his first Kengeki is now the sweep K1 or K2, where the Sword Saint did nothing.
 - **He deflected you (weak, left), within 3 m:** besides K3, two new options:
-    - **K27:** a sweep to his left (a3065, 0.80 s).
-    - **K12:** a rising cut (0.37 s) with a perilous warning at 0.50 s, then a low sweep at 1.27 s (a3077).
+    - **K27:** a sweep to his left (a3065).
+    - **K12:** a rising cut, then a perilous low sweep (a3077).
 - **K5** is only the body slash; the strong horizontal iai after it is gone.
 - **K4 (Tsubame-gaeshi)** no longer resets his "in a row" count.
 
 ## 🔱 Spear phases
 
-**New: aerial combo.** A perilous warning at 1.03 s, a low sword cut (1.77 s) and a spear upswing (2.27 s). Then one of two endings:
+**New: aerial combo.** A perilous warning, a low sword cut and a spear upswing. Then one of two endings:
 
-- **SA46 (a100_3039):** a spinning iai at 3.80 s.
-- **SA48 (a100_3040):** a perilous spear thrust at 3.53 s. Half the time after it, if you are within 5 m, he pulls you in with the spear (a100_3015), as after his other perilous thrusts.
+- **SA46 (a100_3039):** a spinning iai.
+- **SA48 (a100_3040):** a perilous spear thrust. Half the time after it, if you are within 5 m, he pulls you in with the spear (a100_3015), as after his other perilous thrusts.
 
 **When he uses it:**
 

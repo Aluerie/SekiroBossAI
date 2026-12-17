@@ -17,7 +17,7 @@ Inner Genichiro, the Reflection of Strength refight added in the 2020 update, is
 
 ## 🗡️ First two phases (Genichiro)
 
-**New: rising spin slash (a3026).** Three spinning cuts as he rises, at 0.97 s, 1.33 s and 2.20 s (64, 96 and 160 dark damage). He uses it:
+**New: rising spin slash (a3026).** Three spinning cuts as he rises, the last a heavy one, all dark damage. He uses it:
 
 - **as his first attack (A14),** in place of the arrow into the dive slash.
 - **in his roll from 3 m out (A14),** with weight 600 and a 15 s cooldown. Not while you dash.
@@ -26,11 +26,11 @@ Inner Genichiro, the Reflection of Strength refight added in the 2020 update, is
 
 **New combos:**
 
-- **A7: arrow → slash** (a3014 → a3038, slash at 0.60 s), weight 600 from 5 m out.
+- **A7: arrow → slash** (a3014 → a3038), weight 600 from 5 m out.
 - **A8: perilous low sweep → arrow → slash** (a3007 → a3011 → a3038), weight 100 at 5–7 m.
 - **A30: arrow → slash** (a3009 → a3038), weight 100 at 5–7 m, 50 closer in.
 - **A35: rush,** the same as Genichiro's A9 but from up to 9 m away. Weight 200 from 3 m out, before the final phase.
-- **A38: rush → finisher,** the final phase only, weight 700 from 3 m out. After the rush, 30% a perilous low sweep (a3048, 1.10 s, can't be blocked or deflected), otherwise the rising spin slash.
+- **A38: rush → finisher,** the final phase only, weight 700 from 3 m out. After the rush, 30% a perilous low sweep (a3048), otherwise the rising spin slash.
 - **A39: two Hasso slashes → finisher,** the final phase only, weight 700 from 3 m out. Then the low sweep a3048 if you are within 4 m, otherwise the rising spin slash.
 - **A49: two arrows → slash → rising spin slash** (a3018 → a3038 → a3026), with a 5 s cooldown. From 7 m out it has its own check before "you behind him", weight 50, with nothing else in the roll, so its soft cooldown doesn't hold it back there. Closer in, it is in the roll with weight 50.
 
@@ -38,7 +38,7 @@ Inner Genichiro, the Reflection of Strength refight added in the 2020 update, is
 
 - **The perilous down-thrust (A16)** gets weight 600 from 7 m out, whether or not you are on the ground.
 - **The rush when his posture is low (A9)** is gone; A35, A38 and A39 replace it. After A35 or A38, neither comes back for 30 s.
-- **When his rush reaches 3.27 s** with you 4.5 m+ away, in any phase, he follows with a five-hit rush (a3049, 0.80–2.50 s) instead of an arrow.
+- **Late in his rush,** with you 4.5 m+ away, in any phase, he follows with a five-hit rush (a3049) instead of an arrow.
 - **While you dash,** the two Hasso slashes (A10) drop to weight 5 instead of 30.
 
 **Kengeki:**
@@ -68,11 +68,11 @@ Otherwise his normal roll has no lightning at all, except the jump slash when yo
 - **Under 3 m:** two body cuts (SA2), the drawing body slash (SA3) and SA46, 100 each.
 - **Behind him:** he only side-steps or turns. The arrow into lightning (SA13) needs the count at 3, which is caught earlier.
 
-**Lightning Reversal counter.** When you jump while charged with his lightning, he takes a stance (a3024, no hits). If you then reverse the lightning within 13 m, he answers with a3027 (雷返し返し, "reversing the reversal"): a lightning hit at 1.23 s that you have to reverse back.
+**Lightning Reversal counter.** When you jump while charged with his lightning, he takes a stance (a3024, no hits). If you then reverse the lightning within 13 m, he answers with a3027 (雷返し返し, "reversing the reversal"): a lightning hit that you have to reverse back.
 
 **Changed:**
 
-- **When his rush reaches 3.30 s** with you 4.5 m+ away, he follows with a five-hit rush (a3038 in his set).
+- **Late in his rush,** with you 4.5 m+ away, he follows with a five-hit rush (a3038 in his set).
 - **Kengeki:** after his second Kengeki in a row, the quick slashes SK1 and SK4 stay in the roll. On a recoil to the left, SK12 (two arrows → slash → rising spin slash) joins, and SK32/SK33 drop from 500 to 50. His lightning answers from 2.5 m+ (SK45, SK46) start with a backstep when you are within 3 m.
 
 ## 🔍 Quirks in his scripts

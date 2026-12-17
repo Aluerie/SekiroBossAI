@@ -11,7 +11,7 @@ hide:
 How [Great Shinobi - Owl](https://aluerie.github.io/SekiroNotes/guides/memories/owl/) at the top of Ashina Castle picks his moves, read from his decompiled AI script (`506001_battle.lua`), the map's event script and his animation timelines. He shares his model and animations with [[Owl (Father)|Owl (Father)]], but his script is a different one: its act numbers don't match Father's, so its moves are numbered SA and SK here.
 
 - **Healing block and poison.** His powder throws (SA9, SA11) block your healing. While they're on you he always runs at you, and he stops throwing the powder. While you're poisoned he throws it more (SA9 ×1.5, SA11 ×2). In phase 2, when his kick hits you he throws poison balls (a3030).
-- **He answers your thrusts with a throw** (a3041, 32 + 208), and your rushing attacks and shuriken with a special deflect.
+- **He answers your thrusts with a throw** (a3041), and your rushing attacks and shuriken with a special deflect.
 - **Begging.** After your first deathblow he kneels and begs, then escapes in smoke (below).
 - **Smoke bomb.** In phase 2 his favourite Kengeki answer is a smoke bomb (SK8, weight 800 to 1500), but only once every 25 s.
 - **Unlike Father, he has no bird and no attack-counter breathers.** His counter only matters after a deflect.
@@ -58,8 +58,8 @@ The script also has a branch for an attack counter of 25 or more after you defle
 
 A map event (`m11_01_00_00`, 11115870) runs it, not the AI:
 
-1. Your first deathblow plays one of his revive animations, which sends event message 20 at 2.83 s.
-2. The event hides his health bar, gives him SpEffect 200051 (his phase 2 flag) and starts the begging (a20005): he kneels, and at 3.40 s a 0-damage burst staggers you if you are close. Then he loops a21003, with a deathblow marker on him.
+1. Your first deathblow plays one of his revive animations, which sends event message 20.
+2. The event hides his health bar, gives him SpEffect 200051 (his phase 2 flag) and starts the begging (a20005): he kneels, and a moment later a burst that does no damage staggers you if you are close. Then he loops a21003, with a deathblow marker on him.
 3. He ends it with a smoke bomb (a20006–a20008), when:
     - you come within 2 m of him, once 2.5 s have passed,
     - you attack him from any side (not with a deathblow) or hit him with a shuriken,

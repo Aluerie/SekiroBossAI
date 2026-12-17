@@ -23,7 +23,7 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to 4.8 m. A slash (0.57 s, 112) and a second (0.33 s, 96). Then 30%: a shoulder bash (0.53 s, 1) into a blow-off slash (0.90 s, 112) and the explosion slash (a3017: firebombs at 0.33 s, cut at 1.13 s, 104 + 104 fire, knockdown). Otherwise 56%: a zigzag dash (a3023), no attack. Or 14%: the perilous low dive slash (a3024, 0.80 s, 96)."
+   "d": "Runs to 4.8 m. A slash and a second. Then 30%: a shoulder bash into a blow-off slash and the explosion slash (a3017: firebombs, then a cut that adds fire and knocks you down). Otherwise 56%: a zigzag dash (a3023), no attack. Or 14%: the perilous low dive slash (a3024)."
   },
   "A3": {
    "n": "Zigzag → low dive → charged downswing",
@@ -33,25 +33,25 @@
    "t": [
     "peril"
    ],
-   "d": "Zigzag dash (a3023 within 5 m, a3021 further), the perilous low dive slash (a3024: warning at the start, cut at 0.80 s, 96), then a charged downswing (a3027, 1.67 s, 208, 72 posture)."
+   "d": "Zigzag dash (a3023 within 5 m, a3021 further), the perilous low dive slash (a3024), then a heavy charged downswing (a3027)."
   },
   "A4": {
    "n": "Front kick",
    "m": "a3005",
    "cd": "4 s; 8 s after the a3006 / a3007 interrupts",
-   "d": "Runs to 2.8 m. A kick at 0.47 s (1 damage, 30 posture). If it hits you, he follows up (see interrupts)."
+   "d": "Runs to 2.8 m. A kick that barely hurts but hits your posture. If it hits you, he follows up (see interrupts)."
   },
   "A6": {
    "n": "Two shuriken → jump slash",
    "m": "a3009 → a3014 → a3003",
    "cd": "15 s",
-   "d": "Runs to about 9 m. Shuriken (0.67 s), a second (0.17 s), 32 each, then a jumping forward-roll slash (a3003, 0.97 s, 144)."
+   "d": "Runs to about 9 m. Two shuriken, then a jumping forward-roll slash (a3003)."
   },
   "A7": {
    "n": "Firecracker",
    "m": "a3010",
    "cd": "15 s; also after K3",
-   "d": "Firecrackers at 0.63 s (no damage). Not in his distance rolls: he only throws it when he takes a breather up close."
+   "d": "Firecrackers, with no damage. Not in his distance rolls: he only throws it when he takes a breather up close."
   },
   "A8": {
    "n": "Rush slash combo",
@@ -61,31 +61,31 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to 11 m. A rush slash (0.80 s, 112), two quick cuts (0.47 s, 48; 0.73 s, 64). Then half the time a slash, the shoulder bash and the explosion slash (104 + 104 fire); otherwise the perilous low dive slash (a3024)."
+   "d": "Runs to 11 m. A rush slash, two quick cuts. Then half the time a slash, the shoulder bash and the explosion slash; otherwise the perilous low dive slash (a3024)."
   },
   "A9": {
    "n": "Curving rush → explosion slash",
    "m": "a3015 → a3000 → a3068 → a3017",
    "cd": "10 s",
-   "d": "Runs to 9 m. A rush slash curving left (0.83 s, 112), a slash (0.57 s, 112), the shoulder bash (a3068, 0.83 s, 112), then the explosion slash (1.13 s, 104 + 104 fire, knockdown)."
+   "d": "Runs to 9 m. A rush slash curving left, a slash, the shoulder bash (a3068), then the explosion slash (firebombs, then a cut that adds fire and knocks you down)."
   },
   "A10": {
    "n": "Firecracker → shuriken dash slash",
    "m": "a3010 → a3018",
    "cd": "15 s; also after K3",
-   "d": "Runs to 4.8 m. Firecrackers (0.63 s), then a shuriken (0.67 s) and a dashing multi-hit slash (1.13–1.43 s, 144, knockdown)."
+   "d": "Runs to 4.8 m. Firecrackers, then a shuriken and a dashing multi-hit slash that knocks you down."
   },
   "A11": {
    "n": "Zigzag → shuriken → jump slash / dash slash",
    "m": "a3021 → a3025 → a3003 / a3018",
    "cd": "10 s; also after A1, A3, A17",
-   "d": "A zigzag dash, a shuriken (0.80 s), then 60% the jumping forward-roll slash (a3003, 144), 40% the shuriken dash slash (a3018, 144)."
+   "d": "A zigzag dash, a shuriken, then 60% the jumping forward-roll slash (a3003), 40% the shuriken dash slash (a3018)."
   },
   "A12": {
    "n": "Shuriken dash slash",
    "m": "a3018",
    "cd": "10 s",
-   "d": "Runs to 11 m. A shuriken (0.67 s), then a dashing multi-hit slash (1.13–1.43 s, 144, knockdown)."
+   "d": "Runs to 11 m. A shuriken, then a dashing multi-hit slash that knocks you down."
   },
   "A15": {
    "n": "Rush slash → low sweep → downswing",
@@ -95,7 +95,7 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to 11 m. A rush slash (0.80 s, 112), two quick cuts, the perilous low sweep (a3004: warning at the start, 0.87 s, 96), then the charged downswing (1.67 s, 208)."
+   "d": "Runs to 11 m. A rush slash, two quick cuts, the perilous low sweep (a3004), then the heavy charged downswing."
   },
   "A17": {
    "n": "Firecracker / zigzag → perilous thrust",
@@ -105,7 +105,7 @@
    "t": [
     "peril"
    ],
-   "d": "Within 10 m: walks in, firecrackers, then the perilous thrust. Further: two zigzag dashes, then the thrust. The thrust (a3033): warning at 0.67 s, lunge at 1.47 s, 144. If it hits you, he follows up (see interrupts)."
+   "d": "Within 10 m: walks in, firecrackers, then the perilous thrust. Further: two zigzag dashes, then the thrust (a3033). If it hits you, he follows up (see interrupts)."
   },
   "A20": {
    "n": "Calls the owl → perilous thrust",
@@ -115,7 +115,7 @@
     "peril",
     "p2"
    ],
-   "d": "Within 5 m he opens with firecrackers. He calls his bird, which appears on him and dives along the ground (owl a3004: warning at 0.90 s, 1.50 s, 128, unblockable). Then his own perilous thrust (1.47 s, 144). Once every 30 s."
+   "d": "Within 5 m he opens with firecrackers. He calls his bird, which appears on him and dives along the ground (owl a3004, perilous). Then his own perilous thrust. Once every 30 s."
   },
   "A21": {
    "n": "Turn",
@@ -158,7 +158,7 @@
    "n": "Sidestep",
    "m": "walk",
    "mv": 1,
-   "d": "A quick sidestep, 1.8 s."
+   "d": "A quick sidestep."
   },
   "A37": {
    "n": "Low falling slash",
@@ -166,7 +166,7 @@
    "t": [
     "rc"
    ],
-   "d": "0.57 s, 128."
+   "d": "A low falling slash."
   },
   "A39": {
    "n": "Warp charge slash",
@@ -174,12 +174,12 @@
    "t": [
     "rc"
    ],
-   "d": "0.97 s, 128."
+   "d": "Warps in with a charging slash."
   },
   "A40": {
    "n": "Crushing throw",
    "m": "a3040",
-   "d": "Runs to 4 m and grabs (0.57 s, 32), then throws you (192)."
+   "d": "Runs to 4 m and grabs, then throws you."
   },
   "A42": {
    "n": "Backstep: the owl takes over",
@@ -187,7 +187,7 @@
    "t": [
     "p2"
    ],
-   "d": "His first move in phase 2. At 0.73 s of the backstep he vanishes, and his bird appears where he stood and attacks (see the bird's chart)."
+   "d": "His first move in phase 2. Partway through the backstep he vanishes, and his bird appears where he stood and attacks (see the bird's chart)."
   },
   "K1": {
    "n": "Counter slash",
@@ -196,7 +196,7 @@
     "k",
     "rc"
    ],
-   "d": "0.43 s, 96."
+   "d": "A counter slash."
   },
   "K2": {
    "n": "Counter slash",
@@ -206,7 +206,7 @@
     "k",
     "rc"
    ],
-   "d": "0.43 s, 96."
+   "d": "A counter slash."
   },
   "K3": {
    "n": "Firecracker",
@@ -215,7 +215,7 @@
    "t": [
     "k"
    ],
-   "d": "Firecrackers at 0.33 s."
+   "d": "Firecrackers."
   },
   "K4": {
    "n": "Shoulder bash → explosion slash",
@@ -224,7 +224,7 @@
    "t": [
     "k"
    ],
-   "d": "Shoulder bash (0.47 s, 1; 0.83 s, 112), then the explosion slash (1.13 s, 104 + 104 fire, knockdown)."
+   "d": "Shoulder bash, then the explosion slash (firebombs, then a cut that adds fire and knocks you down)."
   },
   "K5": {
    "n": "Two quick cuts",
@@ -232,7 +232,7 @@
    "t": [
     "k"
    ],
-   "d": "0.47 s, 48; 0.77 s, 64."
+   "d": "Two quick cuts."
   },
   "K6": {
    "n": "Slash",
@@ -241,7 +241,7 @@
    "t": [
     "k"
    ],
-   "d": "0.57 s, 96."
+   "d": "A slash."
   },
   "K7": {
    "n": "Horizontal slash",
@@ -251,7 +251,7 @@
     "k",
     "rc"
    ],
-   "d": "0.53 s, 96."
+   "d": "A horizontal slash."
   },
   "K8": {
    "n": "Turning low sweep",
@@ -261,7 +261,7 @@
     "k",
     "peril"
    ],
-   "d": "Perilous: warning at the start, the sweep at 0.73 s, 112."
+   "d": "Perilous: a turning low sweep."
   },
   "K9": {
    "n": "Charged downswing",
@@ -269,7 +269,7 @@
    "t": [
     "k"
    ],
-   "d": "1.60 s, 208, 72 posture."
+   "d": "A heavy charged downswing."
   },
   "K11": {
    "n": "Charged downswing",
@@ -277,7 +277,7 @@
    "t": [
     "k"
    ],
-   "d": "1.60 s, 208, 72 posture."
+   "d": "A heavy charged downswing."
   },
   "K12": {
    "n": "Front kick",
@@ -286,7 +286,7 @@
    "t": [
     "k"
    ],
-   "d": "0.47 s (1 damage, 30 posture). If it hits you, he follows up (see interrupts)."
+   "d": "A kick that barely hurts but hits your posture. If it hits you, he follows up (see interrupts)."
   },
   "K13": {
    "n": "Low dive slash",
@@ -297,7 +297,7 @@
     "k",
     "peril"
    ],
-   "d": "Perilous: 0.80 s, 96."
+   "d": "Perilous: a low dive slash."
   },
   "K24": {
    "n": "Backstep",
@@ -319,7 +319,7 @@
    "t": [
     "rc"
    ],
-   "d": "Drops from the owl's position: 0.70 s, 176."
+   "d": "Drops from the owl's position with a heavy slash."
   },
   "a3006": {
    "n": "Kick-jump",
@@ -329,22 +329,22 @@
   "a3007": {
    "n": "Kick-jump → shuriken",
    "m": "a3007",
-   "d": "Jumps off you and throws a shuriken back at you (0.60 s, 48)."
+   "d": "Jumps off you and throws a shuriken back at you."
   },
   "a3034": {
    "n": "Thrust follow-up",
    "m": "a3034",
-   "d": "Leaps up (0.37 s), then two descending cuts (1.33 s, 1.73 s, 112 each)."
+   "d": "Leaps up, then two descending cuts."
   },
   "a3003": {
    "n": "Jump slash",
    "m": "a3003",
-   "d": "A jumping forward-roll slash: 0.97 s, 144."
+   "d": "A jumping forward-roll slash."
   },
   "a3041": {
    "n": "Mikiri throw",
    "m": "a3041",
-   "d": "Catches your thrust (0.07 s) and throws you: 32, then 208."
+   "d": "Catches your thrust and throws you."
   },
   "a3103": {
    "n": "Deflects you",
@@ -365,37 +365,37 @@
   "pcbreak": {
    "n": "Crushing throw",
    "m": "a3040",
-   "d": "Grabs (0.57 s, 32) and throws you (192)."
+   "d": "Grabs and throws you."
   },
   "BA5": {
    "n": "Swoop, wide",
    "m": "a3009",
    "cd": "10 s",
-   "d": "Flies at you; he swaps in at 2.47 s."
+   "d": "Flies at you; then he swaps in."
   },
   "BA7": {
    "n": "Swoop, airborne",
    "m": "a3003",
    "cd": "10 s",
-   "d": "He swaps in high at 1.43 s and drops into the falling slash (a3035)."
+   "d": "He swaps in high and drops into the falling slash (a3035)."
   },
   "BA8": {
    "n": "Swoop from the left",
    "m": "a3006",
    "cd": "10 s",
-   "d": "He swaps in at 1.93 s."
+   "d": "He swaps in from your left."
   },
   "BA9": {
    "n": "Swoop from the right",
    "m": "a3007",
    "cd": "10 s",
-   "d": "He swaps in at 1.63 s."
+   "d": "He swaps in from your right."
   },
   "BA12": {
    "n": "Rising swoop",
    "m": "a3021",
    "cd": "10 s",
-   "d": "He swaps in at 2.53 s."
+   "d": "A rising swoop; then he swaps in."
   },
   "BA20": {
    "n": "Low rush",
@@ -404,7 +404,7 @@
    "t": [
     "peril"
    ],
-   "d": "Answers Owl's call (A20). Perilous: warning at 0.90 s, rushes along the ground at 1.50–2.17 s, 128, unblockable."
+   "d": "Answers Owl's call (A20). Perilous: rushes along the ground."
   },
   "BA10": {
    "n": "Fly around",
@@ -425,25 +425,25 @@
    "t": [
     "rc"
    ],
-   "d": "Walks (sometimes runs) to 4.8 m. A slash (0.57 s, 112), a second (0.33 s, 96), then half the time a third (a3002, 0.70 s, 144, recoils), otherwise two quick cuts (a3063: 0.47 s, 48; 0.77 s, 64)."
+   "d": "Walks (sometimes runs) to 4.8 m. A slash, a second, then half the time a third (a3002), otherwise two quick cuts (a3063)."
   },
   "SA2": {
    "n": "Shuriken dash slash",
    "m": "a3018",
    "cd": "5 s",
-   "d": "Walks to 11 m. A shuriken (0.67 s), then a dashing multi-hit slash (1.13–1.43 s, 144, knockdown)."
+   "d": "Walks to 11 m. A shuriken, then a dashing multi-hit slash that knocks you down."
   },
   "SA4": {
    "n": "Front kick",
    "m": "a3005",
    "cd": "4 s; 12 s after the a3030 / a3007 interrupts",
-   "d": "Walks to 2.8 m. A kick at 0.47 s (1 damage, 30 posture). If it hits you, he follows up (see interrupts). Not within 12 s of a3007 or the poison balls."
+   "d": "Walks to 2.8 m. A kick that barely hurts but hits your posture. If it hits you, he follows up (see interrupts). Not within 12 s of a3007 or the poison balls."
   },
   "SA6": {
    "n": "Two shuriken → jump slash",
    "m": "a3009 → a3014 → a3003",
    "cd": "8 s",
-   "d": "Walks to about 9 m. Shuriken (0.67 s), a second (0.17 s), 32 each, then a jumping forward-roll slash (a3003, 0.97 s, 144)."
+   "d": "Walks to about 9 m. Two shuriken, then a jumping forward-roll slash (a3003)."
   },
   "SA8": {
    "n": "Rush slash → slash / kick",
@@ -451,25 +451,25 @@
    "t": [
     "rc"
    ],
-   "d": "Walks to 11 m. A rush slash (0.80 s, 112), then half the time a slash (a3002, 0.70 s, 144, recoils), otherwise the front kick. No cooldown."
+   "d": "Walks to 11 m. A rush slash, then half the time a slash (a3002), otherwise the front kick. No cooldown."
   },
   "SA9": {
    "n": "Curving rush → healing-block throw",
    "m": "a3015 → a3032 / a3063",
    "cd": "5 s; also after SA11",
-   "d": "Walks to 9 m. A rush slash curving left (0.83 s, 112), then he throws the healing-block powder (a3032, 0.63 s). If you are already blocked from healing, two quick cuts instead (a3063)."
+   "d": "Walks to 9 m. A rush slash curving left, then he throws the healing-block powder (a3032). If you are already blocked from healing, two quick cuts instead (a3063)."
   },
   "SA11": {
    "n": "Healing-block throw",
    "m": "a3031",
    "cd": "5 s; also after SA9",
-   "d": "Runs to about 5 m and throws the powder (0.63 s) that blocks your healing. Not while it's on you."
+   "d": "Runs to about 5 m and throws the powder that blocks your healing. Not while it's on you."
   },
   "SA14": {
    "n": "Posture recovery",
    "m": "a3045",
    "cd": "30 s",
-   "d": "For 3.27 s his hit reactions are swapped for 'recovering posture' ones (SpEffect 3506002). Only below 75% of his SP, once every 30 s."
+   "d": "For a few seconds his hit reactions are swapped for 'recovering posture' ones (SpEffect 3506002). Only below 75% of his SP, once every 30 s."
   },
   "SA21": {
    "n": "Turn",
@@ -492,7 +492,7 @@
   "SA40": {
    "n": "Crushing throw",
    "m": "a3040",
-   "d": "Runs to 4 m and grabs (0.57 s, 32), then throws you (192)."
+   "d": "Runs to 4 m and grabs, then throws you."
   },
   "SK1": {
    "n": "Counter slash",
@@ -502,7 +502,7 @@
     "k",
     "rc"
    ],
-   "d": "0.43 s, 96."
+   "d": "A counter slash."
   },
   "SK2": {
    "n": "Counter slash",
@@ -512,7 +512,7 @@
     "k",
     "rc"
    ],
-   "d": "0.43 s, 96."
+   "d": "A counter slash."
   },
   "SK3": {
    "n": "Firecracker",
@@ -521,7 +521,7 @@
    "t": [
     "k"
    ],
-   "d": "Firecrackers at 0.33 s (no damage). Resets his attack counter."
+   "d": "Firecrackers, with no damage. Resets his attack counter."
   },
   "SK4": {
    "n": "Shoulder bash → explosion slash",
@@ -530,7 +530,7 @@
    "t": [
     "k"
    ],
-   "d": "Shoulder bash (0.47 s, 1; 0.83 s, 112), then the explosion slash (firebombs at 0.33 s, cut at 1.13 s, 104 + 104 fire, knockdown)."
+   "d": "Shoulder bash, then the explosion slash (firebombs, then a cut that adds fire and knocks you down)."
   },
   "SK6": {
    "n": "Slash",
@@ -539,7 +539,7 @@
    "t": [
     "k"
    ],
-   "d": "0.57 s, 96."
+   "d": "A slash."
   },
   "SK7": {
    "n": "Horizontal slash",
@@ -549,7 +549,7 @@
     "k",
     "rc"
    ],
-   "d": "0.53 s, 96."
+   "d": "A horizontal slash."
   },
   "SK8": {
    "n": "Smoke bomb",
@@ -559,7 +559,7 @@
     "k",
     "p2"
    ],
-   "d": "Throws a smoke bomb at 1.17 s and leaps off. Next he picks from the healing-block throw (300), SA8 (100) and SA9 (100)."
+   "d": "Throws a smoke bomb and leaps off. Next he picks from the healing-block throw (300), SA8 (100) and SA9 (100)."
   },
   "SK9": {
    "n": "Turning low sweep",
@@ -569,7 +569,7 @@
     "k",
     "peril"
    ],
-   "d": "Perilous: warning at the start, the sweep at 0.73 s, 112."
+   "d": "Perilous: a turning low sweep."
   },
   "SK10": {
    "n": "Charged downswing",
@@ -577,7 +577,7 @@
    "t": [
     "k"
    ],
-   "d": "1.60 s, 208, 72 posture."
+   "d": "A heavy charged downswing."
   },
   "SK12": {
    "n": "Front kick",
@@ -586,7 +586,7 @@
    "t": [
     "k"
    ],
-   "d": "0.47 s (1 damage, 30 posture). If it hits you, he follows up (see interrupts)."
+   "d": "A kick that barely hurts but hits your posture. If it hits you, he follows up (see interrupts)."
   },
   "SK24": {
    "n": "Backstep",
@@ -600,22 +600,22 @@
   "a3030": {
    "n": "Poison balls",
    "m": "a3030",
-   "d": "Throws three rows of poison balls (0.57–0.67 s)."
+   "d": "Throws three rows of poison balls."
   },
   "smoke": {
    "n": "Smoke bomb escape",
    "m": "a20006 / a20007 / a20008",
-   "d": "Ends the begging: a smoke bomb at 0.77 s, his HP refills for phase 2, and he leaps away. Next he picks from the healing-block throw (300), SA8 (100) and SA9 (100)."
+   "d": "Ends the begging: a smoke bomb, his HP refills for phase 2, and he leaps away. Next he picks from the healing-block throw (300), SA8 (100) and SA9 (100)."
   },
   "a3028": {
    "n": "Spinning slash",
    "m": "a3028",
-   "d": "The charged downswing turns into a horizontal spinning slash at 0.50 s."
+   "d": "The charged downswing turns into a horizontal spinning slash."
   },
   "a3029": {
    "n": "Leaping spinning slash",
    "m": "a3029",
-   "d": "The charged downswing turns into a leap with a horizontal spinning slash at 0.97 s. In the air from 0.43 s, where a jump kick or an arrow gets a critical on him."
+   "d": "The charged downswing turns into a leap with a horizontal spinning slash. While he is in the air, a jump kick or an arrow gets a critical on him."
   }
  },
  "charts": {
