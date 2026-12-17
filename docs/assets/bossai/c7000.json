@@ -1,7 +1,9 @@
 {
  "boss": "O'Rin of the Water",
  "chr": "c7000",
- "scripts": {"": "c7000/700000"},
+ "scripts": {
+  "": "c7000/700000"
+ },
  "acts": {
   "A1": {
    "n": "Dance combo",
@@ -10,12 +12,12 @@
    "t": [
     "rc"
    ],
-   "d": "Walks to 4.8 m. A cut (0.63 s, 80), two quick cuts (0.40 s, 0.67 s, 48 each), then an upper finisher (0.17 s, 48; 0.87 s, 128, recoils)."
+   "d": "Walks to 4.8 m. A cut, two quick cuts, then an upper finisher."
   },
   "A2": {
    "n": "Vanishing dash",
    "m": "a3034",
-   "d": "Turns transparent and darts forward (needs 5 m of room). At 0.70 s, if you are within 7.2 m, she reappears into two quick cuts (a3006, 48 each)."
+   "d": "Turns transparent and darts forward (needs 5 m of room). If you are within 7.2 m, she reappears into two quick cuts (a3006)."
   },
   "A4": {
    "n": "Moving cuts",
@@ -24,13 +26,13 @@
    "t": [
     "rc"
    ],
-   "d": "Walks to 3.6 m. A cut moving left (0.90 s, 96, recoils), then right (0.77 s, 96, recoils)."
+   "d": "Walks to 3.6 m. A cut moving left, then right."
   },
   "A7": {
    "n": "Jump slash",
    "m": "(a5200 →) a3009",
    "cd": "5 s",
-   "d": "Walks to 5 m (from 9 m+ she steps in first), then a jump slash at 1.43 s, 144. In the air (0.53–1.37 s) a shuriken knocks her down. At 1.70 s she follows up (see interrupts)."
+   "d": "Walks to 5 m (from 9 m+ she steps in first), then a jump slash. While she is in the air, a shuriken knocks her down. As she lands she follows up (see interrupts)."
   },
   "A9": {
    "n": "Hop aside → step-in upswing",
@@ -39,13 +41,13 @@
    "t": [
     "rc"
    ],
-   "d": "Turns transparent and hops aside (needs 5 m of room), then a step-in upswing (a3017, 0.50 s, 128, recoils), or a quarter of the time the jump slash. Without room, just the upswing. Not for 8 s after A2 or A29."
+   "d": "Turns transparent and hops aside (needs 5 m of room), then a step-in upswing (a3017), or a quarter of the time the jump slash. Without room, just the upswing. Not for 8 s after A2 or A29."
   },
   "A10": {
    "n": "Hop aside → jump slash",
    "m": "a5212 → a3009",
    "cd": "6 s",
-   "d": "Transparent hop, then the jump slash (1.43 s, 144)."
+   "d": "Transparent hop, then the jump slash."
   },
   "A21": {
    "n": "Turn",
@@ -74,7 +76,7 @@
   "A29": {
    "n": "Drops down to you",
    "m": "a3042",
-   "d": "Turns fully invisible and drops off the ledge to you; at 0.50 s, within 7.2 m, she reappears into two quick cuts (a3006)."
+   "d": "Turns fully invisible and drops off the ledge to you; within 7.2 m, she reappears into two quick cuts (a3006)."
   },
   "K6": {
    "n": "Wraparound slash, right",
@@ -83,7 +85,7 @@
    "t": [
     "k"
    ],
-   "d": "0.43 s, 80."
+   "d": "Wraps round to your right and slashes."
   },
   "K7": {
    "n": "Wraparound slash, left",
@@ -91,7 +93,7 @@
    "t": [
     "k"
    ],
-   "d": "0.33 s, 80."
+   "d": "Wraps round to your left and slashes."
   },
   "K44": {
    "n": "Vanishing combo",
@@ -101,7 +103,7 @@
     "k",
     "peril"
    ],
-   "d": "Vanishes, then wraps round you: a big slash (1.63 s, 128), three quick slashes (80 each), and a perilous low sweep (a3005: warning 0.27 s, 64 at 0.13 s, 128 at 1.00 s). Resets her Kengeki count."
+   "d": "Vanishes, then wraps round you: a big slash, three quick slashes, and a perilous low sweep (a3005). Resets her Kengeki count."
   },
   "K45": {
    "n": "Vanishing combo",
@@ -111,7 +113,7 @@
     "k",
     "peril"
    ],
-   "d": "Vanishes twice, then wraps round you: a big slash (1.57 s, 128), two quick slashes (80 each), and the perilous low sweep (a3005, 128 at 1.00 s). Resets her Kengeki count."
+   "d": "Vanishes twice, then wraps round you: a big slash, two quick slashes, and the perilous low sweep (a3005). Resets her Kengeki count."
   },
   "none": {
    "n": "No counter",
@@ -121,7 +123,7 @@
   "a3006": {
    "n": "Two quick cuts",
    "m": "a3006",
-   "d": "0.40 s and 0.67 s, 48 each."
+   "d": "Two quick cuts."
   },
   "a3023": {
    "n": "Low sweep",
@@ -130,7 +132,7 @@
    "t": [
     "peril"
    ],
-   "d": "Perilous: warning at 0.27 s, the sweep at 1.20 s, 128."
+   "d": "Perilous: a low sweep."
   },
   "a3017": {
    "n": "Step-in upswing",
@@ -138,12 +140,12 @@
    "t": [
     "rc"
    ],
-   "d": "0.50 s, 128."
+   "d": "A step-in upswing."
   },
   "a3009": {
    "n": "Jump slash",
    "m": "a3009",
-   "d": "1.43 s, 144."
+   "d": "A jump slash."
   },
   "a3021": {
    "n": "Grab",
@@ -152,7 +154,7 @@
    "t": [
     "peril"
    ],
-   "d": "Perilous warning at 0.27 s, the grab at 1.37 s (96, then 128)."
+   "d": "Perilous: a grab."
   },
   "a3103": {
    "n": "Deflects you",

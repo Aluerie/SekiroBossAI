@@ -1,7 +1,9 @@
 {
  "boss": "Lone Shadows",
  "chr": "c1470",
- "scripts": {"": "c1470/147000"},
+ "scripts": {
+  "": "c1470/147000"
+ },
  "acts": {
   "A1": {
    "n": "Double slash",
@@ -10,7 +12,7 @@
    "t": [
     "rc"
    ],
-   "d": "Two slashes at 0.60 s and 1.13 s, 80 damage each; the second recoils. With the poison hand he adds a3026: a slash into a poison-hand strike (1.37 s)."
+   "d": "Two slashes. With the poison hand he adds a3026: a slash into a poison-hand strike."
   },
   "A2": {
    "n": "Rush → slash-through → sweep",
@@ -20,7 +22,7 @@
    "t": [
     "peril"
    ],
-   "d": "Backsteps first if you are within 5 m. a3036 closes the gap, a3003 slashes through you (1.10 s, 80), then a perilous sweep (a3033, warning at once, hit at 1.10 s, 80)."
+   "d": "Backsteps first if you are within 5 m. a3036 closes the gap, a3003 slashes through you, then a perilous sweep (a3033)."
   },
   "A3": {
    "n": "Upward kick → figure-eight slash",
@@ -29,7 +31,7 @@
    "t": [
     "rc"
    ],
-   "d": "A kick (0.60 s, 96), then two slashes (0.90 s and 1.23 s, 80 each); the last one recoils."
+   "d": "A kick, then two slashes."
   },
   "A4": {
    "n": "Roundhouse → jump kick",
@@ -38,19 +40,19 @@
    "t": [
     "rc"
    ],
-   "d": "Left roundhouse kick (0.60 s, 96), then a jump kick (0.70 s, 128, recoils). With the poison hand, a slash into a poison-hand strike (a3026) instead of the jump kick."
+   "d": "Left roundhouse kick, then a jump kick. With the poison hand, a slash into a poison-hand strike (a3026) instead of the jump kick."
   },
   "A6": {
    "n": "Jumping heel drop",
    "m": "a3009",
    "cd": "8 s",
-   "d": "Heel drop at 1.30 s, 112 damage."
+   "d": "A jumping heel drop."
   },
   "A8": {
    "n": "Somersault kick",
    "m": "a3011",
    "cd": "8 s",
-   "d": "Runs in and flips at 0.53 s, 80 damage. His answer to you jumping."
+   "d": "Runs in and flips. His answer to you jumping."
   },
   "A11": {
    "n": "Figure-eight slash",
@@ -59,7 +61,7 @@
    "t": [
     "rc"
    ],
-   "d": "Two slashes at 0.73 s and 1.63 s, 80 each; the second recoils."
+   "d": "Two slashes in a figure eight."
   },
   "A13": {
    "n": "Figure-eight slash, slower",
@@ -68,7 +70,7 @@
    "t": [
     "rc"
    ],
-   "d": "Two slashes at 0.83 s and 1.63 s, 80 each; the second recoils."
+   "d": "Two slashes in a figure eight, the second slower."
   },
   "A16": {
    "n": "Slash → kick",
@@ -77,24 +79,24 @@
    "t": [
     "rc"
    ],
-   "d": "A slash at 0.67 s (80), then a kick at 1.47 s (96) that recoils."
+   "d": "A slash, then a kick."
   },
   "A17": {
    "n": "Poison-hand stance",
    "m": "a3021 → a3022 → a3022 → a3023",
    "cd": "15 s",
-   "d": "Sidesteps for up to 1.5 s if you are within ~10 m, then holds a stance for up to ~8 s. The moment you are within 3.8 m or 5.5 m+ away, he lunges with two poison knifehand strikes (a3023, 0.67 s and 0.97 s, 48 each)."
+   "d": "Sidesteps for up to 1.5 s if you are within ~10 m, then holds a stance for up to ~8 s. The moment you are within 3.8 m or 5.5 m+ away, he lunges with two poison knifehand strikes (a3023)."
   },
   "A19": {
    "n": "Orders his dog",
    "m": "a5201 ×2 → a3090",
    "cd": "3 s",
-   "d": "Two backsteps if you are within 5 m and there's room, then the dog whistle (0.33 s) that sends his hound at you."
+   "d": "Two backsteps if you are within 5 m and there's room, then the dog whistle that sends his hound at you."
   },
   "A20": {
    "n": "Whistles for his hounds",
    "m": "a5201 ×2 → a3091",
-   "d": "Two backsteps if you are within 5 m, then a 5.3 s finger whistle. Hirata Masanaga's three Lone Shadow Hounds (78 HP each) come with it; when all three are down they come back, twice."
+   "d": "Two backsteps if you are within 5 m, then a long finger whistle. Hirata Masanaga's three Lone Shadow Hounds (78 HP each) come with it; when all three are down they come back, twice."
   },
   "A21": {
    "n": "Turn",
@@ -145,18 +147,18 @@
    "n": "Kunai",
    "m": "a3041",
    "cd": "4 s",
-   "d": "Throws a kunai at 0.97 s."
+   "d": "Throws a kunai."
   },
   "A32": {
    "n": "Slash back → dog whistle",
    "m": "a3005 → a3090",
-   "d": "Slashes as he leaps back (0.67 s, 80), sends his hound, then backs off."
+   "d": "Slashes as he leaps back, sends his hound, then backs off."
   },
   "A33": {
    "n": "Poison-hand combo",
    "m": "a3027 → a3028 → a3029",
    "cd": "8 s; also after a3026 (A1, A4, A35)",
-   "d": "Poison-hand strike (1.37 s), another if you are within 4.8 m (a3028, 0.53 s), then two knifehand strikes (a3029, 0.90 s and 1.20 s). 48 damage each, plus poison."
+   "d": "Poison-hand strike, another if you are within 4.8 m (a3028), then two knifehand strikes (a3029), all with poison."
   },
   "A35": {
    "n": "Slash → poison-hand combo",
@@ -176,7 +178,7 @@
   "A40": {
    "n": "Catches his breath",
    "m": "a5201 ×2 → a3040",
-   "d": "Two backsteps if you are within 5 m, then a 3.8 s rest that gives back 30% of his posture at 2.07 s."
+   "d": "Two backsteps if you are within 5 m, then a short rest that gives back 30% of his posture."
   },
   "A42": {
    "n": "Two kicks → thrust kick",
@@ -185,13 +187,13 @@
    "t": [
     "peril"
    ],
-   "d": "Two kicks (0.93 s and 1.27 s, 64 each), then a perilous thrust kick (warning 0.33 s, hit 1.03 s, 160, recoils). Never in the area 1112250 the map marks."
+   "d": "Two kicks, then a perilous thrust kick. Never in the area 1112250 the map marks."
   },
   "A43": {
    "n": "Eats a candy",
    "m": "a5201 ×2 → a3045",
    "cd": "hard 8 s",
-   "d": "Two backsteps if you are within 3 m, then eats a candy (1.10 s): for the rest of the fight he deals ×1.3 damage and ×1.5 posture damage, but it costs him 20% of his HP."
+   "d": "Two backsteps if you are within 3 m, then eats a candy: for the rest of the fight he deals ×1.3 damage and ×1.5 posture damage, but it costs him 20% of his HP."
   },
   "K2": {
    "n": "Roundhouse kick",
@@ -201,7 +203,7 @@
     "k",
     "rc"
    ],
-   "d": "0.47 s, 64."
+   "d": "A roundhouse kick."
   },
   "K3": {
    "n": "Horizontal slash",
@@ -211,7 +213,7 @@
     "k",
     "rc"
    ],
-   "d": "0.43 s, 80."
+   "d": "A horizontal slash."
   },
   "K4": {
    "n": "Upward slash (→ thrust kick)",
@@ -221,7 +223,7 @@
     "k",
     "rc"
    ],
-   "d": "0.50 s, 80. In the kick style he follows with the perilous thrust kick (a3034, 160)."
+   "d": "An upward slash. In the kick style he follows with the perilous thrust kick (a3034)."
   },
   "K5": {
    "n": "Slash → roundhouse",
@@ -231,7 +233,7 @@
     "k",
     "rc"
    ],
-   "d": "Slash at 0.40 s (80), then a roundhouse kick (0.60 s, 96)."
+   "d": "A slash, then a roundhouse kick."
   },
   "K6": {
    "n": "Kick rush",
@@ -242,7 +244,7 @@
     "k",
     "peril"
    ],
-   "d": "Four kicks (1.17–2.77 s, 48–64), a perilous warning at 2.87 s, then a pushing kick at 3.87 s (160, recoils)."
+   "d": "Four kicks, then a perilous pushing kick."
   },
   "K8": {
    "n": "Roundhouse kick",
@@ -252,7 +254,7 @@
     "k",
     "rc"
    ],
-   "d": "0.47 s, 64."
+   "d": "A roundhouse kick."
   },
   "K10": {
    "n": "Hop back → jump kick",
@@ -262,7 +264,7 @@
     "k",
     "rc"
    ],
-   "d": "Jump kick at 0.70 s, 128."
+   "d": "Hops back into a jump kick."
   },
   "K11": {
    "n": "Upward kick → thrust kick",
@@ -274,7 +276,7 @@
     "peril",
     "rc"
    ],
-   "d": "Kick at 0.60 s (96), then a perilous thrust kick (a3008, 1.03 s, 160)."
+   "d": "A kick, then a perilous thrust kick (a3008)."
   },
   "K16": {
    "n": "Figure-eight slash",
@@ -284,7 +286,7 @@
     "k",
     "rc"
    ],
-   "d": "0.90 s and 1.27 s, 80 each."
+   "d": "Two slashes in a figure eight."
   },
   "K18": {
    "n": "Figure-eight slash",
@@ -294,7 +296,7 @@
     "k",
     "rc"
    ],
-   "d": "0.90 s and 1.23 s, 80 each."
+   "d": "Two slashes in a figure eight."
   },
   "K19": {
    "n": "Reverse figure-eight slash",
@@ -303,7 +305,7 @@
     "k",
     "rc"
    ],
-   "d": "0.93 s and 1.73 s, 80 each."
+   "d": "Two slashes in a figure eight, the other way round."
   },
   "K22": {
    "n": "Poison-hand combo",
@@ -312,7 +314,7 @@
    "t": [
     "k"
    ],
-   "d": "Three poison-hand strikes, 48 each."
+   "d": "Three poison-hand strikes."
   },
   "K26": {
    "n": "Jumping heel drop",
@@ -320,7 +322,7 @@
    "t": [
     "k"
    ],
-   "d": "1.30 s, 112."
+   "d": "A jumping heel drop."
   },
   "K40": {
    "n": "Heel drop → sweep",
@@ -330,7 +332,7 @@
     "k",
     "peril"
    ],
-   "d": "Heel drop (112), then the perilous sweep (80)."
+   "d": "Heel drop, then the perilous sweep."
   },
   "K41": {
    "n": "Backstep → dog whistle",
@@ -354,7 +356,7 @@
   "a3023": {
    "n": "Poison knifehand strikes",
    "m": "a3023",
-   "d": "Two strikes at 0.67 s and 0.97 s, 48 each."
+   "d": "Two poison knifehand strikes."
   },
   "a3018": {
    "n": "Jump kick",
@@ -362,12 +364,12 @@
    "t": [
     "rc"
    ],
-   "d": "0.70 s, 128."
+   "d": "A jump kick."
   },
   "a3003": {
    "n": "Slash-through",
    "m": "a3003",
-   "d": "1.10 s, 80."
+   "d": "Slashes through you."
   },
   "a3000": {
    "n": "Double slash",
@@ -375,12 +377,12 @@
    "t": [
     "rc"
    ],
-   "d": "0.60 s and 1.13 s, 80 each."
+   "d": "Two slashes."
   },
   "a3026": {
    "n": "Slash → poison hand",
    "m": "a3026",
-   "d": "Poison-hand strike at 1.37 s, 48."
+   "d": "A slash into a poison-hand strike."
   },
   "a3102": {
    "n": "Deflects you",

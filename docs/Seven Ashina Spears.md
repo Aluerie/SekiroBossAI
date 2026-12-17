@@ -12,10 +12,10 @@ How the [Seven Ashina Spears](https://aluerie.github.io/SekiroNotes/guides/minib
 
 - **Range picks.** From 7 m and farther, the most likely picks are the dashing thrust (SA5) and the three thrusts (SA10). From 3 to 7 m, the overhead swing (SA6), the slam (SA7) and, between 5 and 7 m, the deadly stance (SA8). Up close, the shove combo (SA3) and the rising thrust (SA11) join.
 - **The overhead swing (SA6)** can't come again for 12 s after itself or one of the counters that share its swing (SK5, SK9, SK10).
-- **The deadly stance (SA8).** From 1.50 s into the stance, he strikes as soon as you are within 7 m.
+- **The deadly stance (SA8).** A moment into the stance, he strikes as soon as you are within 7 m.
 - **You posture-broken.** He picks the dashing thrust (SA5) or the leaping strike (SA9).
 - **Items.** When you use one within 8.5 m, at most every 5 s, he answers with the leaping strike.
-- **His reaction to a Mikiri** (a13800): 1.20 s in, half the time a rising strike or a slam.
+- **His reaction to a Mikiri** (a13800): partway in, half the time a rising strike or a slam.
 
 New to these charts? [[How to Read|📖 How to read them]].
 

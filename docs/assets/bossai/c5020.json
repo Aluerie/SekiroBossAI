@@ -11,31 +11,31 @@
   "A1": {
    "n": "Low kicks",
    "m": "a3000",
-   "d": "Walks to about 1.9 m, then a low kick (1.07 s) and a second one (2.23 s)."
+   "d": "Walks to about 1.9 m, then a low kick and a second one."
   },
   "A2": {
    "n": "Front kick",
    "m": "a3001",
    "cd": "15 s",
-   "d": "Walks to about 2.4 m, then a front kick at 1.00 s."
+   "d": "Walks to about 2.4 m, then a front kick."
   },
   "A3": {
    "n": "Dashing toe kick",
    "m": "a3002",
    "cd": "8 s",
-   "d": "Walks to about 2.7 m, then a toe kick out of a dash at 0.87 s."
+   "d": "Walks to about 2.7 m, then a toe kick out of a dash."
   },
   "A4": {
    "n": "Dropkick",
    "m": "a3003",
    "cd": "8 s",
-   "d": "Walks to about 3.8 m, then a dropkick at 1.17 s. In the air from 0.83 s, where a jump kick or an arrow gets a critical on him."
+   "d": "Walks to about 3.8 m, then a dropkick. While he is in the air, a jump kick or an arrow gets a critical on him."
   },
   "A5": {
    "n": "Running dropkick",
    "m": "a3004",
    "cd": "8 s",
-   "d": "Runs to about 9 m, then a dropkick at 1.03 s. In the air from 0.77 s, where a jump kick or an arrow gets a critical on him."
+   "d": "Runs to about 9 m, then a dropkick. While he is in the air, a jump kick or an arrow gets a critical on him."
   },
   "A6": {
    "n": "Grab",
@@ -46,7 +46,7 @@
     "peril",
     "p2"
    ],
-   "d": "A perilous grab with both hands, on the spot, at 0.57 s; if it catches you, a power bomb."
+   "d": "A perilous grab with both hands, on the spot; if it catches you, a power bomb."
   },
   "A7": {
    "n": "Two-handed slam",
@@ -55,7 +55,7 @@
    "t": [
     "p2"
    ],
-   "d": "Walks to about 0.9 m, then slams both hands down at 0.87 s."
+   "d": "Walks to about 0.9 m, then slams both hands down."
   },
   "A8": {
    "n": "Long dash grab",
@@ -66,7 +66,7 @@
     "peril",
     "p2"
    ],
-   "d": "Runs to about 7.9 m, then a perilous dashing grab at 2.17 s; if it catches you, a power bomb."
+   "d": "Runs to about 7.9 m, then a perilous dashing grab; if it catches you, a power bomb."
   },
   "A9": {
    "n": "Dash grab",
@@ -77,13 +77,13 @@
     "peril",
     "p2"
    ],
-   "d": "Runs to about 4.8 m, then a perilous short dashing grab at 1.00 s; if it catches you, a power bomb."
+   "d": "Runs to about 4.8 m, then a perilous short dashing grab; if it catches you, a power bomb."
   },
   "A10": {
    "n": "Breaks his chains",
    "m": "a3010",
    "mv": 1,
-   "d": "Tears his chains off (an object-breaking hit at 1.30 s). From 1.43 s he is unchained: a3010 sends 200031, which swaps his animations for the a100_ group with the grabs."
+   "d": "Tears his chains off (an object-breaking hit). Then he is unchained: a3010 sends 200031, which swaps his animations for the a100_ group with the grabs."
   },
   "A11": {
    "n": "Elbow drop",
@@ -92,7 +92,7 @@
    "t": [
     "p2"
    ],
-   "d": "Walks to about 3.6 m, then an elbow drop at 0.90 s."
+   "d": "Walks to about 3.6 m, then an elbow drop."
   },
   "A13": {
    "n": "Tackle grab",
@@ -103,7 +103,7 @@
     "peril",
     "p2"
    ],
-   "d": "Walks to about 3.8 m, then a perilous tackle grab at 1.13 s; if it catches you, he pounds you and throws you behind him."
+   "d": "Walks to about 3.8 m, then a perilous tackle grab; if it catches you, he pounds you and throws you behind him."
   },
   "A14": {
    "n": "Long tackle grab",
@@ -114,7 +114,7 @@
     "peril",
     "p2"
    ],
-   "d": "Runs to about 8.8 m, then a perilous tackle: a shove (1.10 s) and the grab (1.33 s); if it catches you, he pounds you and throws you behind him."
+   "d": "Runs to about 8.8 m, then a perilous tackle: a shove and the grab; if it catches you, he pounds you and throws you behind him."
   },
   "A21": {
    "n": "Turn",
@@ -137,12 +137,12 @@
   "A45": {
    "n": "Two-handed slam",
    "m": "a100_3006",
-   "d": "Slams both hands down at 0.87 s, where he stands."
+   "d": "Slams both hands down, where he stands."
   },
   "A46": {
    "n": "Dashing toe kick",
    "m": "a100_3002",
-   "d": "A toe kick out of a dash at 0.87 s, where he stands."
+   "d": "A toe kick out of a dash, where he stands."
   },
   "A47": {
    "n": "Walk to a point",
@@ -156,7 +156,7 @@
    "t": [
     "p2"
    ],
-   "d": "An elbow drop at 0.77 s."
+   "d": "An elbow drop."
   },
   "a100_3006": {
    "n": "Two-handed slam",
@@ -164,7 +164,7 @@
    "t": [
     "p2"
    ],
-   "d": "Slams both hands down at 0.87 s."
+   "d": "Slams both hands down."
   },
   "a100_3011": {
    "n": "Elbow drop",
@@ -172,7 +172,7 @@
    "t": [
     "p2"
    ],
-   "d": "An elbow drop at 0.90 s."
+   "d": "An elbow drop."
   },
   "a100_3013": {
    "n": "Tackle grab",
@@ -182,7 +182,7 @@
     "peril",
     "p2"
    ],
-   "d": "A perilous tackle grab at 1.13 s."
+   "d": "A perilous tackle grab."
   },
   "a100_3008": {
    "n": "Dash grab",
@@ -192,7 +192,7 @@
     "peril",
     "p2"
    ],
-   "d": "A perilous short dashing grab at 1.00 s."
+   "d": "A perilous short dashing grab."
   },
   "a100_3004": {
    "n": "Running dropkick",
@@ -200,7 +200,7 @@
    "t": [
     "p2"
    ],
-   "d": "A dropkick at 1.03 s."
+   "d": "A dropkick."
   },
   "a100_3014": {
    "n": "Long tackle grab",
@@ -210,7 +210,7 @@
     "peril",
     "p2"
    ],
-   "d": "A perilous tackle: a shove (1.10 s) and the grab (1.33 s)."
+   "d": "A perilous tackle: a shove and the grab."
   }
  },
  "charts": {
@@ -370,7 +370,7 @@
           "t": [
            "p2"
           ],
-          "d": "Walks to about 1.9 m, then a low kick (1.07 s) and a second one (2.23 s); half the time, a front kick follows (a100_3015, 1.00 s). If the second kick hits you, an elbow drop follows (see the interrupts)."
+          "d": "Walks to about 1.9 m, then a low kick and a second one; half the time, a front kick follows (a100_3015). If the second kick hits you, an elbow drop follows (see the interrupts)."
          },
          {
           "a": "A8",
@@ -390,7 +390,7 @@
           "t": [
            "p2"
           ],
-          "d": "Walks to about 1.9 m, then a low kick (1.07 s) and a second one (2.23 s); half the time, a front kick follows (a100_3015, 1.00 s). If the second kick hits you, an elbow drop follows (see the interrupts)."
+          "d": "Walks to about 1.9 m, then a low kick and a second one; half the time, a front kick follows (a100_3015). If the second kick hits you, an elbow drop follows (see the interrupts)."
          },
          {
           "a": "A9",
@@ -565,7 +565,7 @@
           "t": [
            "p2"
           ],
-          "d": "Walks to about 1.9 m, then a low kick (1.07 s) and a second one (2.23 s); half the time, a front kick follows (a100_3015, 1.00 s). If the second kick hits you, an elbow drop follows (see the interrupts)."
+          "d": "Walks to about 1.9 m, then a low kick and a second one; half the time, a front kick follows (a100_3015). If the second kick hits you, an elbow drop follows (see the interrupts)."
          },
          {
           "a": "A2",
@@ -605,7 +605,7 @@
           "t": [
            "p2"
           ],
-          "d": "Walks to about 1.9 m, then a low kick (1.07 s) and a second one (2.23 s); half the time, a front kick follows (a100_3015, 1.00 s). If the second kick hits you, an elbow drop follows (see the interrupts)."
+          "d": "Walks to about 1.9 m, then a low kick and a second one; half the time, a front kick follows (a100_3015). If the second kick hits you, an elbow drop follows (see the interrupts)."
          },
          {
           "a": "A2",
@@ -653,7 +653,7 @@
           "t": [
            "p2"
           ],
-          "d": "Walks to about 1.9 m, then a low kick (1.07 s) and a second one (2.23 s); half the time, a front kick follows (a100_3015, 1.00 s). If the second kick hits you, an elbow drop follows (see the interrupts)."
+          "d": "Walks to about 1.9 m, then a low kick and a second one; half the time, a front kick follows (a100_3015). If the second kick hits you, an elbow drop follows (see the interrupts)."
          },
          {
           "a": "A2",
