@@ -8,8 +8,13 @@
   const BASE = new URL(".", document.currentScript.src).href;
   const cache = {};
   const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
-  // A card's cooldown text, "15 s; hard 10 s after K30": the parts that say hard (the move can't be picked) in red.
-  const cooldown = cd => cd.split("; ").map(p => /\bhard\b/.test(p) ? `<span class="ba-hard">${esc(p)}</span>` : esc(p)).join("; ");
+  // A card's cooldown, "15 s; hard 10 s after K30": ⏳ for a soft part (the move drops to weight 1), 🔒 in red for a
+  // hard one (it can't be picked).
+  const CD_TITLE = "Cooldown. ⏳ the move drops to weight 1; 🔒 hard: it can't be picked at all";
+  const cooldown = cd => `<span class="ba-an ba-cd" title="${CD_TITLE}">` + cd.split("; ").map(p => {
+    if (!/\bhard\b/.test(p)) return `⏳ ${esc(p)}`;
+    return `<span class="ba-hard">🔒 ${esc(p.replace(/,? ?\bhard\b ?/, " ").trim())}</span>`;
+  }).join("; ") + "</span>";
   const TAG = {
     peril: '<span class="ba-tag ba-t-peril">Perilous</span>',
     p2: '<span class="ba-tag ba-t-p2">2nd bar</span>',
@@ -88,13 +93,15 @@
   }
 
   // Hit strips (cXXXX.hits.json, written by `python -m bossai`): one line per animation of the card that hits, on a
-  // shared scale with a tick every second. A bar is a hitbox while it is out; R/L above it is the side he recoils
-  // to when you deflect it. Marks: r/l recoil, f flinch only, x can't be deflected, n can't be blocked, g grab,
-  // b a projectile fired, "!" the perilous warning.
+  // shared scale with a tick every second. A bar is a hitbox while it is out, its start time under it; R/L above it
+  // is the side he recoils to when you deflect it. Marks: r/l recoil, f flinch only, x can't be deflected, n can't
+  // be blocked, g grab, b a projectile fired, "!" the perilous warning.
   const HIT_WORDS = {
     r: "deflect: he recoils right", l: "deflect: he recoils left", f: "deflect: he only flinches",
     x: "can't be deflected", n: "can't be blocked", g: "grab", b: "projectile fired",
   };
+  // Time labels closer than this (in % of the strip) to the last one drawn are left to the tooltip.
+  const LABEL_GAP = 6;
   function hitStrips(data, key, moves) {
     const hits = data.hits && data.hits[chrOf(data, key)];
     if (!hits) return "";
@@ -103,18 +110,25 @@
     const span = Math.max(1, Math.ceil(Math.max(...ids.flatMap(id => hits[id].map(h => h[1]))) + 0.15));
     const pct = t => (t / span * 100).toFixed(2);
     const rows = ids.map(id => {
+      let last = -Infinity;
+      const labels = [];
       const marks = hits[id].map(([start, end, m]) => {
+        if (start / span * 100 - last >= LABEL_GAP) {
+          last = start / span * 100;
+          labels.push(`<b class="ba-ht${m === "!" ? " ba-ht-warn" : ""}" style="left:${pct(start)}%">${start}</b>`);
+        }
         const time = start === end ? `${start} s` : `${start}–${end} s`;
         if (m === "!") {
           return `<i class="ba-h ba-h-warn" style="left:${pct(start)}%" title="${esc(`${id} · ${start} s · perilous warning`)}"></i>`;
         }
         const words = [...m].map(c => HIT_WORDS[c]).filter(Boolean);
-        const cls = ["ba-h", m.includes("x") ? "ba-h-x" : /[rl]/.test(m) ? "ba-h-rc" : "", m.includes("b") ? "ba-h-b" : ""];
+        const cls = ["ba-h", m.includes("x") ? "ba-h-x" : /[rl]/.test(m) ? "ba-h-rc" : "",
+          m.includes("n") ? "ba-h-n" : "", m.includes("g") ? "ba-h-g" : "", m.includes("b") ? "ba-h-b" : ""];
         const side = m.includes("r") ? "R" : m.includes("l") ? "L" : "";
-        return `<i class="${cls.join(" ")}" style="left:${pct(start)}%;width:${pct(end - start)}%"`
+        return `<i class="${cls.filter(Boolean).join(" ")}" style="left:${pct(start)}%;width:${pct(end - start)}%"`
           + `${side ? ` data-s="${side}"` : ""} title="${esc([`${id} · ${time}`, ...words].join(" · "))}"></i>`;
       }).join("");
-      return `<div class="ba-hrow"><span class="ba-hid">${id}</span><span class="ba-hl">${marks}</span></div>`;
+      return `<div class="ba-hrow"><span class="ba-hid">${id}</span><span class="ba-hl">${marks}${labels.join("")}</span></div>`;
     }).join("");
     return `<div class="ba-hits" style="--ba-sec:${(100 / span).toFixed(3)}%" title="Hits over time, a tick per second">${rows}</div>`;
   }
@@ -137,7 +151,7 @@
       meta = `<div class="ba-meta">${extra}</div>`;
     }
     return `<div class="${cls}" data-a="${esc(item.a)}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x)).join("")}</div>`
-      + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m, combosOf(data, item.a))}</span>${o.cd ? `<span class="ba-an">cooldown ${cooldown(o.cd)}</span>` : ""}${clipButton(data, item.a)}</div>`
+      + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m, combosOf(data, item.a))}</span>${o.cd ? cooldown(o.cd) : ""}${clipButton(data, item.a)}</div>`
       + hitStrips(data, item.a, o.m)
       + `<p class="ba-d">${animIds(data, o.d)}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
   }

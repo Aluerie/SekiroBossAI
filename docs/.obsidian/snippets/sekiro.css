@@ -464,6 +464,7 @@ a[href*="fandom.com"] {
 .bossai .ba-an { color: var(--ba-soft); font-size: 0.65rem; }
 /* A hard cooldown takes the move out of the roll; a soft one (every other) only drops it to weight 1. */
 .bossai .ba-hard { color: var(--ba-red); font-weight: 700; }
+.bossai .ba-cd { cursor: help; }
 /* An animation id with the game files' name for its hits: hover shows it, a tap spells it out. */
 .bossai .ba-aid { text-decoration: underline dotted; text-underline-offset: 2px; cursor: help; }
 .bossai .ba-aid.ba-open::after { content: " (" attr(data-n) ")"; font-style: italic; }
@@ -481,7 +482,7 @@ a[href*="fandom.com"] {
 .md-typeset .bossai .ba-d { margin: 3px 0 0; }
 /* Hit strips: a line per animation, a tick per second; bars are hitboxes, R/L the side of his deflect recoil. */
 .bossai .ba-hits { margin-top: 4px; display: grid; gap: 1px; }
-.bossai .ba-hrow { display: flex; align-items: flex-end; gap: 6px; height: 17px; }
+.bossai .ba-hrow { display: flex; align-items: center; gap: 6px; padding: 9px 0 8px; }
 .bossai .ba-hid { flex: 0 0 auto; min-width: 4.6em; font-size: 0.55rem; color: var(--ba-soft); line-height: 1; }
 .bossai .ba-hl {
   position: relative; flex: 1; height: 7px; border-left: 1px solid var(--ba-cardS);
@@ -496,6 +497,17 @@ a[href*="fandom.com"] {
 .bossai .ba-h.ba-h-rc { background: var(--ba-gold); }
 .bossai .ba-h.ba-h-x { background: var(--ba-red); }
 .bossai .ba-h.ba-h-b { background: transparent; border: 1.5px solid currentColor; box-sizing: border-box; }
+/* Can't be blocked but can be deflected: a red ring. A grab: dark stripes over its colour. */
+.bossai .ba-h.ba-h-n:not(.ba-h-x) { box-shadow: 0 0 0 1.5px var(--ba-red); }
+.bossai .ba-h.ba-h-g {
+  background-image: repeating-linear-gradient(135deg, transparent 0 2px, rgba(0, 0, 0, 0.55) 2px 4px);
+}
+/* A hit's start time, under its bar; the perilous warning's in red. */
+.bossai .ba-ht {
+  position: absolute; top: calc(100% + 1px); transform: translateX(-1px);
+  font: 600 0.48rem/1 var(--md-text-font-family); color: var(--ba-soft); white-space: nowrap; pointer-events: none;
+}
+.bossai .ba-ht.ba-ht-warn { color: var(--ba-red); transform: translateX(-50%); }
 .bossai .ba-h[data-s]::after {
   content: attr(data-s); position: absolute; left: 0; bottom: 100%;
   font: 800 0.5rem/1 var(--md-text-font-family); color: var(--ba-gold); font-style: normal;
