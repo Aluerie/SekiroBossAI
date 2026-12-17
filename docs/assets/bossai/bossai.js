@@ -159,7 +159,19 @@
     return data.tags && data.tags[x] ? TAG[x].replace(/>[^<]*</, `>${esc(data.tags[x])}<`) : TAG[x];
   };
 
-  function card(data, item, max) {
+  // A card's share of its roll, by its cooldown: ⚖️ 24%, with the raw weight on hover ("*": only sometimes in the
+  // roll, like on the chips at a glance), or a fixed chance (`p`). A card alone in its roll has none.
+  function share(item, total) {
+    const star = item.only ? "*" : "";
+    if (item.p) return `<span class="ba-share" title="${item.p}% chance">⚖️ ${item.p}%${star}</span>`;
+    if (!item.w || total <= item.w) return "";
+    const pct = Math.round(item.w / total * 100) || "<1";
+    const when = item.only ? `, when it is in the roll (only if ${item.only})` : "";
+    const title = `Weight ${item.w} of ${total} in this roll: he picks it about ${pct}% of the time${when}`;
+    return `<span class="ba-share" title="${esc(title)}">⚖️ ${pct}%${star}</span>`;
+  }
+
+  function card(data, item, total) {
     const o = Object.assign({}, data.acts[item.a], item);
     const t = o.t || [];
     const cls = ["ba-card", t.includes("peril") ? "ba-peril" : "", o.mv ? "ba-mv" : "", t.includes("k") ? "ba-kk" : ""].join(" ");
@@ -167,18 +179,9 @@
     // "only if" is a condition for the move to be in the roll; "also" is any other remark (another weight, say).
     const extra = (item.only ? `<span class="ba-only" title="Only in this roll if ${esc(item.only)}">${icon("only")}${esc(item.only)}</span>` : "")
       + (item.also ? `<span>${esc(item.also)}</span>` : "");
-    let meta = "";
-    if (item.w) {
-      meta = `<div class="ba-meta"><span class="ba-w"><i style="width:${Math.max(4, item.w / max * 100)}%"></i></span>`
-        + `<b class="ba-wn" title="Weight ${item.w}: the bigger, the more often he picks it"><span class="ba-emo">⚖️</span>${item.w}</b>${extra}</div>`;
-    } else if (item.p) {  // a fixed chance in percent instead of a weight
-      meta = `<div class="ba-meta"><span class="ba-w"><i style="width:${Math.max(4, item.p)}%"></i></span>`
-        + `<b class="ba-wn" title="${item.p}% chance">${item.p}%</b>${extra}</div>`;
-    } else if (extra) {
-      meta = `<div class="ba-meta">${extra}</div>`;
-    }
+    const meta = extra ? `<div class="ba-meta">${extra}</div>` : "";
     return `<div class="${cls}" data-a="${esc(item.a)}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x, o)).join("")}</div>`
-      + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m, combosOf(data, item.a))}</span>${o.cd ? cooldown(o.cd) : ""}${clipButton(data, item.a)}</div>`
+      + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m, combosOf(data, item.a))}</span>${share(item, total)}${o.cd ? cooldown(o.cd) : ""}${clipButton(data, item.a)}</div>`
       + hitStrips(data, item.a, o.m)
       + `<p class="ba-d">${animIds(data, o.d)}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
   }
@@ -223,8 +226,8 @@
         const total = x.pick.reduce((sum, i) => sum + (i.w || 0), 0);
         return {id, html: `<div class="ba-chips" id="${id}">${x.pick.map(i => chip(data, i, total)).join("")}</div>`};
       }
-      const max = Math.max(0, ...x.pick.map(i => i.w || 0));
-      const cards = x.pick.map(i => card(data, i, max)).join("");
+      const total = x.pick.reduce((sum, i) => sum + (i.w || 0), 0);
+      const cards = x.pick.map(i => card(data, i, total)).join("");
       if (x.pick.length === 1) return {id, html: `<div id="${id}">${cards}</div>`};
       return {id, html: `<div class="ba-grp" id="${id}"><div class="ba-gh">One of these, ${x.pick.some(i => i.p) ? "by chance" : "by weight"}</div><div class="ba-cards">${cards}</div></div>`};
     }
