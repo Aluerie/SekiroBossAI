@@ -50,7 +50,7 @@ These cut into the action he's doing, triggered by timing windows in his animati
 
 <div class="bossai" data-boss="c5080" data-chart="interrupts"></div>
 
-Weights and cooldowns are the script's raw numbers. "Second bar" assumes the script's deathblow counter counts the deathblows he has left, which is how other bosses' scripts use it. Defined but unreachable acts and cut attacks are left out.
+Weights and cooldowns are the script's raw numbers. "Phase 2" assumes the script's deathblow counter counts the deathblows he has left, which is how other bosses' scripts use it. Defined but unreachable acts and cut attacks are left out.
 
 ## 🗺️ Map events: outside the AI script
 

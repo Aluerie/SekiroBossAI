@@ -9,7 +9,8 @@ Words the boss pages use, in the game's sense or the game files'.
 
 ## ⚔️ Fighting
 
-- **Deathblow**: the finishing blow that takes one of a boss's health bars. The scripts count the deathblows left (`GetNinsatsuNum`), which is how a boss knows he is on his second or last bar.
+- **Deathblow**: the finishing blow that takes one of a boss's health bars. The scripts count the deathblows left (`GetNinsatsuNum`), which is how a boss knows which phase he is in.
+- **Phase**: one of a boss's health bars. Phase 2 starts after the first deathblow; the *final phase* is his last bar, phase 2 or 3 depending on the boss.
 - **Deflect**: blocking just as a hit lands. A *perfect* deflect is what can make a boss *recoil*.
 - **Kengeki**: the sword-clash exchange after you deflect a boss. In the scripts, a separate chart runs first after a deflect and picks his counter.
 - **Recoil (↻)**: an attack that, when perfectly deflected, knocks the boss back into a recoil animation (`a8600`/`a8601`), which starts Kengeki. Other attacks only make him flinch, and he carries on.

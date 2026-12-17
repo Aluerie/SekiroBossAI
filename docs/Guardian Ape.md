@@ -10,14 +10,14 @@ hide:
 
 How the [Guardian Ape](https://aluerie.github.io/SekiroNotes/guides/memories/ape/) (Sunken Valley) picks his moves, read from his decompiled AI scripts and his animation timelines. He runs two scripts:
 
-- `510000_battle.lua` for his first bar.
-- `510010_battle.lua` once he's headless. It's the same script the Headless Ape in Ashina Depths runs; that fight, with the Brown ape, is on [[Headless Ape|its own page]]. The headless moves are a separate animation set (`a100_` in the game files), so a3007 here is his scream, not the jump of his first bar. Acts of this script are numbered SA and SK here.
+- `510000_battle.lua` for phase 1.
+- `510010_battle.lua` once he's headless. It's the same script the Headless Ape in Ashina Depths runs; that fight, with the Brown ape, is on [[Headless Ape|its own page]]. The headless moves are a separate animation set (`a100_` in the game files), so a3007 here is his scream, not the jump of phase 1. Acts of this script are numbered SA and SK here.
 
-- **His first bar has no Kengeki.** None of his hits make him recoil when deflected, and the counters his script names (a3050 to a3085) aren't among his first-bar animations.
+- **Phase 1 has no Kengeki.** None of his hits make him recoil when deflected, and the counters his script names (a3050 to a3085) aren't among his phase 1 animations.
 - **Below 60% HP every charge ends in a grab.** His charge (a3026) sends a signal at 1.53 s, and from then on the interrupt swaps whatever follows for the perilous passing grab (a3027).
-- **The water.** While you swim or dive, a map event sends him AI command 20: he throws dung from his first bar, and screams from his spot once headless.
+- **The water.** While you swim or dive, a map event sends him AI command 20: he throws dung from phase 1, and screams from his spot once headless.
 - **Firecrackers.** The first one only arms his counter; from the second on, he slams you out of the flinch (a3031) if you're in front of him.
-- **Some moves are never picked.** His first-bar script still has a branch for a partner ape and another for behaviour pattern 0 (SpEffect 200050). He has neither, and his dung scatter (a3028, A15), a3029 (A19) and circling (A43) are only weighted there. A perilous leap into the passing grab (a3008, A3) isn't weighted anywhere.
+- **Some moves are never picked.** His phase 1 script still has a branch for a partner ape and another for behaviour pattern 0 (SpEffect 200050). He has neither, and his dung scatter (a3028, A15), a3029 (A19) and circling (A43) are only weighted there. A perilous leap into the passing grab (a3008, A3) isn't weighted anywhere.
 
 New to these charts? [[How to Read|📖 How to read them]].
 
@@ -25,7 +25,7 @@ New to these charts? [[How to Read|📖 How to read them]].
 
 The charts below at a glance, each small enough for one screen: every roll's moves, with their share of it. Click a move for its card.
 
-**First bar: picking a normal action**
+**Phase 1: picking a normal action**
 
 <div class="bossai" data-boss="c5100" data-chart="choice1" data-tldr></div>
 
@@ -45,7 +45,7 @@ Read from the game's params; [[Scaling]] explains how they grow with the time of
 
 ## 🔪 Losing his head
 
-The second bar is a map event (11705821), not the AI:
+Phase 2 is a map event (11705821), not the AI:
 
 1. Your first deathblow plays a13700, where you cut his neck. At 6.13 s it sends event message 20; his health bar goes away 7.5 s after the cut.
 2. 12 s after the message, the event makes him stand up (a20000) and swaps his AI to think row 51000100, the headless script. It also moves his lock-on point and resets him to small staggers.
@@ -53,7 +53,7 @@ The second bar is a map event (11705821), not the AI:
 
 ## 🤕 Staggers
 
-His stagger size isn't fixed: a map event (11705827 on his first bar) steps it through small, medium and large, one step for each event message, always in this order:
+His stagger size isn't fixed: a map event (11705827 in phase 1) steps it through small, medium and large, one step for each event message, always in this order:
 
 | Step | Waits for message | Sent by |
 |---|---|---|
@@ -61,17 +61,17 @@ His stagger size isn't fixed: a map event (11705827 on his first bar) steps it t
 | medium → large | 80 | a20011 (start), a20015 / a20016 (0.10 s) |
 | large → small | 90 | a20011 (3.90 s), a20015 / a20016 (start), his posture breaks a8300–a8330 (start) |
 
-- **A 240 HP body part** (11705829, first bar only): when it's emptied, he plays a20016, the long flinch, and the part refills. During a posture break it stays at 1 HP instead. a20015 and a20016 send 5027 at about 2.65 s, and a choice made while it lasts is the charge (A48).
+- **A 240 HP body part** (11705829, phase 1 only): when it's emptied, he plays a20016, the long flinch, and the part refills. During a posture break it stays at 1 HP instead. a20015 and a20016 send 5027 at about 2.65 s, and a choice made while it lasts is the charge (A48).
 - **The Loaded Spear** (11705830) is the only thing that hurts a second, 1 HP part. Breaking it plays a20010 (it starts over each time).
 - **Headless**, he starts on small staggers again (event 11705821), and event 11705833 flips small and medium each time a100_8000 or a100_8010 sends message 100.
 
-## 🐒 First bar: picking a normal action
+## 🐒 Phase 1: picking a normal action
 
 Checked every time his previous action ends, top to bottom. While you're knocked down, A5, A13, A33, A34, A36 and A42 drop to weight 1.
 
 <div class="bossai" data-boss="c5100" data-chart="choice1"></div>
 
-## ⚡ First bar: interrupts
+## ⚡ Phase 1: interrupts
 
 <div class="bossai" data-boss="c5100" data-chart="interrupts1"></div>
 

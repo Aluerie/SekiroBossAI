@@ -359,10 +359,10 @@
    ]
   },
   "SA6": {
-   "n": "Jumping spear strike, lightning on the last bar",
+   "n": "Jumping spear strike, lightning in the final phase",
    "pk": "thrust",
-   "m": "a3009, or on his last bar the lightning version a3056 (→ a3026)",
-   "d": "Runs to 7.5 m and jumps in (1.20 s). On his last bar it is lightning: perilous warning at 0.60 s, the bolt at 1.60 s; Lightning Reversal it. 70%: a spear sweep into two cuts follows.",
+   "m": "a3009, or in the final phase the lightning version a3056 (→ a3026)",
+   "d": "Runs to 7.5 m and jumps in (1.20 s). In the final phase it is lightning: perilous warning at 0.60 s, the bolt at 1.60 s; Lightning Reversal it. 70%: a spear sweep into two cuts follows.",
    "cd": "20 s",
    "t": [
     "peril",
@@ -410,7 +410,7 @@
    "n": "Backstep sweep → pistol → spear",
    "pk": "thrust or sweep",
    "m": "a3022 or lightning a3055 → a3018 → a3016 or a3014",
-   "d": "A backstepping spear sweep (0.83 s); on his last bar it is lightning (warning 0.63 s, bolt 1.63 s). If the pistol is ready, a four-shot volley follows, then a perilous spear thrust (80%) or a perilous low spear sweep (20%).",
+   "d": "A backstepping spear sweep (0.83 s); in the final phase it is lightning (warning 0.63 s, bolt 1.63 s). If the pistol is ready, a four-shot volley follows, then a perilous spear thrust (80%) or a perilous low spear sweep (20%).",
    "cd": "20 s",
    "t": [
     "peril"
@@ -509,7 +509,7 @@
    "n": "Backstep sweep → pistol → spear",
    "pk": "thrust or sweep",
    "m": "as SA13",
-   "d": "SA13, lightning on his last bar.",
+   "d": "SA13, lightning in the final phase.",
    "cd": "15 s",
    "t": [
     "k",
@@ -519,7 +519,7 @@
   "SK5": {
    "n": "Passing body cut",
    "m": "a3011",
-   "d": "A drawing body cut at 0.93 s that carries him past and away from you. On his last bar, if it leaves him over 5 m away with you in front, his next move is the light wave (SA45).",
+   "d": "A drawing body cut at 0.93 s that carries him past and away from you. In the final phase, if it leaves him over 5 m away with you in front, his next move is the light wave (SA45).",
    "cd": "15 s",
    "t": [
     "k"
@@ -566,7 +566,7 @@
   "SK20": {
    "n": "Backstep",
    "m": "a5201",
-   "d": "Jumps back. His next action is SA45 (if over 5 m, last bar) or SA23.",
+   "d": "Jumps back. His next action is SA45 (if over 5 m, final phase) or SA23.",
    "cd": "15 s",
    "t": [
     "k"
@@ -688,7 +688,7 @@
       [
        "yes",
        {
-        "note": "Go to the <a href=\"#first-bar-kengeki\">Kengeki chart</a>"
+        "note": "Go to the <a href=\"#phase-1-kengeki\">Kengeki chart</a>"
        }
       ]
      ]
@@ -1669,7 +1669,7 @@
      ]
     },
     {
-     "if": "Last bar, no lightning yet?",
+     "if": "Final phase, no lightning yet?",
      "kids": [
       [
        "5 m+",
@@ -1843,7 +1843,7 @@
      "if": "Overrides the roll: what did he just do?",
      "kids": [
       [
-       "last bar: SA6 without its follow-up, SA8 ending in the iai, SK5, SK6, SK8, SK11 or SK20; you 5 m+ away in front",
+       "final phase: SA6 without its follow-up, SA8 ending in the iai, SK5, SK6, SK8, SK11 or SK20; you 5 m+ away in front",
        {
         "pick": [
          {
@@ -1882,7 +1882,7 @@
      "ken": true
     },
     {
-     "if": "Last bar, no lightning yet?",
+     "if": "Final phase, no lightning yet?",
      "kids": [
       [
        "yes",

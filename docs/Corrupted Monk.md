@@ -10,9 +10,9 @@ hide:
 
 How [Corrupted Monk](https://aluerie.github.io/SekiroNotes/guides/memories/corrupted-monk/) picks her next move, read from her decompiled AI script (`500000_battle.lua`) and her animation timelines. The Illusion on the Mibu bridge and the True Monk at the Fountainhead run the same script; they differ in their stats, their number of bars and the map events around them.
 
-- **Illusion: one bar.** The Illusion has a single bar (3513 HP, 990 posture, regenerating 240/s), so she is always on her last bar: her spinning slashes (A22) come at her first pick after the entrance and every 50 s after that. Her illusion-break reaction (`a20150`, 幻術解除: what a Snap Seed does) works twice; the third time she cuts it short with the leaping back sweep, and after that it no longer plays.
-- **True Monk: three bars.** On the second bar the water hide (A16) comes at her first pick and every 70 s: she sinks, decoys come up around you in waves, and she comes back up when the third decoy swings after 20 s. On the third bar she turns into the centipede form, the third-bar moves below, and the spinning slashes come back every 50 s.
-- **Third bar: the centipede form.** A transformation (`a20015`) switches her to the centipede versions of her animations (harder hits) and raises her HP and posture regeneration. Many of her moves leave the roll (the jump slash, the perilous sweeps and thrust, the close slashes); the slam (A4), the running low sweep (A24) and the centipede spray (A26) come in, and her three-hit combo gets new endings. She no longer blocks or deflects: her script stops calling the guard logic.
+- **Illusion: one bar.** The Illusion has a single bar (3513 HP, 990 posture, regenerating 240/s), so she is always in the final phase: her spinning slashes (A22) come at her first pick after the entrance and every 50 s after that. Her illusion-break reaction (`a20150`, 幻術解除: what a Snap Seed does) works twice; the third time she cuts it short with the leaping back sweep, and after that it no longer plays.
+- **True Monk: three bars.** In phase 2 the water hide (A16) comes at her first pick and every 70 s: she sinks, decoys come up around you in waves, and she comes back up when the third decoy swings after 20 s. In phase 3 she turns into the centipede form, the phase 3 moves below, and the spinning slashes come back every 50 s.
+- **Phase 3: the centipede form.** A transformation (`a20015`) switches her to the centipede versions of her animations (harder hits) and raises her HP and posture regeneration. Many of her moves leave the roll (the jump slash, the perilous sweeps and thrust, the close slashes); the slam (A4), the running low sweep (A24) and the centipede spray (A26) come in, and her three-hit combo gets new endings. She no longer blocks or deflects: her script stops calling the guard logic.
 - **Her first pick is an opener** (A27): she walks up, then by distance the rushing slash, the spinning jump slash, or the three-hit combo.
 - **Dash and guard.** While you dash, her jump slash, low sweep and running low sweep weigh 1.5 times as much, the three-hit combo half, and a strafe joins the roll. While you guard, the perilous low sweep (A5) weighs ten times as much.
 
@@ -20,8 +20,8 @@ New to these charts? [[How to Read|📖 How to read them]].
 
 Marks on this page's cards:
 
-- <span class="c-blue">2nd bar</span>: the True Monk's second bar only.
-- <span class="c-green">3rd bar</span>: the centipede form only.
+- <span class="c-blue">phase 2</span>: the True Monk's phase 2 only.
+- <span class="c-green">phase 3</span>: the centipede form only.
 - Blue card, <span class="c-orange">Kengeki</span>: her counters after a deflect or a block.
 
 ## 🔎 At a glance
@@ -54,11 +54,11 @@ The act numbers (A1 to A43) are the script's own function names (Act01 to Act43)
 
 <span id="kengeki"></span>This runs before the normal choice. She answers every exchange except from 10 m or more, or touching:
 
-- **You deflect her.** Her first counter is one of a pair, by turns (a switch flips each time she uses any of these paired counters). While the string goes on, each further deflect gives another of the pair with a falling chance (below a roll of 1 to 3), else a big counter, and the count goes back to 0. The count also goes back to 0 at the end of most of her attacks, so a string only builds while she keeps recoiling. A light recoil (`a8700`/`a8701`) always gets a pair counter, shared half and half with the centipede spray on the third bar.
+- **You deflect her.** Her first counter is one of a pair, by turns (a switch flips each time she uses any of these paired counters). While the string goes on, each further deflect gives another of the pair with a falling chance (below a roll of 1 to 3), else a big counter, and the count goes back to 0. The count also goes back to 0 at the end of most of her attacks, so a string only builds while she keeps recoiling. A light recoil (`a8700`/`a8701`) always gets a pair counter, shared half and half with the centipede spray in phase 3.
 - **She deflects you.** A roll of three counters.
 - **She blocks you.** Two thirds of the time a counter: a sweep for the first two blocks of a string, then a spinning attack. There is no counter once she has lost a bar and the water hide's 70 s are up.
 
-Whether she blocks or deflects is the shared rule (see `bossai/README.md`, "Blocking and deflecting your attacks"), with weight 50: every block within 1 s of the last raises her deflect chance by 50%, so the third hit of a string is always deflected. On the third bar she does neither.
+Whether she blocks or deflects is the shared rule (see `bossai/README.md`, "Blocking and deflecting your attacks"), with weight 50: every block within 1 s of the last raises her deflect chance by 50%, so the third hit of a string is always deflected. In phase 3 she does neither.
 
 <div class="bossai" data-boss="c5000" data-chart="kengeki"></div>
 
@@ -74,7 +74,7 @@ Weights and cooldowns are the script's raw numbers. Defined but unreachable acts
 
 - **Entrances.** The Illusion waits until you are within 20 m, then comes in (`a20005`). The True Monk waits until you enter the arena, then opens with a blow-away swing (`a20006`).
 - **Water hide and decoys.** While she is hidden she is invisible, unless you stand in area 2502854, and 1.2 s after she goes under she is moved to a set point. Three decoys (a model of their own, c5005) come up at random points around you, chosen by where you stand; each gets a command that makes it attack once: a rising slash, a slash, then the spinning jump slash. They keep coming in waves while she is hidden.
-- **The third bar.** When her last bar starts, an event plays `a20010` (she takes no damage and no posture damage while it runs).
+- **Phase 3.** When the final phase starts, an event plays `a20010` (she takes no damage and no posture damage while it runs).
 - **The end.** When her bars run out, the final deathblow is an event; during it, another Corrupted Monk without AI (entity 2500852) is placed on her and plays its own animation (`a20000`).
 
 ## 📝 My notes

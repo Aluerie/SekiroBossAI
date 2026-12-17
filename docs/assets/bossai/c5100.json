@@ -897,7 +897,7 @@
      ]
     },
     {
-     "if": "AI command from the map? (Ashina Depths, after his first bar)",
+     "if": "AI command from the map? (Ashina Depths, after phase 1)",
      "kids": [
       [
        "10",

@@ -10,8 +10,8 @@ hide:
 
 How the [Long-arm Centipedes](https://aluerie.github.io/SekiroNotes/guides/minibosses/centipede/), Sen'un (Senpou Temple) and Giraffe (Sunken Valley), pick their next move, read from their decompiled AI script (`104000_battle.lua`) and their animation timelines. Both run the same script with the same stats: two bars, 1274 HP and 360 posture.
 
-- **One roll at every distance.** Two flurries and a strafe: the flurry with a perilous low cross (A8, first bar only), the plain flurry (A11) and circling you (A23, then not again for 20 s). How far you are doesn't change the weights.
-- **On his second bar** the low-cross flurry is gone: only the plain flurry and the strafe are left.
+- **One roll at every distance.** Two flurries and a strafe: the flurry with a perilous low cross (A8, phase 1 only), the plain flurry (A11) and circling you (A23, then not again for 20 s). How far you are doesn't change the weights.
+- **In phase 2** the low-cross flurry is gone: only the plain flurry and the strafe are left.
 - **Counters.** After a strong deflect of him, always the perilous low cross (K3). Nothing after anything else.
 - **Fire bombs** only come when he has no path to you, or when you stand in one area of Senpou Temple.
 - **Sen'un heals** fully whenever his part of the map unloads while he is alive.

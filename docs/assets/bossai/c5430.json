@@ -456,7 +456,7 @@
      ]
     },
     {
-     "if": "Second bar, sword not on fire yet?",
+     "if": "Phase 2, sword not on fire yet?",
      "kids": [
       [
        "yes",
@@ -561,7 +561,7 @@
          {
           "a": "A47",
           "w": 200,
-          "only": "second bar, on fire"
+          "only": "phase 2, on fire"
          }
         ]
        }
@@ -612,7 +612,7 @@
          {
           "a": "A47",
           "w": 200,
-          "only": "second bar, on fire"
+          "only": "phase 2, on fire"
          },
          {
           "a": "A21",
@@ -689,12 +689,12 @@
          {
           "a": "A42",
           "w": 100,
-          "only": "second bar, on fire"
+          "only": "phase 2, on fire"
          },
          {
           "a": "A44",
           "w": 100,
-          "only": "second bar, on fire"
+          "only": "phase 2, on fire"
          },
          {
           "a": "A23",
@@ -718,12 +718,12 @@
          {
           "a": "A44",
           "w": 300,
-          "only": "second bar, on fire"
+          "only": "phase 2, on fire"
          },
          {
           "a": "A45",
           "w": 300,
-          "only": "second bar, on fire"
+          "only": "phase 2, on fire"
          },
          {
           "a": "A1",
@@ -746,7 +746,7 @@
          {
           "a": "A42",
           "w": 100,
-          "only": "second bar, on fire"
+          "only": "phase 2, on fire"
          },
          {
           "a": "A23",
@@ -762,12 +762,12 @@
          {
           "a": "A44",
           "w": 300,
-          "only": "second bar, on fire"
+          "only": "phase 2, on fire"
          },
          {
           "a": "A45",
           "w": 300,
-          "only": "second bar, on fire"
+          "only": "phase 2, on fire"
          },
          {
           "a": "A1",
@@ -828,12 +828,12 @@
             {
              "a": "K42",
              "w": 100,
-             "only": "second bar, on fire"
+             "only": "phase 2, on fire"
             },
             {
              "a": "K45",
              "w": 150,
-             "only": "second bar, on fire"
+             "only": "phase 2, on fire"
             }
            ]
           }
@@ -850,7 +850,7 @@
             {
              "a": "K45",
              "w": 150,
-             "only": "second bar, on fire"
+             "only": "phase 2, on fire"
             },
             {
              "a": "K2",
@@ -871,7 +871,7 @@
             {
              "a": "K42",
              "w": 100,
-             "only": "second bar, on fire"
+             "only": "phase 2, on fire"
             }
            ]
           }
@@ -898,12 +898,12 @@
             {
              "a": "K42",
              "w": 100,
-             "only": "second bar, on fire"
+             "only": "phase 2, on fire"
             },
             {
              "a": "K45",
              "w": 150,
-             "only": "second bar, on fire"
+             "only": "phase 2, on fire"
             }
            ]
           }
@@ -915,7 +915,7 @@
             {
              "a": "K45",
              "w": 150,
-             "only": "second bar, on fire"
+             "only": "phase 2, on fire"
             },
             {
              "a": "K6",
@@ -932,7 +932,7 @@
             {
              "a": "K42",
              "w": 100,
-             "only": "second bar, on fire"
+             "only": "phase 2, on fire"
             }
            ]
           }
@@ -1000,12 +1000,12 @@
             {
              "a": "K45",
              "w": 150,
-             "only": "second bar, on fire"
+             "only": "phase 2, on fire"
             },
             {
              "a": "K42",
              "w": 100,
-             "only": "second bar, on fire"
+             "only": "phase 2, on fire"
             }
            ]
           }
@@ -1062,12 +1062,12 @@
             {
              "a": "K45",
              "w": 150,
-             "only": "second bar, on fire"
+             "only": "phase 2, on fire"
             },
             {
              "a": "K42",
              "w": 100,
-             "only": "second bar, on fire"
+             "only": "phase 2, on fire"
             }
            ]
           }
@@ -1110,7 +1110,7 @@
             {
              "a": "K45",
              "w": 150,
-             "only": "second bar, on fire"
+             "only": "phase 2, on fire"
             },
             {
              "a": "K9",
@@ -1124,7 +1124,7 @@
             {
              "a": "K42",
              "w": 100,
-             "only": "second bar, on fire"
+             "only": "phase 2, on fire"
             }
            ]
           }
@@ -1150,12 +1150,12 @@
          {
           "a": "K45",
           "w": 150,
-          "only": "second bar, on fire"
+          "only": "phase 2, on fire"
          },
          {
           "a": "K42",
           "w": 100,
-          "only": "second bar, on fire"
+          "only": "phase 2, on fire"
          }
         ]
        }

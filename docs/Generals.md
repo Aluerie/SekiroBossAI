@@ -17,7 +17,7 @@ How the Ashina [Generals](https://aluerie.github.io/SekiroNotes/guides/minibosse
 | Kuranosuke Matsumoto | Ashina Castle | 1273 | 600, regenerates twice as fast | the generals' |
 | Shigenori Yamauchi | Ashina Reservoir | 1113 | 180 | his own |
 
-- **Naomori is the plain one.** Tenzen and Kuranosuke carry an extra SpEffect (200051) that unlocks three counters (K2, K7, K11) and the jumping slash on the second bar. Naomori instead opens with the low sweep (A3), and never picks the advancing thrust (A7) or the deadly stance (A9).
+- **Naomori is the plain one.** Tenzen and Kuranosuke carry an extra SpEffect (200051) that unlocks three counters (K2, K7, K11) and the jumping slash in phase 2. Naomori instead opens with the low sweep (A3), and never picks the advancing thrust (A7) or the deadly stance (A9).
 - **The deadly stance (A9).** Tenzen and Kuranosuke hold a stance from about 10 m, then strike as soon as you come within 5.2 m in front of them. After it, 15 s before the next stance. It carries weight 800 at 5 m and farther, so from range it is their most likely pick.
 - **Half posture changes the rolls.** Once his posture is half broken, the far roll is down to the jumping slash, the advancing thrust and a leap back into a3020, which has no hit.
 - **Kuranosuke answers items.** When you use an item, at most every 10 s: the neck grab within 5.1 m, the advancing thrust within 6 m.

@@ -10,8 +10,8 @@ hide:
 
 How [Genichiro Ashina](https://aluerie.github.io/SekiroNotes/guides/memories/genichiro/) picks his next move, read from his decompiled AI scripts and his animation timelines. You fight him three times, and two scripts cover all three fights:
 
-- `710000_battle.lua` runs **Genichiro** (model c7100): the tutorial fight and the first two bars on the castle rooftops.
-- `711000_battle.lua` runs **Genichiro, Way of Tomoe** (model c7110): the third bar on the rooftops, and the fight before Isshin, the Sword Saint. He is a separate character with his own animations, so an animation number can mean another move than in Genichiro's script: a3009 is an arrow for Genichiro and a lariat grab for Tomoe. Acts of this script are numbered SA and SK here.
+- `710000_battle.lua` runs **Genichiro** (model c7100): the tutorial fight and the first two phases on the castle rooftops.
+- `711000_battle.lua` runs **Genichiro, Way of Tomoe** (model c7110): phase 3 on the rooftops, and the fight before Isshin, the Sword Saint. He is a separate character with his own animations, so an animation number can mean another move than in Genichiro's script: a3009 is an arrow for Genichiro and a lariat grab for Tomoe. Acts of this script are numbered SA and SK here.
 
 Each fight switches parts of a script on or off. The charts mark those moves *only if tutorial*, *rooftops* or *before Isshin*. Inner Genichiro, the Reflection of Strength refight, runs copies of both scripts with changes: see [[Inner Genichiro]].
 
@@ -43,9 +43,9 @@ Read from the game's params; [[Scaling]] explains how they grow with the time of
 
 ## 🗺️ The fights
 
-- **Tutorial (Ashina Outskirts, NpcParam 71000000).** Genichiro's script with SpEffect 200051, which takes out his arrow moves: all he keeps is the arrow out of his rush (a3017) and, on his last bar, the charged arrow when you use an item (a3023). It also takes out the low sweep (A34) and swaps some Kengeki answers: K20 in, K3, K15, K32, K33 and K39 out. He has two deathblows, 1598 HP and 660 posture, with the tutorial's own scaling (SpEffects 7000, 7500). The event makes you both immortal inside the arena. The fight ends with a cutscene when he brings you to 1 HP, or a different one when you empty his bars.
-- **Rooftops, first two bars (NpcParam 71001000).** The same row with SpEffect 200050 instead: the arrows are in, and his first attack is the arrow into the dive slash (A15). He is immortal. When both bars are gone, a cutscene replaces him with Tomoe.
-- **Rooftops, third bar: Way of Tomoe (NpcParam 71100000).** One bar, 2556 HP, 900 posture, the lightning moves, and a 0.25× multiplier on the lightning damage he takes (SpEffect 9461). The first time his weak lightning shocks you, a hint about Lightning Reversal pops up. His bar ends in a scripted deathblow.
+- **Tutorial (Ashina Outskirts, NpcParam 71000000).** Genichiro's script with SpEffect 200051, which takes out his arrow moves: all he keeps is the arrow out of his rush (a3017) and, in the final phase, the charged arrow when you use an item (a3023). It also takes out the low sweep (A34) and swaps some Kengeki answers: K20 in, K3, K15, K32, K33 and K39 out. He has two deathblows, 1598 HP and 660 posture, with the tutorial's own scaling (SpEffects 7000, 7500). The event makes you both immortal inside the arena. The fight ends with a cutscene when he brings you to 1 HP, or a different one when you empty his bars.
+- **Rooftops, first two phases (NpcParam 71001000).** The same row with SpEffect 200050 instead: the arrows are in, and his first attack is the arrow into the dive slash (A15). He is immortal. When both bars are gone, a cutscene replaces him with Tomoe.
+- **Rooftops, phase 3: Way of Tomoe (NpcParam 71100000).** One bar, 2556 HP, 900 posture, the lightning moves, and a 0.25× multiplier on the lightning damage he takes (SpEffect 9461). The first time his weak lightning shocks you, a hint about Lightning Reversal pops up. His bar ends in a scripted deathblow.
 - **Before Isshin, the Sword Saint (NpcParam 71101000).** The Tomoe row with SpEffect 3711500 ("third fight, pampas field"): no lightning at all, the Mortal Blade instead, 750 posture, slower posture recovery (30 instead of 40), and its own scaling (SpEffects 7150, 7650). When his bar is gone, the cutscene plays and Isshin steps in.
 
 New to these charts? [[How to Read|📖 How to read them]].
@@ -105,7 +105,7 @@ On top of the roll:
 - **Genichiro listens for signal 5029,** but none of his animations send it.
 - **K40, the seven-hit rush,** is added after every other Kengeki weight, so once he has lost a quarter of his HP it can come out of any deflect, even at 2.5 m+ where he otherwise does nothing.
 
-Weights and cooldowns are the scripts' raw numbers. Distances are the script's numbers; most of them subtract his body radius. Damage is the base AtkParam value, before each fight's scaling. "Last bar" assumes the script's deathblow counter counts the deathblows he has left. Defined but unreachable acts are left out.
+Weights and cooldowns are the scripts' raw numbers. Distances are the script's numbers; most of them subtract his body radius. Damage is the base AtkParam value, before each fight's scaling. "Final phase" assumes the script's deathblow counter counts the deathblows he has left. Defined but unreachable acts are left out.
 
 ## 📝 My notes
 

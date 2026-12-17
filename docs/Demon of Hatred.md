@@ -10,11 +10,11 @@ hide:
 
 How the [Demon of Hatred](https://aluerie.github.io/SekiroNotes/guides/memories/demon/) picks his next move, read from his decompiled AI script (`702000_battle.lua`) and his animation timelines.
 
-- **Three bars, five states.** On the first bar he has his own roll. After your first deathblow his first pick is the transformation (A31): his HP refills and an explosion goes off around him. The second bar starts with a short roll (backsteps, sidesteps, the cut-through sweep) until he breathes fire (A34); then the full second-bar roll, with the fire orbs (A37) and more fire from range. The third bar starts with the fire ring (A12), and adds the jump with an explosion (A36).
+- **Three bars, five states.** In phase 1 he has his own roll. After your first deathblow his first pick is the transformation (A31): his HP refills and an explosion goes off around him. Phase 2 starts with a short roll (backsteps, sidesteps, the cut-through sweep) until he breathes fire (A34); then the full phase 2 roll, with the fire orbs (A37) and more fire from range. Phase 3 starts with the fire ring (A12), and adds the jump with an explosion (A36).
 - **Opener.** On later attempts his first pick is three swipes (A45). On the first meeting the map event skips it.
 - **Close-attack count.** His cut-through sweep (A10), long backstep (A29) and jumping explosion (A36) start at weight 0. Each claw combo, headbutt or stomp adds 1 to a count that multiplies their weights (the foot stomps add 2), and using one of them sets the count back to 1. So they don't come before his first close attack, and come more often the longer you stay close.
 - **The 15 s lock.** After the cut-through sweep, the big jump (A17), the long backstep or the jumping explosion, he doesn't rush in from 10–25 m (claw combo, leaping slam, flaming sweep, shove, stomp, lunging grab) for 15 s.
-- **The 20 s after the fire ring.** On the third bar the fire ring opens a 20 s window: from 25 m and beyond he picks the lunging grab and the leaping slam instead of fire from range, and his cut-through sweep chains into the flaming one.
+- **The 20 s after the fire ring.** In phase 3 the fire ring opens a 20 s window: from 25 m and beyond he picks the lunging grab and the leaping slam instead of fire from range, and his cut-through sweep chains into the flaming one.
 - **Room.** The cut-through sweep needs 15 m in front of him, the long backstep 15 m behind, a sidestep 15 m to one side.
 - **No guard, no counters.** He never blocks or deflects your attacks (his script asks for guard animations he doesn't have), and his Kengeki answer is always "do nothing".
 
@@ -22,7 +22,7 @@ New to these charts? [[How to Read|📖 How to read them]].
 
 Marks on this page's cards:
 
-- <span class="c-blue">2nd bar</span>: from the second bar on.
+- <span class="c-blue">phase 2</span>: from phase 2 on.
 
 ## 🔎 At a glance
 
@@ -46,7 +46,7 @@ The act numbers (A1 to A45) are the script's own function names (Act01 to Act45)
 
 ## ⚡ Interrupts
 
-These cut into the action he's doing, triggered by timing windows in his animations or by something you do. Several of them end a combo early: on the first two bars his three flaming sweeps (A11) stop after the first one when you are within 6 m.
+These cut into the action he's doing, triggered by timing windows in his animations or by something you do. Several of them end a combo early: on the first two phases his three flaming sweeps (A11) stop after the first one when you are within 6 m.
 
 <div class="bossai" data-boss="c7020" data-chart="interrupts"></div>
 
@@ -55,7 +55,7 @@ Weights and cooldowns are the script's raw numbers. Defined but unreachable acts
 ## 🗺️ Map events: outside the AI script
 
 - **First meeting.** Until the fight starts he takes no damage, and the event gives him commands: attacks by distance (A40, A41, A43, A44), then a pose (A32). When you come within 20 m or hit him, he turns hostile; the fight proper starts, with his health bar, when you both are in the arena.
-- **Third bar.** When one bar is left, an event switches him to the third-bar state and to bigger HP and posture totals.
+- **Phase 3.** When one bar is left, an event switches him to the phase 3 state and to bigger HP and posture totals.
 - **The end.** The final deathblow is an event, after the transformation, when his bars run out.
 
 ## 📝 My notes

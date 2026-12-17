@@ -11,10 +11,10 @@ hide:
 How the [Shichimen Warriors](https://aluerie.github.io/SekiroNotes/guides/minibosses/shichikek/) pick their next move, read from their decompiled AI script (`108000_battle.lua`) and their animation timelines. All three (Abandoned Dungeon, the Guardian Ape's burrow, Fountainhead Palace) run the same script with the same stats: two bars, 1596 HP and 420 posture.
 
 - **He opens with the mass summon** (A10), and repeats it from 15 m once 30 s have passed: then it is twice as likely as everything else together.
-- **First bar, with room behind him:** mostly paired shots: homing (A34, A43), rapid fire (A33, A42), big balls (A36). Up close, the two melee swings (A7, A8) too.
-- **First bar, with his back to a wall:** the torrent (A20) and the doubled shots (A37, A38, A39).
-- **Second bar:** the same, plus the paired shots A42 and A43 from 15 m.
-- **On his second bar he teleports.** After some of his reactions he vanishes, reappears at a point chosen by where you stand, and casts the torrent.
+- **Phase 1, with room behind him:** mostly paired shots: homing (A34, A43), rapid fire (A33, A42), big balls (A36). Up close, the two melee swings (A7, A8) too.
+- **Phase 1, with his back to a wall:** the torrent (A20) and the doubled shots (A37, A38, A39).
+- **Phase 2:** the same, plus the paired shots A42 and A43 from 15 m.
+- **In phase 2 he teleports.** After some of his reactions he vanishes, reappears at a point chosen by where you stand, and casts the torrent.
 - **The Abandoned Dungeon one** only casts the torrent after a teleport.
 - **No deflects in practice.** His only deflect waits for a signal nothing sends.
 

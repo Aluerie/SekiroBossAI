@@ -13,7 +13,7 @@ How [Owl (Father)](https://aluerie.github.io/SekiroNotes/guides/memories/father/
 - **An attack counter.** Almost every attack raises a counter by 5 to 25. At 30 or more he takes a breather: he circles you from 3 m out, or throws firecrackers or backsteps up close. Circling resets it. At 27 or more, after a deflect, he answers with a kick or a backstep.
 - **He answers your thrusts with a throw** (a3041, 32 + 208), and your rushing attacks with a special deflect.
 - **Explosion slash and shuriken dash slash knock you down** (stagger 10). The explosion slash also burns (104 + 104 fire).
-- **His second bar brings his bird.** Its own script and the map's events make it attack in his place and swap places with him (below).
+- **Phase 2 brings his bird.** Its own script and the map's events make it attack in his place and swap places with him (below).
 
 New to these charts? [[How to Read|📖 How to read them]].
 
@@ -43,7 +43,7 @@ Checked every time his previous action ends, top to bottom. "Attack counter" is 
 
 ## 🎇 Kengeki: after a deflect
 
-<span id="kengeki"></span>This runs before the normal choice. Only a few of his attacks make him recoil when you deflect them (↻): his falling slashes and the warp charge slash after a swap with the owl, and his Kengeki slashes K1, K2 and K7. Everything else only makes him flinch, so outside his second bar Kengeki mostly starts from his deflects of your attacks.
+<span id="kengeki"></span>This runs before the normal choice. Only a few of his attacks make him recoil when you deflect them (↻): his falling slashes and the warp charge slash after a swap with the owl, and his Kengeki slashes K1, K2 and K7. Everything else only makes him flinch, so outside phase 2 Kengeki mostly starts from his deflects of your attacks.
 
 <div class="bossai" data-boss="c5060" data-chart="kengeki"></div>
 
@@ -51,12 +51,12 @@ Checked every time his previous action ends, top to bottom. "Attack counter" is 
 
 <div class="bossai" data-boss="c5060" data-chart="interrupts"></div>
 
-## 🦉 Second bar: Owl's bird
+## 🦉 Phase 2: Owl's bird
 
 The owl is a second enemy (entity 1000901, think row 50709000) with 9999 HP that the map's events (`m10_00_00_00`) bring in and move around. How it works:
 
-1. **The phase change.** Your first deathblow plays one of his revive animations (a12000, a12110, a13110, a13510). At 2.83 s it sends event message 20, and the event gives him SpEffect 200051, his second-bar flag. His HP and posture totals change a moment later (SpEffects 275060 and 275061).
-2. **The owl comes out (A42).** His first move on the second bar is a backstep. At its 0.73 s he turns invisible and vanishes in a puff (bullet 250600990), and the owl appears where he stood and attacks. Until then he has no Kengeki.
+1. **The phase change.** Your first deathblow plays one of his revive animations (a12000, a12110, a13110, a13510). At 2.83 s it sends event message 20, and the event gives him SpEffect 200051, his phase 2 flag. His HP and posture totals change a moment later (SpEffects 275060 and 275061).
+2. **The owl comes out (A42).** His first move in phase 2 is a backstep. At its 0.73 s he turns invisible and vanishes in a puff (bullet 250600990), and the owl appears where he stood and attacks. Until then he has no Kengeki.
 3. **The owl takes over.** After that, whenever one of his attacks ends with his warp signal (3506021: the end of the jump slash, the firecrackers, the curving rush, the explosion slash, the charged downswings and the perilous thrust), the event makes him vanish the same way and sends the owl in. He waits, invisible, until the owl swaps him back in. This can happen once every 20–30 s.
 4. **The swap.** Each swoop of the owl has a moment where it swaps with him (SpEffects 3507000–3507002). He appears at the owl's position:
     - **In the air** (the owl's BA7): he drops into a falling slash (a3035, 176, recoils).
@@ -72,7 +72,7 @@ The owl's other acts are copies of these swoops that nothing triggers. It also f
 - **Immortality.** He is immortal until his final deathblow animation (a13700) gives him SpEffect 3506050, which also sends the owl away.
 - **The arena.** If the owl leaves the arena, it is warped back to him.
 
-Weights and cooldowns are the script's raw numbers. "Second bar" is SpEffect 200051, which the map's event gives him at the phase change. Defined but unreachable acts are left out: a poison-ball throw (a3030, A34), a throw that blocks healing (a3031, A35), two falling slashes in a row (A49), a lunge (a3041, A50), a charged downswing (a3026, A13) and more.
+Weights and cooldowns are the script's raw numbers. "Phase 2" is SpEffect 200051, which the map's event gives him at the phase change. Defined but unreachable acts are left out: a poison-ball throw (a3030, A34), a throw that blocks healing (a3031, A35), two falling slashes in a row (A49), a lunge (a3041, A50), a charged downswing (a3026, A13) and more.
 
 ## 📝 My notes
 

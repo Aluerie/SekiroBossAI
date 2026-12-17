@@ -8,13 +8,13 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [Isshin Ashina](https://aluerie.github.io/SekiroNotes/guides/memories/fire-isshin/) (the Shura ending) picks his next move, read from his decompiled AI script (`543000_battle.lua`) and his animation timelines. The game files call him the Sword Saint on his sickbed (病床の剣聖): he is the Sword Saint's first bar with flame moves added for his second bar.
+How [Isshin Ashina](https://aluerie.github.io/SekiroNotes/guides/memories/fire-isshin/) (the Shura ending) picks his next move, read from his decompiled AI script (`543000_battle.lua`) and his animation timelines. The game files call him the Sword Saint on his sickbed (病床の剣聖): he is the Sword Saint's phase 1 with flame moves added for phase 2.
 
 New to these charts? [[How to Read|📖 How to read them]].
 
 Marks on this page's cards:
 
-- <span class="c-blue">2nd bar</span>: his second bar, after A42 has set his sword on fire.
+- <span class="c-blue">phase 2</span>: phase 2, after A42 has set his sword on fire.
 
 ## 🔎 At a glance
 
@@ -61,7 +61,7 @@ These cut into what he's doing, triggered by timing windows in his animations or
 - Two interrupts listen for timing signals that none of his animations send, so they never fire: an a3104 grab at 3.5 m, and a stamina-gated a3045.
 - His grab follow-up waits for a signal in a4100, which is most likely his throw: an animation in the throw range with no hits of its own.
 
-Weights and cooldowns are the script's raw numbers. "Second bar" assumes the script's deathblow counter counts the deathblows he has left, which is how other bosses' scripts use it. Defined but unreachable acts are left out.
+Weights and cooldowns are the script's raw numbers. "Phase 2" assumes the script's deathblow counter counts the deathblows he has left, which is how other bosses' scripts use it. Defined but unreachable acts are left out.
 
 ## 📝 My notes
 

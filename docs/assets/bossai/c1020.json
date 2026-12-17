@@ -339,7 +339,7 @@
    "n": "Strafe",
    "m": "walk",
    "mv": 1,
-   "d": "Circles you for 3 s; on his first bar, half the time guarding."
+   "d": "Circles you for 3 s; in phase 1, half the time guarding."
   },
   "LA24": {
    "n": "Backstep → strafe",
@@ -869,7 +869,7 @@
          {
           "a": "A2",
           "w": 100,
-          "only": "on his first bar, or Tenzen Yamauchi or Kuranosuke Matsumoto"
+          "only": "in phase 1, or Tenzen Yamauchi or Kuranosuke Matsumoto"
          },
          {
           "a": "A3",
@@ -899,7 +899,7 @@
          {
           "a": "A2",
           "w": 100,
-          "only": "on his first bar, or Tenzen Yamauchi or Kuranosuke Matsumoto"
+          "only": "in phase 1, or Tenzen Yamauchi or Kuranosuke Matsumoto"
          },
          {
           "a": "A3",
@@ -933,7 +933,7 @@
          {
           "a": "A2",
           "w": 50,
-          "only": "on his first bar, or Tenzen Yamauchi or Kuranosuke Matsumoto"
+          "only": "in phase 1, or Tenzen Yamauchi or Kuranosuke Matsumoto"
          },
          {
           "a": "A3",
@@ -966,7 +966,7 @@
          {
           "a": "A2",
           "w": 50,
-          "only": "on his first bar, or Tenzen Yamauchi or Kuranosuke Matsumoto"
+          "only": "in phase 1, or Tenzen Yamauchi or Kuranosuke Matsumoto"
          },
          {
           "a": "A3",
@@ -1033,7 +1033,7 @@
          {
           "a": "A2",
           "w": 100,
-          "only": "on his first bar, or Tenzen Yamauchi or Kuranosuke Matsumoto"
+          "only": "in phase 1, or Tenzen Yamauchi or Kuranosuke Matsumoto"
          },
          {
           "a": "A7",
@@ -1394,7 +1394,7 @@
         }
        ],
        [
-        "just out of reach (67%, first bar)",
+        "just out of reach (67%, phase 1)",
         {
          "pick": [
           {
@@ -1623,7 +1623,7 @@
      ]
     },
     {
-     "if": "His first pick on this bar?",
+     "if": "His first pick in this phase?",
      "kids": [
       [
        "yes",
@@ -1861,7 +1861,7 @@
         }
        ],
        [
-        "just out of reach (67%, first bar)",
+        "just out of reach (67%, phase 1)",
         {
          "pick": [
           {

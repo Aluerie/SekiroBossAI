@@ -15,7 +15,7 @@ Their health bars read Lone Shadow Masanaga the Spear-Bearer (both fights), Lone
 | | Moveset | Own branches | First action | HP / posture |
 |---|---|---|---|---|
 | Masanaga the Spear-Bearer, Hirata Estate | kicks | none | whistles for his three hounds (A20) | 1913 / 540 |
-| Masanaga the Spear-Bearer, Ashina Castle | poison hand | when you're right above or below him (A37) | eats a candy on his second bar (A43) | 1917 / 540 |
+| Masanaga the Spear-Bearer, Ashina Castle | poison hand | when you're right above or below him (A37) | eats a candy in phase 2 (A43) | 1917 / 540 |
 | Vilehand, Ashina Castle | poison hand | surrounds you 19% of the time when told | none | 1913 / 540 |
 | Longswordsman, Ashina Reservoir | kicks | when you're above or below him, in the normal choice and in Kengeki | none | 1433 / 480 |
 
@@ -81,7 +81,7 @@ These cut into the action he's doing, triggered by timing windows in his animati
 
 <div class="bossai" data-boss="c1470" data-chart="interrupts"></div>
 
-Weights and cooldowns are the script's raw numbers. "Second bar" assumes the script's deathblow counter counts the deathblows he has left, which is how other bosses' scripts use it. Which boss runs which think row comes from the map files. Defined but unreachable acts and cut attacks are left out.
+Weights and cooldowns are the script's raw numbers. "Phase 2" assumes the script's deathblow counter counts the deathblows he has left, which is how other bosses' scripts use it. Which boss runs which think row comes from the map files. Defined but unreachable acts and cut attacks are left out.
 
 ## 📝 My notes
 

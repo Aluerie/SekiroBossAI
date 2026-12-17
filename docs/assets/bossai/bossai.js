@@ -19,8 +19,8 @@
   }).join("; ") + "</span>";
   const TAG = {
     peril: '<span class="ba-tag ba-t-peril">Perilous</span>',
-    p2: '<span class="ba-tag ba-t-p2">2nd bar</span>',
-    p3: '<span class="ba-tag ba-t-p3">3rd bar</span>',
+    p2: '<span class="ba-tag ba-t-p2">Phase 2</span>',
+    p3: '<span class="ba-tag ba-t-p3">Phase 3</span>',
     k: '<span class="ba-tag ba-t-k">Kengeki</span>',
     rc: '<span class="ba-rc" title="Recoils when deflected">↻</span>',
   };

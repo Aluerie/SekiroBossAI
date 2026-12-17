@@ -6,7 +6,7 @@ hide:
 
 # 😇 Inner Isshin
 
-Inner Isshin, the Reflection of Strength refight added in the 2020 update, is [[Isshin, the Sword Saint|Isshin, the Sword Saint's AI]] with changes. His scripts are copies of the Sword Saint's (`540300_battle.lua` for his first bar, `540310_battle.lua` for his spear bars), so this page only lists what differs. The move ids (A33, K7, SA46) are the scripts' numbers, as on the Sword Saint's page.
+Inner Isshin, the Reflection of Strength refight added in the 2020 update, is [[Isshin, the Sword Saint|Isshin, the Sword Saint's AI]] with changes. His scripts are copies of the Sword Saint's (`540300_battle.lua` for phase 1, `540310_battle.lua` for his spear phases), so this page only lists what differs. The move ids (A33, K7, SA46) are the scripts' numbers, as on the Sword Saint's page.
 
 ## 🗺️ The fight
 
@@ -14,7 +14,7 @@ Inner Isshin, the Reflection of Strength refight added in the 2020 update, is [[
 - His own event script (`m11_02_54_01.emevd`) brings him in with the name Inner Isshin. It clears the NG+ scaling and sets the fight's own (SpEffects 7950–7961). Which one depends on the Bell Demon, flag 6911 and flags 2310–2350; it ranges from 1.5× HP and 1.165× damage up to 5× HP and 4.25× damage, stacked with a second 1.65–1.75× one.
 - His phase change works like the Sword Saint's: at two bars, once his phase change (A40) sends SpEffect 200031, the event swaps him to his spear script.
 
-## 🗡️ First bar
+## 🗡️ Phase 1
 
 **New: double-wave horizontal iai (A33, a3042).** A strong horizontal iai that sends a wave out twice (2.37 s and 2.63 s), then a second, wider wave twice (3.73 s and 4.00 s). It is:
 
@@ -45,7 +45,7 @@ Inner Isshin, the Reflection of Strength refight added in the 2020 update, is [[
 - **K5** is only the body slash; the strong horizontal iai after it is gone.
 - **K4 (Tsubame-gaeshi)** no longer resets his "in a row" count.
 
-## 🔱 Spear bars
+## 🔱 Spear phases
 
 **New: aerial combo.** A perilous warning at 1.03 s, a low sword cut (1.77 s) and a spear upswing (2.27 s). Then one of two endings:
 
@@ -54,9 +54,9 @@ Inner Isshin, the Reflection of Strength refight added in the 2020 update, is [[
 
 **When he uses it:**
 
-- **Second bar:** SA46 is his first move.
-- **Last bar:** the lightning move he always opens with comes first, then SA48.
-- **After that,** both are in his roll from 5 m out: SA46 with weight 600, SA48 with 600, or 1200 at 7–10 m. From 10 m out, SA48 only comes on his last bar. They share a 25 s cooldown.
+- **Phase 2:** SA46 is his first move.
+- **Final phase:** the lightning move he always opens with comes first, then SA48.
+- **After that,** both are in his roll from 5 m out: SA46 with weight 600, SA48 with 600, or 1200 at 7–10 m. From 10 m out, SA48 only comes in the final phase. They share a 25 s cooldown.
 
 **Changed:**
 
@@ -67,4 +67,4 @@ Inner Isshin, the Reflection of Strength refight added in the 2020 update, is [[
 
 **In the files but never used:** ten more acts (SA7, SA18–20, SA29, SA35, SA37, SA38, SA47, SA49) are copies of his combos that end in the aerial combo. None of them is ever weighted.
 
-Weights and cooldowns are the scripts' raw numbers. "Last bar" assumes the script's deathblow counter counts the deathblows he has left. Every quirk on the Sword Saint's page applies to him too.
+Weights and cooldowns are the scripts' raw numbers. "Final phase" assumes the script's deathblow counter counts the deathblows he has left. Every quirk on the Sword Saint's page applies to him too.

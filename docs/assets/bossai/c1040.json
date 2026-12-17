@@ -13,7 +13,7 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to about 4.2 m, then three strikes (a3024: 0.47 s, 0.80 s, 1.13 s), a perilous low cross (a3029, 1.00 s) and a3027: four more strikes (0.10 s, 0.43 s, 0.77 s) and a two-handed finish (1.47 s). Then backs off to 5 m, or circles you with no room behind. Only on his first bar."
+   "d": "Runs to about 4.2 m, then three strikes (a3024: 0.47 s, 0.80 s, 1.13 s), a perilous low cross (a3029, 1.00 s) and a3027: four more strikes (0.10 s, 0.43 s, 0.77 s) and a two-handed finish (1.47 s). Then backs off to 5 m, or circles you with no room behind. Only in phase 1."
   },
   "A11": {
    "n": "Flurry",
@@ -192,7 +192,7 @@
          {
           "a": "A8",
           "w": 80,
-          "only": "on his first bar"
+          "only": "in phase 1"
          },
          {
           "a": "A11",
@@ -280,7 +280,7 @@
          {
           "a": "A8",
           "w": 80,
-          "only": "on his first bar"
+          "only": "in phase 1"
          },
          {
           "a": "A11",

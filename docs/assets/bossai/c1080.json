@@ -274,7 +274,7 @@
      "if": "Deathblows left?",
      "kids": [
       [
-       "1 (second bar)",
+       "1 (phase 2)",
        {
         "if": "How far are you?",
         "kids": [

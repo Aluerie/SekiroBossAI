@@ -44,7 +44,7 @@
   "A9": {
    "n": "Rush",
    "m": "a3040 → a3041",
-   "d": "Four light cuts (1.97, 2.30, 2.80, 3.17 s), then two more (0.17, 0.47 s) and a finisher at 1.27 s (96 damage, recoils). On his last bar, with you 4.1 m+ away when the rush reaches 3.27 s, he breaks off into an arrow (a3017) instead.",
+   "d": "Four light cuts (1.97, 2.30, 2.80, 3.17 s), then two more (0.17, 0.47 s) and a finisher at 1.27 s (96 damage, recoils). In the final phase, with you 4.1 m+ away when the rush reaches 3.27 s, he breaks off into an arrow (a3017) instead.",
    "cd": "hard 30 s after it, 50 s after K40 or the a3092 counter-rush",
    "t": [
     "rc"
@@ -276,7 +276,7 @@
    "n": "Leap-down slash → perilous follow-up",
    "pk": "thrust",
    "m": "a3030 → a3025 / a3067",
-   "d": "A leaping overhead at 1.10 s (144 damage), then a perilous thrust (a3025, 0.73 s). On his last bar it is 75% a perilous low sweep instead (a3067, 1.07 s).",
+   "d": "A leaping overhead at 1.10 s (144 damage), then a perilous thrust (a3025, 0.73 s). In the final phase it is 75% a perilous low sweep instead (a3067, 1.07 s).",
    "cd": "8 s",
    "t": [
     "k",
@@ -1524,7 +1524,7 @@
       "if": "His rush (A9) reaches 3.27 s?",
       "kids": [
        [
-        "last bar, you 4.1 m+ away",
+        "final phase, you 4.1 m+ away",
         {
          "pick": [
           {
@@ -1571,7 +1571,7 @@
       "if": "You use an item while he isn't attacking? (at most every 5 s)",
       "kids": [
        [
-        "not in the tutorial before his last bar",
+        "not in the tutorial before the final phase",
         {
          "pick": [
           {

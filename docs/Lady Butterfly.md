@@ -8,12 +8,12 @@ hide:
 
 <p class="bossai-hint">The flowcharts are drawn on the website; here you can write your notes at the bottom.</p>
 
-How [Lady Butterfly](https://aluerie.github.io/SekiroNotes/guides/memories/lady-butterfly/) picks her next move, read from her decompiled AI script (`509000_battle.lua`) and her animation timelines. Both health bars run the same script, but they are two separate enemies in the map: when the first bar is gone, a map event swaps in the second, whose NpcParam row turns on her illusion branches.
+How [Lady Butterfly](https://aluerie.github.io/SekiroNotes/guides/memories/lady-butterfly/) picks her next move, read from her decompiled AI script (`509000_battle.lua`) and her animation timelines. Both health bars run the same script, but they are two separate enemies in the map: when phase 1 is gone, a map event swaps in the second, whose NpcParam row turns on her illusion branches.
 
 - **The wires are a state.** Several moves take her up onto the wires (A2, A5, A15, A16, A32, the end of combo C). While she is up there she picks only from a few wire moves, and when a wire leap ends, the script sends her straight into the next one by distance: the drop throw if you are knocked down, needles from far, a dive from mid range, a leap back from close.
 - **Two counters steer her.** Each attack adds 3 to 10 attack points; at 20 she strafes once and the count starts over. Separately, combos A, B and C, the plain somersault (A9's second half) and the needle rush (A1) each add 1 to a combo count; from 3 on, her roll is a wire move instead (A2, A5, A15, A37); all but A5 set the count back to 0.
-- **Second bar: illusion.** Her first pick after the entrance (A38) is the illusion (A7, or A11 close up). It lasts at least 20 s; she then ends it with the butterfly change (A8, A14), unless all eight phantoms are dead at that moment (a map event holds her back until one returns). After that, she casts it again only once her HP is at 60% or less or her SP at 80% or less, 60 s after the change.
-- **Second bar: butterflies.** Many of her moves leave butterflies that fly at you a moment later. The bullets are named "after HU" (お蝶_HU後), her second bar; the needle rush (A1) and the illusion are second-bar only.
+- **Phase 2: illusion.** Her first pick after the entrance (A38) is the illusion (A7, or A11 close up). It lasts at least 20 s; she then ends it with the butterfly change (A8, A14), unless all eight phantoms are dead at that moment (a map event holds her back until one returns). After that, she casts it again only once her HP is at 60% or less or her SP at 80% or less, 60 s after the change.
+- **Phase 2: butterflies.** Many of her moves leave butterflies that fly at you a moment later. The bullets are named "after HU" (お蝶_HU後), phase 2; the needle rush (A1) and the illusion are phase 2 only.
 - **After a leap back, a boost.** For a few seconds after `a3222` (no act plays it; it is most likely the landing of her leap back, `a3220`), the needle rush (A1, 5 s), combo C (A10) and the needle lunge (A18, 3 s) get weights 400, 300 and 500 whenever they are in the roll.
 - **Nightjar Slash and dashing.** Up close, Nightjar Slash makes her answer with a roundhouse kick (A45) or a backstep needle throw (A6). While you dash, her perilous low slash (A9) and zigzag leaps (A19) get ten times the weight, and she won't use the drop throw (A16) or the wire stomp (A37).
 
@@ -66,8 +66,8 @@ Weights and cooldowns are the script's raw numbers. Defined but unreachable acts
 
 ## 🗺️ Map events: outside the AI script
 
-- **Two enemies, one boss.** The first bar is entity 1000800 (NpcParam 50900000). When its health bars run out, the event disables it and enables 1000810 (NpcParam 50900001, with the second-bar SpEffect 200051 and animation group `a100_`), on top of the Buddha statue. Her AI stays off until you walk into area 1002830; she then jumps down (A38).
-- **Phantoms.** Eight phantoms come out while her illusion is on and each comes back 4 to 5 s after you kill it. When all eight are dead at once, the event sets an AI command that keeps her from ending the illusion; it clears as soon as one is back. When her last bar is gone, the event kills them.
+- **Two enemies, one boss.** Phase 1 is entity 1000800 (NpcParam 50900000). When its health bars run out, the event disables it and enables 1000810 (NpcParam 50900001, with the phase 2 SpEffect 200051 and animation group `a100_`), on top of the Buddha statue. Her AI stays off until you walk into area 1002830; she then jumps down (A38).
+- **Phantoms.** Eight phantoms come out while her illusion is on and each comes back 4 to 5 s after you kill it. When all eight are dead at once, the event sets an AI command that keeps her from ending the illusion; it clears as soon as one is back. When her final phase ends, the event kills them.
 
 ## 📝 My notes
 

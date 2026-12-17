@@ -411,7 +411,7 @@
          {
           "a": "A25",
           "w": 120,
-          "only": "second bar"
+          "only": "phase 2"
          },
          {
           "a": "A12",
@@ -529,7 +529,7 @@
             {
              "a": "A46",
              "w": 120,
-             "only": "second bar, 2 m or closer"
+             "only": "phase 2, 2 m or closer"
             },
             {
              "a": "A2",
@@ -939,7 +939,7 @@
            "t": [
             "p2"
            ],
-           "d": "On the second bar he slams on the way out of the stagger."
+           "d": "In phase 2 he slams on the way out of the stagger."
           }
          ]
         }

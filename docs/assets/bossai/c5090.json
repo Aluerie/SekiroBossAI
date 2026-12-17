@@ -14,7 +14,7 @@
     "peril",
     "p2"
    ],
-   "d": "Backsteps if there is room, then seven needle and kick hits (0.83 s to 3.67 s) and a perilous low sweep at 4.97 s (warning at 4.07 s, 96 damage, can't be blocked or deflected). On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "Backsteps if there is room, then seven needle and kick hits (0.83 s to 3.67 s) and a perilous low sweep at 4.97 s (warning at 4.07 s, 96 damage, can't be blocked or deflected). In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A2": {
    "n": "Somersault onto the wires → needles",
@@ -29,7 +29,7 @@
    "t": [
     "rc"
    ],
-   "d": "A slash (0.77 s), two roundhouse kicks (0.37 s, 0.70 s), a rising slash (0.73 s), then a lunging slash off the wire (0.93 s into a3003, 64 damage). The second kick and the lunge recoil. On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "A slash (0.77 s), two roundhouse kicks (0.37 s, 0.70 s), a rising slash (0.73 s), then a lunging slash off the wire (0.93 s into a3003, 64 damage). The second kick and the lunge recoil. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A4": {
    "n": "Combo B",
@@ -38,7 +38,7 @@
    "t": [
     "rc"
    ],
-   "d": "Runs in to 3 m: a sweep (1.17 s), a slash (0.23 s), a heel drop (0.67 s, 80 damage) and a strong slash (1.60 s, 80 damage). The heel drop and the last slash recoil. On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "Runs in to 3 m: a sweep (1.17 s), a slash (0.23 s), a heel drop (0.67 s, 80 damage) and a strong slash (1.60 s, 80 damage). The heel drop and the last slash recoil. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A5": {
    "n": "Onto the wires → dive → spin kick",
@@ -47,12 +47,12 @@
    "t": [
     "rc"
    ],
-   "d": "Leaps up onto the wires, dives down at you, then a sweep (0.30 s) and a charged spin kick (0.23 s into a3012, 80 damage) that recoils. On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "Leaps up onto the wires, dives down at you, then a sweep (0.30 s) and a charged spin kick (0.23 s into a3012, 80 damage) that recoils. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A6": {
    "n": "Backstep needle throw",
    "m": "a3017",
-   "d": "Hops back throwing needles at 0.53 s. On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "Hops back throwing needles at 0.53 s. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A7": {
    "n": "Illusion",
@@ -89,7 +89,7 @@
    "t": [
     "rc"
    ],
-   "d": "Two roundhouse kicks (0.77 s, 1.10 s), two sweeps (0.40 s, 0.77 s), then two needle throws as she leaps onto the wires (0.83 s, 1.27 s). The second kick and the second sweep recoil. On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "Two roundhouse kicks (0.77 s, 1.10 s), two sweeps (0.40 s, 0.77 s), then two needle throws as she leaps onto the wires (0.83 s, 1.27 s). The second kick and the second sweep recoil. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A11": {
    "n": "Backstep → illusion",
@@ -103,7 +103,7 @@
    "n": "Spread needles",
    "m": "a3016",
    "cd": "10 s",
-   "d": "Throws a spread of needles at 1.00 s and 1.07 s. On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "Throws a spread of needles at 1.00 s and 1.07 s. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A14": {
    "n": "Backstep → butterfly change",
@@ -145,7 +145,7 @@
    "t": [
     "rc"
    ],
-   "d": "Zigzags forward along the wires throwing four needles (1.60 s to 2.10 s), then two hits at 2.97 s and 3.30 s (112 damage); the last recoils. On her second bar (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
+   "d": "Zigzags forward along the wires throwing four needles (1.60 s to 2.10 s), then two hits at 2.97 s and 3.30 s (112 damage); the last recoils. In phase 2 (the bullets are named for it, お蝶_HU後) it leaves butterflies that fly at you a moment later."
   },
   "A20": {
    "n": "Approach",
@@ -219,7 +219,7 @@
     "p2"
    ],
    "mv": 1,
-   "d": "Her second-bar entrance: jumps down from the Buddha statue."
+   "d": "Her phase 2 entrance: jumps down from the Buddha statue."
   },
   "A41": {
    "n": "Leap up",
@@ -417,7 +417,7 @@
      ]
     },
     {
-     "if": "Second-bar entrance? (on the Buddha)",
+     "if": "Phase 2 entrance? (on the Buddha)",
      "kids": [
       [
        "yes",
@@ -593,7 +593,7 @@
      ]
     },
     {
-     "if": "Second bar, illusion on 20 s+, no event command?",
+     "if": "Phase 2, illusion on 20 s+, no event command?",
      "kids": [
       [
        "on the wires",
@@ -631,7 +631,7 @@
      ]
     },
     {
-     "if": "Second bar, first illusion not cast yet?",
+     "if": "Phase 2, first illusion not cast yet?",
      "kids": [
       [
        "7 m+",
@@ -656,7 +656,7 @@
      ]
     },
     {
-     "if": "Second bar, illusion off, HP ≤ 60% or SP ≤ 80%, 60 s since the last change?",
+     "if": "Phase 2, illusion off, HP ≤ 60% or SP ≤ 80%, 60 s since the last change?",
      "kids": [
       [
        "7 m+",

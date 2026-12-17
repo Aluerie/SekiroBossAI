@@ -9,7 +9,7 @@
    "n": "Claw → arm slams",
    "m": "a3000 → a3001 → a3002 (→ a3092)",
    "cd": "20 s",
-   "d": "Right-hand claw (0.77 s), flaming arm slam (1.70 s), right-hand slam and a flaming sweep left to right (0.63 s, 1.77 s). After the first bar a two-hit flaming slam (a3092, 0.63 s and 1.73 s) ends it. Adds 1 to the close-attack count."
+   "d": "Right-hand claw (0.77 s), flaming arm slam (1.70 s), right-hand slam and a flaming sweep left to right (0.63 s, 1.77 s). After phase 1 a two-hit flaming slam (a3092, 0.63 s and 1.73 s) ends it. Adds 1 to the close-attack count."
   },
   "A2": {
    "n": "Headbutt → double headbutt",
@@ -64,7 +64,7 @@
    "n": "Flaming sweeps ×3",
    "m": "a3032 → a3033 → a3034",
    "cd": "20 s",
-   "d": "Two wide flaming sweeps (1.20 s, 0.43 s) and a slam (1.40 s). On the first two bars he stops after the first sweep if you are within 6 m at 1.87 s, and after the second if you are within 10 m at 1.17 s; on the third bar he goes into the cut-through sweep there instead, once the lock is over."
+   "d": "Two wide flaming sweeps (1.20 s, 0.43 s) and a slam (1.40 s). On the first two phases he stops after the first sweep if you are within 6 m at 1.87 s, and after the second if you are within 10 m at 1.17 s; in phase 3 he goes into the cut-through sweep there instead, once the lock is over."
   },
   "A12": {
    "n": "Fire ring",
@@ -146,7 +146,7 @@
    "t": [
     "p2"
    ],
-   "d": "After the first deathblow: he takes no damage for 10 s, his HP refills, and an explosion goes off around him at 5.73 s. From here he uses his second-bar moves."
+   "d": "After the first deathblow: he takes no damage for 10 s, his HP refills, and an explosion goes off around him at 5.73 s. From here he uses his phase 2 moves."
   },
   "A32": {
    "n": "Pre-fight pose",
@@ -163,7 +163,7 @@
    "n": "Fireball",
    "m": "a3049",
    "cd": "15 s",
-   "d": "Backs off to 23 m if you are within 21 m, then throws a fireball at 0.97 s. From 10 to 18 m a second one follows (a3039), and on the third bar, from 5 to 14 m, a three-hit shove (a3052)."
+   "d": "Backs off to 23 m if you are within 21 m, then throws a fireball at 0.97 s. From 10 to 18 m a second one follows (a3039), and in phase 3, from 5 to 14 m, a three-hit shove (a3052)."
   },
   "A36": {
    "n": "Jump → explosion",
@@ -406,7 +406,7 @@
      ]
     },
     {
-     "if": "First bar lost, not transformed yet?",
+     "if": "Phase 1 lost, not transformed yet?",
      "kids": [
       [
        "yes",
@@ -770,7 +770,7 @@
       [
        "second",
        {
-        "if": "Used his fire breath yet this bar?",
+        "if": "Used his fire breath yet this phase?",
         "kids": [
          [
           "no: ≥ 30 m",
@@ -1176,7 +1176,7 @@
       [
        "third",
        {
-        "if": "Used the fire ring yet this bar?",
+        "if": "Used the fire ring yet this phase?",
         "kids": [
          [
           "no: ≥ 3 m",
@@ -1686,7 +1686,7 @@
       "if": "Flaming upswing (a3011) at 2.00 s, you within 6 m?",
       "kids": [
        [
-        "first bar, or lock on",
+        "phase 1, or lock on",
         {
          "note": "He picks again"
         }
@@ -1710,7 +1710,7 @@
       "if": "First flaming sweep (a3032) at 1.87 s within 6 m, or the second (a3033) at 1.17 s within 10 m?",
       "kids": [
        [
-        "third bar, lock over",
+        "phase 3, lock over",
         {
          "pick": [
           {
@@ -1744,7 +1744,7 @@
         }
        ],
        [
-        "first bar, 19–23 m",
+        "phase 1, 19–23 m",
         {
          "pick": [
           {
@@ -1754,7 +1754,7 @@
         }
        ],
        [
-        "second bar, no fire breath yet",
+        "phase 2, no fire breath yet",
         {
          "pick": [
           {
@@ -1764,7 +1764,7 @@
         }
        ],
        [
-        "third bar, ≤ 20 m",
+        "phase 3, ≤ 20 m",
         {
          "pick": [
           {
@@ -1774,7 +1774,7 @@
         }
        ],
        [
-        "second or third bar, 20–23 m",
+        "second or phase 3, 20–23 m",
         {
          "pick": [
           {
@@ -1784,7 +1784,7 @@
         }
        ],
        [
-        "second or third bar, > 23 m: 60%",
+        "second or phase 3, > 23 m: 60%",
         {
          "pick": [
           {
@@ -1829,7 +1829,7 @@
     [
      "",
      {
-      "if": "Second fireball (a3039) at 0.67 s, third bar?",
+      "if": "Second fireball (a3039) at 0.67 s, phase 3?",
       "kids": [
        [
         "5–14 m",

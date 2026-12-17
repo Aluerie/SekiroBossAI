@@ -430,7 +430,7 @@
      ]
     },
     {
-     "if": "Castle Masanaga: second bar, HP 90%+, posture 30% or less, not eaten one yet?",
+     "if": "Castle Masanaga: phase 2, HP 90%+, posture 30% or less, not eaten one yet?",
      "kids": [
       [
        "yes",

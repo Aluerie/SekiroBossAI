@@ -11,7 +11,7 @@ hide:
 How the [Headless Ape and the Brown ape](https://aluerie.github.io/SekiroNotes/guides/memories/duo-ape-p2/) (Ashina Depths) fight together, read from their decompiled AI scripts, their animation timelines and the map's event script.
 
 - **The Headless Ape** (NpcParam 51000100: 2240 HP, 750 posture) runs `510010_battle.lua`, the same script as the Sunken Valley ape after he loses his head. His charts are on [[Guardian Ape#💀 Headless: picking a normal action|the Guardian Ape's page]]; this page lists what changes here.
-- **The Brown ape** (the game calls her the bride, 嫁猿; NpcParam 51000010: 1600 HP, 480 posture) runs `510001_battle.lua`. It's a copy of the Guardian Ape's first-bar script with the same moves and act numbers (BA here), but a new, much shorter choice: most of her attacks are answers to his moves.
+- **The Brown ape** (the game calls her the bride, 嫁猿; NpcParam 51000010: 1600 HP, 480 posture) runs `510001_battle.lua`. It's a copy of the Guardian Ape's phase 1 script with the same moves and act numbers (BA here), but a new, much shorter choice: most of her attacks are answers to his moves.
 - **They give each other orders.** Many of his moves send a "bride command" SpEffect (嫁猿命令用, 3510900 to 3510905) at a set moment, and her interrupts answer it. Two of her moves send commands back, which make him hold back and then attack again.
 
 New to these charts? [[How to Read|📖 How to read them]].
@@ -33,7 +33,7 @@ Read from the game's params; [[Scaling]] explains how they grow with the time of
 From the map's event script (`m17_00_00_00`):
 
 1. **He's alone at first.** He waits (a21005) until you enter area 1702870, then rises into a20005 with his AI on; his health bar shows 2 s later.
-2. **She arrives for his last bar.** Once he's down to one health bar, the event sends him AI command 10: he walks to point 1702871. There, command 11 makes him howl (a100_3018). 3 s later she drops in (a20020: lands at 1.63 s, sweeps at 3.87 s, slams at 4.50 s), and 2 s after that he goes back to his normal choice. Each is made the other's event target, which is how they watch each other's moves.
+2. **She arrives for the final phase.** Once he's down to one health bar, the event sends him AI command 10: he walks to point 1702871. There, command 11 makes him howl (a100_3018). 3 s later she drops in (a20020: lands at 1.63 s, sweeps at 3.87 s, slams at 4.50 s), and 2 s after that he goes back to his normal choice. Each is made the other's event target, which is how they watch each other's moves.
 3. **Event message 10 from you.** Each time you send it, the event makes her play 20200 and you 710203. The Sunken Valley ape gets the same pair when you send it with his bars at 0, which points to a deathblow.
 4. **His death ends the fight.** His death animation (a100_12090) sends 5035 at 7.60 s: she gets AI command 10 and turns to him (BA20). At 9.50 s (message 30) the boss counts as defeated, and the event changes the team of him, her and his centipede (1700851).
 
@@ -70,13 +70,13 @@ Checked every time her previous action ends, top to bottom. She has no Kengeki: 
 
 ## 📣 The Brown ape: answering his orders
 
-Her interrupts, apart from a firecracker: unlike the Guardian Ape's first bar, she slams you out of the very first one.
+Her interrupts, apart from a firecracker: unlike the Guardian Ape's phase 1, she slams you out of the very first one.
 
 <div class="bossai" data-boss="c5100" data-chart="orders"></div>
 
 ## 🤕 Her staggers
 
-Like the Guardian Ape's first bar, a map event (11705886) steps her stagger size small → medium → large → small on event messages 70, 80 and 90: see [[Guardian Ape#🤕 Staggers|the table there]].
+Like the Guardian Ape's phase 1, a map event (11705886) steps her stagger size small → medium → large → small on event messages 70, 80 and 90: see [[Guardian Ape#🤕 Staggers|the table there]].
 
 Weights and cooldowns are the script's raw numbers. a3012, a3018 and a3029 have no hitbox in their timelines, so their cards say only what the files show.
 
