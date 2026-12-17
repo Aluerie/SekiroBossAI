@@ -99,6 +99,8 @@ Cards also draw their hits over time: `python -m bossai` writes `docs/assets/bos
 
 A card's id links to it: `gyoubu-oniwa/#A37` scrolls to that card and flashes it, so a guide can link to one move. The full charts' moves are also written into the page as a hidden list by `website/hooks/bossai.py`, so the site search finds a move by its name or description; that hook warns when a page's chart div names a missing `cXXXX.json` or chart.
 
+Before publishing a chart, `uv run python -m bossai.tools check cXXXX` (every chart without an id) lists the cards its charts name that `acts` lacks, and the cards in `acts` no chart uses: both should be `-`. The build doesn't run `bossai.js`, so look at a changed chart in a browser too: `uv run --with playwright python -m bossai.tools shots gyoubu-oniwa --out <folder>` builds the site, screenshots every chart of the page in Edge, and prints the page's console errors.
+
 ## 📖 Reading the battle script
 
 `Goal.Activate` runs each time the previous action ends. It fills `probabilities[n]` (weights) and `acts[n] = self.ActNN`, then `Common_Battle_Activate` picks one by weight. Inside it:
@@ -185,6 +187,19 @@ A script is given as a model (`c5080`, its first script), a script id (`540010`)
 Every command takes the same state: `--me` SpEffects on him (phase flags, cooldown flags), `--you` on you, `--hp` his HP rate, `--ns`/`--nsmax` the deathblows he has taken and can take, `--sp` his posture left (0: broken), `--ang` your angle (0 in front, 90 his right, 180 behind), `--num 0=1` his numbered slots, `--timers 2=5` running timers, `--region` and `--flags` map regions you stand in and event flags that are on, `--role` and `--fd` for group fights. Random rolls are spread evenly over the runs (`--runs`, 1,000 by default), so the shares are exact to about 0.1%.
 
 Script errors show up as `ERROR` with their message: a few scripts read globals nothing sets (`fata1` in the Guardian Ape's, `targetDist` in Inner Genichiro's): bugs in the script, not in the simulator. `weights` also lists undefined globals and the `ai:` methods the mock doesn't answer (they answer false).
+
+## 🔎 Lookups
+
+`uv run python -m bossai.tools` answers the questions that come up while reading a boss:
+
+- `boss <part of a name>`: the model (`cXXXX`) and NpcParam rows of a boss, from health bar and Smithbox names, with each row's battle script.
+- `stats <NpcParam ids>`: HP, posture and its regeneration, poise, damage cuts, resistances, and what his starting SpEffects change. The row's own numbers: `bossai.stats` gives the scaled ones.
+- `speffect <ids>`: what a SpEffect does: its fields that differ from the most common value.
+- `find cXXXX <ids>`: every param row and animation event that names an id. For "what gives him this SpEffect?" or "what fires this bullet?".
+- `motion cXXXX [anims]`: how far he moves (forward/sideways metres) at each hit, at the end, and at the farthest, from the animation's root motion. Animations sampled at 60 fps are halved.
+- `bullets <chr number>` (5080 for c5080): his Bullet rows, what each turns into and the SpEffects they apply. `throws <chr number>`: his ThrowParam rows and grab attacks. `player-anims <ids>`: the SpEffects and hits of your animations, such as the one his grab puts you in (ThrowParam's `defAnimId`).
+- `squeeze <script> <first> <last>`: those lines of a script shortened (`SIG==5026`, `S3508000` for a SpEffect on him, `IN(R, 135)`, `A37=`), to read a long `Interrupt` at a glance.
+- `check` and `shots`: see "Charts on the website" above.
 
 ## 🗺️ Reading the map events
 
