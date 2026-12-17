@@ -43,12 +43,12 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 250,254000250,bullet,Revived Kensei_Strong Iai Sword (Horizontal_Explosion),蘇った剣聖_強い居合斬り（横_爆発）,0,0,0,Neutral,no,no,,,player,,
 260,254000260,attack,Revived Kensei_Strong Iai Sword (Vertical),蘇った剣聖_強い居合斬り（縦）,0 + 192 dark,54,3,Slash,yes,yes,flinch only,,player,,
 261,254000261,attack,Revived Kensei_Strong Iai Sword (Vertical) _Second Stage,蘇った剣聖_強い居合斬り（縦）_二段目,0 + 192 dark,54,10,Slash,yes,yes,flinch only,,player,,
-270,254000270,bullet,Revived Kensei_Strong Iai Sword (Power Wave) Body,蘇った剣聖_強い居合斬り（パワーウェイブ）本体,,,,,,,,,,,missing AtkParam row: never hits
+270,254000270,bullet,Revived Kensei_Strong Iai Sword (Power Wave) Body,蘇った剣聖_強い居合斬り（パワーウェイブ）本体,64,18,3,Light Shoot,yes,yes,flinch only,,player,,"damage from bullet 54000271, which it turns into or leaves"
 271,254000271,bullet,Revived Kensei_Strong Iai Sword (Power Wave) 1,蘇った剣聖_強い居合斬り（パワーウェイブ）1,64,18,3,Light Shoot,yes,yes,flinch only,,player,,
-272,254000272,bullet,Revived Kensei_Strong Iai Sword (Power Wave) 2,蘇った剣聖_強い居合斬り（パワーウェイブ）2,0,0,0,Neutral,no,no,,,player,,
-273,254000273,bullet,Revived Kensei_Strong Iai Sword (Power Wave) 3,蘇った剣聖_強い居合斬り（パワーウェイブ）3,0,0,0,Neutral,no,no,,,player,,
+272,254000272,bullet,Revived Kensei_Strong Iai Sword (Power Wave) 2,蘇った剣聖_強い居合斬り（パワーウェイブ）2,64,18,3,Light Shoot,yes,yes,flinch only,,player,,"damage from bullet 54000274, which it turns into or leaves"
+273,254000273,bullet,Revived Kensei_Strong Iai Sword (Power Wave) 3,蘇った剣聖_強い居合斬り（パワーウェイブ）3,64,18,3,Light Shoot,yes,yes,flinch only,,player,,"damage from bullet 54000274, which it turns into or leaves"
 274,254000274,bullet,Revived Kensei_Strong Iai Sword (Power Wave) 4,蘇った剣聖_強い居合斬り（パワーウェイブ）4,64,18,3,Light Shoot,yes,yes,flinch only,,player,,
-275,254000275,bullet,Revived Kensei_Strong Iai Sword (Power Wave) 5,蘇った剣聖_強い居合斬り（パワーウェイブ）5,0,0,0,Neutral,no,no,,,player,,
+275,254000275,bullet,Revived Kensei_Strong Iai Sword (Power Wave) 5,蘇った剣聖_強い居合斬り（パワーウェイブ）5,64,18,3,Light Shoot,yes,yes,flinch only,,player,,"damage from bullet 54000274, which it turns into or leaves"
 276,254000276,bullet,Revived Kensei_Strong Iai Sword (Power Wave) 6,蘇った剣聖_強い居合斬り（パワーウェイブ）6,,,,,,,,,,,missing AtkParam row: never hits
 277,254000277,bullet,Revived Kensei_Strong Iai Sword (Power Wave) 7,蘇った剣聖_強い居合斬り（パワーウェイブ）7,,,,,,,,,,,missing AtkParam row: never hits
 278,254000278,bullet,Revived Kensei_Strong Iai Sword (Power Wave) 7,蘇った剣聖_強い居合斬り（パワーウェイブ）7,,,,,,,,,,,missing AtkParam row: never hits
@@ -69,15 +69,15 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 350,254000350,bullet,Revived Kensei_ Ground trampling,蘇った剣聖_地面踏みつけ,1,18,2,Slash,no,no,,,player,,
 351,254000351,attack,Revived Kensei_Slashing up,蘇った剣聖_斬り上げ,72 + 72 fire,24,3,Slash,yes,yes,,,player,9112,
 352,254000352,attack,Revived Kensei_Slashing back,蘇った剣聖_斬り返し,80 + 80 fire,30,4,Slash,no,no,,,player,9112,
-360,254000360,bullet,Revived Kensei_Fire Attack (horizontal),蘇った剣聖_炎攻撃（横）,0,0,0,Neutral,no,no,,,player,,
+360,254000360,bullet,Revived Kensei_Fire Attack (horizontal),蘇った剣聖_炎攻撃（横）,0 + 16 fire,18,1,Slash,yes,yes,flinch only,,player,,"damage from bullet 54000362, which it turns into or leaves"
 370,254000370,bullet,Revived Kensei_Flame Slasher_Fan-shaped Appearance,蘇った剣聖_炎斬り_扇状　見た目,0,0,0,Neutral,no,no,,,player,,
 371,254000371,bullet,Revived Kensei_Flame Slasher_Fan-shaped Atari,蘇った剣聖_炎斬り_扇状　アタリ,0 + 144 fire,24,3,Slash,yes,yes,flinch only,,player,9112,
-380,254000380,bullet,Revived Kensei_Two consecutive Iai_Delayed bullets,蘇った剣聖_二連居合_遅延弾丸,0,0,0,Neutral,no,no,,,player,,
-382,254000382,bullet,Revived Kensei_Two consecutive Iai_Directly from the map,蘇った剣聖_二連居合_マップから直接,0,0,0,Neutral,no,no,,,player,,
-385,254000385,bullet,Revived Kensei_Two consecutive Iai_Delayed bullets,蘇った剣聖_二連居合_遅延弾丸,0,0,0,Neutral,no,no,,,player,,
+380,254000380,bullet,Revived Kensei_Two consecutive Iai_Delayed bullets,蘇った剣聖_二連居合_遅延弾丸,176,48,9,Slash,no,no,flinch only,,player,9112,"damage from bullet 54000383, which it turns into or leaves"
+382,254000382,bullet,Revived Kensei_Two consecutive Iai_Directly from the map,蘇った剣聖_二連居合_マップから直接,176,48,9,Slash,no,no,flinch only,,player,9112,"damage from bullet 54000383, which it turns into or leaves"
+385,254000385,bullet,Revived Kensei_Two consecutive Iai_Delayed bullets,蘇った剣聖_二連居合_遅延弾丸,176,48,9,Slash,no,no,flinch only,,player,9112,"damage from bullet 54000383, which it turns into or leaves"
 390,254000390,attack,Revived Kensei_Flame Lower Combo 1,蘇った剣聖_炎下段コンボ1,80,18,1,Slash,yes,yes,flinch only,,player,,
 391,254000391,bullet,Revived Kensei_Flame Lower Combo 2,蘇った剣聖_炎下段コンボ2,1,18,2,Slash,no,no,flinch only,,player,,
-392,254000392,bullet,Revived Kensei_Flame Lower Combo 3,蘇った剣聖_炎下段コンボ3,0,0,0,Neutral,no,no,,,player,,
+392,254000392,bullet,Revived Kensei_Flame Lower Combo 3,蘇った剣聖_炎下段コンボ3,1,18,2,Slash,no,no,flinch only,,player,,"damage from bullet 54000393, which it turns into or leaves"
 400,254000400,attack,Revived Kensei_Flame Lower Combo 1,蘇った剣聖_炎下段コンボ1,64 + 64 fire,36,3,Slash,yes,yes,flinch only,,player,9112,
 410,254000410,attack,Revived Kensei_Invisible Iai Continuous Attack_Slash 1,蘇った剣聖_見えない居合連撃_斬撃1,,,,,,,,,,,missing AtkParam row: never hits
 411,254000411,attack,Revived Kensei_Invisible Iai Continuous Attack_Slash 2,蘇った剣聖_見えない居合連撃_斬撃2,0 + 80 dark,18,2,Slash,yes,yes,,,player,,
@@ -118,7 +118,7 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 611,254000611,attack,Revived Kensei (after HU) _ Spear retreat and sword 2,蘇った剣聖（HU後）_槍後退なぎ払い&伸ばし刀2,,,,,,,,,,,missing AtkParam row: never hits
 620,254000620,attack,Revived Kensei (after HU) _ Weakness Slash,蘇った剣聖（HU後）_脱力斬り,240,60,10,Slash,no,no,flinch only,,player,,
 630,254000630,bullet,Revived Kensei (after HU) _Weakness Slash_Delayed Explosion_Main Body,蘇った剣聖（HU後）_脱力斬り_遅延爆発_本体,64,18,3,Light Shoot,yes,yes,flinch only,,player,,
-631,254000631,bullet,Revived Kensei (after HU) _Weakness Slash _Delayed Explosion_Search Bullet,蘇った剣聖（HU後）_脱力斬り_遅延爆発_検索用弾丸,0,0,0,Neutral,no,no,,,player,,
+631,254000631,bullet,Revived Kensei (after HU) _Weakness Slash _Delayed Explosion_Search Bullet,蘇った剣聖（HU後）_脱力斬り_遅延爆発_検索用弾丸,64,18,3,Light Shoot,yes,yes,flinch only,,player,,"damage from bullet 54000630, which it turns into or leaves"
 640,254000640,attack,Revived Kensei (after HU) _ New Rush 1,蘇った剣聖（HU後）_新ラッシュ1,80,18,2,Slash,yes,yes,flinch only,,player,,
 641,254000641,attack,Revived Kensei (after HU) _ New Rush 2,蘇った剣聖（HU後）_新ラッシュ2,80,18,2,Slash,yes,yes,flinch only,,player,,
 642,254000642,attack,Revived Kensei (after HU) _ New Rush 3 (Spear),蘇った剣聖（HU後）_新ラッシュ3（槍）,112,30,3,Slash,yes,yes,,,player,,
@@ -156,12 +156,12 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 812,254000812,bullet,Revived Kensei (after HU) _Pistol_Rapid fire_Left_Weak,蘇った剣聖（HU後）_短銃_連射_左_弱,16,6,8,Light Shoot,yes,yes,flinch only,,player,,
 813,254000813,bullet,Revived Kensei (after HU) _Pistol_Rapid fire_Right_Weak,蘇った剣聖（HU後）_短銃_連射_右_弱,16,6,8,Light Shoot,yes,yes,flinch only,,player,,
 820,254000820,bullet,EX Revived Kensei_Strong Iai_Horizontal_First Wave,EX蘇った剣聖_強い居合_横_第一波,26 + 103 magic,18,10,Slash,yes,yes,,,player,,
-821,254000821,bullet,EX Revived Kensei_Strong Iai_Horizontal_Second Wave,EX蘇った剣聖_強い居合_横_第二波,0,0,0,Neutral,no,no,,,player,,
+821,254000821,bullet,EX Revived Kensei_Strong Iai_Horizontal_Second Wave,EX蘇った剣聖_強い居合_横_第二波,26 + 103 magic,18,10,Slash,yes,yes,,,player,,"damage from bullet 54000822, which it turns into or leaves"
 828,254000828,bullet,EX Revived Kensei_Strong Iai_Horizontal_Inside SFX,EX蘇った剣聖_強い居合_横_内側SFX,0,0,0,Neutral,no,no,,,player,,
 829,254000829,bullet,EX Revived Kensei_Strong Iai_Horizontal_Outside SFX,EX蘇った剣聖_強い居合_横_外側SFX,0,0,0,Neutral,no,no,,,player,,
 830,254000830,bullet,EX Revived Kensei_Strong Iai_Vertical,EX蘇った剣聖_強い居合_縦,13 + 52 magic,18,3,Light Shoot,yes,yes,flinch only,,player,,
-831,254000831,bullet,EX Revived Kensei_Strong Iai_Vertical_Follow-up,EX蘇った剣聖_強い居合_縦_後追い,0,0,0,Neutral,no,no,,,player,,
-835,254000835,bullet,EX Revived Kensei_Strong Iai_Vertical_Crawling ver,EX蘇った剣聖_強い居合_縦_這ver,0,0,0,Neutral,no,no,,,player,,
+831,254000831,bullet,EX Revived Kensei_Strong Iai_Vertical_Follow-up,EX蘇った剣聖_強い居合_縦_後追い,13 + 52 magic,18,3,Light Shoot,yes,yes,flinch only,,player,,"damage from bullet 54000834, which it turns into or leaves"
+835,254000835,bullet,EX Revived Kensei_Strong Iai_Vertical_Crawling ver,EX蘇った剣聖_強い居合_縦_這ver,13 + 52 magic,18,3,Light Shoot,yes,yes,flinch only,,player,,"damage from bullet 54000838, which it turns into or leaves"
 900,254000900,attack,Revived Kensei_Play / Guard,蘇った剣聖_弾き/ガード,0,0,0,Slash,yes,yes,,,player,,
 940,254000940,attack,Revived Kensei_Discontinued Dummy_In front of HU,蘇った剣聖_見切られダミー_HU前,0,0,0,Thrust,no,no,,,player,,
 941,254000941,attack,Revived Kensei_Discontinued Dummy_After HU,蘇った剣聖_見切られダミー_HU後,0,0,0,Thrust,no,no,,,player,,

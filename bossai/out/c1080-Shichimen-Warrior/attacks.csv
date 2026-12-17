@@ -6,20 +6,20 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 510,210800510,bullet,Seven-sided warrior_Guided bullet_Small,七面武者_誘導弾_溜め小,0 + 48 magic,0,1,Neutral,yes,yes,,,player,,
 511,210800511,bullet,Seven-sided warrior_Guided bullets_Accumulating,七面武者_誘導弾_溜め中,0 + 48 magic,0,1,Neutral,yes,yes,,,player,,
 512,210800512,bullet,Seven-sided warrior_Guided bullets_Reservoir size,七面武者_誘導弾_溜め大,0 + 48 magic,0,1,Neutral,yes,yes,,,player,,
-520,210800520,bullet,Seven-sided warrior_Giant bullet_Pump small,七面武者_巨大弾_溜め小,0,0,0,Neutral,no,no,,,player,,
-530,210800530,bullet,Seven-sided warrior_Giant bullet_Reservoir size,七面武者_巨大弾_溜め大,0,0,0,Neutral,no,no,,,player,,
+520,210800520,bullet,Seven-sided warrior_Giant bullet_Pump small,七面武者_巨大弾_溜め小,0 + 96 magic,0,4,Neutral,yes,yes,,,player,,"damage from bullet 10800521, which it turns into or leaves"
+530,210800530,bullet,Seven-sided warrior_Giant bullet_Reservoir size,七面武者_巨大弾_溜め大,0 + 96 magic,0,4,Neutral,yes,yes,,,player,,"damage from bullet 10800531, which it turns into or leaves"
 601,210800601,bullet,Seven-sided warrior_Guided bullet_Normal motion 1,七面武者_誘導弾_通常モーション1,0 + 48 magic,0,1,Neutral,yes,yes,,,player,,
 602,210800602,bullet,Seven-sided warrior_Guided bullet_Normal motion 2,七面武者_誘導弾_通常モーション2,0 + 48 magic,0,1,Neutral,yes,yes,,,player,,
 603,210800603,bullet,Seven-sided warrior_Guided bullet_Normal motion 3,七面武者_誘導弾_通常モーション3,0 + 48 magic,0,1,Neutral,yes,yes,,,player,,
 604,210800604,bullet,Seven-sided warrior_Guided bullet_Normal motion 4,七面武者_誘導弾_通常モーション4,0 + 48 magic,0,1,Neutral,yes,yes,,,player,,
 605,210800605,bullet,Seven-sided warrior_Guided bullet_Normal motion 5,七面武者_誘導弾_通常モーション5,0 + 48 magic,0,1,Neutral,yes,yes,,,player,,
-610,210800610,bullet,Seven-faced warrior_Rapid fire_Mass summoning grudges,七面武者_連射弾_怨霊大量召喚,0,0,0,Neutral,no,no,,,player,,
-620,210800620,bullet,Seven-faced warrior_Guided bullet_Mass summoning grudges,七面武者_誘導弾_怨霊大量召喚,0,0,0,Neutral,no,no,,,player,,
-630,210800630,bullet,Seven-faced warrior_Large bullet_Grief mass summon 1,七面武者_大型弾_怨霊大量召喚1,0,0,0,Neutral,no,no,,,player,,
-631,210800631,bullet,Seven-faced warrior_Large bullet_Grief mass summon 2,七面武者_大型弾_怨霊大量召喚2,0,0,0,Neutral,no,no,,,player,,
-632,210800632,bullet,Seven-faced warrior_Large bullet_Grief mass summon 3,七面武者_大型弾_怨霊大量召喚3,0,0,0,Neutral,no,no,,,player,,
-640,210800640,bullet,Seven-sided warrior_Guided bullet (event) _Generated from map,七面武者_誘導弾(イベント)_マップから生成,0,0,0,Neutral,no,no,,,player,,
-650,210800650,bullet,Seven-faced warrior_Special waiting grudge,七面武者_特殊待機怨霊,0,0,0,Neutral,no,no,,,player,,
+610,210800610,bullet,Seven-faced warrior_Rapid fire_Mass summoning grudges,七面武者_連射弾_怨霊大量召喚,0 + 16 magic,0,8,Neutral,yes,yes,,,player,,"damage from bullet 10800611, which it turns into or leaves"
+620,210800620,bullet,Seven-faced warrior_Guided bullet_Mass summoning grudges,七面武者_誘導弾_怨霊大量召喚,0 + 48 magic,0,1,Neutral,yes,yes,,,player,,"damage from bullet 10800621, which it turns into or leaves"
+630,210800630,bullet,Seven-faced warrior_Large bullet_Grief mass summon 1,七面武者_大型弾_怨霊大量召喚1,0 + 96 magic,0,4,Neutral,yes,yes,,,player,,"damage from bullet 10800636, which it turns into or leaves"
+631,210800631,bullet,Seven-faced warrior_Large bullet_Grief mass summon 2,七面武者_大型弾_怨霊大量召喚2,0 + 96 magic,0,4,Neutral,yes,yes,,,player,,"damage from bullet 10800637, which it turns into or leaves"
+632,210800632,bullet,Seven-faced warrior_Large bullet_Grief mass summon 3,七面武者_大型弾_怨霊大量召喚3,0 + 96 magic,0,4,Neutral,yes,yes,,,player,,"damage from bullet 10800638, which it turns into or leaves"
+640,210800640,bullet,Seven-sided warrior_Guided bullet (event) _Generated from map,七面武者_誘導弾(イベント)_マップから生成,0 + 48 magic,0,1,Neutral,yes,yes,,,player,,"damage from bullet 10800641, which it turns into or leaves"
+650,210800650,bullet,Seven-faced warrior_Special waiting grudge,七面武者_特殊待機怨霊,0 + 48 magic,0,1,Neutral,yes,yes,,,player,,"damage from bullet 10800651, which it turns into or leaves"
 660,210800660,bullet,Seven-faced warrior_Torrent,七面武者_奔流,0 + 128 magic,0,4,Neutral,yes,yes,,,player,,
 700,210800700,bullet,Seven-sided warrior_When mass summoned_Self-centered horror bullet,七面武者_大量召喚時_自己中心恐怖弾丸,0,0,0,Neutral,no,no,,,player,,
 800,210800800,bullet,Seven-faced warrior_At the time of death_Removal of grudge bullets,七面武者_死亡時_怨霊弾削除,0,0,0,Neutral,no,no,,,nobody,,

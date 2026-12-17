@@ -14,7 +14,7 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 112,270200112,attack,Busshi (demon) _close attack 2_continuous headbutt_second stage,仏師（鬼）_至近攻撃2_連続頭突き_二段目,96,18,4,Slash,yes,yes,flinch only,,player,,
 120,270200120,attack,Busshi (demon) _long jump right hand slam,仏師（鬼）_幅跳び右手叩きつけ,160,36,6,Slash,yes,yes,flinch only,,player,,
 121,270200121,attack,Busshi (demon) _Vertical jump attack_Flame vertical sweep,仏師（鬼）_縦跳躍攻撃_炎縦なぎ払い,56 + 56 fire,30,4,Slash,yes,yes,flinch only,,player,9116,
-122,270200122,bullet,Busshi (demon) _FW,仏師（鬼）_FW,0,0,0,Neutral,no,no,,,player,,
+122,270200122,bullet,Busshi (demon) _FW,仏師（鬼）_FW,0 + 160 fire,42,4,Neutral,no,no,,,player,9116,"damage from bullet 70200125, which it turns into or leaves"
 126,270200126,bullet,Busshi (demon) _long jump right hand slamming_shock wave,仏師（鬼）_幅跳び右手叩きつけ_衝撃波,160,36,4,Neutral,yes,yes,flinch only,,player,,
 130,270200130,attack,Busshi (demon) _Basic combo 2_1_Flame arm shaving,仏師（鬼）_基礎コンボ2_1_炎腕なぎ払い,72 + 72 fire,24,2,Slash,yes,yes,flinch only,,player,9116,
 131,270200131,attack,Busshi (Oni) _Basic Combo 2_1_Right Arm Swipe,仏師（鬼）_基礎コンボ2_1_右腕なぎ払い,96,18,2,Slash,yes,yes,flinch only,,player,,
@@ -48,19 +48,19 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 210,270200210,attack,Busshi (demon) _flame arm slamming forward,仏師（鬼）_炎腕前方叩きつけ,80 + 80 fire,36,10,Slash,yes,yes,flinch only,,player,9116,
 220,270200220,attack,Busshi (demon) _Flame smashing_Flame arm,仏師（鬼）_炎の乱打_炎腕,40 + 40 fire,18,2,Slash,yes,yes,flinch only,,player,9116,
 221,270200221,attack,Busshi (demon) _Flame smashing_Both steps,仏師（鬼）_炎の乱打_両足踏み,80,18,3,Slash,yes,yes,flinch only,,player,,
-222,270200222,bullet,Busshi (demon) _Flame smashing_Summon demon Buddha,仏師（鬼）_炎の乱打_鬼仏召喚,0,0,0,Neutral,no,no,,,player,,
+222,270200222,bullet,Busshi (demon) _Flame smashing_Summon demon Buddha,仏師（鬼）_炎の乱打_鬼仏召喚,0 + 192 fire,36,4,Neutral,yes,yes,flinch only,,player,9116,"damage from bullet 70200225, which it turns into or leaves"
 230,270200230,attack,Busshi (demon) _self-centered explosion,仏師（鬼）_自己中心爆発,0 + 208 fire,54,10,Neutral,yes,yes,,,player,9116,
-231,270200231,bullet,Busshi (demon) _landing shock wave,仏師（鬼）_着地衝撃波,0,0,0,Neutral,no,no,,,player,,
+231,270200231,bullet,Busshi (demon) _landing shock wave,仏師（鬼）_着地衝撃波,0 + 128 fire,24,11,Neutral,yes,yes,,,player,,"damage from bullet 70200232, which it turns into or leaves"
 233,270200233,bullet,Busshi (demon) _Wide range shock wave_First stage_DL3,仏師（鬼）_広範囲衝撃波_一段目_DL3,1,0,3,Neutral,yes,yes,,,player,,
 234,270200234,bullet,Busshi (demon) _Wide range shock wave_Second stage_DL10,仏師（鬼）_広範囲衝撃波_二段目_DL10,1,0,11,Neutral,yes,yes,,,player,,
 240,270200240,attack,Busshi (demon) _Damage Slamming the flame arm connected from dying,仏師（鬼）_ダメージ瀕死から繋がる炎腕叩きつけ,64 + 64 fire,18,6,Slash,yes,yes,flinch only,,player,9116,
 260,270200260,attack,Busshi (demon) _foot attack_left foot trampling,仏師（鬼）_足元攻撃_左足踏みつけ,112,18,4,Slash,yes,yes,flinch only,,player,,
 261,270200261,attack,Busshi (demon) _Foot attack_Flame arm sweeping,仏師（鬼）_足元攻撃_炎腕なぎ払い,24 + 24 fire,24,1,Slash,yes,yes,flinch only,,player,9116,
 262,270200262,attack,Busshi (demon) _foot attack_right foot trampling,仏師（鬼）_足元攻撃_右足踏みつけ,112,18,4,Slash,yes,yes,flinch only,,player,,
-270,270200270,bullet,Busshi (demon) _breath,仏師（鬼）_ブレス,0,0,0,Neutral,no,no,,,player,,
+270,270200270,bullet,Busshi (demon) _breath,仏師（鬼）_ブレス,0 + 160 fire,42,4,Neutral,yes,yes,,,player,9116,"damage from bullet 70200272, which it turns into or leaves"
 300,270200300,bullet,Busshi (demon) _Great skill_Extending flame,仏師（鬼）_大技_延びる炎,0 + 160 fire,42,4,Neutral,no,no,,,player,9116,
-310,270200310,bullet,Busshi (demon) _range explosion,仏師（鬼）_範囲爆発,0,0,0,Neutral,no,no,,,player,,
-320,270200320,bullet,Busshi (demon) _FB_ 1st stage,仏師（鬼）_FB_一段目,0,0,0,Neutral,no,no,,,player,,
+310,270200310,bullet,Busshi (demon) _range explosion,仏師（鬼）_範囲爆発,0 + 160 fire,42,10,Neutral,yes,yes,,,player,9116,"damage from bullet 70200316, which it turns into or leaves"
+320,270200320,bullet,Busshi (demon) _FB_ 1st stage,仏師（鬼）_FB_一段目,0 + 160 fire,42,10,Neutral,yes,yes,,,player,9116,"damage from bullet 70200323, which it turns into or leaves"
 321,270200321,bullet,Busshi (demon) _FB_second stage,仏師（鬼）_FB_二段目,0 + 160 fire,42,10,Neutral,yes,yes,,,player,9116,
 350,270200350,bullet,Busshi (demon) _damage floor _flame_dmp50_01,仏師（鬼）_ダメージ床用_炎_dmp50_01,0,0,0,Neutral,no,no,,,player,,
 351,270200351,bullet,Busshi (demon) _damage floor _flame_dmp50_02,仏師（鬼）_ダメージ床用_炎_dmp50_02,0,0,0,Neutral,no,no,,,player,,
@@ -88,11 +88,11 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 400,270200400,attack,Busshi (demon) _demon Buddha_small attack,仏師（鬼）_鬼仏_小攻撃,0 + 80 fire,12,3,Neutral,yes,yes,flinch only,,player,9116,
 401,270200401,attack,Busshi (demon) _demon Buddha_medium attack,仏師（鬼）_鬼仏_中攻撃,0 + 112 fire,18,3,Neutral,yes,yes,flinch only,,player,9116,
 402,270200402,attack,Busshi (demon) _demon Buddha_great attack,仏師（鬼）_鬼仏_大攻撃,0 + 192 fire,36,4,Neutral,yes,yes,flinch only,,player,9116,
-440,270200440,bullet,Busshi (demon) _demon Buddha_flame wall,仏師（鬼）_鬼仏_炎壁,0,0,0,Neutral,no,no,,,player,,
+440,270200440,bullet,Busshi (demon) _demon Buddha_flame wall,仏師（鬼）_鬼仏_炎壁,0 + 16 fire,6,3,Neutral,no,no,,,player,9116,"damage from bullet 70200441, which it turns into or leaves"
 450,270200450,bullet,Busshi (demon) _Self-centered explosion HU2_Main body,仏師（鬼）_自己中心爆発HU2_本体,0 + 208 fire,54,11,Neutral,yes,yes,,,player,9116,
 451,270200451,bullet,Busshi (demon) _Wide range shock wave HU2_First stage_DL3,仏師（鬼）_広範囲衝撃波HU2_一段目_DL3,1,0,3,Neutral,yes,yes,,,player,,
 452,270200452,bullet,Busshi (demon) _Wide range shock wave HU2_Second stage_DL10,仏師（鬼）_広範囲衝撃波HU2_二段目_DL10,1,0,11,Neutral,yes,yes,,,player,,
-460,270200460,bullet,Busshi (demon) _demon Buddha_summon_funnel,仏師（鬼）_鬼仏_召喚_ファンネル,0,0,0,Neutral,no,no,,,player,,
+460,270200460,bullet,Busshi (demon) _demon Buddha_summon_funnel,仏師（鬼）_鬼仏_召喚_ファンネル,0 + 192 fire,36,4,Neutral,yes,yes,flinch only,,player,9116,"damage from bullet 70200463, which it turns into or leaves"
 520,270200520,attack,Busshi (demon) _Triple thrust from right-handed _First stage,仏師（鬼）_右弾かれからの三連突っ張り_初段,96,18,10,Slash,yes,yes,flinch only,,player,,
 521,270200521,attack,Busshi (demon) _Triple strut from right-handed _Second stage,仏師（鬼）_右弾かれからの三連突っ張り_二段目,64 + 64 fire,18,10,Slash,yes,yes,flinch only,,player,9116,
 522,270200522,attack,Busshi (demon) _Triple strut from right-handed _Third stage,仏師（鬼）_右弾かれからの三連突っ張り_三段目,112,18,10,Slash,yes,yes,flinch only,,player,,

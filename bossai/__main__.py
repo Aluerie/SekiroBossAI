@@ -112,8 +112,35 @@ def ai_constants():
     return {m[1]: int(m[2]) for m in re.finditer(r"^([A-Za-z_]\w*) = (-?\d+)\s*$", text, re.MULTILINE)}
 
 
+def hurts(a):
+    """Whether an attack row deals damage to the player."""
+    return bool(a and a["opposeTarget"] and (a["atkPhys"] or any(a[k] for k in ELEMENTS)))
+
+
+def bullet_attack(bullet):
+    """(attack row, the bullet it belongs to) for a bullet. A bullet is often only a shell that deals nothing: the
+    damage sits in a bullet it turns into when it lands (HitBulletID) or leaves behind as it flies
+    (intervalCreateBulletId), as with the Sword Saint's power waves. Then that one's attack, the first found."""
+    bullets, atk = param("Bullet"), param("AtkParam_Npc")
+    own = atk.get(bullets[bullet]["atkId_Bullet"]) if bullet in bullets else None
+    if hurts(own):
+        return own, bullet
+    seen, todo = set(), [bullet]
+    while todo:
+        i = todo.pop(0)
+        if i in seen or i not in bullets:
+            continue
+        seen.add(i)
+        a = atk.get(bullets[i]["atkId_Bullet"])
+        if hurts(a):
+            return a, i
+        todo += [bullets[i]["HitBulletID"], bullets[i]["intervalCreateBulletId"]]
+    return own, bullet
+
+
 def behaviors(npcs):
-    """Return [(judge id, behavior row, attack row or None, names)] for the character's BehaviorParam rows."""
+    """Return [(judge id, behavior row, attack row or None, names)] for the character's BehaviorParam rows. A
+    bullet's attack row is the one that damages you: see bullet_attack."""
     variations = {param("NpcParam")[i]["behaviorVariationId"] for i in npcs}
     beh, atk, bullets = param("BehaviorParam"), param("AtkParam_Npc"), param("Bullet")
     rows = []
@@ -127,7 +154,7 @@ def behaviors(npcs):
             if b["refType"] == 0:
                 a = atk.get(b["refId"])
             elif b["refType"] == 1 and b["refId"] in bullets:
-                a = atk.get(bullets[b["refId"]]["atkId_Bullet"])
+                a = bullet_attack(b["refId"])[0]
             rows.append((rid % 1000, rid, b, a, split_name(names("BehaviorParam", "Japanese").get(rid, ""))))
     return rows
 
@@ -176,6 +203,8 @@ def write_attacks(rows, out):
                 continue
             targets = "player" if a["opposeTarget"] else ("allies/objects only" if a["friendlyTarget"] else "nobody")
             warn = "perilous warning" if "危険" in jp else ""
+            if kind == "bullet" and (via := bullet_attack(b["refId"])[1]) != b["refId"]:
+                warn = "; ".join(filter(None, [warn, f"damage from bullet {via}, which it turns into or leaves"]))
             w.writerow(
                 [
                     judge,

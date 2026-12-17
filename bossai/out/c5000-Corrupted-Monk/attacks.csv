@@ -41,7 +41,7 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 270,250000270,attack,Burning Monk_Naginata_Normal stance_Anti-aircraft rising dragon Slashing up,破戒僧_薙刀_通常構え_対空昇竜斬り上げ,112,24,9,Slash,yes,yes,flinch only,,player,,
 280,250000280,attack,Burning Monk_Naginata_Normal Position_Reverse Jump Naginata,破戒僧_薙刀_通常構え_後退ジャンプ薙ぎ,96,18,4,Slash,yes,yes,recoil left,,player,,
 290,250000290,attack,Burning Monk_Naginata_Normal Position_Retreat Jump Slash from Naginata,破戒僧_薙刀_通常構え_後退ジャンプ薙ぎからの斬り上げ,96,18,3,Slash,yes,yes,recoil left,,player,,
-300,250000300,bullet,Burning Monk_Naginata_Normal Position_Pinpoint Magic,破戒僧_薙刀_通常構え_ピンポイント呪術,0,0,0,Neutral,no,no,,,player,,
+300,250000300,bullet,Burning Monk_Naginata_Normal Position_Pinpoint Magic,破戒僧_薙刀_通常構え_ピンポイント呪術,96,0,4,Slash,yes,yes,,,player,,"damage from bullet 50000302, which it turns into or leaves"
 310,250000310,bullet,Burning Monk_Naginata_Normal Position_Wide Range Magic,破戒僧_薙刀_通常構え_広範囲呪術,96,0,10,Slash,yes,yes,,,player,,
 311,250000311,bullet,Burning Monk_Naginata_Normal Position_Wide Range Magic,破戒僧_薙刀_通常構え_広範囲呪術,96,0,10,Slash,yes,yes,,,player,,
 312,250000312,bullet,Burning Monk_Naginata_Normal Position_Wide Range Magic,破戒僧_薙刀_通常構え_広範囲呪術,,,,,,,,,,,missing AtkParam row: never hits

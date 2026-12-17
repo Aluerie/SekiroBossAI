@@ -38,13 +38,13 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 240,250900240,attack,Butterfly_Steel wire Zigzag front jumping needle throwing_Third stage,お蝶_鋼線ジグザグ前跳躍針投げ_三段目,96,24,2,Light Shoot,yes,yes,flinch only,,player,,
 241,250900241,attack,Butterfly_Steel wire Zigzag front jump needle throw_4th stage,お蝶_鋼線ジグザグ前跳躍針投げ_四段目,112,30,2,Light Shoot,yes,yes,recoil left,,player,,
 300,250900300,bullet,Butterfly_Steel wire → Diffusion needle throw,お蝶_鋼線→拡散針投げ,26,6,1,Light Shoot,yes,yes,,,player,,
-310,250900310,bullet,Butterfly_Butterfly_HU Time difference bullet_Parent_Life is short,お蝶_お蝶_HU後時間差弾丸_親_寿命短い,0,0,0,Neutral,no,no,,,player,,
-320,250900320,bullet,Butterfly_Butterfly_HU Time difference bullet_Parent_Life is normal,お蝶_お蝶_HU後時間差弾丸_親_寿命普通,0,0,0,Neutral,no,no,,,player,,
-330,250900330,bullet,Butterfly_Butterfly_HU Time difference bullet_Parent_Long life,お蝶_お蝶_HU後時間差弾丸_親_寿命長い,0,0,0,Neutral,no,no,,,player,,
-420,250900420,bullet,Butterfly_Butterfly_HU Time difference bullet_Parent_Needle kick for continuous attack_Second stage,お蝶_お蝶_HU後時間差弾丸_親_針蹴り連撃用_二段目,0,0,0,Neutral,no,no,,,player,,
-430,250900430,bullet,Butterfly_Butterfly_HU Time difference bullet_Parent_Needle kick for continuous attack_First stage,お蝶_お蝶_HU後時間差弾丸_親_針蹴り連撃用_一段目,0,0,0,Neutral,no,no,,,player,,
-520,250900520,bullet,Butterfly_Butterfly_HU Time difference bullet_Parent_Diffusion needle throwing_Second stage,お蝶_お蝶_HU後時間差弾丸_親_拡散針投げ用_二段目,0,0,0,Neutral,no,no,,,player,,
-530,250900530,bullet,Butterfly_Butterfly_HU Post-time difference bullet_Parent_Diffusion needle throwing_First stage,お蝶_お蝶_HU後時間差弾丸_親_拡散針投げ用_一段目,0,0,0,Neutral,no,no,,,player,,
+310,250900310,bullet,Butterfly_Butterfly_HU Time difference bullet_Parent_Life is short,お蝶_お蝶_HU後時間差弾丸_親_寿命短い,0 + 16 magic,6,8,Neutral,yes,yes,,,player,,"damage from bullet 50900311, which it turns into or leaves"
+320,250900320,bullet,Butterfly_Butterfly_HU Time difference bullet_Parent_Life is normal,お蝶_お蝶_HU後時間差弾丸_親_寿命普通,0 + 16 magic,6,8,Neutral,yes,yes,,,player,,"damage from bullet 50900321, which it turns into or leaves"
+330,250900330,bullet,Butterfly_Butterfly_HU Time difference bullet_Parent_Long life,お蝶_お蝶_HU後時間差弾丸_親_寿命長い,0 + 16 magic,6,8,Neutral,yes,yes,,,player,,"damage from bullet 50900331, which it turns into or leaves"
+420,250900420,bullet,Butterfly_Butterfly_HU Time difference bullet_Parent_Needle kick for continuous attack_Second stage,お蝶_お蝶_HU後時間差弾丸_親_針蹴り連撃用_二段目,0 + 16 magic,6,8,Neutral,yes,yes,,,player,,"damage from bullet 50900421, which it turns into or leaves"
+430,250900430,bullet,Butterfly_Butterfly_HU Time difference bullet_Parent_Needle kick for continuous attack_First stage,お蝶_お蝶_HU後時間差弾丸_親_針蹴り連撃用_一段目,0 + 16 magic,6,8,Neutral,yes,yes,,,player,,"damage from bullet 50900421, which it turns into or leaves"
+520,250900520,bullet,Butterfly_Butterfly_HU Time difference bullet_Parent_Diffusion needle throwing_Second stage,お蝶_お蝶_HU後時間差弾丸_親_拡散針投げ用_二段目,0 + 16 magic,6,8,Neutral,yes,yes,,,player,,"damage from bullet 50900521, which it turns into or leaves"
+530,250900530,bullet,Butterfly_Butterfly_HU Post-time difference bullet_Parent_Diffusion needle throwing_First stage,お蝶_お蝶_HU後時間差弾丸_親_拡散針投げ用_一段目,0 + 16 magic,6,8,Neutral,yes,yes,,,player,,"damage from bullet 50900521, which it turns into or leaves"
 600,250900600,attack,Butterfly_Kicked through the lower tier_First tier,お蝶_蹴り弾かれからの下段斬り抜け_初段,192,18,2,Slash,no,no,flinch only,,player,,
 601,250900601,attack,Butterfly_Kicking through the lower tier from being hit_Second tier,お蝶_蹴り弾かれからの下段斬り抜け_二段目,96,18,2,Slash,no,no,flinch only,,player,,
 610,250900610,attack,Butterfly_Right-back kick from being hit_First stage,お蝶_右強弾かれからの後ろ回し蹴り_初段,64,24,2,Slash,yes,yes,flinch only,,player,,

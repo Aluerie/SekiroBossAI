@@ -10,6 +10,7 @@
  "a3008": "Slashing from the tensioner (張り手からの斬り上げ)",
  "a3009": "Shikona Stepping_Kicking up (四股踏み_蹴り上げ) · Shikona trampling_Treading (四股踏み_踏みつけ)",
  "a3010": "Rush Headbutt (突進頭突き) · Swing down from a headbutt (頭突きからの振り下ろし)",
+ "a3012": "Flame Fog (炎霧)",
  "a3013": "One-handed lower sword from poison fog (毒霧からの片手下段薙ぎ払い)",
  "a3015": "Shikona trampling throw_Start (四股踏みつけ投げ_始動)",
  "a3016": "Put down (溜め振り下ろし)",
@@ -17,9 +18,11 @@
  "a3019": "Chase from swinging down (溜め振り下ろしからの追撃振り下ろし)",
  "a3020": "Pursuit Strut (追撃突っ張り)",
  "a3021": "Reverse sideways from one-handed sideways (片手横薙ぎからの逆横薙ぎ)",
+ "a3022": "Flame Fog (炎霧)",
  "a3061": "Right-handed slashing (右弾かれからの逆袈裟斬り)",
  "a3062": "One-handed sideways (片手横薙ぎ)",
  "a3067": "Pursuit Strut (追撃突っ張り)",
  "a3068": "Left-handed sword (左弾かれからの袈裟斬り)",
- "a3090": "Slashing from the tensioner (張り手からの斬り上げ)"
+ "a3090": "Slashing from the tensioner (張り手からの斬り上げ)",
+ "a3091": "Flame Fog (炎霧)"
 }

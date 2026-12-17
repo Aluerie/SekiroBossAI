@@ -56,6 +56,6 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 192,211903192,bullet,c1190: Valley enemy_shoot down_close,c1190：谷敵_撃ち下ろし_至近,,,,,,,,,,,missing AtkParam row: never hits
 193,211903193,bullet,c1190: Valley enemy_cannon_medium range shooting,c1190：谷敵_大砲_中距離射撃,,,,,,,,,,,missing AtkParam row: never hits
 194,211903194,bullet,c1190: Valley enemy_Cannon_Short range shooting,c1190：谷敵_大砲_近距離射撃,,,,,,,,,,,missing AtkParam row: never hits
-300,211903300,bullet,c1190: Valley enemy_cannon_shooting,c1190：谷敵_大砲_射撃,0,0,0,Neutral,yes,yes,,,player,,
+300,211903300,bullet,c1190: Valley enemy_cannon_shooting,c1190：谷敵_大砲_射撃,160,72,4,Neutral,no,no,,,player,,"damage from bullet 11903310, which it turns into or leaves"
 900,211903900,attack,c1190: Valley enemy_play / guard,c1190：谷敵_弾き/ガード,0,0,0,Slash,yes,yes,,,player,,
 980,211903980,bullet,c1190: Valley enemy_dummy bullet_dangerous attack sign,c1190：谷敵_ダミー弾丸_危険な攻撃予兆,0,0,0,Neutral,no,no,,,player,,perilous warning

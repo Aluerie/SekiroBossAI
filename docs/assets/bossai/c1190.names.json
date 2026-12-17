@@ -41,6 +41,15 @@
  "a200_3008": "Shotgun_side attack (散弾_横撃)",
  "a200_3010": "Kicking from playing (弾きからの蹴りとばし)",
  "a200_3011": "Hitting from playing (弾きからの殴り)",
+ "a300_3000": "Cannon_shooting (大砲_射撃)",
+ "a300_3001": "Cannon_shooting (大砲_射撃)",
+ "a300_3004": "Cannon_shooting (大砲_射撃)",
+ "a300_3005": "Cannon_shooting (大砲_射撃)",
+ "a300_3006": "Cannon_shooting (大砲_射撃)",
+ "a300_3007": "Cannon_shooting (大砲_射撃)",
+ "a300_3008": "Cannon_shooting (大砲_射撃)",
+ "a300_3009": "Cannon_shooting (大砲_射撃)",
  "a300_3010": "Cannon_Striking 1 (大砲_殴り１)",
- "a300_3011": "Cannon_beat 2 (大砲_殴り２)"
+ "a300_3011": "Cannon_beat 2 (大砲_殴り２)",
+ "a300_3013": "Cannon_shooting (大砲_射撃)"
 }

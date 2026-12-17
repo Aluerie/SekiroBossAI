@@ -38,14 +38,14 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 555,252000555,bullet,Mermaid Dragon_Lightning strike (PC direct hit_Attack),人魚竜_落雷(PC直撃_攻撃),0,0,8,Neutral,yes,yes,,,player,,
 610,252000610,bullet,Mermaid Dragon_Lightning strike during a big jump,人魚竜_大ジャンプ時落雷,0,0,0,Neutral,no,no,,,player,,
 611,252000611,bullet,Mermaid Dragon_Lightning strike during a big jump_Attack,人魚竜_大ジャンプ時落雷_攻撃,0,0,8,Neutral,yes,yes,,,player,,
-620,252000620,bullet,Mermaid Dragon_Distance Attack_Sword Flash Wave_Vertical,人魚竜_遠距離攻撃_剣閃光波_縦,0,0,0,Neutral,no,no,,,player,,
-630,252000630,bullet,Mermaid Dragon_Distance Attack_Sword Flash Wave_Horizontal,人魚竜_遠距離攻撃_剣閃光波_横,0,0,0,Neutral,no,no,,,player,,
+620,252000620,bullet,Mermaid Dragon_Distance Attack_Sword Flash Wave_Vertical,人魚竜_遠距離攻撃_剣閃光波_縦,80,18,4,Light Shoot,yes,yes,,,player,,"damage from bullet 52000629, which it turns into or leaves"
+630,252000630,bullet,Mermaid Dragon_Distance Attack_Sword Flash Wave_Horizontal,人魚竜_遠距離攻撃_剣閃光波_横,80,18,4,Light Shoot,no,no,,,player,,"damage from bullet 52000639, which it turns into or leaves"
 640,252000640,bullet,Mermaid Dragon_Full Range Attack,人魚竜_全範囲攻撃,144,42,4,Neutral,no,no,,,player,,
 650,252000650,bullet,Mermaid Dragon_Lower Range Attack,人魚竜_下段範囲攻撃,32,12,8,Neutral,no,no,,,player,,
 660,252000660,bullet,Mermaid Dragon_Storm Jump_Lightning Omen,人魚竜_ストームジャンプ_雷予兆,0,0,0,Neutral,no,no,,,player,,
 665,252000665,bullet,Mermaid Dragon_Storm Jump_Updraft,人魚竜_ストームジャンプ_上昇気流,0,0,0,Neutral,no,no,,,player,,
-670,252000670,bullet,Mermaid Dragon_Distance Attack_Sword Flash Wave_Kasaya,人魚竜_遠距離攻撃_剣閃光波_袈裟,0,0,0,Neutral,no,no,,,player,,
-680,252000680,bullet,Mermaid Dragon_Distance Attack_Sword Flash Wave_Reverse Kasaya,人魚竜_遠距離攻撃_剣閃光波_逆袈裟,0,0,0,Neutral,no,no,,,player,,
+670,252000670,bullet,Mermaid Dragon_Distance Attack_Sword Flash Wave_Kasaya,人魚竜_遠距離攻撃_剣閃光波_袈裟,80,18,4,Light Shoot,yes,yes,,,player,,"damage from bullet 52000679, which it turns into or leaves"
+680,252000680,bullet,Mermaid Dragon_Distance Attack_Sword Flash Wave_Reverse Kasaya,人魚竜_遠距離攻撃_剣閃光波_逆袈裟,80,18,4,Light Shoot,yes,yes,,,player,,"damage from bullet 52000689, which it turns into or leaves"
 700,252000700,bullet,Mermaid Dragon_Slamming effect bullet,人魚竜_叩きつけエフェクト弾,0,0,0,Neutral,no,no,,,nobody,,
 750,252000750,attack,Mermaid Dragon_Slamming_Shockwave Test 1_Attack,人魚竜_叩きつけ_衝撃波テスト1_攻撃,96,24,4,Neutral,no,no,,,player,3520060,
 760,252000760,bullet,Mermaid Dragon_Slamming_Shockwave Test 2_Bullet,人魚竜_叩きつけ_衝撃波テスト2_弾丸,,,,,,,,,,,missing AtkParam row: never hits

@@ -10,15 +10,15 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 140,250600140,attack,Ninja Army Chief_Tetsuyama Yasushi,忍軍の長_鉄山靠,1,0,1,Light Hit,yes,yes,flinch only,,player,,
 141,250600141,attack,Ninja Army Chief_Blow-off slash from Yasushi Tetsuyama,忍軍の長_鉄山靠からの吹き飛ばし斬り,112,30,2,Slash,yes,yes,flinch only,,player,,
 150,250600150,bullet,Ninja Army Chief_Shuriken,忍軍の長_手裏剣,32,12,1,Light Shoot,yes,yes,,,player,,
-160,250600160,bullet,Ninja Army Chief_Firecracker A,忍軍の長_爆竹A,0,0,0,Neutral,no,no,,,nobody,,
-161,250600161,bullet,Ninja Army Chief_Firecracker B,忍軍の長_爆竹B,0,0,0,Neutral,no,no,,,nobody,,
-162,250600162,bullet,Ninja Army Chief_Firecracker C,忍軍の長_爆竹C,0,0,0,Neutral,no,no,,,nobody,,
-163,250600163,bullet,Ninja Army Chief_Firecracker D,忍軍の長_爆竹D,0,0,0,Neutral,no,no,,,nobody,,
+160,250600160,bullet,Ninja Army Chief_Firecracker A,忍軍の長_爆竹A,24 + 24 fire,12,3,Neutral,no,no,,,player,,"damage from bullet 50600168, which it turns into or leaves"
+161,250600161,bullet,Ninja Army Chief_Firecracker B,忍軍の長_爆竹B,24 + 24 fire,12,3,Neutral,no,no,,,player,,"damage from bullet 50600168, which it turns into or leaves"
+162,250600162,bullet,Ninja Army Chief_Firecracker C,忍軍の長_爆竹C,24 + 24 fire,12,3,Neutral,no,no,,,player,,"damage from bullet 50600168, which it turns into or leaves"
+163,250600163,bullet,Ninja Army Chief_Firecracker D,忍軍の長_爆竹D,24 + 24 fire,12,3,Neutral,no,no,,,player,,"damage from bullet 50600168, which it turns into or leaves"
 170,250600170,attack,Ninja Army Chief_Rush Slash,忍軍の長_突進斬り,112,30,2,Slash,yes,yes,flinch only,,player,,
 171,250600171,attack,Ninja Army Chief_Rush Slash_Derivative_First Stage,忍軍の長_突進斬り_派生_初段,48,12,1,Slash,yes,yes,,,player,,
 172,250600172,attack,Ninja Army Chief_Rush Slash_Derived_Second Stage,忍軍の長_突進斬り_派生_二段目,64,18,1,Slash,yes,yes,flinch only,,player,,
 180,250600180,attack,Ninja Army Chief_Rush Slash_Left Curve,忍軍の長_突進斬り_左カーブ,112,36,2,Slash,yes,yes,flinch only,,player,,
-190,250600190,bullet,Ninja Army Chief_Firecracker A,忍軍の長_爆竹A,0,0,0,Neutral,no,no,,,nobody,,
+190,250600190,bullet,Ninja Army Chief_Firecracker A,忍軍の長_爆竹A,24 + 24 fire,12,3,Neutral,no,no,,,player,,"damage from bullet 50600200, which it turns into or leaves"
 191,250600191,bullet,Ninja Army Chief_Firecracker B,忍軍の長_爆竹B,,,,,,,,,,,missing AtkParam row: never hits
 192,250600192,bullet,Ninja Army Chief_Firecracker C,忍軍の長_爆竹C,,,,,,,,,,,missing AtkParam row: never hits
 193,250600193,bullet,Ninja Army Chief_Firecracker D,忍軍の長_爆竹D,,,,,,,,,,,missing AtkParam row: never hits
@@ -91,15 +91,15 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 140,250601140,attack,Ninja Army Chief_Tetsuyama Yasushi,忍軍の長_鉄山靠,1,0,1,Light Hit,yes,yes,flinch only,,player,,
 141,250601141,attack,Ninja Army Chief_Blow-off slash from Yasushi Tetsuyama,忍軍の長_鉄山靠からの吹き飛ばし斬り,112,30,2,Slash,yes,yes,flinch only,,player,,
 150,250601150,bullet,Ninja Army Chief_Shuriken,忍軍の長_手裏剣,32,12,1,Light Shoot,yes,yes,,,player,,
-160,250601160,bullet,Ninja Army Chief_Firecracker A,忍軍の長_爆竹A,0,0,0,Neutral,no,no,,,nobody,,
-161,250601161,bullet,Ninja Army Chief_Firecracker B,忍軍の長_爆竹B,0,0,0,Neutral,no,no,,,nobody,,
-162,250601162,bullet,Ninja Army Chief_Firecracker C,忍軍の長_爆竹C,0,0,0,Neutral,no,no,,,nobody,,
-163,250601163,bullet,Ninja Army Chief_Firecracker D,忍軍の長_爆竹D,0,0,0,Neutral,no,no,,,nobody,,
+160,250601160,bullet,Ninja Army Chief_Firecracker A,忍軍の長_爆竹A,24 + 24 fire,12,3,Neutral,no,no,,,player,,"damage from bullet 50600168, which it turns into or leaves"
+161,250601161,bullet,Ninja Army Chief_Firecracker B,忍軍の長_爆竹B,24 + 24 fire,12,3,Neutral,no,no,,,player,,"damage from bullet 50600168, which it turns into or leaves"
+162,250601162,bullet,Ninja Army Chief_Firecracker C,忍軍の長_爆竹C,24 + 24 fire,12,3,Neutral,no,no,,,player,,"damage from bullet 50600168, which it turns into or leaves"
+163,250601163,bullet,Ninja Army Chief_Firecracker D,忍軍の長_爆竹D,24 + 24 fire,12,3,Neutral,no,no,,,player,,"damage from bullet 50600168, which it turns into or leaves"
 170,250601170,attack,Ninja Army Chief_Rush Slash,忍軍の長_突進斬り,112,30,2,Slash,yes,yes,flinch only,,player,,
 171,250601171,attack,Ninja Army Chief_Rush Slash_Derivative_First Stage,忍軍の長_突進斬り_派生_初段,48,12,1,Slash,yes,yes,,,player,,
 172,250601172,attack,Ninja Army Chief_Rush Slash_Derived_Second Stage,忍軍の長_突進斬り_派生_二段目,64,18,1,Slash,yes,yes,flinch only,,player,,
 180,250601180,attack,Ninja Army Chief_Rush Slash_Left Curve,忍軍の長_突進斬り_左カーブ,112,30,2,Slash,yes,yes,flinch only,,player,,
-190,250601190,bullet,Ninja Army Chief_Firecracker A,忍軍の長_爆竹A,0,0,0,Neutral,no,no,,,nobody,,
+190,250601190,bullet,Ninja Army Chief_Firecracker A,忍軍の長_爆竹A,24 + 24 fire,12,3,Neutral,no,no,,,player,,"damage from bullet 50600200, which it turns into or leaves"
 191,250601191,bullet,Ninja Army Chief_Firecracker B,忍軍の長_爆竹B,,,,,,,,,,,missing AtkParam row: never hits
 192,250601192,bullet,Ninja Army Chief_Firecracker C,忍軍の長_爆竹C,,,,,,,,,,,missing AtkParam row: never hits
 193,250601193,bullet,Ninja Army Chief_Firecracker D,忍軍の長_爆竹D,,,,,,,,,,,missing AtkParam row: never hits

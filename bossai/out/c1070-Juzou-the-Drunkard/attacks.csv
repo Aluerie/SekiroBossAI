@@ -51,7 +51,7 @@ judge,behavior,kind,name_en,name_jp,damage,posture,stagger,type,blockable,deflec
 369,210700369,bullet,Shura Samurai_Poisonous fog_Dizziness dummy,修羅侍_毒霧_目眩ましダミー,0,0,0,Neutral,yes,yes,,,player,,
 370,210700370,attack,Shura Samurai_Shikona trampling throw_Start,修羅侍_四股踏みつけ投げ_始動,32,12,2,Light Hit,no,no,flinch only,grab start,player,,
 371,210700371,attack,Shura Samurai_Shikona trampling throw,修羅侍_四股踏みつけ投げ,192,18,0,Light Hit,yes,yes,,grab hit,player,,
-380,210700380,bullet,Shura Samurai_Flame Fog,修羅侍_炎霧,0,0,0,Neutral,no,no,,,nobody,,
+380,210700380,bullet,Shura Samurai_Flame Fog,修羅侍_炎霧,0 + 16 fire,0,8,Neutral,no,no,,,player,,"damage from bullet 10700383, which it turns into or leaves"
 386,210700386,bullet,Shura Samurai_Flame Fog_Dizziness Dummy,修羅侍_炎霧_目眩ましダミー,0,0,0,Neutral,yes,yes,,,player,,
 800,210700800,attack,Shura Samurai_Armor Guard,修羅侍_鎧ガード,0,0,0,Slash,yes,yes,,,player,,
 900,210700900,attack,Shura Samurai_Play / Guard,修羅侍_弾き/ガード,0,0,0,Slash,yes,yes,,,player,,
