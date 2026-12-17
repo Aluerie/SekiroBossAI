@@ -111,11 +111,11 @@ DEFENCES = {230640: "Apparition Defence", 230641: "Apparition Defence", 230642: 
 PARTS = {
     "c5080": {
         1: "the horse's head and neck",
-        2: "Gyoubu himself",
-        3: "the horse's chest and front legs, Gyoubu's legs",
+        2: "Gyoubu's head, chest and upper arms",
+        3: "the horse's chest and front legs, Gyoubu's forearms and legs",
         4: "the horse's back and hind legs",
     },
-    "c1370": {1: "head, neck and chest", 2: "middle of the body and lower front legs", 3: "hindquarters"},
+    "c1370": {1: "head and neck", 2: "body and legs"},
     "c5100": {1: "head"},
 }
 PARTS["c1380"] = PARTS["c1370"]
@@ -232,6 +232,8 @@ def stats(chr_num):
             "defence": defence,
             "airborne": airborne,
             "parts": body_parts(f"c{chr_num:04d}", r),
+            # A picture of the part groups, from a model viewer: docs/assets/bossai/parts/cXXXX.webp, put there by hand.
+            "partsImage": f"parts/c{chr_num:04d}.webp" if (CHARTS / "parts" / f"c{chr_num:04d}.webp").is_file() else None,
             "steps": steps,
         }
         # Two rows the same in all that is shown (Lady Butterfly's 50900000 and 50900001) are one fight here.

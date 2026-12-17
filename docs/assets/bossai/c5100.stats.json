@@ -68,6 +68,7 @@
      "posture": 2.0
     }
    ],
+   "partsImage": null,
    "steps": [
     {
      "label": "Morning",
@@ -774,6 +775,7 @@
      "posture": 2.0
     }
    ],
+   "partsImage": null,
    "steps": [
     {
      "label": "Morning",

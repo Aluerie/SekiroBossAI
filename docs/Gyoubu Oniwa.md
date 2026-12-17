@@ -16,10 +16,6 @@ New to these charts? [[How to Read|📖 How to read them]].
 
 The charts below at a glance, each small enough for one screen: every roll's moves, with their share of it. Click a move for its card.
 
-**Experiment: his whole AI as one graph.** Every check and every move once; dashed arrows lead from a move to an interrupt it can trigger (blue) or to Kengeki when you deflect it (gold). Hover a node to light up its arrows.
-
-<div class="bossai-graph" data-boss="c5080"></div>
-
 **Picking a normal action**
 
 <div class="bossai" data-boss="c5080" data-chart="choice" data-tldr></div>

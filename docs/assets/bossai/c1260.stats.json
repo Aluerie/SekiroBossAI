@@ -59,6 +59,7 @@
    "defence": null,
    "airborne": true,
    "parts": [],
+   "partsImage": null,
    "steps": [
     {
      "label": "Morning",
@@ -756,6 +757,7 @@
    "defence": null,
    "airborne": true,
    "parts": [],
+   "partsImage": null,
    "steps": [
     {
      "label": "Morning",
@@ -1453,6 +1455,7 @@
    "defence": null,
    "airborne": true,
    "parts": [],
+   "partsImage": null,
    "steps": [
     {
      "label": "Morning",
@@ -2150,6 +2153,7 @@
    "defence": null,
    "airborne": true,
    "parts": [],
+   "partsImage": null,
    "steps": [
     {
      "label": "Morning",

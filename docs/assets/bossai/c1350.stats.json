@@ -62,6 +62,7 @@
    },
    "airborne": false,
    "parts": [],
+   "partsImage": null,
    "steps": [
     {
      "label": "Morning",
@@ -762,6 +763,7 @@
    },
    "airborne": false,
    "parts": [],
+   "partsImage": null,
    "steps": [
     {
      "label": "Normal",
@@ -1081,6 +1083,7 @@
    },
    "airborne": false,
    "parts": [],
+   "partsImage": null,
    "steps": [
     {
      "label": "Normal",

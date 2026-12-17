@@ -3,9 +3,11 @@
 NpcParam's damageRate_DamageGroupN / staminaDamageRate_DamageGroupN multiply what a hit on a body in group N does
 (Gyoubu: hits on him rather than his horse do x3 posture damage). The layout follows Smithbox's HKXPWV definition
 (Assets/MODEL/HKXPWV): a 0x20-byte header with three counts at 6, then BoneMapEntries (4 bytes each),
-AnimBoneEntries (8 bytes) and RagdollBoneEntries (16 bytes: RagdollParamID s16, DamageAnimID u16,
-NPCPartGroupIndex u8, ...). The ragdoll entries have no names; they follow the order of the "Ragdoll_..." body names
-in the chrbnd's cXXXX.hkx, which for every model checked gives whole limbs one group.
+AnimBoneEntries (8 bytes) and RagdollBoneEntries (16 bytes: RagdollParamID s16, DamageAnimID u16, then two u8s).
+The part group is the second u8, not the first that Smithbox names NPCPartGroupIndex: a model viewer's damage groups
+for Gyoubu match it (his forearms and hands are in group 3 with his legs, not group 2 with his head and chest).
+The ragdoll entries have no names; they follow the order of the "Ragdoll_..." body names in the chrbnd's cXXXX.hkx,
+which for every model checked gives whole limbs one group.
 """
 
 import re
@@ -23,7 +25,7 @@ def part_groups(chr_name):
         return []
     bone_maps, anim_bones, ragdoll_bones = struct.unpack_from("<HHH", pwv, 6)
     start = 0x20 + bone_maps * 4 + anim_bones * 8
-    groups = [pwv[start + 16 * i + 4] for i in range(ragdoll_bones)]
+    groups = [pwv[start + 16 * i + 5] for i in range(ragdoll_bones)]
     names = [s.decode() for s in re.findall(rb"Ragdoll_[ -~]+?(?=[^ -~])", hkx) if b"Constraint" not in s]
     if len(names) < ragdoll_bones:
         return []

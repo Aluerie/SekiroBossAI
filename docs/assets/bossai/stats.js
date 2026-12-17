@@ -53,14 +53,15 @@
   }
 
   // Parts of the model hits on which do more or less (Gyoubu himself, not his horse); parts alike are merged.
-  function parts(list) {
+  function parts(list, image) {
     const fmt = (d, p) => d === p ? `×${d}` : [[d, "damage"], [p, "posture"]].filter(([x]) => x !== 1).map(([x, w]) => `×${x} ${w}`).join(", ");
     const merged = {};
     const big = r => Math.max(r.damage, r.posture);
     for (const r of [...list].sort((a, b) => big(b) - big(a))) (merged[fmt(r.damage, r.posture)] ||= []).push(r);
     const out = Object.entries(merged).map(([x, rs]) =>
       rs.map(r => `<span title="${esc(r.bodies.join(", "))}">${esc(r.part)}</span>`).join(", ") + " " + x);
-    return out.length ? `<div class="bs-res"><b>Hits on</b> ${out.join(" · ")}</div>` : "";
+    const pic = image ? `<img class="bs-parts" src="${esc(BASE + image)}" alt="His part groups in a model viewer" loading="lazy">` : "";
+    return out.length ? `<div class="bs-res"><b>Hits on</b> ${out.join(" · ")}${pic}</div>` : "";
   }
 
   // Starting SpEffects that change how he takes every hit: Apparition Defence, or always counting as airborne.
@@ -81,7 +82,7 @@
     return `<div class="bs-fight"><div class="bs-head"><b>${esc(label)}</b>`
       + (f.area ? `<span title="The area scaling its NpcParam row uses: not always where he stands">scales as ${esc(f.area)}</span>` : "")
       + `</div><div class="bs-ctl">${steps}<label class="bs-charm"><input type="checkbox"> Charmless</label></div>`
-      + `<div class="bs-tw bs-main"></div><details class="bs-more"><summary>More</summary>${special(f)}${resist(f.resist)}${parts(f.parts)}<div class="bs-tw bs-sub"></div>`
+      + `<div class="bs-tw bs-main"></div><details class="bs-more"><summary>More</summary>${special(f)}${resist(f.resist)}${parts(f.parts, f.partsImage)}<div class="bs-tw bs-sub"></div>`
       + `<p>${notes.join(" ")}</p></details></div>`;
   }
 

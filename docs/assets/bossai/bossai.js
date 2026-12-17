@@ -160,7 +160,7 @@
     return data.tags && data.tags[x] ? TAG[x].replace(/>[^<]*</, `>${esc(data.tags[x])}<`) : TAG[x];
   };
 
-  function card(data, item, max, uses) {
+  function card(data, item, max) {
     const o = Object.assign({}, data.acts[item.a], item);
     const t = o.t || [];
     const cls = ["ba-card", t.includes("peril") ? "ba-peril" : "", o.mv ? "ba-mv" : "", t.includes("k") ? "ba-kk" : ""].join(" ");
@@ -168,8 +168,6 @@
     // "only if" is a condition for the move to be in the roll; "also" is any other remark (another weight, say).
     const extra = (item.only ? `<span class="ba-only" title="Only in this roll if ${esc(item.only)}">${icon("only")}${esc(item.only)}</span>` : "")
       + (item.also ? `<span>${esc(item.also)}</span>` : "");
-    const n = uses && uses[item.a];
-    const repeat = n > 1 ? `<span class="ba-rep" title="This move is in ${n} places in this chart: hover the card (or tap this) to light them all up">×${n}</span>` : "";
     let meta = "";
     if (item.w) {
       meta = `<div class="ba-meta"><span class="ba-w"><i style="width:${Math.max(4, item.w / max * 100)}%"></i></span>`
@@ -180,7 +178,7 @@
     } else if (extra) {
       meta = `<div class="ba-meta">${extra}</div>`;
     }
-    return `<div class="${cls}" data-a="${esc(item.a)}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x, o)).join("")}${repeat}</div>`
+    return `<div class="${cls}" data-a="${esc(item.a)}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x, o)).join("")}</div>`
       + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m, combosOf(data, item.a))}</span>${o.cd ? cooldown(o.cd) : ""}${clipButton(data, item.a)}</div>`
       + hitStrips(data, item.a, o.m)
       + `<p class="ba-d">${animIds(data, o.d)}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
@@ -196,10 +194,12 @@
     const share = item.p ? `<b>${item.p}%</b>` : item.w && total > item.w ? `<b>${Math.round(item.w / total * 100) || "<1"}%${item.only ? "*" : ""}</b>` : "";
     const kind = t.includes("peril") ? `perilous ${o.pk || ""}`.trim() : "";
     const title = [item.a, kind, item.only ? `only if ${item.only}` : "", item.also || ""].filter(Boolean).join(" · ");
-    return `<button type="button" class="${cls}" data-a="${esc(item.a)}" title="${esc(title)}">${esc(o.n)}${phase}${share}</button>`;
+    // The act id first (A37); an interrupt's is its animation, which the card shows instead.
+    const id = /^[SBL]?[AK]\d/.test(item.a) ? `<i>${esc(item.a)}</i>` : "";
+    return `<button type="button" class="${cls}" data-a="${esc(item.a)}" title="${esc(title)}">${id}${esc(o.n)}${phase}${share}</button>`;
   }
 
-  // How many times each card is drawn in a chart: {A30: 7, ...}.
+  // How many times each card is drawn in a chart, {A30: 7, ...}: at a glance counts the different moves.
   function uses(spec) {
     const count = {};
     const walk = x => {
@@ -211,7 +211,7 @@
     return count;
   }
 
-  function build(data, tldr, counts) {
+  function build(data, tldr) {
     let n = 0;
     const edges = [];
     const uid = () => "ba" + Math.random().toString(36).slice(2, 7) + n++;
@@ -225,7 +225,7 @@
         return {id, html: `<div class="ba-chips" id="${id}">${x.pick.map(i => chip(data, i, total)).join("")}</div>`};
       }
       const max = Math.max(0, ...x.pick.map(i => i.w || 0));
-      const cards = x.pick.map(i => card(data, i, max, counts)).join("");
+      const cards = x.pick.map(i => card(data, i, max)).join("");
       if (x.pick.length === 1) return {id, html: `<div id="${id}">${cards}</div>`};
       return {id, html: `<div class="ba-grp" id="${id}"><div class="ba-gh">One of these, ${x.pick.some(i => i.p) ? "by chance" : "by weight"}</div><div class="ba-cards">${cards}</div></div>`};
     }
@@ -312,12 +312,6 @@
     });
   }
 
-  // Light up (or not) every copy of a card in its chart.
-  function same(chart, cardEl, on) {
-    if (!cardEl || !cardEl.querySelector(".ba-rep")) return;
-    chart.querySelectorAll(`.ba-card[data-a="${CSS.escape(cardEl.dataset.a)}"]`).forEach(c => c.classList.toggle("ba-same", on));
-  }
-
   // A chip in the at-a-glance chart scrolls to its move's card in the full chart, and flashes it.
   function jump(chart, act) {
     const a = CSS.escape(act);
@@ -377,7 +371,7 @@
       const tldr = el.hasAttribute("data-tldr");
       if (tldr) el.classList.add("ba-tldr");
       const counts = uses(spec);
-      const b = build(data, tldr, counts);
+      const b = build(data, tldr);
       const html = spec.ladder ? b.ladder(spec.start, spec.ladder) : b.tree(spec).html;
       el._edges = b.edges;
       el._tldr = tldr;
@@ -396,14 +390,6 @@
         if (link && link.hash === location.hash) jumpToHash();  // no hashchange when the hash is already this card's
         const chipped = e.target.closest(".ba-chip");
         if (chipped) jump(el.dataset.chart, chipped.dataset.a);
-        const rep = e.target.closest(".ba-rep");
-        if (rep) same(el, rep.closest(".ba-card"), !rep.closest(".ba-card").classList.contains("ba-same"));
-      });
-      // Hovering a card that is drawn more than once lights up its other copies.
-      el.addEventListener("mouseover", e => same(el, e.target.closest(".ba-card"), true));
-      el.addEventListener("mouseout", e => {
-        const from = e.target.closest(".ba-card");
-        if (from && !from.contains(e.relatedTarget)) same(el, from, false);
       });
       new ResizeObserver(() => draw(el)).observe(el.firstElementChild);
       draw(el);

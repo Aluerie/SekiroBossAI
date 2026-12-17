@@ -504,9 +504,11 @@ a[href*="fandom.com"] {
 .bossai .ba-hm b { font: 800 0.5rem/1 var(--md-text-font-family); color: var(--ba-gold); }
 .bossai .ba-ic { width: 12px; height: 12px; fill: var(--md-default-fg-color); }
 .bossai .ba-ic-n { fill: var(--ba-red); }
+/* A model viewer's picture of a boss's part groups, under "Hits on" in the stats box. */
+.bs-parts { display: block; max-width: min(100%, 560px); margin-top: 6px; border-radius: 6px; }
 /* The weight and "only if" under a card: an icon before the number or the condition. */
 .bossai .ba-wn, .bossai .ba-only { display: inline-flex; align-items: center; gap: 3px; cursor: help; }
-.bossai .ba-meta .ba-ic { fill: var(--ba-soft); }
+.bossai .ba-meta .ba-ic { width: 16px; height: 16px; fill: var(--ba-soft); }
 /* A hit's start time, under its bar; the perilous warning's in red. */
 .bossai .ba-ht {
   position: absolute; top: calc(100% + 1px); transform: translateX(-1px);
@@ -537,12 +539,6 @@ a[href*="fandom.com"] {
 /* A chip's jump target flashes. */
 @keyframes ba-flash { from { box-shadow: 0 0 0 4px var(--md-accent-fg-color); } to { box-shadow: 0 0 0 4px transparent; } }
 .bossai .ba-card.ba-flash { animation: ba-flash 1.6s ease-out; }
-/* A move drawn in several places: its count by the name, and every copy outlined while one is hovered. */
-.bossai .ba-rep {
-  font-size: 0.6rem; font-weight: 700; color: var(--ba-soft); border: 1px solid var(--ba-cardS);
-  border-radius: 4px; padding: 0 4px; cursor: pointer;
-}
-.bossai .ba-card.ba-same { outline: 2px dashed var(--md-accent-fg-color); outline-offset: 2px; }
 .md-typeset .bossai .ba-count { margin: 0 0 0.4em; font-size: 0.65rem; color: var(--ba-soft); }
 /* At a glance (data-tldr): the same chart, packed to fit a screen, with chips for cards. */
 .bossai.ba-tldr { margin: 0.6em 0 1.4em; }
@@ -569,6 +565,8 @@ a[href*="fandom.com"] {
 .bossai .ba-chip.ba-kk { background: var(--ba-kb); border-color: var(--ba-kbS); }
 .bossai .ba-chip.ba-peril { border-color: var(--ba-red); border-width: 2px; }
 .bossai .ba-chip b { color: var(--ba-soft); font-weight: 800; }
+/* The act id before a chip's name, A37. */
+.bossai .ba-chip i { font-style: normal; font-weight: 800; color: var(--ba-soft); margin-right: 4px; }
 .bossai .ba-chip .ba-tag { padding: 0 4px; font-size: 0.55rem; }
 @container bossai (max-width: 860px) {
   .bossai.ba-tldr .ba-rung { margin-bottom: 30px; }
@@ -686,26 +684,3 @@ a[href*="fandom.com"] {
   .bossai .ba-card:has(> .ba-video) { grid-column: span 2; max-width: none; }
 }
 
-/* The boss AI as one graph (graph.js, an experiment): nodes placed by ELK, arrows drawn under them. */
-.bossai-graph { overflow-x: auto; margin: 0.6em 0 1.4em; }
-.bossai.ba-graph { position: relative; min-height: 60px; }
-.bossai.ba-graph:not(.ba-laid) { visibility: hidden; }
-.bossai.ba-graph .ba-gn { position: absolute; left: 0; top: 0; }
-.bossai.ba-graph .ba-gn .ba-dec { width: 120px; }
-.bossai .ba-gladder { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; }
-.bossai .ba-gladder .ba-start { width: 120px; margin-bottom: 6px; }
-.bossai .ba-gno { font-size: 0.5rem; color: var(--ba-soft); padding-left: 52px; }
-.bossai.ba-graph .ba-gn .ba-note { font-size: 0.6rem; white-space: nowrap; }
-.bossai.ba-graph .ba-gn .ba-chip { white-space: nowrap; }
-.bossai .ba-gedges { position: absolute; left: 0; top: 0; overflow: visible; }
-.bossai .ba-ge path { fill: none; stroke: var(--ba-soft); stroke-width: 1.2; opacity: 0.75; }
-.bossai .ba-ge text {
-  font: 600 9px var(--md-text-font-family); fill: var(--ba-soft);
-  paint-order: stroke; stroke: var(--md-default-bg-color); stroke-width: 3px;
-}
-.bossai .ba-ge-after path { stroke-dasharray: 4 3; stroke: var(--ba-blue); }
-.bossai .ba-ge-deflect path { stroke-dasharray: 2 3; stroke: var(--ba-gold); }
-.bossai #bagm path, .bossai .ba-gedges marker path { fill: var(--ba-soft); }
-.bossai.ba-graph.ba-focus .ba-ge { opacity: 0.12; }
-.bossai.ba-graph.ba-focus .ba-ge.ba-on { opacity: 1; }
-.bossai.ba-graph.ba-focus .ba-ge.ba-on path { stroke-width: 2; opacity: 1; }

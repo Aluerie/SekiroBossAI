@@ -9,7 +9,7 @@ Every boss page has the same parts: the charts at a glance, the boss's stats, th
 
 ## 🔎 At a glance
 
-The page's main charts, packed small enough for one screen. Each move is a chip with its share of its roll: `24%` means that move comes about one time in four when that roll happens. A `*` marks a move that is only sometimes in the roll (a distance check, a second bar), so its share is the share when it is in. Click a chip to jump to its card in the full chart. Above the chart, the number of different moves in it: the full chart draws some moves in several places.
+The page's main charts, packed small enough for one screen. Each move is a chip with its id (`A37`) and its share of its roll: `24%` means that move comes about one time in four when that roll happens. A `*` marks a move that is only sometimes in the roll (a distance check, a second bar), so its share is the share when it is in. Click a chip to jump to its card in the full chart. Above the chart, the number of different moves in it: the full chart draws some moves in several places.
 
 ## 🌳 The full charts
 
@@ -22,7 +22,7 @@ A page usually has three charts: **picking a normal action** (each time his last
 
 ## 🃏 The cards
 
-A made-up chart with every mark a card can have. Hover the marks, the animation ids and the `×2`.
+A made-up chart with every mark a card can have. Hover the marks and the animation ids.
 
 <div class="bossai" data-boss="example" data-chart="example"></div>
 
@@ -34,7 +34,6 @@ A made-up chart with every mark a card can have. Hover the marks, the animation 
 - **Hit strips** under the animations, one line per animation that hits, with a tick every second: each bar is a hitbox while it is out, with the time it comes out under it. A <span class="c-gold">gold</span> bar *recoils* when deflected, and the R or L above it is the side he recoils to; a white bar can be deflected, but he only flinches; a <span class="c-red">red</span> bar can't be deflected. Icons above a bar: a <span class="c-red">crossed-out shield</span> when it can't be blocked, a hand for a grab, an arrow for a projectile. A red diamond is the *perilous* warning, its time in red. Hover a mark for the details.
 - **▶ clip** plays a short recording of the move, where one has been cut.
 - **Links:** click a card's id to link to that card; the page then opens scrolled to it.
-- **×2** by the name: the move is drawn in that many places in the chart, because the script rolls it from several checks. Hover the card (or tap the ×2) to outline every copy.
 
 ## 📊 Stats
 

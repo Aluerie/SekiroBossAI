@@ -60,6 +60,6 @@ The underwater Headless don't have it.
 
 ## 🦴 Body parts
 
-A model's body is split into **part groups**, and NpcParam can multiply what a hit on each group does. Few bosses use it, but where they do it's large: hits on Gyoubu himself do ×3 posture damage and hits on his horse ×0.7; the Guardian Ape's head takes ×2 posture damage; the Bulls take ×1.2 on the head, neck and chest and ×0.4 on the middle of the body. The stats box lists these under **More** as "Hits on"; hover a part for its bones.
+A model's body is split into **part groups**, and NpcParam can multiply what a hit on each group does. Few bosses use it, but where they do it's large: hits on Gyoubu's head, chest and upper arms do ×3 posture damage, his hips ×1, and his forearms, legs and his horse ×0.7; the Guardian Ape's head takes ×2 posture damage; the Bulls take ×1.2 on the head and neck and ×0.4 everywhere else. The stats box lists these under **More** as "Hits on"; hover a part for its bones.
 
-The groups are in the model's `cXXXX.hkxpwv` file, one per ragdoll body (Smithbox documents its layout).
+The groups are in the model's `cXXXX.hkxpwv` file, one per ragdoll body (Smithbox documents its layout, but the group is the byte after the one it names `NPCPartGroupIndex`: a model viewer's damage groups match that one).

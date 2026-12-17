@@ -59,7 +59,7 @@
      "posture": 0.7
     },
     {
-     "part": "Gyoubu himself",
+     "part": "Gyoubu's head, chest and upper arms",
      "bodies": [
       "Spine",
       "Spine1",
@@ -69,19 +69,14 @@
       "R_Clavicle",
       "L_UpperArm",
       "Head",
-      "R_UpperArm",
-      "L_Forearm",
-      "R_Forearm",
-      "L_Hand",
-      "R_Hand"
+      "R_UpperArm"
      ],
      "damage": 1.0,
      "posture": 3.0
     },
     {
-     "part": "the horse's chest and front legs, Gyoubu's legs",
+     "part": "the horse's chest and front legs, Gyoubu's forearms and legs",
      "bodies": [
-      "c5081_Spine",
       "c5081_Spine1",
       "c5081_Spine2",
       "c5081_L_Clavicle",
@@ -99,7 +94,11 @@
       "c5081_L_Hand",
       "c5081_R_Hand",
       "c5081_L Finger0",
-      "c5081_R Finger0"
+      "c5081_R Finger0",
+      "L_Forearm",
+      "R_Forearm",
+      "L_Hand",
+      "R_Hand"
      ],
      "damage": 1.0,
      "posture": 0.7
@@ -110,6 +109,7 @@
       "c5081_Pelvis",
       "c5081_L_Thigh",
       "c5081_R_Thigh",
+      "c5081_Spine",
       "c5081_Tail",
       "c5081_L_Calf",
       "c5081_R_Calf",
@@ -123,6 +123,7 @@
      "posture": 0.7
     }
    ],
+   "partsImage": "parts/c5080.webp",
    "steps": [
     {
      "label": "Morning",

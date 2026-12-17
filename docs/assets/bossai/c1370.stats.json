@@ -66,27 +66,37 @@
    "airborne": false,
    "parts": [
     {
-     "part": "head, neck and chest",
+     "part": "head and neck",
      "bodies": [
-      "Spine2",
-      "L_Clavicle",
       "Neck",
-      "L_UpperArm",
       "Neck1",
-      "R_UpperArm",
       "Neck2",
-      "Head",
-      "torch"
+      "Head"
      ],
      "damage": 1.2,
      "posture": 1.2
     },
     {
-     "part": "middle of the body and lower front legs",
+     "part": "body and legs",
      "bodies": [
+      "Pelvis",
+      "L_Thigh",
+      "R_Thigh",
       "Spine",
+      "Tail",
+      "L_Calf",
+      "R_Calf",
       "Spine1",
+      "Tail1",
+      "L_Foot",
+      "R_Foot",
+      "Spine2",
+      "L_Toe0",
+      "R_Toe0",
+      "L_Clavicle",
       "R_Clavicle",
+      "L_UpperArm",
+      "R_UpperArm",
       "L_Forearm",
       "R_Forearm",
       "L_Hand",
@@ -98,6 +108,7 @@
      "posture": 0.4
     }
    ],
+   "partsImage": null,
    "steps": [
     {
      "label": "Morning",
