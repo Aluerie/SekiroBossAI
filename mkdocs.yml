@@ -24,6 +24,7 @@ extra_css:
 
 extra_javascript:
   - assets/bossai/bossai.js
+  - assets/bossai/graph.js  # experiment: a boss's AI as one graph
   - assets/bossai/stats.js
   - assets/page-toc.js
 
