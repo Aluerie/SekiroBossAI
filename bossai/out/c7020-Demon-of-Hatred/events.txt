@@ -308,10 +308,10 @@ Runs of shared common_func templates come after the map's own events.
 == m11_00_00_00 event 11105912
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9313
     1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8302
-    2  IF Number of Character Health Bars  Result Condition Group: -1; Target Entity ID: 1100900 (him); Comparison Type: 0; Target Number of Health Bars: 2; Number of Target Characters: 1
+    2  IF Number of Character Health Bars  Result Condition Group: -1; Target Entity ID: 1100900 (him); Comparison Type: 0; Target Number of Health Bars: 2; Comparison Type 2: 0; Number of Target Characters: 1
     3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
     4  Set Event Flag  Event Flag ID: 11105902; Flag State: 1
-    5  IF Number of Character Health Bars  Result Condition Group: -2; Target Entity ID: 1100900 (him); Comparison Type: 0; Target Number of Health Bars: 1; Number of Target Characters: 1
+    5  IF Number of Character Health Bars  Result Condition Group: -2; Target Entity ID: 1100900 (him); Comparison Type: 0; Target Number of Health Bars: 1; Comparison Type 2: 0; Number of Target Characters: 1
     6  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
     7  Set SpEffect  Entity ID: 1100900 (him); SpEffect ID: 3702005 【NTC】仏師鬼　忍殺二回目以降判定用
     8  Clear SpEffect  Entity ID: 1100900 (him); SpEffect ID: 277020 【NTC】HP・体幹総量変化_仏師鬼_HU1
@@ -329,7 +329,7 @@ Runs of shared common_func templates come after the map's own events.
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9313
     1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8302
     2  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1100900 (him); SpEffect ID: 3702050 【NTC】仏師鬼　HU後状態; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
-    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1100900 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1100900 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     4  IF Character Has Event Message (New)  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     5  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     6  EzState Instruction Request  Entity ID: 1100900 (him); Command: 20200; Slot: 1
@@ -762,10 +762,10 @@ Runs of shared common_func templates come after the map's own events.
 == m11_00_70_10 event 11105912
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9313
     1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8302
-    2  IF Number of Character Health Bars  Result Condition Group: -1; Target Entity ID: 1100900 (him); Comparison Type: 0; Target Number of Health Bars: 2; Number of Target Characters: 1
+    2  IF Number of Character Health Bars  Result Condition Group: -1; Target Entity ID: 1100900 (him); Comparison Type: 0; Target Number of Health Bars: 2; Comparison Type 2: 0; Number of Target Characters: 1
     3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
     4  Set Event Flag  Event Flag ID: 11105902; Flag State: 1
-    5  IF Number of Character Health Bars  Result Condition Group: -2; Target Entity ID: 1100900 (him); Comparison Type: 0; Target Number of Health Bars: 1; Number of Target Characters: 1
+    5  IF Number of Character Health Bars  Result Condition Group: -2; Target Entity ID: 1100900 (him); Comparison Type: 0; Target Number of Health Bars: 1; Comparison Type 2: 0; Number of Target Characters: 1
     6  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
     7  Set SpEffect  Entity ID: 1100900 (him); SpEffect ID: 3702005 【NTC】仏師鬼　忍殺二回目以降判定用
     8  Clear SpEffect  Entity ID: 1100900 (him); SpEffect ID: 277020 【NTC】HP・体幹総量変化_仏師鬼_HU1
@@ -783,7 +783,7 @@ Runs of shared common_func templates come after the map's own events.
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9313
     1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8302
     2  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1100900 (him); SpEffect ID: 3702050 【NTC】仏師鬼　HU後状態; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
-    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1100900 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1100900 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     4  IF Character Has Event Message (New)  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     5  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     6  EzState Instruction Request  Entity ID: 1100900 (him); Command: 20200; Slot: 1

@@ -265,7 +265,7 @@ Runs of shared common_func templates come after the map's own events.
     1  GOTO IF Event Flag  Label: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8310
     2  GOTO IF Event Flag  Label: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11100310
     3  Request Object Restoration  Entity ID: 1101310
-    4  Force Animation Playback  Entity ID: 1100310 (him); Animation ID: 20006; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    4  Force Animation Playback  Entity ID: 1100310 (him); Animation ID: 20006; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     5  IF Character Backread Status  Result Condition Group: 1; Target Entity ID: 1100310 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
     6  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1100310 (him); SpEffect ID: 5450 エネミー特殊待機中：イベント処理用; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     7  IF Entity In/Outside Radius Of Entity  Result Condition Group: 1; Desired State: 1; Target Entity A ID: 10000; Target Entity B ID: 1100310 (him); Target Distance: 35; Minimum Number of Targets: 1
@@ -279,7 +279,7 @@ Runs of shared common_func templates come after the map's own events.
    15  WAIT Fixed Time (Seconds)  Time (Seconds): 6
    16  IF Character Has SpEffect  Result Condition Group: 2; Target Entity ID: 1100310 (him); SpEffect ID: 5450 エネミー特殊待機中：イベント処理用; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
    17  SKIP IF Condition Group State (Uncompiled)  Number Of Skipped Lines: 1; Desired Condition Group State: 1; Target Condition Group: 2
-   18  Force Animation Playback  Entity ID: 1100310 (him); Animation ID: 20004; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   18  Force Animation Playback  Entity ID: 1100310 (him); Animation ID: 20004; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    19  END Unconditionally  Execution End Type: 0
    20  Label 0  
    21  (De)activate Object  Target Object Entity ID: 1101310; State: 0
@@ -352,10 +352,10 @@ Runs of shared common_func templates come after the map's own events.
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11110620
     1  Set SpEffect  Entity ID: 1110610 (him); SpEffect ID: 220410 発見UI非表示（永続）
     2  Set SpEffect  Entity ID: 1110610 (him); SpEffect ID: 220600 汎用_視覚0聴覚0(永続)
-    3  Force Animation Playback  Entity ID: 1110610 (him); Animation ID: 20006; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    3  Force Animation Playback  Entity ID: 1110610 (him); Animation ID: 20006; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     4  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1112656; Number of Target Characters: 1
     5  IF Damage Type  Result Condition Group: -1; Target Entity ID: 1110610 (him); Attacker Entity ID: -1; Damage Type: 0
-    6  IF Character Posture Ratio  Result Condition Group: -1; Target Entity ID: 1110610 (him); Comparison Type: 0; Target Posture Ratio: 1; Number of Target Characters: 1
+    6  IF Character Posture Ratio  Result Condition Group: -1; Target Entity ID: 1110610 (him); Comparison Type: 3; Target Posture Ratio: 1; Comparison Type 2: 0; Number of Target Characters: 1
     7  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1110610 (him); SpEffect ID: 3500 陶片_自分にだけ聞こえるAI音弾丸発射; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     8  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1110610 (him); SpEffect ID: 3501 陶片_自分にだけ聞こえるAI音弾丸発射（ぶら下がり）; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     9  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1110610 (him); SpEffect ID: 3502 陶片_自分にだけ聞こえるAI音弾丸発射（覗き込み_左）; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
@@ -371,7 +371,7 @@ Runs of shared common_func templates come after the map's own events.
    19  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
    20  Clear SpEffect  Entity ID: 1110610 (him); SpEffect ID: 220410 発見UI非表示（永続）
    21  Clear SpEffect  Entity ID: 1110610 (him); SpEffect ID: 220600 汎用_視覚0聴覚0(永続)
-   22  Force Animation Playback  Entity ID: 1110610 (him); Animation ID: 20004; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   22  Force Animation Playback  Entity ID: 1110610 (him); Animation ID: 20004; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    23  IF Damage Type  Result Condition Group: 5; Target Entity ID: 1110610 (him); Attacker Entity ID: 1115260; Damage Type: 0
    24  SKIP IF Condition Group State (Uncompiled)  Number Of Skipped Lines: 1; Desired Condition Group State: 1; Target Condition Group: 5
    25  Force Character Target  Targeter Entity ID: 1110610 (him); Targeted Entity ID: 10000
@@ -447,7 +447,7 @@ Runs of shared common_func templates come after the map's own events.
    37  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -4
    38  GOTO IF Condition Group State (Compiled)  Label: 1; Desired Condition Group State: 1; Target Condition Group: 4
    39  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 5; Left-hand Side: -1; Right-hand Side: 0
-   40  Force Animation Playback  Entity ID: 1110374; Animation ID: -1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 1; Unknown: 1
+   40  Force Animation Playback  Entity ID: 1110374; Animation ID: -1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 1; Unknown: 0; Unknown 2: 1
    41  Label 1  
    42  Set Character AI State  Entity ID: 1110374; Disabled/Enabled: 1
 
@@ -662,8 +662,8 @@ Runs of shared common_func templates come after the map's own events.
    32  IF Event Flag  Result Condition Group: -15; Desired Flag State: 2; Target Event Flag Type: 0; Target Event Flag ID: 8310
    33  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 0
    34  IF Event Flag  Result Condition Group: -15; Desired Flag State: 2; Target Event Flag Type: 0; Target Event Flag ID: 0
-   35  IF Character HP Ratio New  Result Condition Group: 15; Character Entity ID: 1100310 (him); Comparison Type: 0; Target Amount: 0; Number of Target Characters: 1
-   36  IF Number of Character Health Bars (Other)  Result Condition Group: 15; Target Entity ID: 1100310 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+   35  IF Character HP Ratio New  Result Condition Group: 15; Character Entity ID: 1100310 (him); Comparison Type: 0; Target Amount: 0; Comparison Type 2: 0; Number of Target Characters: 1
+   36  IF Number of Character Health Bars (Other)  Result Condition Group: 15; Target Entity ID: 1100310 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
    37  IF Condition Group  Result Condition Group: -15; Desired Condition Group State: 1; Target Condition Group: 15
    38  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -15
    39  GOTO IF Condition Group State (Compiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: 15

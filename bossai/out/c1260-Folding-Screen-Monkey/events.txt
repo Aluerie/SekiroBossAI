@@ -283,7 +283,7 @@ Runs of shared common_func templates come after the map's own events.
     1  IF Event Flag  Result Condition Group: 2; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 9405
     2  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: 2
     3  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9405
-    4  IF Character HP Ratio  Result Condition Group: -1; Target Entity ID: 2000800; Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    4  IF Character HP Ratio  Result Condition Group: -1; Target Entity ID: 2000800; Comparison Type: 0; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     5  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 2000801 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
     6  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 2000802 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
     7  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 2000803 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
@@ -301,7 +301,7 @@ Runs of shared common_func templates come after the map's own events.
    19  Force Character Death  Entity ID: 2000813; Should Receive Souls: 0
    20  Force Character Death  Entity ID: 2000814; Should Receive Souls: 0
    21  WAIT Fixed Time (Seconds)  Time (Seconds): 2
-   22  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+   22  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 2; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
    23  Handle Boss Defeat  Entity ID: 2000800
    24  Award Achievement  Achievement ID: 25
    25  Set Event Flag  Event Flag ID: 6805; Flag State: 1
@@ -311,7 +311,7 @@ Runs of shared common_func templates come after the map's own events.
    29  Set Character Invincibility  Entity ID: 10000; Disabled/Enabled: 1
    30  WAIT Fixed Time (Seconds)  Time (Seconds): 6
    31  Label 0  
-   32  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+   32  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 2; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
    33  Set SpEffect  Entity ID: 10000; SpEffect ID: 4700 ワープ禁止
    34  Set SpEffect  Entity ID: 10000; SpEffect ID: 4701 アイテム使用リクエスト不可
    35  Set SpEffect  Entity ID: 10000; SpEffect ID: 4702 全操作禁止
@@ -370,7 +370,7 @@ Runs of shared common_func templates come after the map's own events.
     5  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2002559; Number of Target Characters: 1
     6  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2002563; Number of Target Characters: 1
     7  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2002564; Number of Target Characters: 1
-    8  IF Player Is Looking At Entity  Result Condition Group: -1; Looking: 1; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100
+    8  IF Player Is Looking At Entity  Result Condition Group: -1; Looking: 1; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100; Angle? 2: 100
     9  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
    10  Set SpEffect  Entity ID: 10000; SpEffect ID: 3126070 【ＮＴＣ】稚児猿_見え猿PCに接近しない
    11  IF In/Outside Area  Result Condition Group: 1; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 2002551; Number of Target Characters: 1
@@ -380,7 +380,7 @@ Runs of shared common_func templates come after the map's own events.
    15  IF In/Outside Area  Result Condition Group: 1; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 2002559; Number of Target Characters: 1
    16  IF In/Outside Area  Result Condition Group: 1; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 2002563; Number of Target Characters: 1
    17  IF In/Outside Area  Result Condition Group: 1; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 2002564; Number of Target Characters: 1
-   18  IF Player Is Looking At Entity  Result Condition Group: 1; Looking: 0; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100
+   18  IF Player Is Looking At Entity  Result Condition Group: 1; Looking: 0; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100; Angle? 2: 100
    19  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
    20  Clear SpEffect  Entity ID: 10000; SpEffect ID: 3126070 【ＮＴＣ】稚児猿_見え猿PCに接近しない
    21  END Unconditionally  Execution End Type: 1
@@ -427,7 +427,7 @@ Runs of shared common_func templates come after the map's own events.
 == m20_00_00_00 event 12005835
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9405
     1  Set Lock On Point  Entity ID: 2000804 (him); Lock On Dummypoly ID: 220; Desired State: 0
-    2  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2000804 (him); Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    2  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2000804 (him); Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     3  Clear SpEffect  Entity ID: 2000804 (him); SpEffect ID: 3126040 【NTC】稚児猿_見え猿姿隠し_フットSFX無
     4  Clear SpEffect  Entity ID: 2000804 (him); SpEffect ID: 3126041 【NTC】稚児猿_見え猿姿隠し_フットSFX有
     5  Set Lock On Point  Entity ID: 2000804 (him); Lock On Dummypoly ID: 220; Desired State: 1
@@ -488,11 +488,11 @@ Runs of shared common_func templates come after the map's own events.
     3  IF ObjAct Event Flag  Result Condition Group: 1; ObjAct Event Flag: 12000825
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     5  WAIT Fixed Time (Seconds)  Time (Seconds): 2.8
-    6  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 20011; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    6  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 20011; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     7  WAIT Fixed Time (Seconds)  Time (Seconds): 2.6
-    8  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 21000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    8  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 21000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     9  WAIT Fixed Time (Seconds)  Time (Seconds): 8
-   10  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 20012; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   10  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 20012; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    11  Label 0  
    12  WAIT Fixed Time (Seconds)  Time (Seconds): 2
    13  END Unconditionally  Execution End Type: 1
@@ -503,7 +503,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character AI State  Result Condition Group: 1; Target Entity ID: 2000802 (him); AI State: 0; Comparison Type: 0; Number of Target Characters: 1
     3  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 2000802 (him); Area Entity ID: 2002830; Number of Target Characters: 1
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
-    5  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 20013; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 20013; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  IF In/Outside Area  Result Condition Group: 1; Desired State: 0; Target Entity ID: 2000802 (him); Area Entity ID: 2002830; Number of Target Characters: 1
     7  END Unconditionally  Execution End Type: 1
 
@@ -530,7 +530,7 @@ Runs of shared common_func templates come after the map's own events.
     4  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 2000804 (him); SpEffect ID: 3126071 【ＮＴＣ】稚児猿_見え猿PCにワープしない; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
     5  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 10000; SpEffect ID: 9481 感電_耐性削り保留; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
     6  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
-    7  IF Character HP Ratio  Result Condition Group: 2; Target Entity ID: 2000804 (him); Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    7  IF Character HP Ratio  Result Condition Group: 2; Target Entity ID: 2000804 (him); Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     8  END IF Condition Group State (Uncompiled)  Execution End Type: 0; Desired Condition Group State: 1; Target Condition Group: 2
     9  Set Character Animation State  Entity ID: 2000804 (him); Disabled/Enabled: 0
    10  WAIT Fixed Time (Frames)  Time (Frames): 1
@@ -542,9 +542,9 @@ Runs of shared common_func templates come after the map's own events.
 
 == m20_00_00_00 event 12005874
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9405
-    1  IF Player Is Looking At Entity  Result Condition Group: 0; Looking: 1; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100
+    1  IF Player Is Looking At Entity  Result Condition Group: 0; Looking: 1; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100; Angle? 2: 100
     2  Set SpEffect  Entity ID: 10000; SpEffect ID: 3126070 【ＮＴＣ】稚児猿_見え猿PCに接近しない
-    3  IF Player Is Looking At Entity  Result Condition Group: 0; Looking: 0; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100
+    3  IF Player Is Looking At Entity  Result Condition Group: 0; Looking: 0; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100; Angle? 2: 100
     4  Clear SpEffect  Entity ID: 10000; SpEffect ID: 3126070 【ＮＴＣ】稚児猿_見え猿PCに接近しない
     5  END Unconditionally  Execution End Type: 1
 
@@ -588,8 +588,8 @@ Runs of shared common_func templates come after the map's own events.
    22  Reset Character Position  Character Entity ID: 2000812
    23  Reset Character Position  Character Entity ID: 2000813
    24  Reset Character Position  Character Entity ID: 2000814
-   25  Warp Player Within Area Setting Camera Orientation  Character Entity ID: 10000; Entity Type: 1; Point Entity ID: 2002200; Unknown: 1
-   26  Force Animation Playback  Entity ID: 10000; Animation ID: 250701; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   25  Warp Player Within Area Setting Camera Orientation  Character Entity ID: 10000; Entity Type: 1; Point Entity ID: 2002200; Unknown: -1; Unknown 2: 1
+   26  Force Animation Playback  Entity ID: 10000; Animation ID: 250701; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    27  WAIT Fixed Time (Seconds)  Time (Seconds): 1
    28  Set Menu Fade  Fade: 0; Fade Time (s): 0.5
    29  Clear SpEffect  Entity ID: 10000; SpEffect ID: 4702 全操作禁止
@@ -600,7 +600,7 @@ Runs of shared common_func templates come after the map's own events.
     1  IF Event Flag  Result Condition Group: 2; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 9405
     2  GOTO IF Condition Group State (Uncompiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: 2
     3  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9405
-    4  IF Character HP Ratio  Result Condition Group: -1; Target Entity ID: 2000800; Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    4  IF Character HP Ratio  Result Condition Group: -1; Target Entity ID: 2000800; Comparison Type: 0; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     5  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 2000801 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
     6  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 2000802 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
     7  IF Character Dead/Alive  Result Condition Group: 1; Target Entity ID: 2000803 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
@@ -618,7 +618,7 @@ Runs of shared common_func templates come after the map's own events.
    19  Force Character Death  Entity ID: 2000813; Should Receive Souls: 0
    20  Force Character Death  Entity ID: 2000814; Should Receive Souls: 0
    21  WAIT Fixed Time (Seconds)  Time (Seconds): 2
-   22  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+   22  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 2; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
    23  Display Banner  Banner Type: 1
    24  Set Event Flag  Event Flag ID: 6805; Flag State: 1
    25  Set Event Flag  Event Flag ID: 9333; Flag State: 1
@@ -667,7 +667,7 @@ Runs of shared common_func templates come after the map's own events.
     5  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2002559; Number of Target Characters: 1
     6  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2002563; Number of Target Characters: 1
     7  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2002564; Number of Target Characters: 1
-    8  IF Player Is Looking At Entity  Result Condition Group: -1; Looking: 1; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100
+    8  IF Player Is Looking At Entity  Result Condition Group: -1; Looking: 1; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100; Angle? 2: 100
     9  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
    10  Set SpEffect  Entity ID: 10000; SpEffect ID: 3126070 【ＮＴＣ】稚児猿_見え猿PCに接近しない
    11  IF In/Outside Area  Result Condition Group: 1; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 2002551; Number of Target Characters: 1
@@ -677,7 +677,7 @@ Runs of shared common_func templates come after the map's own events.
    15  IF In/Outside Area  Result Condition Group: 1; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 2002559; Number of Target Characters: 1
    16  IF In/Outside Area  Result Condition Group: 1; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 2002563; Number of Target Characters: 1
    17  IF In/Outside Area  Result Condition Group: 1; Desired State: 0; Target Entity ID: 10000; Area Entity ID: 2002564; Number of Target Characters: 1
-   18  IF Player Is Looking At Entity  Result Condition Group: 1; Looking: 0; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100
+   18  IF Player Is Looking At Entity  Result Condition Group: 1; Looking: 0; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100; Angle? 2: 100
    19  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
    20  Clear SpEffect  Entity ID: 10000; SpEffect ID: 3126070 【ＮＴＣ】稚児猿_見え猿PCに接近しない
    21  END Unconditionally  Execution End Type: 1
@@ -724,7 +724,7 @@ Runs of shared common_func templates come after the map's own events.
 == m20_00_12_60 event 12005835
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9405
     1  Set Lock On Point  Entity ID: 2000804 (him); Lock On Dummypoly ID: 220; Desired State: 0
-    2  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2000804 (him); Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    2  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2000804 (him); Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     3  Clear SpEffect  Entity ID: 2000804 (him); SpEffect ID: 3126040 【NTC】稚児猿_見え猿姿隠し_フットSFX無
     4  Clear SpEffect  Entity ID: 2000804 (him); SpEffect ID: 3126041 【NTC】稚児猿_見え猿姿隠し_フットSFX有
     5  Set Lock On Point  Entity ID: 2000804 (him); Lock On Dummypoly ID: 220; Desired State: 1
@@ -785,11 +785,11 @@ Runs of shared common_func templates come after the map's own events.
     3  IF ObjAct Event Flag  Result Condition Group: 1; ObjAct Event Flag: 12000825
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     5  WAIT Fixed Time (Seconds)  Time (Seconds): 2.8
-    6  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 20011; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    6  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 20011; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     7  WAIT Fixed Time (Seconds)  Time (Seconds): 2.6
-    8  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 21000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    8  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 21000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     9  WAIT Fixed Time (Seconds)  Time (Seconds): 8
-   10  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 20012; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   10  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 20012; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    11  Label 0  
    12  WAIT Fixed Time (Seconds)  Time (Seconds): 2
    13  END Unconditionally  Execution End Type: 1
@@ -800,7 +800,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character AI State  Result Condition Group: 1; Target Entity ID: 2000802 (him); AI State: 0; Comparison Type: 0; Number of Target Characters: 1
     3  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 2000802 (him); Area Entity ID: 2002830; Number of Target Characters: 1
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
-    5  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 20013; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 2000802 (him); Animation ID: 20013; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  IF In/Outside Area  Result Condition Group: 1; Desired State: 0; Target Entity ID: 2000802 (him); Area Entity ID: 2002830; Number of Target Characters: 1
     7  END Unconditionally  Execution End Type: 1
 
@@ -827,7 +827,7 @@ Runs of shared common_func templates come after the map's own events.
     4  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 2000804 (him); SpEffect ID: 3126071 【ＮＴＣ】稚児猿_見え猿PCにワープしない; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
     5  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 10000; SpEffect ID: 9481 感電_耐性削り保留; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
     6  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
-    7  IF Character HP Ratio  Result Condition Group: 2; Target Entity ID: 2000804 (him); Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    7  IF Character HP Ratio  Result Condition Group: 2; Target Entity ID: 2000804 (him); Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     8  END IF Condition Group State (Uncompiled)  Execution End Type: 0; Desired Condition Group State: 1; Target Condition Group: 2
     9  Set Character Animation State  Entity ID: 2000804 (him); Disabled/Enabled: 0
    10  WAIT Fixed Time (Frames)  Time (Frames): 1
@@ -839,9 +839,9 @@ Runs of shared common_func templates come after the map's own events.
 
 == m20_00_12_60 event 12005874
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9405
-    1  IF Player Is Looking At Entity  Result Condition Group: 0; Looking: 1; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100
+    1  IF Player Is Looking At Entity  Result Condition Group: 0; Looking: 1; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100; Angle? 2: 100
     2  Set SpEffect  Entity ID: 10000; SpEffect ID: 3126070 【ＮＴＣ】稚児猿_見え猿PCに接近しない
-    3  IF Player Is Looking At Entity  Result Condition Group: 0; Looking: 0; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100
+    3  IF Player Is Looking At Entity  Result Condition Group: 0; Looking: 0; Looking Entity ID: 2000804 (him); Target Entity ID: 10000; Angle?: 100; Angle? 2: 100
     4  Clear SpEffect  Entity ID: 10000; SpEffect ID: 3126070 【ＮＴＣ】稚児猿_見え猿PCに接近しない
     5  END Unconditionally  Execution End Type: 1
 
@@ -885,8 +885,8 @@ Runs of shared common_func templates come after the map's own events.
    22  Reset Character Position  Character Entity ID: 2000812
    23  Reset Character Position  Character Entity ID: 2000813
    24  Reset Character Position  Character Entity ID: 2000814
-   25  Warp Player Within Area Setting Camera Orientation  Character Entity ID: 10000; Entity Type: 1; Point Entity ID: 2002200; Unknown: 1
-   26  Force Animation Playback  Entity ID: 10000; Animation ID: 250701; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   25  Warp Player Within Area Setting Camera Orientation  Character Entity ID: 10000; Entity Type: 1; Point Entity ID: 2002200; Unknown: -1; Unknown 2: 1
+   26  Force Animation Playback  Entity ID: 10000; Animation ID: 250701; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    27  WAIT Fixed Time (Seconds)  Time (Seconds): 1
    28  Set Menu Fade  Fade: 0; Fade Time (s): 0.5
    29  Clear SpEffect  Entity ID: 10000; SpEffect ID: 4702 全操作禁止

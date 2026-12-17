@@ -174,9 +174,9 @@ Runs of shared common_func templates come after the map's own events.
 
 == m15_00_00_00 event 11505800
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9306
-    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 1500800 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 1500800 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     2  Set Event Flag  Event Flag ID: 11500800; Flag State: 1
-    3  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 1500800 (him); Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    3  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 1500800 (him); Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     4  Handle Boss Defeat  Entity ID: 1500800 (him)
     5  Set Event Flag  Event Flag ID: 9306; Flag State: 1
     6  Set Event Flag  Event Flag ID: 6806; Flag State: 1
@@ -195,12 +195,12 @@ Runs of shared common_func templates come after the map's own events.
     4  Reproduce Object Animation  Target Object Entity ID: 1501800; Animation ID: 1
     5  END Unconditionally  Execution End Type: 0
     6  Label 0  
-    7  Force Animation Playback  Entity ID: 1500800 (him); Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    7  Force Animation Playback  Entity ID: 1500800 (him); Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     8  Set Network Update Rate  Entity ID: 1500800 (him); Use Fixed Frequency: 1; Update Frequency: 0
     9  Set Character AI State  Entity ID: 1500800 (him); Disabled/Enabled: 0
    10  Set Character Immortality  Entity ID: 1500800 (him); Disabled/Enabled: 1
    11  IF Entity In/Outside Radius Of Entity  Result Condition Group: 0; Desired State: 1; Target Entity A ID: 10000; Target Entity B ID: 1500800 (him); Target Distance: 20; Minimum Number of Targets: 1
-   12  Force Animation Playback  Entity ID: 1500800 (him); Animation ID: 20005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   12  Force Animation Playback  Entity ID: 1500800 (him); Animation ID: 20005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    13  Set Character AI State  Entity ID: 1500800 (him); Disabled/Enabled: 1
    14  Request Character AI Re-plan  Entity ID: 1500800 (him)
    15  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 1500800 (him); Slot Number: 0; Name ID: 905000
@@ -470,9 +470,9 @@ Runs of shared common_func templates come after the map's own events.
 
 == m15_00_50_00 event 11505800
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9706
-    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 1500800 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 1500800 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     2  Set Event Flag  Event Flag ID: 11500800; Flag State: 1
-    3  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 1500800 (him); Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    3  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 1500800 (him); Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     4  Set Event Flag  Event Flag ID: 9706; Flag State: 1
     5  Set Event Flag  Event Flag ID: 6806; Flag State: 1
     6  Change Character Enable State  Entity ID: 1500800 (him); Disabled/Enabled: 0
@@ -490,12 +490,12 @@ Runs of shared common_func templates come after the map's own events.
     4  Reproduce Object Animation  Target Object Entity ID: 1501800; Animation ID: 1
     5  END Unconditionally  Execution End Type: 0
     6  Label 0  
-    7  Force Animation Playback  Entity ID: 1500800 (him); Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    7  Force Animation Playback  Entity ID: 1500800 (him); Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     8  Set Network Update Rate  Entity ID: 1500800 (him); Use Fixed Frequency: 1; Update Frequency: 0
     9  Set Character AI State  Entity ID: 1500800 (him); Disabled/Enabled: 0
    10  Set Character Immortality  Entity ID: 1500800 (him); Disabled/Enabled: 1
    11  IF Entity In/Outside Radius Of Entity  Result Condition Group: 0; Desired State: 1; Target Entity A ID: 10000; Target Entity B ID: 1500800 (him); Target Distance: 20; Minimum Number of Targets: 1
-   12  Force Animation Playback  Entity ID: 1500800 (him); Animation ID: 20005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   12  Force Animation Playback  Entity ID: 1500800 (him); Animation ID: 20005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    13  Set Character AI State  Entity ID: 1500800 (him); Disabled/Enabled: 1
    14  Request Character AI Re-plan  Entity ID: 1500800 (him)
    15  Display Boss Health Bar  Disabled/Enabled: 1; Entity ID: 1500800 (him); Slot Number: 0; Name ID: 905000
@@ -526,7 +526,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 2500850 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
     3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
     4  Set Event Flag  Event Flag ID: 12500950; Flag State: 1
-    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850 (him); Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850 (him); Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     6  WAIT Fixed Time (Seconds)  Time (Seconds): 6.7
     7  Handle Boss Defeat and Display Banner  Entity ID: 2500850 (him); Banner Type: 5
     8  Award Achievement  Achievement ID: 28
@@ -567,7 +567,7 @@ Runs of shared common_func templates come after the map's own events.
    16  END Unconditionally  Execution End Type: 0
    17  Label 0  
    18  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502850; Number of Target Characters: 1
-   19  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   19  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    20  Set Character AI State  Entity ID: 2500850 (him); Disabled/Enabled: 1
    21  Set Area CameraSetParam SubID  CameraSetParam SubID: 550
    22  WAIT Fixed Time (Frames)  Time (Frames): 1
@@ -578,7 +578,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m25_00_00_00 event 12505961
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
-    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 2; Number of Target Characters: 1
+    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 2; Comparison Type 2: 0; Number of Target Characters: 1
     2  Set Event Flag  Event Flag ID: 12505952; Flag State: 1
     3  Request Character AI Command  Entity ID: 2500850 (him); Command ID: 1; Slot Number: 0
     4  Request Character AI Re-plan  Entity ID: 2500850 (him)
@@ -592,14 +592,14 @@ Runs of shared common_func templates come after the map's own events.
 == m25_00_00_00 event 12505962
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505952
-    2  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 1; Number of Target Characters: 1
+    2  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 1; Comparison Type 2: 0; Number of Target Characters: 1
     3  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 2500850 (him); SpEffect ID: 3500010 【NTC】破戒僧_忍殺時イベントアニメ遷移不可; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     5  Set Event Flag  Event Flag ID: 12505953; Flag State: 1
     6  Clear SpEffect  Entity ID: 2500850 (him); SpEffect ID: 9080 女毒追加ダメージ許可
     7  Request Character AI Command  Entity ID: 2500850 (him); Command ID: 2; Slot Number: 0
     8  WAIT Fixed Time (Frames)  Time (Frames): 1
-    9  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    9  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    10  EzState Instruction Request  Entity ID: 2500850 (him); Command: 20010; Slot: 1
    11  Clear SpEffect  Entity ID: 2500850 (him); SpEffect ID: 9080 女毒追加ダメージ許可
    12  WAIT Fixed Time (Frames)  Time (Frames): 1
@@ -608,7 +608,7 @@ Runs of shared common_func templates come after the map's own events.
 == m25_00_00_00 event 12505963
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505953
-    2  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    2  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     3  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     5  EzState Instruction Request  Entity ID: 2500850 (him); Command: 20200; Slot: 1
@@ -620,9 +620,9 @@ Runs of shared common_func templates come after the map's own events.
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 12505954
     2  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 2500850 (him); SpEffect ID: 3500010 【NTC】破戒僧_忍殺時イベントアニメ遷移不可; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
-    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
-    5  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20021; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20021; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  Set Event Flag  Event Flag ID: 12505955; Flag State: 1
     7  END Unconditionally  Execution End Type: 0
 
@@ -633,7 +633,7 @@ Runs of shared common_func templates come after the map's own events.
     3  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 2500850 (him); Event Message ID: 40; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     4  Issue Short Warp Request  Entity ID: 2500852; Warp Type: 2; Warp Destination Entity ID: 2500850 (him); Dummypoly ID: 260
     5  Change Character Enable State  Entity ID: 2500852; Disabled/Enabled: 1
-    6  Force Animation Playback  Entity ID: 2500852; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    6  Force Animation Playback  Entity ID: 2500852; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     7  Set Event Flag  Event Flag ID: 12505956; Flag State: 1
 
 == m25_00_00_00 event 12505980
@@ -699,7 +699,7 @@ Runs of shared common_func templates come after the map's own events.
 == m25_00_00_00 event 12505990
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  Set Map Ceremony  Area ID: 25; Block ID: 0; Ceremony ID: 10
-    2  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    2  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     3  Set Character AI State  Entity ID: 2500850 (him); Disabled/Enabled: 0
     4  Set Network Update Rate  Entity ID: 2500850 (him); Use Fixed Frequency: 1; Update Frequency: 0
     5  Set Character Immortality  Entity ID: 2500850 (him); Disabled/Enabled: 1
@@ -971,7 +971,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 2500850 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
     3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
     4  Set Event Flag  Event Flag ID: 12500950; Flag State: 1
-    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850 (him); Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850 (him); Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     6  WAIT Fixed Time (Seconds)  Time (Seconds): 6.7
     7  Handle Boss Defeat and Display Banner  Entity ID: 2500850 (him); Banner Type: 5
     8  Set Event Flag  Event Flag ID: 9337; Flag State: 1
@@ -1010,7 +1010,7 @@ Runs of shared common_func templates come after the map's own events.
    16  END Unconditionally  Execution End Type: 0
    17  Label 0  
    18  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502850; Number of Target Characters: 1
-   19  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   19  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    20  Set Character AI State  Entity ID: 2500850 (him); Disabled/Enabled: 1
    21  WAIT Fixed Time (Frames)  Time (Frames): 3
    22  Set Area CameraSetParam SubID  CameraSetParam SubID: 550
@@ -1022,7 +1022,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m25_00_50_00 event 12505961
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
-    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 2; Number of Target Characters: 1
+    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 2; Comparison Type 2: 0; Number of Target Characters: 1
     2  Set Event Flag  Event Flag ID: 12505952; Flag State: 1
     3  Request Character AI Command  Entity ID: 2500850 (him); Command ID: 1; Slot Number: 0
     4  Request Character AI Re-plan  Entity ID: 2500850 (him)
@@ -1036,14 +1036,14 @@ Runs of shared common_func templates come after the map's own events.
 == m25_00_50_00 event 12505962
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505952
-    2  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 1; Number of Target Characters: 1
+    2  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 1; Comparison Type 2: 0; Number of Target Characters: 1
     3  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 2500850 (him); SpEffect ID: 3500010 【NTC】破戒僧_忍殺時イベントアニメ遷移不可; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     5  Set Event Flag  Event Flag ID: 12505953; Flag State: 1
     6  Clear SpEffect  Entity ID: 2500850 (him); SpEffect ID: 9080 女毒追加ダメージ許可
     7  Request Character AI Command  Entity ID: 2500850 (him); Command ID: 2; Slot Number: 0
     8  WAIT Fixed Time (Frames)  Time (Frames): 1
-    9  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    9  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    10  EzState Instruction Request  Entity ID: 2500850 (him); Command: 20010; Slot: 1
    11  Clear SpEffect  Entity ID: 2500850 (him); SpEffect ID: 9080 女毒追加ダメージ許可
    12  WAIT Fixed Time (Frames)  Time (Frames): 1
@@ -1052,7 +1052,7 @@ Runs of shared common_func templates come after the map's own events.
 == m25_00_50_00 event 12505963
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505953
-    2  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    2  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     3  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     5  EzState Instruction Request  Entity ID: 2500850 (him); Command: 20200; Slot: 1
@@ -1064,9 +1064,9 @@ Runs of shared common_func templates come after the map's own events.
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 12505954
     2  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 2500850 (him); SpEffect ID: 3500010 【NTC】破戒僧_忍殺時イベントアニメ遷移不可; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
-    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
-    5  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20021; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20021; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  Set Event Flag  Event Flag ID: 12505955; Flag State: 1
     7  END Unconditionally  Execution End Type: 0
 
@@ -1077,7 +1077,7 @@ Runs of shared common_func templates come after the map's own events.
     3  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 2500850 (him); Event Message ID: 40; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     4  Issue Short Warp Request  Entity ID: 2500852; Warp Type: 2; Warp Destination Entity ID: 2500850 (him); Dummypoly ID: 260
     5  Change Character Enable State  Entity ID: 2500852; Disabled/Enabled: 1
-    6  Force Animation Playback  Entity ID: 2500852; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    6  Force Animation Playback  Entity ID: 2500852; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     7  Set Event Flag  Event Flag ID: 12505956; Flag State: 1
 
 == m25_00_50_00 event 12505980
@@ -1143,7 +1143,7 @@ Runs of shared common_func templates come after the map's own events.
 == m25_00_50_00 event 12505990
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  Set Map Ceremony  Area ID: 25; Block ID: 0; Ceremony ID: 10
-    2  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    2  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     3  Set Character AI State  Entity ID: 2500850 (him); Disabled/Enabled: 0
     4  Set Network Update Rate  Entity ID: 2500850 (him); Use Fixed Frequency: 1; Update Frequency: 0
     5  Set Character Immortality  Entity ID: 2500850 (him); Disabled/Enabled: 1
@@ -1172,7 +1172,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 2500850 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
     3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
     4  Set Event Flag  Event Flag ID: 12500950; Flag State: 1
-    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850 (him); Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850 (him); Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     6  WAIT Fixed Time (Seconds)  Time (Seconds): 6.7
     7  Handle Boss Defeat and Display Banner  Entity ID: 2500850 (him); Banner Type: 5
     8  Award Achievement  Achievement ID: 28
@@ -1213,7 +1213,7 @@ Runs of shared common_func templates come after the map's own events.
    16  END Unconditionally  Execution End Type: 0
    17  Label 0  
    18  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502850; Number of Target Characters: 1
-   19  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   19  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    20  Set Character AI State  Entity ID: 2500850 (him); Disabled/Enabled: 1
    21  Set Area CameraSetParam SubID  CameraSetParam SubID: 550
    22  WAIT Fixed Time (Frames)  Time (Frames): 1
@@ -1224,7 +1224,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m25_00_52_00 event 12505961
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
-    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 2; Number of Target Characters: 1
+    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 2; Comparison Type 2: 0; Number of Target Characters: 1
     2  Set Event Flag  Event Flag ID: 12505952; Flag State: 1
     3  Request Character AI Command  Entity ID: 2500850 (him); Command ID: 1; Slot Number: 0
     4  Request Character AI Re-plan  Entity ID: 2500850 (him)
@@ -1238,14 +1238,14 @@ Runs of shared common_func templates come after the map's own events.
 == m25_00_52_00 event 12505962
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505952
-    2  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 1; Number of Target Characters: 1
+    2  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 1; Comparison Type 2: 0; Number of Target Characters: 1
     3  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 2500850 (him); SpEffect ID: 3500010 【NTC】破戒僧_忍殺時イベントアニメ遷移不可; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     5  Set Event Flag  Event Flag ID: 12505953; Flag State: 1
     6  Clear SpEffect  Entity ID: 2500850 (him); SpEffect ID: 9080 女毒追加ダメージ許可
     7  Request Character AI Command  Entity ID: 2500850 (him); Command ID: 2; Slot Number: 0
     8  WAIT Fixed Time (Frames)  Time (Frames): 1
-    9  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    9  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    10  EzState Instruction Request  Entity ID: 2500850 (him); Command: 20010; Slot: 1
    11  Clear SpEffect  Entity ID: 2500850 (him); SpEffect ID: 9080 女毒追加ダメージ許可
    12  WAIT Fixed Time (Frames)  Time (Frames): 1
@@ -1254,7 +1254,7 @@ Runs of shared common_func templates come after the map's own events.
 == m25_00_52_00 event 12505963
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505953
-    2  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    2  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     3  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     5  EzState Instruction Request  Entity ID: 2500850 (him); Command: 20200; Slot: 1
@@ -1266,9 +1266,9 @@ Runs of shared common_func templates come after the map's own events.
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 12505954
     2  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 2500850 (him); SpEffect ID: 3500010 【NTC】破戒僧_忍殺時イベントアニメ遷移不可; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
-    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 2500850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
-    5  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20021; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 20021; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  Set Event Flag  Event Flag ID: 12505955; Flag State: 1
     7  END Unconditionally  Execution End Type: 0
 
@@ -1279,7 +1279,7 @@ Runs of shared common_func templates come after the map's own events.
     3  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 2500850 (him); Event Message ID: 40; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     4  Issue Short Warp Request  Entity ID: 2500852; Warp Type: 2; Warp Destination Entity ID: 2500850 (him); Dummypoly ID: 260
     5  Change Character Enable State  Entity ID: 2500852; Disabled/Enabled: 1
-    6  Force Animation Playback  Entity ID: 2500852; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    6  Force Animation Playback  Entity ID: 2500852; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     7  Set Event Flag  Event Flag ID: 12505956; Flag State: 1
 
 == m25_00_52_00 event 12505980
@@ -1345,7 +1345,7 @@ Runs of shared common_func templates come after the map's own events.
 == m25_00_52_00 event 12505990
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  Set Map Ceremony  Area ID: 25; Block ID: 0; Ceremony ID: 10
-    2  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    2  Force Animation Playback  Entity ID: 2500850 (him); Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     3  Set Character AI State  Entity ID: 2500850 (him); Disabled/Enabled: 0
     4  Set Network Update Rate  Entity ID: 2500850 (him); Use Fixed Frequency: 1; Update Frequency: 0
     5  Set Character Immortality  Entity ID: 2500850 (him); Disabled/Enabled: 1

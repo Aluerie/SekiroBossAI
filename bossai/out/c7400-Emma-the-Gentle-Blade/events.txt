@@ -256,7 +256,7 @@ Runs of shared common_func templates come after the map's own events.
    13  WAIT Fixed Time (Seconds)  Time (Seconds): 7
    14  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 11110101
    15  WAIT Fixed Time (Seconds)  Time (Seconds): 2
-   16  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   16  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 2; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
    17  Set Character Invincibility  Entity ID: 10000; Disabled/Enabled: 1
    18  Set Menu Fade  Fade: 1; Fade Time (s): 0.5
    19  Set SpEffect  Entity ID: 10000; SpEffect ID: 4702 全操作禁止
@@ -266,7 +266,7 @@ Runs of shared common_func templates come after the map's own events.
    23  Set Character Backread State  Entity ID: 1110920; Removed: 0
    24  Set Event Flag  Event Flag ID: 11110101; Flag State: 1
    25  Set Event Flag  Event Flag ID: 8305; Flag State: 1
-   26  Force Animation Playback  Entity ID: 8901000; Animation ID: 100; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   26  Force Animation Playback  Entity ID: 8901000; Animation ID: 100; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    27  Activate Map Part  Map Part Entity ID: 8907100; State: 1
    28  Activate Map Part  Map Part Entity ID: 8907000; State: 0
    29  Activate Map Part  Map Part Entity ID: 8907010; State: 0
@@ -346,9 +346,9 @@ Runs of shared common_func templates come after the map's own events.
     7  IF Character Has SpEffect  Result Condition Group: -1; Target Entity ID: 1110801; SpEffect ID: 201000 イベント制御_ボスBGM停止; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     8  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
     9  Set Event Flag  Event Flag ID: 11110800; Flag State: 1
-   10  IF Number of Character Health Bars  Result Condition Group: 2; Target Entity ID: 1110801; Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+   10  IF Number of Character Health Bars  Result Condition Group: 2; Target Entity ID: 1110801; Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
    11  IF Character Dead/Alive  Result Condition Group: 2; Target Entity ID: 1110801; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
-   12  IF Character HP Value  Result Condition Group: 2; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   12  IF Character HP Value  Result Condition Group: 2; Target Entity ID: 10000; Comparison Type: 2; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
    13  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
    14  Handle Boss Defeat  Entity ID: 1110801
    15  Award Achievement  Achievement ID: 22
@@ -367,7 +367,7 @@ Runs of shared common_func templates come after the map's own events.
    28  Set SpEffect  Entity ID: 10000; SpEffect ID: 4700 ワープ禁止
    29  Set SpEffect  Entity ID: 10000; SpEffect ID: 4701 アイテム使用リクエスト不可
    30  WAIT Fixed Time (Seconds)  Time (Seconds): 2
-   31  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   31  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 2; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
    32  Set Menu Fade  Fade: 1; Fade Time (s): 0.5
    33  Set Character Invincibility  Entity ID: 10000; Disabled/Enabled: 1
    34  Set SpEffect  Entity ID: 10000; SpEffect ID: 4702 全操作禁止
@@ -395,7 +395,7 @@ Runs of shared common_func templates come after the map's own events.
    56  GOTO IF Condition Group State (Uncompiled)  Label: 3; Desired Condition Group State: 1; Target Condition Group: 7
    57  Label 1  
    58  Set Event Flag  Event Flag ID: 8305; Flag State: 1
-   59  Force Animation Playback  Entity ID: 8901000; Animation ID: 3; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   59  Force Animation Playback  Entity ID: 8901000; Animation ID: 3; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    60  Activate Map Part  Map Part Entity ID: 8907000; State: 0
    61  Activate Map Part  Map Part Entity ID: 8907010; State: 1
    62  Activate Map Part  Map Part Entity ID: 8907020; State: 0
@@ -414,12 +414,12 @@ Runs of shared common_func templates come after the map's own events.
    75  IF Ongoing Cutscene Finished  Result Condition Group: 0; Cutscene ID: 11010030
    76  Activate Map Part  Map Part Entity ID: 8907010; State: 1
    77  Activate Map Part  Map Part Entity ID: 8907000; State: 0
-   78  Force Animation Playback  Entity ID: 8901000; Animation ID: 3; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   78  Force Animation Playback  Entity ID: 8901000; Animation ID: 3; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    79  Set Event Flag  Event Flag ID: 8305; Flag State: 0
    80  GOTO Unconditionally  Label: 20
    81  Label 2  
    82  Set Event Flag  Event Flag ID: 8305; Flag State: 1
-   83  Force Animation Playback  Entity ID: 8901000; Animation ID: 4; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   83  Force Animation Playback  Entity ID: 8901000; Animation ID: 4; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    84  Activate Map Part  Map Part Entity ID: 8907000; State: 0
    85  Activate Map Part  Map Part Entity ID: 8907010; State: 0
    86  Activate Map Part  Map Part Entity ID: 8907020; State: 1
@@ -438,12 +438,12 @@ Runs of shared common_func templates come after the map's own events.
    99  IF Ongoing Cutscene Finished  Result Condition Group: 0; Cutscene ID: 11010031
   100  Activate Map Part  Map Part Entity ID: 8907020; State: 1
   101  Activate Map Part  Map Part Entity ID: 8907010; State: 0
-  102  Force Animation Playback  Entity ID: 8901000; Animation ID: 4; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+  102  Force Animation Playback  Entity ID: 8901000; Animation ID: 4; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
   103  Set Event Flag  Event Flag ID: 8305; Flag State: 0
   104  GOTO Unconditionally  Label: 20
   105  Label 3  
   106  Set Event Flag  Event Flag ID: 8305; Flag State: 1
-  107  Force Animation Playback  Entity ID: 8901000; Animation ID: 3; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+  107  Force Animation Playback  Entity ID: 8901000; Animation ID: 3; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
   108  Activate Map Part  Map Part Entity ID: 8907000; State: 0
   109  Activate Map Part  Map Part Entity ID: 8907010; State: 1
   110  Activate Map Part  Map Part Entity ID: 8907020; State: 0
@@ -500,14 +500,14 @@ Runs of shared common_func templates come after the map's own events.
    21  Set Character Animation State  Entity ID: 1110801; Disabled/Enabled: 0
    22  Set Character Animation State  Entity ID: 1110703; Disabled/Enabled: 0
    23  Set Character Animation State  Entity ID: 1110714 (him); Disabled/Enabled: 0
-   24  Force Animation Playback  Entity ID: 1110800; Animation ID: 21001; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   24  Force Animation Playback  Entity ID: 1110800; Animation ID: 21001; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    25  IF In/Outside Area  Result Condition Group: 1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1112811; Number of Target Characters: 1
    26  IF Player Standing On Hit  Result Condition Group: -1; Hit Entity ID: 1114801
    27  IF Player Standing On Hit  Result Condition Group: -1; Hit Entity ID: 1114802
    28  IF Player Standing On Hit  Result Condition Group: -1; Hit Entity ID: 1114803
    29  IF Player Standing On Hit  Result Condition Group: -1; Hit Entity ID: 1114804
    30  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
-   31  IF Character HP Value  Result Condition Group: 1; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   31  IF Character HP Value  Result Condition Group: 1; Target Entity ID: 10000; Comparison Type: 2; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
    32  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
    33  Set Event Flag  Event Flag ID: 9200; Flag State: 1
    34  WAIT Fixed Time (Frames)  Time (Frames): 1
@@ -558,7 +558,7 @@ Runs of shared common_func templates come after the map's own events.
    79  IF Ongoing Cutscene Finished  Result Condition Group: -5; Cutscene ID: 11010010
    80  IF Ongoing Cutscene Finished  Result Condition Group: -5; Cutscene ID: 11010011
    81  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -5
-   82  Force Animation Playback  Entity ID: 1110800; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   82  Force Animation Playback  Entity ID: 1110800; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    83  Warp Character and Set Floor  Entity ID: 1110800; Warp Type: 1; Warp Destination Entity ID: 1112813; Dummypoly ID: -1; Warp Destination Hit Entity ID: 1114803
    84  Set Character Home  Entity ID: 1110800; Area Entity ID: 1112813
    85  (De)activate Object  Target Object Entity ID: 1116500; State: 1
@@ -589,7 +589,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m11_01_00_00 event 11115900
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9316
-    1  IF Number of Character Health Bars  Result Condition Group: -1; Target Entity ID: 1110900 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    1  IF Number of Character Health Bars  Result Condition Group: -1; Target Entity ID: 1110900 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     2  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 1110900 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
     3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
     4  Set Event Flag  Event Flag ID: 11110900; Flag State: 1
@@ -619,7 +619,7 @@ Runs of shared common_func templates come after the map's own events.
    11  Set Event Flag  Event Flag ID: 71110020; Flag State: 0
    12  Set Event Flag  Event Flag ID: 11115909; Flag State: 0
    13  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 71110020
-   14  IF Character HP Value  Result Condition Group: 2; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   14  IF Character HP Value  Result Condition Group: 2; Target Entity ID: 10000; Comparison Type: 2; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
    15  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
    16  Batch Set Event Flags  Event Flag ID Start: 1260; Event Flag ID End: 1274; Flag State: 0
    17  Set Event Flag  Event Flag ID: 1270; Flag State: 1
@@ -684,7 +684,7 @@ Runs of shared common_func templates come after the map's own events.
    18  IF Player Standing On Hit  Result Condition Group: -1; Hit Entity ID: 1114804
    19  IF Condition Group  Result Condition Group: 2; Desired Condition Group State: 1; Target Condition Group: -1
    20  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11115900
-   21  IF Character HP Value  Result Condition Group: 2; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   21  IF Character HP Value  Result Condition Group: 2; Target Entity ID: 10000; Comparison Type: 2; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
    22  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
    23  Set Menu Fade  Fade: 1; Fade Time (s): 0.5
    24  WAIT Fixed Time (Seconds)  Time (Seconds): 0.6
@@ -1154,7 +1154,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m11_01_74_00 event 11115900
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9715
-    1  IF Number of Character Health Bars  Result Condition Group: -1; Target Entity ID: 1110900 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    1  IF Number of Character Health Bars  Result Condition Group: -1; Target Entity ID: 1110900 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     2  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 1110900 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
     3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
     4  Set Event Flag  Event Flag ID: 11110900; Flag State: 1
@@ -1230,7 +1230,7 @@ Runs of shared common_func templates come after the map's own events.
    41  Issue Short Warp Request  Entity ID: 1100722 (him); Warp Type: 1; Warp Destination Entity ID: 1102701; Dummypoly ID: -1
    42  Set Character Gravity  Entity ID: 1100722 (him); Disabled/Enabled: 0
    43  Set Character MapHit  Entity ID: 1100722 (him); Disabled: 1
-   44  Force Animation Playback  Entity ID: 1100722 (him); Animation ID: 21003; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   44  Force Animation Playback  Entity ID: 1100722 (him); Animation ID: 21003; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    45  Set Character Invincibility  Entity ID: 1100722 (him); Disabled/Enabled: 1
    46  END Unconditionally  Execution End Type: 0
    47  Label 1  
@@ -1239,7 +1239,7 @@ Runs of shared common_func templates come after the map's own events.
    50  Issue Short Warp Request  Entity ID: 1100722 (him); Warp Type: 1; Warp Destination Entity ID: 1102700; Dummypoly ID: -1
    51  Set Character Gravity  Entity ID: 1100722 (him); Disabled/Enabled: 0
    52  Set Character MapHit  Entity ID: 1100722 (him); Disabled: 1
-   53  Force Animation Playback  Entity ID: 1100722 (him); Animation ID: 21005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   53  Force Animation Playback  Entity ID: 1100722 (him); Animation ID: 21005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    54  Set Character Invincibility  Entity ID: 1100722 (him); Disabled/Enabled: 1
    55  END Unconditionally  Execution End Type: 0
    56  Label 6  
@@ -1317,12 +1317,12 @@ Runs of shared common_func templates come after the map's own events.
    60  Set Multiplayer-dependent Buffs (Non-Boss)  Entity ID: 1110712 (him); Disabled/Enabled: 1
    61  Change Character Enable State  Entity ID: 1110712 (him); Disabled/Enabled: 1
    62  Set Character Backread State  Entity ID: 1110712 (him); Removed: 0
-   63  Force Animation Playback  Entity ID: 1110712 (him); Animation ID: 21000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   63  Force Animation Playback  Entity ID: 1110712 (him); Animation ID: 21000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    64  END Unconditionally  Execution End Type: 0
    65  Label 9  
    66  Change Character Enable State  Entity ID: 1110718 (him); Disabled/Enabled: 1
    67  Set Character Backread State  Entity ID: 1110718 (him); Removed: 0
-   68  Force Animation Playback  Entity ID: 1110718 (him); Animation ID: 21005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   68  Force Animation Playback  Entity ID: 1110718 (him); Animation ID: 21005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    69  END Unconditionally  Execution End Type: 0
    70  Label 10  
    71  IF Event Flag  Result Condition Group: 10; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9316

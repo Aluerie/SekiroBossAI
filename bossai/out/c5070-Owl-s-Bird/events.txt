@@ -120,7 +120,7 @@ Runs of shared common_func templates come after the map's own events.
    14  Warp Character and Copy Floor  Entity ID: 1000901 (him); Warp Type: 2; Warp Destination Entity ID: 1000900; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000900
    15  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
    16  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-   17  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   17  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    18  Set Network Update Rate  Entity ID: 1000901 (him); Use Fixed Frequency: 1; Update Frequency: 0
    19  WAIT Fixed Time (Frames)  Time (Frames): 10
    20  Request Character AI Command  Entity ID: 1000901 (him); Command ID: 10; Slot Number: 0
@@ -133,7 +133,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1000900; SpEffect ID: 3506050 【NTC】忍軍の長_不死解除; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     3  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
     4  WAIT Fixed Time (Seconds)  Time (Seconds): 3
-    5  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
     7  Change Character Enable State  Entity ID: 1000901 (him); Disabled/Enabled: 0
     8  Set Character Animation State  Entity ID: 1000901 (him); Disabled/Enabled: 0
@@ -143,10 +143,10 @@ Runs of shared common_func templates come after the map's own events.
     1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9317
     2  IF In/Outside Area  Result Condition Group: 0; Desired State: 0; Target Entity ID: 1000901 (him); Area Entity ID: 1002800; Number of Target Characters: 1
     3  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-    4  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    4  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     5  Warp Character and Copy Floor  Entity ID: 1000901 (him); Warp Type: 2; Warp Destination Entity ID: 1000900; Dummypoly ID: 210; Entity ID to Copy Floor From: 1000900
     6  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-    7  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    7  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     8  END Unconditionally  Execution End Type: 1
 
 == m10_00_00_00 event 11005930
@@ -186,17 +186,17 @@ Runs of shared common_func templates come after the map's own events.
    11  Request Character AI Command  Entity ID: 1000901 (him); Command ID: -1; Slot Number: 0
    12  WAIT Fixed Time (Frames)  Time (Frames): 3
    13  Shoot Bullet  Bullet Team Entity ID: 1000901 (him); Bullet Producer Entity ID: 1000901 (him); Dummypoly ID: 10; Behavior ID: 250700100; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
-   14  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   14  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    15  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
    16  Set Character Animation State  Entity ID: 1000900; Disabled/Enabled: 1
    17  Warp Character and Copy Floor  Entity ID: 1000900; Warp Type: 2; Warp Destination Entity ID: 1000901 (him); Dummypoly ID: -1; Entity ID to Copy Floor From: 0
    18  Clear SpEffect  Entity ID: 1000900; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-   19  Force Animation Playback  Entity ID: 1000900; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   19  Force Animation Playback  Entity ID: 1000900; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    20  Set Lock On Point  Entity ID: 1000900; Lock On Dummypoly ID: 220; Desired State: 1
    21  Set Lock On Point  Entity ID: 1000901 (him); Lock On Dummypoly ID: 220; Desired State: 0
    22  WAIT Fixed Time (Frames)  Time (Frames): 1
    23  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 1; Target Entity ID: 1000901 (him); SpEffect ID: 3507000 【NTC】長の梟_位置入れ替え忍術_空中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
-   24  Force Animation Playback  Entity ID: 1000900; Animation ID: 3035; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   24  Force Animation Playback  Entity ID: 1000900; Animation ID: 3035; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    25  Set Event Flag  Event Flag ID: 11005934; Flag State: 0
    26  END Unconditionally  Execution End Type: 1
 
@@ -237,7 +237,7 @@ Runs of shared common_func templates come after the map's own events.
    14  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
    15  Warp Character and Copy Floor  Entity ID: 1000901 (him); Warp Type: 2; Warp Destination Entity ID: 1000900; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000900
    16  Request Character AI Command  Entity ID: 1000901 (him); Command ID: 20; Slot Number: 1
-   17  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 3032; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+   17  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 3032; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    18  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1000901 (him); Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
    19  Request Character AI Command  Entity ID: 1000901 (him); Command ID: -1; Slot Number: 1
    20  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
@@ -296,7 +296,7 @@ Runs of shared common_func templates come after the map's own events.
    14  Warp Character and Copy Floor  Entity ID: 1000901 (him); Warp Type: 2; Warp Destination Entity ID: 1000900; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000900
    15  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
    16  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-   17  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   17  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    18  Set Network Update Rate  Entity ID: 1000901 (him); Use Fixed Frequency: 1; Update Frequency: 0
    19  WAIT Fixed Time (Frames)  Time (Frames): 10
    20  Request Character AI Command  Entity ID: 1000901 (him); Command ID: 10; Slot Number: 0
@@ -309,7 +309,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1000900; SpEffect ID: 3506050 【NTC】忍軍の長_不死解除; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     3  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
     4  WAIT Fixed Time (Seconds)  Time (Seconds): 3
-    5  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
     7  Change Character Enable State  Entity ID: 1000901 (him); Disabled/Enabled: 0
     8  Set Character Animation State  Entity ID: 1000901 (him); Disabled/Enabled: 0
@@ -319,10 +319,10 @@ Runs of shared common_func templates come after the map's own events.
     1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9339
     2  IF In/Outside Area  Result Condition Group: 0; Desired State: 0; Target Entity ID: 1000901 (him); Area Entity ID: 1002800; Number of Target Characters: 1
     3  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-    4  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    4  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     5  Warp Character and Copy Floor  Entity ID: 1000901 (him); Warp Type: 2; Warp Destination Entity ID: 1000900; Dummypoly ID: 210; Entity ID to Copy Floor From: 1000900
     6  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-    7  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    7  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     8  END Unconditionally  Execution End Type: 1
 
 == m10_00_50_60 event 11005930
@@ -362,17 +362,17 @@ Runs of shared common_func templates come after the map's own events.
    11  Request Character AI Command  Entity ID: 1000901 (him); Command ID: -1; Slot Number: 0
    12  WAIT Fixed Time (Frames)  Time (Frames): 3
    13  Shoot Bullet  Bullet Team Entity ID: 1000901 (him); Bullet Producer Entity ID: 1000901 (him); Dummypoly ID: 10; Behavior ID: 250700100; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
-   14  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   14  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    15  Clear SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
    16  Set Character Animation State  Entity ID: 1000900; Disabled/Enabled: 1
    17  Warp Character and Copy Floor  Entity ID: 1000900; Warp Type: 2; Warp Destination Entity ID: 1000901 (him); Dummypoly ID: -1; Entity ID to Copy Floor From: 0
    18  Clear SpEffect  Entity ID: 1000900; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-   19  Force Animation Playback  Entity ID: 1000900; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   19  Force Animation Playback  Entity ID: 1000900; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    20  Set Lock On Point  Entity ID: 1000900; Lock On Dummypoly ID: 220; Desired State: 1
    21  Set Lock On Point  Entity ID: 1000901 (him); Lock On Dummypoly ID: 220; Desired State: 0
    22  WAIT Fixed Time (Frames)  Time (Frames): 1
    23  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 1; Target Entity ID: 1000901 (him); SpEffect ID: 3507000 【NTC】長の梟_位置入れ替え忍術_空中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
-   24  Force Animation Playback  Entity ID: 1000900; Animation ID: 3035; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   24  Force Animation Playback  Entity ID: 1000900; Animation ID: 3035; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    25  Set Event Flag  Event Flag ID: 11005934; Flag State: 0
    26  END Unconditionally  Execution End Type: 1
 
@@ -413,7 +413,7 @@ Runs of shared common_func templates come after the map's own events.
    14  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
    15  Warp Character and Copy Floor  Entity ID: 1000901 (him); Warp Type: 2; Warp Destination Entity ID: 1000900; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000900
    16  Request Character AI Command  Entity ID: 1000901 (him); Command ID: 20; Slot Number: 1
-   17  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 3032; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+   17  Force Animation Playback  Entity ID: 1000901 (him); Animation ID: 3032; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    18  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1000901 (him); Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
    19  Request Character AI Command  Entity ID: 1000901 (him); Command ID: -1; Slot Number: 1
    20  Set SpEffect  Entity ID: 1000901 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
@@ -486,7 +486,7 @@ Runs of shared common_func templates come after the map's own events.
    14  Warp Character and Copy Floor  Entity ID: 1000991 (him); Warp Type: 2; Warp Destination Entity ID: 1000990; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000990
    15  Set SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
    16  Clear SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-   17  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   17  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    18  Set Network Update Rate  Entity ID: 1000991 (him); Use Fixed Frequency: 1; Update Frequency: 0
    19  WAIT Fixed Time (Frames)  Time (Frames): 10
    20  Request Character AI Command  Entity ID: 1000991 (him); Command ID: 10; Slot Number: 0
@@ -499,7 +499,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1000990; SpEffect ID: 3506050 【NTC】忍軍の長_不死解除; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     3  Set SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
     4  WAIT Fixed Time (Seconds)  Time (Seconds): 3
-    5  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  Clear SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
     7  Change Character Enable State  Entity ID: 1000991 (him); Disabled/Enabled: 0
     8  Set Character Animation State  Entity ID: 1000991 (him); Disabled/Enabled: 0
@@ -509,10 +509,10 @@ Runs of shared common_func templates come after the map's own events.
     1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9346
     2  IF In/Outside Area  Result Condition Group: 0; Desired State: 0; Target Entity ID: 1000991 (him); Area Entity ID: 1002800; Number of Target Characters: 1
     3  Set SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-    4  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    4  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     5  Warp Character and Copy Floor  Entity ID: 1000991 (him); Warp Type: 2; Warp Destination Entity ID: 1000990; Dummypoly ID: 210; Entity ID to Copy Floor From: 1000990
     6  Clear SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-    7  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    7  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     8  END Unconditionally  Execution End Type: 1
 
 == m10_00_50_61 event 11005930
@@ -552,17 +552,17 @@ Runs of shared common_func templates come after the map's own events.
    11  Request Character AI Command  Entity ID: 1000991 (him); Command ID: -1; Slot Number: 0
    12  WAIT Fixed Time (Frames)  Time (Frames): 3
    13  Shoot Bullet  Bullet Team Entity ID: 1000991 (him); Bullet Producer Entity ID: 1000991 (him); Dummypoly ID: 10; Behavior ID: 250700100; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
-   14  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   14  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    15  Clear SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
    16  Set Character Animation State  Entity ID: 1000990; Disabled/Enabled: 1
    17  Warp Character and Copy Floor  Entity ID: 1000990; Warp Type: 2; Warp Destination Entity ID: 1000991 (him); Dummypoly ID: -1; Entity ID to Copy Floor From: 0
    18  Clear SpEffect  Entity ID: 1000990; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-   19  Force Animation Playback  Entity ID: 1000990; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   19  Force Animation Playback  Entity ID: 1000990; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    20  Set Lock On Point  Entity ID: 1000990; Lock On Dummypoly ID: 220; Desired State: 1
    21  Set Lock On Point  Entity ID: 1000991 (him); Lock On Dummypoly ID: 220; Desired State: 0
    22  WAIT Fixed Time (Frames)  Time (Frames): 1
    23  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 1; Target Entity ID: 1000991 (him); SpEffect ID: 3507000 【NTC】長の梟_位置入れ替え忍術_空中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
-   24  Force Animation Playback  Entity ID: 1000990; Animation ID: 3035; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   24  Force Animation Playback  Entity ID: 1000990; Animation ID: 3035; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    25  Set Event Flag  Event Flag ID: 11005934; Flag State: 0
    26  END Unconditionally  Execution End Type: 1
 
@@ -603,7 +603,7 @@ Runs of shared common_func templates come after the map's own events.
    14  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
    15  Warp Character and Copy Floor  Entity ID: 1000991 (him); Warp Type: 2; Warp Destination Entity ID: 1000990; Dummypoly ID: -1; Entity ID to Copy Floor From: 1000990
    16  Request Character AI Command  Entity ID: 1000991 (him); Command ID: 20; Slot Number: 1
-   17  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 3032; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+   17  Force Animation Playback  Entity ID: 1000991 (him); Animation ID: 3032; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    18  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1000991 (him); Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
    19  Request Character AI Command  Entity ID: 1000991 (him); Command ID: -1; Slot Number: 1
    20  Set SpEffect  Entity ID: 1000991 (him); SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX

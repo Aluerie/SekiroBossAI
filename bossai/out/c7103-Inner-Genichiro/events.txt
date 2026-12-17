@@ -430,9 +430,9 @@ Runs of shared common_func templates come after the map's own events.
 
 == m11_01_71_01 event 11115820
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 6000
-    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 1110890 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 1110890 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     2  WAIT Fixed Time (Seconds)  Time (Seconds): 2
-    3  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+    3  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 2; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
     4  Set Menu Fade  Fade: 1; Fade Time (s): 0
     5  Set Event Flag  Event Flag ID: 11115803; Flag State: 1
     6  Set SpEffect  Entity ID: 10000; SpEffect ID: 4700 ワープ禁止
@@ -459,7 +459,7 @@ Runs of shared common_func templates come after the map's own events.
    27  (De)activate Object  Target Object Entity ID: 8901000; State: 0
    28  Set Lighting + UNKNOWN  Time of Day: 3; Unknown: 0
    29  Delete Map SFX  Entity ID: 1114350; Only Delete Root: 0
-   30  Warp Player Within Area Setting Camera Orientation  Character Entity ID: 10000; Entity Type: 1; Point Entity ID: 1112813; Unknown: 1
+   30  Warp Player Within Area Setting Camera Orientation  Character Entity ID: 10000; Entity Type: 1; Point Entity ID: 1112813; Unknown: -1; Unknown 2: 1
    31  Set Menu Fade  Fade: 1; Fade Time (s): 0
    32  WAIT Fixed Time (Frames)  Time (Frames): 2
    33  Spawn Map SFX  Entity ID: 1114832

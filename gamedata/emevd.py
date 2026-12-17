@@ -87,7 +87,12 @@ def decode(ins):
         at += -at % size
         if at + size > len(ins.args):
             break
-        (out[arg],) = struct.unpack_from("<" + fmt, ins.args, at)
+        # A name can repeat: HP checks have two "Comparison Type"s, the HP's, then the count's ("Comparison Type 2").
+        key, k = arg, 1
+        while key in out:
+            k += 1
+            key = f"{arg} {k}"
+        (out[key],) = struct.unpack_from("<" + fmt, ins.args, at)
         at += size
     return name, out
 

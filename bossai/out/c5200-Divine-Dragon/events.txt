@@ -112,7 +112,7 @@ Runs of shared common_func templates come after the map's own events.
    16  Set Map Sound State  Entity ID: 2504833; Enable/Disable: 0
    17  Set Map Sound State  Entity ID: 2504837; Enable/Disable: 0
    18  WAIT Fixed Time (Frames)  Time (Frames): 1
-   19  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   19  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 2; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
    20  Play Cutscene and Warp Player  Cutscene ID: 25000000; Playback Method: 0; Point Entity ID: 2502821; Area ID: 25; Block ID: 0; Player Entity ID: 10000
    21  Activate Map Part  Map Part Entity ID: 8907070; State: 0
    22  Activate Map Part  Map Part Entity ID: 8907090; State: 1
@@ -176,7 +176,7 @@ Runs of shared common_func templates come after the map's own events.
     5  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 2500800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
     6  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
     7  Set Event Flag  Event Flag ID: 12500880; Flag State: 1
-    8  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500800 (him); Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    8  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500800 (him); Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     9  WAIT Fixed Time (Seconds)  Time (Seconds): 9.7
    10  Handle Boss Defeat and Display Banner  Entity ID: 2500800 (him); Banner Type: 3
    11  Display Boss Health Bar  Disabled/Enabled: 0; Entity ID: 2500800 (him); Slot Number: 0; Name ID: 905200
@@ -223,11 +223,11 @@ Runs of shared common_func templates come after the map's own events.
    11  GOTO IF Event Flag  Label: 20; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505882
    12  Set Character AI State  Entity ID: 2500800 (him); Disabled/Enabled: 0
    13  Attach Object to Character  Character Entity ID: 2500800 (him); Dummypoly ID: 260; Object Entity ID: 2501815
-   14  IF Character HP Ratio  Result Condition Group: -1; Target Entity ID: 2500810; Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+   14  IF Character HP Ratio  Result Condition Group: -1; Target Entity ID: 2500810; Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
    15  IF Batch Event Flags  Result Condition Group: -1; Desired Flag State: 0; Target Event Flag Type: 0; Starting Target Event Flag ID: 12505803; Ending Target Event Flag ID: 12505827
    16  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505882
    17  IF Condition Group  Result Condition Group: 1; Desired Condition Group State: 1; Target Condition Group: -1
-   18  IF Character HP Value  Result Condition Group: 1; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   18  IF Character HP Value  Result Condition Group: 1; Target Entity ID: 10000; Comparison Type: 2; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
    19  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
    20  Set Menu Fade  Fade: 1; Fade Time (s): 0.5
    21  Set SpEffect  Entity ID: 10000; SpEffect ID: 4702 全操作禁止
@@ -274,11 +274,11 @@ Runs of shared common_func templates come after the map's own events.
     4  IF Event Flag  Result Condition Group: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505888
     5  Shoot Bullet  Bullet Team Entity ID: 2500800 (him); Bullet Producer Entity ID: 2500800 (him); Dummypoly ID: 70; Behavior ID: 252000850; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
     6  IF Event Flag  Result Condition Group: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505889
-    7  Force Animation Playback  Entity ID: 2500800 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    7  Force Animation Playback  Entity ID: 2500800 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     8  Set Event Flag  Event Flag ID: 12505883; Flag State: 1
     9  Shoot Bullet  Bullet Team Entity ID: 2500800 (him); Bullet Producer Entity ID: 2500800 (him); Dummypoly ID: 70; Behavior ID: 252000850; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
    10  IF Event Flag  Result Condition Group: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505890
-   11  Force Animation Playback  Entity ID: 2500800 (him); Animation ID: 20002; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   11  Force Animation Playback  Entity ID: 2500800 (him); Animation ID: 20002; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    12  Shoot Bullet  Bullet Team Entity ID: 2500800 (him); Bullet Producer Entity ID: 2500800 (him); Dummypoly ID: 70; Behavior ID: 252000850; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
    13  END Unconditionally  Execution End Type: 0
 
@@ -585,7 +585,7 @@ Runs of shared common_func templates come after the map's own events.
     5  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 2500800 (him); Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
     6  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
     7  Set Event Flag  Event Flag ID: 12500880; Flag State: 1
-    8  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500800 (him); Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    8  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500800 (him); Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     9  WAIT Fixed Time (Seconds)  Time (Seconds): 9.7
    10  Display Boss Health Bar  Disabled/Enabled: 0; Entity ID: 2500800 (him); Slot Number: 0; Name ID: 905200
    11  Display Banner  Banner Type: 3
@@ -677,11 +677,11 @@ Runs of shared common_func templates come after the map's own events.
     4  IF Event Flag  Result Condition Group: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505888
     5  Shoot Bullet  Bullet Team Entity ID: 2500800 (him); Bullet Producer Entity ID: 2500800 (him); Dummypoly ID: 70; Behavior ID: 252000850; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
     6  IF Event Flag  Result Condition Group: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505889
-    7  Force Animation Playback  Entity ID: 2500800 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    7  Force Animation Playback  Entity ID: 2500800 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     8  Set Event Flag  Event Flag ID: 12505883; Flag State: 1
     9  Shoot Bullet  Bullet Team Entity ID: 2500800 (him); Bullet Producer Entity ID: 2500800 (him); Dummypoly ID: 70; Behavior ID: 252000850; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
    10  IF Event Flag  Result Condition Group: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505890
-   11  Force Animation Playback  Entity ID: 2500800 (him); Animation ID: 20002; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   11  Force Animation Playback  Entity ID: 2500800 (him); Animation ID: 20002; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    12  Shoot Bullet  Bullet Team Entity ID: 2500800 (him); Bullet Producer Entity ID: 2500800 (him); Dummypoly ID: 70; Behavior ID: 252000850; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
    13  END Unconditionally  Execution End Type: 0
 
@@ -706,7 +706,7 @@ Runs of shared common_func templates come after the map's own events.
     2  Set SpEffect  Entity ID: 2500800 (him); SpEffect ID: 5020 ロジック判定用 汎用効果1
     3  WAIT Fixed Time (Seconds)  Time (Seconds): 1
     4  Set Wire Searchability  WireSetParam ID: 100
-    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500800 (him); Comparison Type: 0; Target HP Ratio: 0.3; Number of Target Characters: 1
+    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500800 (him); Comparison Type: 5; Target HP Ratio: 0.3; Comparison Type 2: 0; Number of Target Characters: 1
     6  Set Network Update Rate  Entity ID: 2500880; Use Fixed Frequency: 1; Update Frequency: 0
     7  END Unconditionally  Execution End Type: 0
 
@@ -1007,7 +1007,7 @@ Runs of shared common_func templates come after the map's own events.
     5  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 2500800 (him); SpEffect ID: 3520011 【NTC】人魚竜_崩れ中判定; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
     6  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     7  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 12505889
-    8  Force Animation Playback  Entity ID: 2500800 (him); Animation ID: 20003; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    8  Force Animation Playback  Entity ID: 2500800 (him); Animation ID: 20003; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     9  END Unconditionally  Execution End Type: 1
 
 == common_func template 12505929, started by:

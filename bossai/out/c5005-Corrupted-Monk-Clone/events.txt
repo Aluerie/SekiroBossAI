@@ -53,7 +53,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 2500850; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
     3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
     4  Set Event Flag  Event Flag ID: 12500950; Flag State: 1
-    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     6  WAIT Fixed Time (Seconds)  Time (Seconds): 6.7
     7  Handle Boss Defeat and Display Banner  Entity ID: 2500850; Banner Type: 5
     8  Award Achievement  Achievement ID: 28
@@ -94,7 +94,7 @@ Runs of shared common_func templates come after the map's own events.
    16  END Unconditionally  Execution End Type: 0
    17  Label 0  
    18  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502850; Number of Target Characters: 1
-   19  Force Animation Playback  Entity ID: 2500850; Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   19  Force Animation Playback  Entity ID: 2500850; Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    20  Set Character AI State  Entity ID: 2500850; Disabled/Enabled: 1
    21  Set Area CameraSetParam SubID  CameraSetParam SubID: 550
    22  WAIT Fixed Time (Frames)  Time (Frames): 1
@@ -105,7 +105,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m25_00_00_00 event 12505961
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
-    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target Number of Health Bars: 2; Number of Target Characters: 1
+    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target Number of Health Bars: 2; Comparison Type 2: 0; Number of Target Characters: 1
     2  Set Event Flag  Event Flag ID: 12505952; Flag State: 1
     3  Request Character AI Command  Entity ID: 2500850; Command ID: 1; Slot Number: 0
     4  Request Character AI Re-plan  Entity ID: 2500850
@@ -148,7 +148,7 @@ Runs of shared common_func templates come after the map's own events.
 == m25_00_00_00 event 12505990
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  Set Map Ceremony  Area ID: 25; Block ID: 0; Ceremony ID: 10
-    2  Force Animation Playback  Entity ID: 2500850; Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    2  Force Animation Playback  Entity ID: 2500850; Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     3  Set Character AI State  Entity ID: 2500850; Disabled/Enabled: 0
     4  Set Network Update Rate  Entity ID: 2500850; Use Fixed Frequency: 1; Update Frequency: 0
     5  Set Character Immortality  Entity ID: 2500850; Disabled/Enabled: 1
@@ -177,7 +177,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 2500850; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
     3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
     4  Set Event Flag  Event Flag ID: 12500950; Flag State: 1
-    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     6  WAIT Fixed Time (Seconds)  Time (Seconds): 6.7
     7  Handle Boss Defeat and Display Banner  Entity ID: 2500850; Banner Type: 5
     8  Set Event Flag  Event Flag ID: 9337; Flag State: 1
@@ -216,7 +216,7 @@ Runs of shared common_func templates come after the map's own events.
    16  END Unconditionally  Execution End Type: 0
    17  Label 0  
    18  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502850; Number of Target Characters: 1
-   19  Force Animation Playback  Entity ID: 2500850; Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   19  Force Animation Playback  Entity ID: 2500850; Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    20  Set Character AI State  Entity ID: 2500850; Disabled/Enabled: 1
    21  WAIT Fixed Time (Frames)  Time (Frames): 3
    22  Set Area CameraSetParam SubID  CameraSetParam SubID: 550
@@ -228,7 +228,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m25_00_50_00 event 12505961
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
-    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target Number of Health Bars: 2; Number of Target Characters: 1
+    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target Number of Health Bars: 2; Comparison Type 2: 0; Number of Target Characters: 1
     2  Set Event Flag  Event Flag ID: 12505952; Flag State: 1
     3  Request Character AI Command  Entity ID: 2500850; Command ID: 1; Slot Number: 0
     4  Request Character AI Re-plan  Entity ID: 2500850
@@ -271,7 +271,7 @@ Runs of shared common_func templates come after the map's own events.
 == m25_00_50_00 event 12505990
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  Set Map Ceremony  Area ID: 25; Block ID: 0; Ceremony ID: 10
-    2  Force Animation Playback  Entity ID: 2500850; Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    2  Force Animation Playback  Entity ID: 2500850; Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     3  Set Character AI State  Entity ID: 2500850; Disabled/Enabled: 0
     4  Set Network Update Rate  Entity ID: 2500850; Use Fixed Frequency: 1; Update Frequency: 0
     5  Set Character Immortality  Entity ID: 2500850; Disabled/Enabled: 1
@@ -300,7 +300,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Dead/Alive  Result Condition Group: -1; Target Entity ID: 2500850; Desired Life State: 1; Comparison Type: 0; Number of Target Characters: 1
     3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
     4  Set Event Flag  Event Flag ID: 12500950; Flag State: 1
-    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+    5  IF Character HP Ratio  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 5; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
     6  WAIT Fixed Time (Seconds)  Time (Seconds): 6.7
     7  Handle Boss Defeat and Display Banner  Entity ID: 2500850; Banner Type: 5
     8  Award Achievement  Achievement ID: 28
@@ -341,7 +341,7 @@ Runs of shared common_func templates come after the map's own events.
    16  END Unconditionally  Execution End Type: 0
    17  Label 0  
    18  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 2502850; Number of Target Characters: 1
-   19  Force Animation Playback  Entity ID: 2500850; Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   19  Force Animation Playback  Entity ID: 2500850; Animation ID: 20006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    20  Set Character AI State  Entity ID: 2500850; Disabled/Enabled: 1
    21  Set Area CameraSetParam SubID  CameraSetParam SubID: 550
    22  WAIT Fixed Time (Frames)  Time (Frames): 1
@@ -352,7 +352,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m25_00_52_00 event 12505961
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
-    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target Number of Health Bars: 2; Number of Target Characters: 1
+    1  IF Number of Character Health Bars  Result Condition Group: 0; Target Entity ID: 2500850; Comparison Type: 0; Target Number of Health Bars: 2; Comparison Type 2: 0; Number of Target Characters: 1
     2  Set Event Flag  Event Flag ID: 12505952; Flag State: 1
     3  Request Character AI Command  Entity ID: 2500850; Command ID: 1; Slot Number: 0
     4  Request Character AI Re-plan  Entity ID: 2500850
@@ -395,7 +395,7 @@ Runs of shared common_func templates come after the map's own events.
 == m25_00_52_00 event 12505990
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9309
     1  Set Map Ceremony  Area ID: 25; Block ID: 0; Ceremony ID: 10
-    2  Force Animation Playback  Entity ID: 2500850; Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    2  Force Animation Playback  Entity ID: 2500850; Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     3  Set Character AI State  Entity ID: 2500850; Disabled/Enabled: 0
     4  Set Network Update Rate  Entity ID: 2500850; Use Fixed Frequency: 1; Update Frequency: 0
     5  Set Character Immortality  Entity ID: 2500850; Disabled/Enabled: 1

@@ -203,7 +203,7 @@ Runs of shared common_func templates come after the map's own events.
    36  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 10000; SpEffect ID: 30700 【会話】会話中判定; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
    37  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 1
    38  IF Event Flag  Result Condition Group: -1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 71000100
-   39  IF Character HP Ratio  Result Condition Group: -1; Target Entity ID: 1000590 (him); Comparison Type: 0; Target HP Ratio: 0; Number of Target Characters: 1
+   39  IF Character HP Ratio  Result Condition Group: -1; Target Entity ID: 1000590 (him); Comparison Type: 0; Target HP Ratio: 0; Comparison Type 2: 0; Number of Target Characters: 1
    40  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
    41  Set Event Flag  Event Flag ID: 11005610; Flag State: 1
    42  Set Event Flag  Event Flag ID: 11000610; Flag State: 1
@@ -217,28 +217,28 @@ Runs of shared common_func templates come after the map's own events.
    50  (De)activate Object  Target Object Entity ID: 1001627; State: 1
    51  (De)activate Object  Target Object Entity ID: 1001628; State: 1
    52  (De)activate Object  Target Object Entity ID: 1001629; State: 1
-   53  Force Animation Playback  Entity ID: 1001620; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   54  Force Animation Playback  Entity ID: 1001621; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   55  Force Animation Playback  Entity ID: 1001622; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   56  Force Animation Playback  Entity ID: 1001623; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   57  Force Animation Playback  Entity ID: 1001624; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   58  Force Animation Playback  Entity ID: 1001625; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   59  Force Animation Playback  Entity ID: 1001626; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   60  Force Animation Playback  Entity ID: 1001627; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   61  Force Animation Playback  Entity ID: 1001628; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   62  Force Animation Playback  Entity ID: 1001629; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   53  Force Animation Playback  Entity ID: 1001620; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   54  Force Animation Playback  Entity ID: 1001621; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   55  Force Animation Playback  Entity ID: 1001622; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   56  Force Animation Playback  Entity ID: 1001623; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   57  Force Animation Playback  Entity ID: 1001624; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   58  Force Animation Playback  Entity ID: 1001625; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   59  Force Animation Playback  Entity ID: 1001626; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   60  Force Animation Playback  Entity ID: 1001627; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   61  Force Animation Playback  Entity ID: 1001628; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   62  Force Animation Playback  Entity ID: 1001629; Animation ID: 1; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    63  Set Lighting + UNKNOWN  Time of Day: 2; Unknown: 3
    64  Activate Hit  Hit Entity ID: 1004620; State: 1
    65  WAIT Fixed Time (Seconds)  Time (Seconds): 0.66
-   66  Force Animation Playback  Entity ID: 1001620; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   67  Force Animation Playback  Entity ID: 1001621; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   68  Force Animation Playback  Entity ID: 1001622; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   69  Force Animation Playback  Entity ID: 1001623; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   70  Force Animation Playback  Entity ID: 1001624; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   71  Force Animation Playback  Entity ID: 1001625; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   72  Force Animation Playback  Entity ID: 1001626; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   66  Force Animation Playback  Entity ID: 1001620; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   67  Force Animation Playback  Entity ID: 1001621; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   68  Force Animation Playback  Entity ID: 1001622; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   69  Force Animation Playback  Entity ID: 1001623; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   70  Force Animation Playback  Entity ID: 1001624; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   71  Force Animation Playback  Entity ID: 1001625; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   72  Force Animation Playback  Entity ID: 1001626; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    73  WAIT Fixed Time (Seconds)  Time (Seconds): 1
-   74  Force Animation Playback  Entity ID: 1001620; Animation ID: 20; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   74  Force Animation Playback  Entity ID: 1001620; Animation ID: 20; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    75  Create Object-following SFX  Object Entity ID: 1001620; Dummypoly ID: 201; SFX ID: 810151
    76  (De)activate Object  Target Object Entity ID: 1001610; State: 0
    77  (De)activate Object  Target Object Entity ID: 1001611; State: 0
@@ -266,22 +266,22 @@ Runs of shared common_func templates come after the map's own events.
    99  IF Player Standing On Hit  Result Condition Group: -2; Hit Entity ID: 1004410
   100  IF Player Standing On Hit  Result Condition Group: -2; Hit Entity ID: 1004411
   101  GOTO IF Condition Group State (Uncompiled)  Label: 1; Desired Condition Group State: 0; Target Condition Group: -2
-  102  Force Animation Playback  Entity ID: 1001620; Animation ID: 20; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+  102  Force Animation Playback  Entity ID: 1001620; Animation ID: 20; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
   103  Create Object-following SFX  Object Entity ID: 1001620; Dummypoly ID: 201; SFX ID: 810151
   104  Activate Hit  Hit Entity ID: 1004620; State: 1
   105  GOTO Unconditionally  Label: 2
   106  Label 1  
-  107  Force Animation Playback  Entity ID: 1001620; Animation ID: 20; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+  107  Force Animation Playback  Entity ID: 1001620; Animation ID: 20; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
   108  Activate Hit  Hit Entity ID: 1004621; State: 1
   109  WAIT Fixed Time (Frames)  Time (Frames): 1
   110  Set Event Flag  Event Flag ID: 11000611; Flag State: 1
   111  Label 2  
-  112  Force Animation Playback  Entity ID: 1001621; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-  113  Force Animation Playback  Entity ID: 1001622; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-  114  Force Animation Playback  Entity ID: 1001623; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-  115  Force Animation Playback  Entity ID: 1001624; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-  116  Force Animation Playback  Entity ID: 1001625; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-  117  Force Animation Playback  Entity ID: 1001626; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+  112  Force Animation Playback  Entity ID: 1001621; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+  113  Force Animation Playback  Entity ID: 1001622; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+  114  Force Animation Playback  Entity ID: 1001623; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+  115  Force Animation Playback  Entity ID: 1001624; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+  116  Force Animation Playback  Entity ID: 1001625; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+  117  Force Animation Playback  Entity ID: 1001626; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
 
 == m10_00_00_00 event 11005900
     0  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8304
@@ -322,7 +322,7 @@ Runs of shared common_func templates come after the map's own events.
 == m10_00_00_00 event 11005910
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 8304
     1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9317
-    2  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 401; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    2  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 401; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     3  Set Lock On Point  Entity ID: 1000900 (him); Lock On Dummypoly ID: 220; Desired State: 0
     4  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1002810; Number of Target Characters: 1
     5  GOTO IF Batch Event Flags  Label: 0; Desired Flag State: 2; Target Event Flag Type: 0; Starting Target Event Flag ID: 1255; Ending Target Event Flag ID: 1256
@@ -334,7 +334,7 @@ Runs of shared common_func templates come after the map's own events.
    11  IF Event Flag  Result Condition Group: 3; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 71000130
    12  IF Character Has SpEffect  Result Condition Group: 3; Target Entity ID: 1000900 (him); SpEffect ID: 31200 【会話】【忍軍の長(真相編)】抜刀アニメ終了状態かの判定用; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
    13  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 3
-   14  IF Character HP Ratio  Result Condition Group: 5; Target Entity ID: 1000900 (him); Comparison Type: 0; Target HP Ratio: 0.99; Number of Target Characters: 1
+   14  IF Character HP Ratio  Result Condition Group: 5; Target Entity ID: 1000900 (him); Comparison Type: 3; Target HP Ratio: 0.99; Comparison Type 2: 0; Number of Target Characters: 1
    15  IF In/Outside Area  Result Condition Group: 5; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1002810; Number of Target Characters: 1
    16  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 5
    17  IF Character Has SpEffect  Result Condition Group: 6; Target Entity ID: 1000900 (him); SpEffect ID: 5343 ダメージアニメ変化【真_忍軍の長・納刀待機】（瞬間）; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
@@ -352,12 +352,12 @@ Runs of shared common_func templates come after the map's own events.
    29  IF Condition Group  Result Condition Group: -2; Desired Condition Group State: 1; Target Condition Group: 4
    30  IF Elapsed Seconds  Result Condition Group: -2; Target Time (Seconds): 0.8
    31  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
-   32  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 20020; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   32  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 20020; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    33  Batch Set Event Flags  Event Flag ID Start: 1255; Event Flag ID End: 1256; Flag State: 0
    34  Set Event Flag  Event Flag ID: 1256; Flag State: 1
    35  GOTO Unconditionally  Label: 2
    36  Label 0  
-   37  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 402; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   37  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 402; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    38  GOTO Unconditionally  Label: 2
    39  Label 1  
    40  Batch Set Event Flags  Event Flag ID Start: 1255; Event Flag ID End: 1256; Flag State: 0
@@ -395,7 +395,7 @@ Runs of shared common_func templates come after the map's own events.
    14  Warp Character and Copy Floor  Entity ID: 1000901; Warp Type: 2; Warp Destination Entity ID: 1000900 (him); Dummypoly ID: -1; Entity ID to Copy Floor From: 1000900 (him)
    15  Set SpEffect  Entity ID: 1000901; SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
    16  Clear SpEffect  Entity ID: 1000901; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-   17  Force Animation Playback  Entity ID: 1000901; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   17  Force Animation Playback  Entity ID: 1000901; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    18  Set Network Update Rate  Entity ID: 1000901; Use Fixed Frequency: 1; Update Frequency: 0
    19  WAIT Fixed Time (Frames)  Time (Frames): 10
    20  Request Character AI Command  Entity ID: 1000901; Command ID: 10; Slot Number: 0
@@ -415,7 +415,7 @@ Runs of shared common_func templates come after the map's own events.
     1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9317
     2  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     3  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11005902
-    4  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1000900 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    4  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1000900 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     5  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     6  EzState Instruction Request  Entity ID: 1000900 (him); Command: 20200; Slot: 1
     7  EzState Instruction Request  Entity ID: 10000; Command: 710201; Slot: 1
@@ -434,7 +434,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1000900 (him); SpEffect ID: 3506050 【NTC】忍軍の長_不死解除; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     3  Set SpEffect  Entity ID: 1000901; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
     4  WAIT Fixed Time (Seconds)  Time (Seconds): 3
-    5  Force Animation Playback  Entity ID: 1000901; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 1000901; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  Clear SpEffect  Entity ID: 1000901; SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
     7  Change Character Enable State  Entity ID: 1000901; Disabled/Enabled: 0
     8  Set Character Animation State  Entity ID: 1000901; Disabled/Enabled: 0
@@ -444,10 +444,10 @@ Runs of shared common_func templates come after the map's own events.
     1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9317
     2  IF In/Outside Area  Result Condition Group: 0; Desired State: 0; Target Entity ID: 1000901; Area Entity ID: 1002800; Number of Target Characters: 1
     3  Set SpEffect  Entity ID: 1000901; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-    4  Force Animation Playback  Entity ID: 1000901; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    4  Force Animation Playback  Entity ID: 1000901; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     5  Warp Character and Copy Floor  Entity ID: 1000901; Warp Type: 2; Warp Destination Entity ID: 1000900 (him); Dummypoly ID: 210; Entity ID to Copy Floor From: 1000900 (him)
     6  Clear SpEffect  Entity ID: 1000901; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-    7  Force Animation Playback  Entity ID: 1000901; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    7  Force Animation Playback  Entity ID: 1000901; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     8  END Unconditionally  Execution End Type: 1
 
 == m10_00_00_00 event 11005930
@@ -487,17 +487,17 @@ Runs of shared common_func templates come after the map's own events.
    11  Request Character AI Command  Entity ID: 1000901; Command ID: -1; Slot Number: 0
    12  WAIT Fixed Time (Frames)  Time (Frames): 3
    13  Shoot Bullet  Bullet Team Entity ID: 1000901; Bullet Producer Entity ID: 1000901; Dummypoly ID: 10; Behavior ID: 250700100; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
-   14  Force Animation Playback  Entity ID: 1000901; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   14  Force Animation Playback  Entity ID: 1000901; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    15  Clear SpEffect  Entity ID: 1000901; SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
    16  Set Character Animation State  Entity ID: 1000900 (him); Disabled/Enabled: 1
    17  Warp Character and Copy Floor  Entity ID: 1000900 (him); Warp Type: 2; Warp Destination Entity ID: 1000901; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
    18  Clear SpEffect  Entity ID: 1000900 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-   19  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   19  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    20  Set Lock On Point  Entity ID: 1000900 (him); Lock On Dummypoly ID: 220; Desired State: 1
    21  Set Lock On Point  Entity ID: 1000901; Lock On Dummypoly ID: 220; Desired State: 0
    22  WAIT Fixed Time (Frames)  Time (Frames): 1
    23  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 1; Target Entity ID: 1000901; SpEffect ID: 3507000 【NTC】長の梟_位置入れ替え忍術_空中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
-   24  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 3035; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   24  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 3035; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    25  Set Event Flag  Event Flag ID: 11005934; Flag State: 0
    26  END Unconditionally  Execution End Type: 1
 
@@ -538,7 +538,7 @@ Runs of shared common_func templates come after the map's own events.
    14  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
    15  Warp Character and Copy Floor  Entity ID: 1000901; Warp Type: 2; Warp Destination Entity ID: 1000900 (him); Dummypoly ID: -1; Entity ID to Copy Floor From: 1000900 (him)
    16  Request Character AI Command  Entity ID: 1000901; Command ID: 20; Slot Number: 1
-   17  Force Animation Playback  Entity ID: 1000901; Animation ID: 3032; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+   17  Force Animation Playback  Entity ID: 1000901; Animation ID: 3032; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    18  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1000901; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
    19  Request Character AI Command  Entity ID: 1000901; Command ID: -1; Slot Number: 1
    20  Set SpEffect  Entity ID: 1000901; SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
@@ -561,9 +561,9 @@ Runs of shared common_func templates come after the map's own events.
    13  (De)activate Object  Target Object Entity ID: 1001954; State: 0
    14  Set Event Flag  Event Flag ID: 6000; Flag State: 0
    15  Set Event Flag  Event Flag ID: 6001; Flag State: 1
-   16  Force Animation Playback  Entity ID: 1001640; Animation ID: 3; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   17  Force Animation Playback  Entity ID: 1001650; Animation ID: 3; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   18  Force Animation Playback  Entity ID: 1001660; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   16  Force Animation Playback  Entity ID: 1001640; Animation ID: 3; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   17  Force Animation Playback  Entity ID: 1001650; Animation ID: 3; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   18  Force Animation Playback  Entity ID: 1001660; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    19  Spawn Map SFX  Entity ID: 1004640
    20  Spawn Map SFX  Entity ID: 1004641
    21  Spawn Map SFX  Entity ID: 1004642
@@ -860,7 +860,7 @@ Runs of shared common_func templates come after the map's own events.
 
 == m10_00_50_60 event 11005910
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9339
-    1  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 401; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    1  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 401; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     2  Set Lock On Point  Entity ID: 1000900 (him); Lock On Dummypoly ID: 220; Desired State: 0
     3  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1002810; Number of Target Characters: 1
     4  GOTO IF Batch Event Flags  Label: 0; Desired Flag State: 2; Target Event Flag Type: 0; Starting Target Event Flag ID: 1255; Ending Target Event Flag ID: 1256
@@ -872,7 +872,7 @@ Runs of shared common_func templates come after the map's own events.
    10  IF Event Flag  Result Condition Group: 3; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 71000130
    11  IF Character Has SpEffect  Result Condition Group: 3; Target Entity ID: 1000900 (him); SpEffect ID: 31200 【会話】【忍軍の長(真相編)】抜刀アニメ終了状態かの判定用; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
    12  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 3
-   13  IF Character HP Ratio  Result Condition Group: 5; Target Entity ID: 1000900 (him); Comparison Type: 0; Target HP Ratio: 0.99; Number of Target Characters: 1
+   13  IF Character HP Ratio  Result Condition Group: 5; Target Entity ID: 1000900 (him); Comparison Type: 3; Target HP Ratio: 0.99; Comparison Type 2: 0; Number of Target Characters: 1
    14  IF In/Outside Area  Result Condition Group: 5; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1002810; Number of Target Characters: 1
    15  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 5
    16  IF Character Has SpEffect  Result Condition Group: 6; Target Entity ID: 1000900 (him); SpEffect ID: 5343 ダメージアニメ変化【真_忍軍の長・納刀待機】（瞬間）; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
@@ -891,7 +891,7 @@ Runs of shared common_func templates come after the map's own events.
    29  IF Condition Group  Result Condition Group: -2; Desired Condition Group State: 1; Target Condition Group: 4
    30  IF Elapsed Seconds  Result Condition Group: -2; Target Time (Seconds): 0.8
    31  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -2
-   32  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 20020; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   32  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 20020; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    33  Batch Set Event Flags  Event Flag ID Start: 1255; Event Flag ID End: 1256; Flag State: 0
    34  Set Event Flag  Event Flag ID: 1256; Flag State: 1
    35  GOTO Unconditionally  Label: 2
@@ -899,7 +899,7 @@ Runs of shared common_func templates come after the map's own events.
    37  Set Event Flag  Event Flag ID: 11005901; Flag State: 1
    38  WAIT Fixed Time (Seconds)  Time (Seconds): 1
    39  Set Event Flag  Event Flag ID: 11005743; Flag State: 1
-   40  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 402; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   40  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 402; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    41  GOTO Unconditionally  Label: 2
    42  Label 1  
    43  Batch Set Event Flags  Event Flag ID Start: 1255; Event Flag ID End: 1256; Flag State: 0
@@ -943,7 +943,7 @@ Runs of shared common_func templates come after the map's own events.
    14  Warp Character and Copy Floor  Entity ID: 1000901; Warp Type: 2; Warp Destination Entity ID: 1000900 (him); Dummypoly ID: -1; Entity ID to Copy Floor From: 1000900 (him)
    15  Set SpEffect  Entity ID: 1000901; SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
    16  Clear SpEffect  Entity ID: 1000901; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-   17  Force Animation Playback  Entity ID: 1000901; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   17  Force Animation Playback  Entity ID: 1000901; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    18  Set Network Update Rate  Entity ID: 1000901; Use Fixed Frequency: 1; Update Frequency: 0
    19  WAIT Fixed Time (Frames)  Time (Frames): 10
    20  Request Character AI Command  Entity ID: 1000901; Command ID: 10; Slot Number: 0
@@ -963,7 +963,7 @@ Runs of shared common_func templates come after the map's own events.
     1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9339
     2  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     3  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11005902
-    4  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1000900 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    4  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1000900 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     5  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     6  EzState Instruction Request  Entity ID: 1000900 (him); Command: 20200; Slot: 1
     7  EzState Instruction Request  Entity ID: 10000; Command: 710201; Slot: 1
@@ -982,7 +982,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Has SpEffect  Result Condition Group: 0; Target Entity ID: 1000900 (him); SpEffect ID: 3506050 【NTC】忍軍の長_不死解除; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     3  Set SpEffect  Entity ID: 1000901; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
     4  WAIT Fixed Time (Seconds)  Time (Seconds): 3
-    5  Force Animation Playback  Entity ID: 1000901; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 1000901; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  Clear SpEffect  Entity ID: 1000901; SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
     7  Change Character Enable State  Entity ID: 1000901; Disabled/Enabled: 0
     8  Set Character Animation State  Entity ID: 1000901; Disabled/Enabled: 0
@@ -992,10 +992,10 @@ Runs of shared common_func templates come after the map's own events.
     1  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9339
     2  IF In/Outside Area  Result Condition Group: 0; Desired State: 0; Target Entity ID: 1000901; Area Entity ID: 1002800; Number of Target Characters: 1
     3  Set SpEffect  Entity ID: 1000901; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-    4  Force Animation Playback  Entity ID: 1000901; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    4  Force Animation Playback  Entity ID: 1000901; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     5  Warp Character and Copy Floor  Entity ID: 1000901; Warp Type: 2; Warp Destination Entity ID: 1000900 (him); Dummypoly ID: 210; Entity ID to Copy Floor From: 1000900 (him)
     6  Clear SpEffect  Entity ID: 1000901; SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-    7  Force Animation Playback  Entity ID: 1000901; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    7  Force Animation Playback  Entity ID: 1000901; Animation ID: 20000; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     8  END Unconditionally  Execution End Type: 1
 
 == m10_00_50_60 event 11005930
@@ -1035,17 +1035,17 @@ Runs of shared common_func templates come after the map's own events.
    11  Request Character AI Command  Entity ID: 1000901; Command ID: -1; Slot Number: 0
    12  WAIT Fixed Time (Frames)  Time (Frames): 3
    13  Shoot Bullet  Bullet Team Entity ID: 1000901; Bullet Producer Entity ID: 1000901; Dummypoly ID: 10; Behavior ID: 250700100; Firing Angle X: 0; Firing Angle Y: 0; Firing Angle Z: 0
-   14  Force Animation Playback  Entity ID: 1000901; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   14  Force Animation Playback  Entity ID: 1000901; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    15  Clear SpEffect  Entity ID: 1000901; SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
    16  Set Character Animation State  Entity ID: 1000900 (him); Disabled/Enabled: 1
    17  Warp Character and Copy Floor  Entity ID: 1000900 (him); Warp Type: 2; Warp Destination Entity ID: 1000901; Dummypoly ID: -1; Entity ID to Copy Floor From: 0
    18  Clear SpEffect  Entity ID: 1000900 (him); SpEffect ID: 3506030 【NTC】忍軍の長_ワープ中透明化
-   19  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   19  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    20  Set Lock On Point  Entity ID: 1000900 (him); Lock On Dummypoly ID: 220; Desired State: 1
    21  Set Lock On Point  Entity ID: 1000901; Lock On Dummypoly ID: 220; Desired State: 0
    22  WAIT Fixed Time (Frames)  Time (Frames): 1
    23  SKIP IF Character Has SpEffect  Number Of Skipped Lines: 1; Target Entity ID: 1000901; SpEffect ID: 3507000 【NTC】長の梟_位置入れ替え忍術_空中; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
-   24  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 3035; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   24  Force Animation Playback  Entity ID: 1000900 (him); Animation ID: 3035; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    25  Set Event Flag  Event Flag ID: 11005934; Flag State: 0
    26  END Unconditionally  Execution End Type: 1
 
@@ -1086,7 +1086,7 @@ Runs of shared common_func templates come after the map's own events.
    14  WAIT Fixed Time (Seconds)  Time (Seconds): 0.1
    15  Warp Character and Copy Floor  Entity ID: 1000901; Warp Type: 2; Warp Destination Entity ID: 1000900 (him); Dummypoly ID: -1; Entity ID to Copy Floor From: 1000900 (him)
    16  Request Character AI Command  Entity ID: 1000901; Command ID: 20; Slot Number: 1
-   17  Force Animation Playback  Entity ID: 1000901; Animation ID: 3032; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+   17  Force Animation Playback  Entity ID: 1000901; Animation ID: 3032; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    18  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1000901; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
    19  Request Character AI Command  Entity ID: 1000901; Command ID: -1; Slot Number: 1
    20  Set SpEffect  Entity ID: 1000901; SpEffect ID: 3507020 【NTC】長の梟_霊体表現常駐SFX
@@ -1109,9 +1109,9 @@ Runs of shared common_func templates come after the map's own events.
    13  (De)activate Object  Target Object Entity ID: 1001954; State: 0
    14  Set Event Flag  Event Flag ID: 6000; Flag State: 0
    15  Set Event Flag  Event Flag ID: 6001; Flag State: 1
-   16  Force Animation Playback  Entity ID: 1001640; Animation ID: 3; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   17  Force Animation Playback  Entity ID: 1001650; Animation ID: 3; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
-   18  Force Animation Playback  Entity ID: 1001660; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   16  Force Animation Playback  Entity ID: 1001640; Animation ID: 3; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   17  Force Animation Playback  Entity ID: 1001650; Animation ID: 3; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
+   18  Force Animation Playback  Entity ID: 1001660; Animation ID: 0; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    19  Spawn Map SFX  Entity ID: 1004640
    20  Spawn Map SFX  Entity ID: 1004641
    21  Spawn Map SFX  Entity ID: 1004642
@@ -1159,7 +1159,7 @@ Runs of shared common_func templates come after the map's own events.
    13  WAIT Fixed Time (Seconds)  Time (Seconds): 7
    14  SKIP IF Event Flag  Number Of Skipped Lines: 1; Desired Flag State: 0; Target Event Flag Type: 0; Target Event Flag ID: 11110101
    15  WAIT Fixed Time (Seconds)  Time (Seconds): 2
-   16  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   16  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 2; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
    17  Set Character Invincibility  Entity ID: 10000; Disabled/Enabled: 1
    18  Set Menu Fade  Fade: 1; Fade Time (s): 0.5
    19  Set SpEffect  Entity ID: 10000; SpEffect ID: 4702 全操作禁止
@@ -1169,7 +1169,7 @@ Runs of shared common_func templates come after the map's own events.
    23  Set Character Backread State  Entity ID: 1110920; Removed: 0
    24  Set Event Flag  Event Flag ID: 11110101; Flag State: 1
    25  Set Event Flag  Event Flag ID: 8305; Flag State: 1
-   26  Force Animation Playback  Entity ID: 8901000; Animation ID: 100; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   26  Force Animation Playback  Entity ID: 8901000; Animation ID: 100; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    27  Activate Map Part  Map Part Entity ID: 8907100; State: 1
    28  Activate Map Part  Map Part Entity ID: 8907000; State: 0
    29  Activate Map Part  Map Part Entity ID: 8907010; State: 0
@@ -1264,7 +1264,7 @@ Runs of shared common_func templates come after the map's own events.
    22  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
    23  Set Event Flag  Event Flag ID: 9200; Flag State: 1
    24  WAIT Fixed Time (Frames)  Time (Frames): 1
-   25  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   25  IF Character HP Value  Result Condition Group: 0; Target Entity ID: 10000; Comparison Type: 2; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
    26  Set Menu Fade  Fade: 1; Fade Time (s): 0.5
    27  Set SpEffect  Entity ID: 10000; SpEffect ID: 4700 ワープ禁止
    28  Set SpEffect  Entity ID: 10000; SpEffect ID: 4701 アイテム使用リクエスト不可
@@ -1333,7 +1333,7 @@ Runs of shared common_func templates come after the map's own events.
     3  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     4  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11115852
     5  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8301
-    6  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1110850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    6  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1110850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     8  EzState Instruction Request  Entity ID: 1110850 (him); Command: 20200; Slot: 1
     9  EzState Instruction Request  Entity ID: 10000; Command: 710201; Slot: 1
@@ -1375,7 +1375,7 @@ Runs of shared common_func templates come after the map's own events.
    18  IF Player Standing On Hit  Result Condition Group: -1; Hit Entity ID: 1114804
    19  IF Condition Group  Result Condition Group: 2; Desired Condition Group State: 1; Target Condition Group: -1
    20  IF Event Flag  Result Condition Group: 2; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11115900
-   21  IF Character HP Value  Result Condition Group: 2; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   21  IF Character HP Value  Result Condition Group: 2; Target Entity ID: 10000; Comparison Type: 2; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
    22  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 2
    23  Set Menu Fade  Fade: 1; Fade Time (s): 0.5
    24  WAIT Fixed Time (Seconds)  Time (Seconds): 0.6
@@ -1830,7 +1830,7 @@ Runs of shared common_func templates come after the map's own events.
     3  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     4  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11115852
     5  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 8301
-    6  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1110850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    6  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1110850 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     7  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     8  EzState Instruction Request  Entity ID: 1110850 (him); Command: 20200; Slot: 1
     9  EzState Instruction Request  Entity ID: 10000; Command: 710201; Slot: 1
@@ -1870,15 +1870,15 @@ Runs of shared common_func templates come after the map's own events.
    14  GOTO IF Event Flag  Label: 11; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9302
    15  GOTO IF Event Flag  Label: 11; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 71000101
    16  GOTO IF Event Flag  Label: 10; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 71000102
-   17  Force Animation Playback  Entity ID: 1000590 (him); Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 1; Unknown: 1
+   17  Force Animation Playback  Entity ID: 1000590 (him); Animation ID: 21000; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 1; Unknown: 0; Unknown 2: 1
    18  END Unconditionally  Execution End Type: 0
    19  Label 10  
-   20  Force Animation Playback  Entity ID: 1000590 (him); Animation ID: 21001; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 1; Unknown: 1
+   20  Force Animation Playback  Entity ID: 1000590 (him); Animation ID: 21001; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 1; Unknown: 0; Unknown 2: 1
    21  END Unconditionally  Execution End Type: 0
    22  Label 11  
    23  Set Event Flag  Event Flag ID: 71000100; Flag State: 1
    24  Set Event Flag  Event Flag ID: 71000101; Flag State: 1
-   25  Force Animation Playback  Entity ID: 1000590 (him); Animation ID: 21002; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 1; Unknown: 1
+   25  Force Animation Playback  Entity ID: 1000590 (him); Animation ID: 21002; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 1; Unknown: 0; Unknown 2: 1
 
 == common_func template 11115860, started by:
      m11_01_00_00 event 50, given 1110850 1110722
@@ -1913,14 +1913,14 @@ Runs of shared common_func templates come after the map's own events.
    27  Set Character Backread State  Entity ID: 1110722; Removed: 0
    28  Change Character DispMask  Entity ID: 1110722; Bit Number: 2; Switch Type: 0
    29  Change Character DispMask  Entity ID: 1110722; Bit Number: 3; Switch Type: 1
-   30  Force Animation Playback  Entity ID: 1110722; Animation ID: 21004; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   30  Force Animation Playback  Entity ID: 1110722; Animation ID: 21004; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    31  Set SpEffect  Entity ID: 1110722; SpEffect ID: 300320 体幹ダメージ倍率0（永続）
    32  WAIT For Event Flag  Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11110720
    33  Issue Short Warp Request  Entity ID: 1110722; Warp Type: 1; Warp Destination Entity ID: 1112740; Dummypoly ID: -1
    34  Set Character Home  Entity ID: 1110722; Area Entity ID: 1112740
-   35  Force Animation Playback  Entity ID: 1110722; Animation ID: 21006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   35  Force Animation Playback  Entity ID: 1110722; Animation ID: 21006; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    36  IF Event Flag  Result Condition Group: 5; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 71110021
-   37  IF Character HP Value  Result Condition Group: 5; Target Entity ID: 10000; Comparison Type: 0; Target HP: 0; Number of Target Characters: 1
+   37  IF Character HP Value  Result Condition Group: 5; Target Entity ID: 10000; Comparison Type: 2; Target HP: 0; Comparison Type 2: 0; Number of Target Characters: 1
    38  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 5
    39  Set Menu Fade  Fade: 1; Fade Time (s): 0.5
    40  Set SpEffect  Entity ID: 10000; SpEffect ID: 4700 ワープ禁止

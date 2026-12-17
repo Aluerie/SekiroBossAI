@@ -284,13 +284,13 @@ Runs of shared common_func templates come after the map's own events.
    14  Set Character Animation State  Entity ID: 1700801; Disabled/Enabled: 0
    15  Set Character HP Bar Display  Entity ID: 1700800 (him); Disabled/Enabled: 0
    16  Set Character HP Bar Display  Entity ID: 1700801; Disabled/Enabled: 0
-   17  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 21005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   17  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 21005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    18  IF Character AI State  Result Condition Group: -1; Target Entity ID: 1700800 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
    19  IF Entity In/Outside Radius Of Entity  Result Condition Group: -1; Desired State: 1; Target Entity A ID: 10000; Target Entity B ID: 1700800 (him); Target Distance: 30; Minimum Number of Targets: 1
    20  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1702825; Number of Target Characters: 1
    21  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
    22  Set Event Flag  Event Flag ID: 11700801; Flag State: 1
-   23  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   23  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    24  Set Character Backread State  Entity ID: 1700800 (him); Removed: 0
    25  Set Character Backread State  Entity ID: 1700801; Removed: 0
    26  Set Network Update Rate  Entity ID: 1700800 (him); Use Fixed Frequency: 1; Update Frequency: 0
@@ -306,7 +306,7 @@ Runs of shared common_func templates come after the map's own events.
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9304
     1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705801
     2  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
-    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1700800 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1700800 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     5  EzState Instruction Request  Entity ID: 1700800 (him); Command: 20200; Slot: 1
     6  EzState Instruction Request  Entity ID: 10000; Command: 710203; Slot: 1
@@ -366,7 +366,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 40; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     3  Issue Short Warp Request  Entity ID: 1700801; Warp Type: 2; Warp Destination Entity ID: 1700800 (him); Dummypoly ID: 260
     4  Change Character Enable State  Entity ID: 1700801; Disabled/Enabled: 1
-    5  Force Animation Playback  Entity ID: 1700801; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 1700801; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  Set Event Flag  Event Flag ID: 6814; Flag State: 1
     7  Set Event Flag  Event Flag ID: 9314; Flag State: 1
     8  Display Banner  Banner Type: 5
@@ -408,7 +408,7 @@ Runs of shared common_func templates come after the map's own events.
     5  Set NPC Part HP  Entity ID: 1700800 (him); NPC Part ID: 1; Desired HP: 1; Should Allow HP Above Max HP: 0
     6  GOTO Unconditionally  Label: 20
     7  Label 0  
-    8  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20016; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    8  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20016; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     9  Set NPC Part HP  Entity ID: 1700800 (him); NPC Part ID: 1; Desired HP: 240; Should Allow HP Above Max HP: 0
    10  Label 20  
    11  END Unconditionally  Execution End Type: 1
@@ -418,7 +418,7 @@ Runs of shared common_func templates come after the map's own events.
     1  Create NPC Part  Entity ID: 1700800 (him); NPC Part ID: 2; NPC Part Group IDx: 7; NPC Part HP: 1; Damage Correction: 1; Body Damage Compensation: 1; Is Invincible: 0; Start In Stopped State: 0
     2  Set NPC Part Damaging Prosthetic  Character Entity ID: 1700800 (him); NPC Part ID: 2; Part-Damaging Prosthetic: 11
     3  IF NPC Part HP  Result Condition Group: 0; Target Entity ID: 1700800 (him); NPC Part ID: 2; HP Threshold: 0; Comparison Type: 5
-    4  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    4  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     5  END Unconditionally  Execution End Type: 1
 
 == m17_00_00_00 event 11705831
@@ -538,7 +538,7 @@ Runs of shared common_func templates come after the map's own events.
    26  Set Lock On Point  Entity ID: 1700850 (him); Lock On Dummypoly ID: 220; Desired State: 0
    27  Set Lock On Point  Entity ID: 1700850 (him); Lock On Dummypoly ID: 221; Desired State: 1
    28  Warp Character and Copy Floor  Entity ID: 1700850 (him); Warp Type: 1; Warp Destination Entity ID: 1702862; Dummypoly ID: -1; Entity ID to Copy Floor From: 1700850 (him)
-   29  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 21000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   29  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 21000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    30  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 10; Switch Type: 0
    31  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 11; Switch Type: 0
    32  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 0; Switch Type: 1
@@ -558,13 +558,13 @@ Runs of shared common_func templates come after the map's own events.
    46  Set Lock On Point  Entity ID: 1700850 (him); Lock On Dummypoly ID: 221; Desired State: 1
    47  Set Character HP Bar Display  Entity ID: 1700850 (him); Disabled/Enabled: 0
    48  Set Character HP Bar Display  Entity ID: 1700851; Disabled/Enabled: 0
-   49  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 21005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   49  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 21005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    50  Set Character AI State  Entity ID: 1700850 (him); Disabled/Enabled: 0
    51  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1702870; Number of Target Characters: 1
    52  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
    53  Set Event Flag  Event Flag ID: 11700851; Flag State: 1
    54  Set Event Flag  Event Flag ID: 11705851; Flag State: 1
-   55  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 20005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   55  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 20005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    56  Set Character Backread State  Entity ID: 1700850 (him); Removed: 0
    57  Set Character Backread State  Entity ID: 1700851; Removed: 0
    58  Set Network Update Rate  Entity ID: 1700850 (him); Use Fixed Frequency: 1; Update Frequency: 0
@@ -624,7 +624,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700850 (him); Event Message ID: 40; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     3  Issue Short Warp Request  Entity ID: 1700851; Warp Type: 2; Warp Destination Entity ID: 1700850 (him); Dummypoly ID: 260
     4  Change Character Enable State  Entity ID: 1700851; Disabled/Enabled: 1
-    5  Force Animation Playback  Entity ID: 1700851; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 1700851; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  Set Event Flag  Event Flag ID: 6814; Flag State: 1
     7  Set Event Flag  Event Flag ID: 9314; Flag State: 1
     8  Display Banner  Banner Type: 5
@@ -636,7 +636,7 @@ Runs of shared common_func templates come after the map's own events.
     2  Create NPC Part  Entity ID: 1700850 (him); NPC Part ID: 10; NPC Part Group IDx: 7; NPC Part HP: 1; Damage Correction: 1; Body Damage Compensation: 1; Is Invincible: 0; Start In Stopped State: 0
     3  Set NPC Part Damaging Prosthetic  Character Entity ID: 1700850 (him); NPC Part ID: 10; Part-Damaging Prosthetic: 11
     4  IF NPC Part HP  Result Condition Group: 0; Target Entity ID: 1700850 (him); NPC Part ID: 10; HP Threshold: 0; Comparison Type: 5
-    5  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  END Unconditionally  Execution End Type: 1
 
 == m17_00_00_00 event 11705875
@@ -688,7 +688,7 @@ Runs of shared common_func templates come after the map's own events.
    13  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 0
    14  Set Character Animation State  Entity ID: 1700852 (him); Disabled/Enabled: 0
    15  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705851
-   16  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1700850 (him); Comparison Type: 0; Target Number of Health Bars: 1; Number of Target Characters: 1
+   16  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1700850 (him); Comparison Type: 0; Target Number of Health Bars: 1; Comparison Type 2: 0; Number of Target Characters: 1
    17  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
    18  Request Character AI Command  Entity ID: 1700850 (him); Command ID: 10; Slot Number: 0
    19  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 1700850 (him); Area Entity ID: 1702871; Number of Target Characters: 1
@@ -699,7 +699,7 @@ Runs of shared common_func templates come after the map's own events.
    24  Set Character Animation State  Entity ID: 1700852 (him); Disabled/Enabled: 1
    25  Set Character Backread State  Entity ID: 1700852 (him); Removed: 0
    26  Set Network Update Rate  Entity ID: 1700852 (him); Use Fixed Frequency: 1; Update Frequency: 0
-   27  Force Animation Playback  Entity ID: 1700852 (him); Animation ID: 20020; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   27  Force Animation Playback  Entity ID: 1700852 (him); Animation ID: 20020; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    28  Set Lock On Point  Entity ID: 1700852 (him); Lock On Dummypoly ID: 220; Desired State: 1
    29  Set Lock On Point  Entity ID: 1700852 (him); Lock On Dummypoly ID: 221; Desired State: 0
    30  Set Lock On Point  Entity ID: 1700852 (him); Lock On Dummypoly ID: 650; Desired State: 0
@@ -1046,13 +1046,13 @@ Runs of shared common_func templates come after the map's own events.
    14  Set Character Animation State  Entity ID: 1700801; Disabled/Enabled: 0
    15  Set Character HP Bar Display  Entity ID: 1700800 (him); Disabled/Enabled: 0
    16  Set Character HP Bar Display  Entity ID: 1700801; Disabled/Enabled: 0
-   17  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 21005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   17  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 21005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    18  IF Character AI State  Result Condition Group: -1; Target Entity ID: 1700800 (him); AI State: 3; Comparison Type: 0; Number of Target Characters: 1
    19  IF Entity In/Outside Radius Of Entity  Result Condition Group: -1; Desired State: 1; Target Entity A ID: 10000; Target Entity B ID: 1700800 (him); Target Distance: 30; Minimum Number of Targets: 1
    20  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1702825; Number of Target Characters: 1
    21  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
    22  Set Event Flag  Event Flag ID: 11700801; Flag State: 1
-   23  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   23  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    24  Set Character Backread State  Entity ID: 1700800 (him); Removed: 0
    25  Set Character Backread State  Entity ID: 1700801; Removed: 0
    26  Set Network Update Rate  Entity ID: 1700800 (him); Use Fixed Frequency: 1; Update Frequency: 0
@@ -1070,7 +1070,7 @@ Runs of shared common_func templates come after the map's own events.
     0  END IF Event Flag  Execution End Type: 0; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 9704
     1  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705801
     2  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 10000; Event Message ID: 10; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
-    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1700800 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    3  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1700800 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     4  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     5  EzState Instruction Request  Entity ID: 1700800 (him); Command: 20200; Slot: 1
     6  EzState Instruction Request  Entity ID: 10000; Command: 710203; Slot: 1
@@ -1130,7 +1130,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700800 (him); Event Message ID: 40; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     3  Issue Short Warp Request  Entity ID: 1700801; Warp Type: 2; Warp Destination Entity ID: 1700800 (him); Dummypoly ID: 260
     4  Change Character Enable State  Entity ID: 1700801; Disabled/Enabled: 1
-    5  Force Animation Playback  Entity ID: 1700801; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 1700801; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  Set Event Flag  Event Flag ID: 6814; Flag State: 1
     7  Set Event Flag  Event Flag ID: 9314; Flag State: 1
     8  Display Banner  Banner Type: 5
@@ -1172,7 +1172,7 @@ Runs of shared common_func templates come after the map's own events.
     5  Set NPC Part HP  Entity ID: 1700800 (him); NPC Part ID: 1; Desired HP: 1; Should Allow HP Above Max HP: 0
     6  GOTO Unconditionally  Label: 20
     7  Label 0  
-    8  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20016; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    8  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20016; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     9  Set NPC Part HP  Entity ID: 1700800 (him); NPC Part ID: 1; Desired HP: 240; Should Allow HP Above Max HP: 0
    10  Label 20  
    11  END Unconditionally  Execution End Type: 1
@@ -1182,7 +1182,7 @@ Runs of shared common_func templates come after the map's own events.
     1  Create NPC Part  Entity ID: 1700800 (him); NPC Part ID: 2; NPC Part Group IDx: 7; NPC Part HP: 1; Damage Correction: 1; Body Damage Compensation: 1; Is Invincible: 0; Start In Stopped State: 0
     2  Set NPC Part Damaging Prosthetic  Character Entity ID: 1700800 (him); NPC Part ID: 2; Part-Damaging Prosthetic: 11
     3  IF NPC Part HP  Result Condition Group: 0; Target Entity ID: 1700800 (him); NPC Part ID: 2; HP Threshold: 0; Comparison Type: 5
-    4  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    4  Force Animation Playback  Entity ID: 1700800 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     5  END Unconditionally  Execution End Type: 1
 
 == m17_00_51_00 event 11705831
@@ -1750,7 +1750,7 @@ Runs of shared common_func templates come after the map's own events.
    26  Set Lock On Point  Entity ID: 1700850 (him); Lock On Dummypoly ID: 220; Desired State: 0
    27  Set Lock On Point  Entity ID: 1700850 (him); Lock On Dummypoly ID: 221; Desired State: 1
    28  Warp Character and Copy Floor  Entity ID: 1700850 (him); Warp Type: 1; Warp Destination Entity ID: 1702862; Dummypoly ID: -1; Entity ID to Copy Floor From: 1700850 (him)
-   29  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 21000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   29  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 21000; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    30  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 10; Switch Type: 0
    31  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 11; Switch Type: 0
    32  Change Character DispMask  Entity ID: 1700850 (him); Bit Number: 0; Switch Type: 1
@@ -1770,13 +1770,13 @@ Runs of shared common_func templates come after the map's own events.
    46  Set Lock On Point  Entity ID: 1700850 (him); Lock On Dummypoly ID: 221; Desired State: 1
    47  Set Character HP Bar Display  Entity ID: 1700850 (him); Disabled/Enabled: 0
    48  Set Character HP Bar Display  Entity ID: 1700851; Disabled/Enabled: 0
-   49  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 21005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   49  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 21005; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    50  Set Character AI State  Entity ID: 1700850 (him); Disabled/Enabled: 0
    51  IF In/Outside Area  Result Condition Group: -1; Desired State: 1; Target Entity ID: 10000; Area Entity ID: 1702870; Number of Target Characters: 1
    52  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -1
    53  Set Event Flag  Event Flag ID: 11700851; Flag State: 1
    54  Set Event Flag  Event Flag ID: 11705851; Flag State: 1
-   55  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 20005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   55  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 20005; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    56  Set Character Backread State  Entity ID: 1700850 (him); Removed: 0
    57  Set Character Backread State  Entity ID: 1700851; Removed: 0
    58  Set Network Update Rate  Entity ID: 1700850 (him); Use Fixed Frequency: 1; Update Frequency: 0
@@ -1836,7 +1836,7 @@ Runs of shared common_func templates come after the map's own events.
     2  IF Character Has Event Message  Result Condition Group: 0; Target Entity ID: 1700850 (him); Event Message ID: 40; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     3  Issue Short Warp Request  Entity ID: 1700851; Warp Type: 2; Warp Destination Entity ID: 1700850 (him); Dummypoly ID: 260
     4  Change Character Enable State  Entity ID: 1700851; Disabled/Enabled: 1
-    5  Force Animation Playback  Entity ID: 1700851; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 1700851; Animation ID: 20001; Should Loop: 0; Should Wait For Completion: 1; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  Display Banner  Banner Type: 5
 
 == m17_00_51_01 event 11705874
@@ -1845,7 +1845,7 @@ Runs of shared common_func templates come after the map's own events.
     2  Create NPC Part  Entity ID: 1700850 (him); NPC Part ID: 10; NPC Part Group IDx: 7; NPC Part HP: 1; Damage Correction: 1; Body Damage Compensation: 1; Is Invincible: 0; Start In Stopped State: 0
     3  Set NPC Part Damaging Prosthetic  Character Entity ID: 1700850 (him); NPC Part ID: 10; Part-Damaging Prosthetic: 11
     4  IF NPC Part HP  Result Condition Group: 0; Target Entity ID: 1700850 (him); NPC Part ID: 10; HP Threshold: 0; Comparison Type: 5
-    5  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    5  Force Animation Playback  Entity ID: 1700850 (him); Animation ID: 20010; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     6  END Unconditionally  Execution End Type: 1
 
 == m17_00_51_01 event 11705875
@@ -1897,7 +1897,7 @@ Runs of shared common_func templates come after the map's own events.
    13  Change Character Enable State  Entity ID: 1700852 (him); Disabled/Enabled: 0
    14  Set Character Animation State  Entity ID: 1700852 (him); Disabled/Enabled: 0
    15  IF Event Flag  Result Condition Group: 1; Desired Flag State: 1; Target Event Flag Type: 0; Target Event Flag ID: 11705851
-   16  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1700850 (him); Comparison Type: 0; Target Number of Health Bars: 1; Number of Target Characters: 1
+   16  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1700850 (him); Comparison Type: 0; Target Number of Health Bars: 1; Comparison Type 2: 0; Number of Target Characters: 1
    17  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
    18  Request Character AI Command  Entity ID: 1700850 (him); Command ID: 10; Slot Number: 0
    19  IF In/Outside Area  Result Condition Group: 0; Desired State: 1; Target Entity ID: 1700850 (him); Area Entity ID: 1702871; Number of Target Characters: 1
@@ -1908,7 +1908,7 @@ Runs of shared common_func templates come after the map's own events.
    24  Set Character Animation State  Entity ID: 1700852 (him); Disabled/Enabled: 1
    25  Set Character Backread State  Entity ID: 1700852 (him); Removed: 0
    26  Set Network Update Rate  Entity ID: 1700852 (him); Use Fixed Frequency: 1; Update Frequency: 0
-   27  Force Animation Playback  Entity ID: 1700852 (him); Animation ID: 20020; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   27  Force Animation Playback  Entity ID: 1700852 (him); Animation ID: 20020; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    28  Set Lock On Point  Entity ID: 1700852 (him); Lock On Dummypoly ID: 220; Desired State: 1
    29  Set Lock On Point  Entity ID: 1700852 (him); Lock On Dummypoly ID: 221; Desired State: 0
    30  Set Lock On Point  Entity ID: 1700852 (him); Lock On Dummypoly ID: 650; Desired State: 0

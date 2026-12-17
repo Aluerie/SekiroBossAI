@@ -185,7 +185,7 @@ Runs of shared common_func templates come after the map's own events.
     1  SKIP IF Comparison  Number Of Skipped Lines: 2; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
     2  Set Character Gravity  Entity ID: 1700520 (him); Disabled/Enabled: 0
     3  Set Character MapHit  Entity ID: 1700520 (him); Disabled: 1
-    4  Force Animation Playback  Entity ID: 1700520 (him); Animation ID: 401; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    4  Force Animation Playback  Entity ID: 1700520 (him); Animation ID: 401; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     5  IF Character Type  Result Condition Group: 10; Target Entity ID: 10000; Target Type: 2; Comparison Type: 0; Number of Target Characters: 1
     6  IF Character Has SpEffect  Result Condition Group: 10; Target Entity ID: 10000; SpEffect ID: 3710 ?; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     7  IF Condition Group  Result Condition Group: -10; Desired Condition Group State: 1; Target Condition Group: 10
@@ -210,7 +210,7 @@ Runs of shared common_func templates come after the map's own events.
    26  IF Condition Group  Result Condition Group: 9; Desired Condition Group State: 1; Target Condition Group: -10
    27  IF Condition Group  Result Condition Group: -3; Desired Condition Group State: 1; Target Condition Group: 9
    28  IF Damage Type  Result Condition Group: -2; Target Entity ID: 1700520 (him); Attacker Entity ID: -1; Damage Type: 0
-   29  IF Character Posture Ratio  Result Condition Group: -2; Target Entity ID: 1700520 (him); Comparison Type: 0; Target Posture Ratio: 1; Number of Target Characters: 1
+   29  IF Character Posture Ratio  Result Condition Group: -2; Target Entity ID: 1700520 (him); Comparison Type: 3; Target Posture Ratio: 1; Comparison Type 2: 0; Number of Target Characters: 1
    30  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700520 (him); SpEffect ID: 3500 陶片_自分にだけ聞こえるAI音弾丸発射; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
    31  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700520 (him); SpEffect ID: 3501 陶片_自分にだけ聞こえるAI音弾丸発射（ぶら下がり）; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
    32  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1700520 (him); SpEffect ID: 3502 陶片_自分にだけ聞こえるAI音弾丸発射（覗き込み_左）; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
@@ -238,7 +238,7 @@ Runs of shared common_func templates come after the map's own events.
    54  GOTO IF Comparison  Label: 1; Comparison Type: 2; Left-hand Side: 0; Right-hand Side: 0
    55  GOTO IF Character Has SpEffect  Label: 2; Target Entity ID: 1700520 (him); SpEffect ID: 5450 エネミー特殊待機中：イベント処理用; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
    56  Label 1  
-   57  Force Animation Playback  Entity ID: 1700520 (him); Animation ID: 402; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   57  Force Animation Playback  Entity ID: 1700520 (him); Animation ID: 402; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    58  Label 2  
    59  SKIP IF Comparison  Number Of Skipped Lines: 2; Comparison Type: 5; Left-hand Side: 0; Right-hand Side: 0
    60  Set Character Gravity  Entity ID: 1700520 (him); Disabled/Enabled: 1
@@ -255,7 +255,7 @@ Runs of shared common_func templates come after the map's own events.
     1  SKIP IF Comparison  Number Of Skipped Lines: 2; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
     2  Set Character Gravity  Entity ID: 1300200 (him); Disabled/Enabled: 0
     3  Set Character MapHit  Entity ID: 1300200 (him); Disabled: 1
-    4  Force Animation Playback  Entity ID: 1300200 (him); Animation ID: 401; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+    4  Force Animation Playback  Entity ID: 1300200 (him); Animation ID: 401; Should Loop: 1; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
     5  IF Character Backread Status  Result Condition Group: 1; Target Entity ID: 1300200 (him); Is Backread: 1; Comparison Type: 0; Number of Target Characters: 1
     6  IF Character Has SpEffect  Result Condition Group: 2; Target Entity ID: 1300200 (him); SpEffect ID: 5450 エネミー特殊待機中：イベント処理用; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
     7  IF Parameter Comparison  Result Condition Group: 8; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
@@ -273,7 +273,7 @@ Runs of shared common_func templates come after the map's own events.
    19  IF Condition Group  Result Condition Group: -1; Desired Condition Group State: 1; Target Condition Group: 2
    20  Label 8  
    21  IF Damage Type  Result Condition Group: -2; Target Entity ID: 1300200 (him); Attacker Entity ID: -1; Damage Type: 0
-   22  IF Character Posture Ratio  Result Condition Group: -2; Target Entity ID: 1300200 (him); Comparison Type: 0; Target Posture Ratio: 1; Number of Target Characters: 1
+   22  IF Character Posture Ratio  Result Condition Group: -2; Target Entity ID: 1300200 (him); Comparison Type: 3; Target Posture Ratio: 1; Comparison Type 2: 0; Number of Target Characters: 1
    23  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1300200 (him); SpEffect ID: 3500 陶片_自分にだけ聞こえるAI音弾丸発射; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
    24  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1300200 (him); SpEffect ID: 3501 陶片_自分にだけ聞こえるAI音弾丸発射（ぶら下がり）; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
    25  IF Character Has SpEffect  Result Condition Group: -2; Target Entity ID: 1300200 (him); SpEffect ID: 3502 陶片_自分にだけ聞こえるAI音弾丸発射（覗き込み_左）; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
@@ -301,7 +301,7 @@ Runs of shared common_func templates come after the map's own events.
    47  GOTO IF Comparison  Label: 1; Comparison Type: 2; Left-hand Side: 1; Right-hand Side: 0
    48  GOTO IF Character Has SpEffect  Label: 2; Target Entity ID: 1300200 (him); SpEffect ID: 5450 エネミー特殊待機中：イベント処理用; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
    49  Label 1  
-   50  Force Animation Playback  Entity ID: 1300200 (him); Animation ID: 402; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 1
+   50  Force Animation Playback  Entity ID: 1300200 (him); Animation ID: 402; Should Loop: 0; Should Wait For Completion: 0; Ignore Wait For Transition: 0; Unknown: 0; Unknown 2: 1
    51  Label 2  
    52  SKIP IF Comparison  Number Of Skipped Lines: 2; Comparison Type: 5; Left-hand Side: 1; Right-hand Side: 0
    53  Set Character Gravity  Entity ID: 1300200 (him); Disabled/Enabled: 1
@@ -513,8 +513,8 @@ Runs of shared common_func templates come after the map's own events.
    32  IF Event Flag  Result Condition Group: -15; Desired Flag State: 2; Target Event Flag Type: 0; Target Event Flag ID: 0
    33  SKIP IF Comparison  Number Of Skipped Lines: 1; Comparison Type: 0; Left-hand Side: 0; Right-hand Side: 0
    34  IF Event Flag  Result Condition Group: -15; Desired Flag State: 2; Target Event Flag Type: 0; Target Event Flag ID: 0
-   35  IF Character HP Ratio New  Result Condition Group: 15; Character Entity ID: 1300200 (him); Comparison Type: 0; Target Amount: 0; Number of Target Characters: 1
-   36  IF Number of Character Health Bars (Other)  Result Condition Group: 15; Target Entity ID: 1300200 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+   35  IF Character HP Ratio New  Result Condition Group: 15; Character Entity ID: 1300200 (him); Comparison Type: 0; Target Amount: 0; Comparison Type 2: 0; Number of Target Characters: 1
+   36  IF Number of Character Health Bars (Other)  Result Condition Group: 15; Target Entity ID: 1300200 (him); Comparison Type: 0; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
    37  IF Condition Group  Result Condition Group: -15; Desired Condition Group State: 1; Target Condition Group: 15
    38  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: -15
    39  GOTO IF Condition Group State (Compiled)  Label: 0; Desired Condition Group State: 1; Target Condition Group: 15
@@ -692,7 +692,7 @@ Runs of shared common_func templates come after the map's own events.
      m25_00_52_00 event 0, given 2500580 2502585 2502580 2502586 2502581 2502585 0 0 0 0
    as run by the first of them:
     0  IF Character Has Event Message  Result Condition Group: 1; Target Entity ID: 1300200 (him); Event Message ID: 20; Should Have: 1; Comparison Type: 0; Number of Target Characters: 1
-    1  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1300200 (him); Comparison Type: 0; Target Number of Health Bars: 0; Number of Target Characters: 1
+    1  IF Number of Character Health Bars  Result Condition Group: 1; Target Entity ID: 1300200 (him); Comparison Type: 1; Target Number of Health Bars: 0; Comparison Type 2: 0; Number of Target Characters: 1
     2  IF Character Has SpEffect  Result Condition Group: 1; Target Entity ID: 1300200 (him); SpEffect ID: 220020 傀儡忍殺_効果中判定用; Should Have: 0; Comparison Type: 0; Number of Target Characters: 1
     3  IF Condition Group  Result Condition Group: 0; Desired Condition Group State: 1; Target Condition Group: 1
     4  Set SpEffect  Entity ID: 1300200 (him); SpEffect ID: 3108020 【NTC】七面武者_ワープ中透明化
