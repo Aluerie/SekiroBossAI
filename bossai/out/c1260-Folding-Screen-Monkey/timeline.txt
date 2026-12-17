@@ -4,29 +4,29 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
 
 * a3000  ~3.33s
       0.47- 0.77 SPFX 5900 【Behavior】空中ダメージ/崩れ/死亡アニメを再生する
-      0.70- 0.83 HIT j0 稚児猿_飛び掛かり攻撃_正面
+      0.70- 0.83 HIT j0 稚児猿_飛び掛かり攻撃_正面  (only with SpEffect 3125040 [NTC] Yasha Ape's genus _ sanding)
       0.70- 0.83 HIT j200 ?  [no AtkParam]
 * a3001  ~3.33s
       0.43- 0.80 SPFX 5900 【Behavior】空中ダメージ/崩れ/死亡アニメを再生する
-      0.63- 0.73 HIT j10 稚児猿_飛び掛かり攻撃_左
+      0.63- 0.73 HIT j10 稚児猿_飛び掛かり攻撃_左  (only with SpEffect 3125040 [NTC] Yasha Ape's genus _ sanding)
       0.63- 0.73 HIT j210 ?  [no AtkParam]
 * a3002  ~3.33s
       0.43- 0.80 SPFX 5900 【Behavior】空中ダメージ/崩れ/死亡アニメを再生する
-      0.63- 0.73 HIT j20 稚児猿_飛び掛かり攻撃_右
+      0.63- 0.73 HIT j20 稚児猿_飛び掛かり攻撃_右  (only with SpEffect 3125040 [NTC] Yasha Ape's genus _ sanding)
       0.63- 0.73 HIT j220 ?  [no AtkParam]
 * a3003  ~5.73s
       0.60- 1.23 SPFX 5900 【Behavior】空中ダメージ/崩れ/死亡アニメを再生する
       1.13- 1.27 HIT j30 稚児猿_飛び掛かり強攻撃
 * a3004  ~3.33s
       0.40- 0.63 SPFX 5900 【Behavior】空中ダメージ/崩れ/死亡アニメを再生する
-      0.50- 0.60 HIT j40 稚児猿_引っ掻き
+      0.50- 0.60 HIT j40 稚児猿_引っ掻き  (only with SpEffect 3125040 [NTC] Yasha Ape's genus _ sanding)
       0.50- 0.60 HIT j240 ?  [no AtkParam]
 * a3005  ~4.07s
 * a3006  ~4.07s
 * a3007  ~3.50s
-      0.53- 0.63 HIT j41 稚児猿_引っ掻き2_1
+      0.53- 0.63 HIT j41 稚児猿_引っ掻き2_1  (only with SpEffect 3125040 [NTC] Yasha Ape's genus _ sanding)
       0.53- 0.63 HIT j241 ?  [no AtkParam]
-      0.97- 1.07 HIT j42 稚児猿_引っ掻き2_2
+      0.97- 1.07 HIT j42 稚児猿_引っ掻き2_2  (only with SpEffect 3125040 [NTC] Yasha Ape's genus _ sanding)
       0.97- 1.07 HIT j242 ?  [no AtkParam]
 * a3010  ~4.07s
 * a3011  ~4.07s
@@ -39,7 +39,7 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
 * a3018  ~3.33s
       0.10- 0.47 SPFX 5900 【Behavior】空中ダメージ/崩れ/死亡アニメを再生する
 * a3020  ~3.33s
-      0.63- 0.67 BULLET j100 ｃ1260_稚児猿_言う猿_遠吠えのように叫ぶ
+      0.63- 0.67 BULLET j100 ｃ1260_稚児猿_言う猿_遠吠えのように叫ぶ  (only with SpEffect 3125040 [NTC] Yasha Ape's genus _ sanding)
       0.63- 0.67 BULLET j120 ?  [no AtkParam]
 * a3021  ~3.33s
   a3049  ~3.33s

@@ -38,9 +38,9 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
 * a3012  ~10.00s
       2.33- 2.43 SPFX 200050 行動パターン変化0
       2.33- 2.43 SPFX 3107021 【NTC】修羅侍_毒よだれ削除
-      2.47- 2.57 BULLET j360 修羅侍_毒霧
-      2.47- 2.57 BULLET j369 修羅侍_毒霧_目眩ましダミー
-      2.47- 2.57 BULLET j380 修羅侍_炎霧
+      2.47- 2.57 BULLET j360 修羅侍_毒霧  (only with SpEffect 3107040 [NTC] Shura Samurai_Poison)
+      2.47- 2.57 BULLET j369 修羅侍_毒霧_目眩ましダミー  (only with SpEffect 3107040 [NTC] Shura Samurai_Poison)
+      2.47- 2.57 BULLET j380 修羅侍_炎霧  (only with SpEffect 3107041 [NTC] Shura Samurai_Flame)
 * a3013  ~10.00s
       0.10- 0.27 BULLET j980 修羅侍_ダミー弾丸_危険な攻撃予兆_毒霧からの片手下段薙ぎ払い
       0.10- 2.00 SPFX 400200 クリティカル_姿勢が低いときジャンプ蹴りが有効
@@ -78,9 +78,9 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
 * a3022  ~10.00s
       0.80- 0.90 SPFX 200050 行動パターン変化0
       0.80- 0.90 SPFX 3107021 【NTC】修羅侍_毒よだれ削除
-      0.90- 1.00 BULLET j360 修羅侍_毒霧
-      0.90- 1.00 BULLET j369 修羅侍_毒霧_目眩ましダミー
-      0.90- 1.00 BULLET j380 修羅侍_炎霧
+      0.90- 1.00 BULLET j360 修羅侍_毒霧  (only with SpEffect 3107040 [NTC] Shura Samurai_Poison)
+      0.90- 1.00 BULLET j369 修羅侍_毒霧_目眩ましダミー  (only with SpEffect 3107040 [NTC] Shura Samurai_Poison)
+      0.90- 1.00 BULLET j380 修羅侍_炎霧  (only with SpEffect 3107041 [NTC] Shura Samurai_Flame)
 * a3061  ~4.67s
       0.53- 0.67 HIT j170 修羅侍_右弾かれからの逆袈裟斬り
 * a3062  ~10.00s
@@ -96,9 +96,9 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
 * a3091  ~10.00s
       0.43- 0.53 SPFX 200050 行動パターン変化0
       0.43- 0.53 SPFX 3107021 【NTC】修羅侍_毒よだれ削除
-      0.57- 0.67 BULLET j360 修羅侍_毒霧
-      0.57- 0.67 BULLET j369 修羅侍_毒霧_目眩ましダミー
-      0.57- 0.67 BULLET j380 修羅侍_炎霧
+      0.57- 0.67 BULLET j360 修羅侍_毒霧  (only with SpEffect 3107040 [NTC] Shura Samurai_Poison)
+      0.57- 0.67 BULLET j369 修羅侍_毒霧_目眩ましダミー  (only with SpEffect 3107040 [NTC] Shura Samurai_Poison)
+      0.57- 0.67 BULLET j380 修羅侍_炎霧  (only with SpEffect 3107041 [NTC] Shura Samurai_Flame)
 * a3100  ~10.00s
 * a3101  ~10.00s
       0.00- 0.40 SPFX 200220 敵のジャストガード_弾き防御力強化

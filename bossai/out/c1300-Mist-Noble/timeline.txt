@@ -100,12 +100,12 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
   a7010  ~1.10s
   a7020  ~0.93s
   a7021  ~6.10s
-      0.10- 0.20 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      0.10- 0.20 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
   a7100  ~0.43s
   a7110  ~1.10s
   a7120  ~3.10s
   a7121  ~6.00s
-      0.10- 0.20 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      0.10- 0.20 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
   a7200  ~0.43s
   a7210  ~1.10s
   a7220  ~2.43s
@@ -177,24 +177,24 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
       0.00- 2.83 SPFX 5359 ダメージアニメ変化【体幹崩れ時】（瞬間）
       0.00- 2.83 SPFX 220500 各種リアクション禁止(瞬間)
 * a10000  ~4.17s
-      0.10- 0.20 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      0.10- 0.20 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
       2.10- 3.60 SPFX 5920 【Behavior】落下防止アシストを無効化する
   a10001  ~3.33s
   a10120  ~2.30s
       0.00- 1.77 SPFX 5920 【Behavior】落下防止アシストを無効化する
-      0.10- 0.20 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      0.10- 0.20 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
   a10210  ~4.00s
-      0.30- 0.40 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      0.30- 0.40 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
       2.00- 3.03 SPFX 5920 【Behavior】落下防止アシストを無効化する
   a12000  ~6.20s
-      0.70- 0.80 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      0.70- 0.80 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
       4.80- 4.90 SPFX 300610 HPリセット
   a12001  ~3.33s
       0.27- 1.27 SPFX 5920 【Behavior】落下防止アシストを無効化する
   a12100  ~2.60s
       0.00- 1.00 SPFX 220420 体幹FE表示変更_崩れ中
   a12110  ~3.37s
-      0.30- 0.40 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      0.30- 0.40 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
       2.30- 2.40 SPFX 300610 HPリセット
   a12111  ~2.30s
       0.60- 0.93 SPFX 5920 【Behavior】落下防止アシストを無効化する
@@ -203,7 +203,7 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
       0.00- 3.17 SPFX 5359 ダメージアニメ変化【体幹崩れ時】（瞬間）
       0.00- 3.17 SPFX 220500 各種リアクション禁止(瞬間)
   a12200  ~5.27s
-      0.60- 0.70 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      0.60- 0.70 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
       3.50- 3.60 SPFX 300610 HPリセット
   a12201  ~3.33s
       1.10- 2.50 SPFX 5920 【Behavior】落下防止アシストを無効化する
@@ -215,26 +215,26 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
       2.17- 3.10 SPFX 5920 【Behavior】落下防止アシストを無効化する
   a12300  ~2.33s
   a12310  ~5.57s
-      1.40- 1.50 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      1.40- 1.50 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
       3.30- 3.80 SPFX 300610 HPリセット
   a12311  ~3.33s
       0.10- 0.77 SPFX 5920 【Behavior】落下防止アシストを無効化する
   a12600  ~4.70s
       0.00- 2.53 SPFX 5920 【Behavior】落下防止アシストを無効化する
-      0.80- 0.90 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      0.80- 0.90 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
       3.37- 3.47 SPFX 300610 HPリセット
   a12601  ~2.67s
   a12700  ~4.53s
       0.00- 2.53 SPFX 5920 【Behavior】落下防止アシストを無効化する
-      0.80- 0.90 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      0.80- 0.90 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
       3.37- 3.47 SPFX 300610 HPリセット
   a12701  ~2.67s
   a12800  ~3.33s
       0.00- 1.10 SPFX 5920 【Behavior】落下防止アシストを無効化する
-      0.10- 0.20 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      0.10- 0.20 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
   a13000  ~3.33s
       0.00- 1.10 SPFX 5920 【Behavior】落下防止アシストを無効化する
-      0.10- 0.20 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      0.10- 0.20 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
   a13200  ~0.00s  (events imported from a12200)
   a13201  ~0.00s  (events imported from a12201)
   a13210  ~0.00s  (events imported from a12210)
@@ -255,10 +255,10 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
   a14200  ~0.00s  (events imported from a100_14000)
   a14300  ~5.67s
       0.00- 3.10 SPFX 5359 ダメージアニメ変化【体幹崩れ時】（瞬間）
-      0.30- 0.40 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      0.30- 0.40 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
       2.00- 3.10 SPFX 5920 【Behavior】落下防止アシストを無効化する
   a14500  ~4.43s
-      0.80- 0.90 BULLET j900 c1300:和風インスマス_死亡時に生気を返す
+      0.80- 0.90 BULLET j900 c1300:和風インスマス_死亡時に生気を返す  (only with SpEffect 3130000 [NTC] Japanese-style Innsmouth_Rejuvenation)
       3.10- 3.20 SPFX 300610 HPリセット
   a14501  ~3.13s
       0.33- 1.10 SPFX 5920 【Behavior】落下防止アシストを無効化する

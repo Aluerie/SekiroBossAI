@@ -8,12 +8,14 @@ model their BehaviorParam rows belong to, or from --anim. Paths to the game and 
 """
 
 import csv
+import html
 import json
 import re
 import subprocess
 import sys
 import tempfile
 from collections import defaultdict
+from functools import cache
 from pathlib import Path
 
 import click
@@ -249,11 +251,41 @@ def judges_by_group(rows, npcs, name):
     return out
 
 
+@cache
+def state_speffects():
+    """{state info: [SpEffect ids]}: which SpEffects put a character in a state. A hit's StateInfo makes it count
+    only in that state: the Blazing Bull's burning hits need 3137040."""
+    out = defaultdict(list)
+    for i, row in param("SpEffectParam").items():
+        if row["stateInfo"] > 0:
+            out[row["stateInfo"]].append(i)
+    return out
+
+
+def state_note(state, own):
+    """ "  (only with SpEffect 3137040 ...)" for a hit that needs a state: the SpEffects that give it, the
+    character's own (`own`: those it starts with or its animations add) if it has any."""
+    if state <= 0:
+        return ""
+    ids = state_speffects().get(state, [])
+    ids = [i for i in ids if i in own] or ids[:4]
+    if not ids:
+        return f"  (only in state {state})"
+    name = html.unescape(split_name(names("SpEffectParam").get(ids[0], ""))[0]) if len(ids) == 1 else ""
+    return f"  (only with SpEffect {'/'.join(map(str, ids))}{' ' + name if name else ''})"
+
+
 def write_timeline(anims, rows, npcs, scripts_text, out):
     """timeline.txt: per animation, its hitboxes, bullets and SpEffects with timings."""
     groups = judges_by_group(rows, npcs, lambda en, jp: jp or en)
     sp_names = names("SpEffectParam", "Japanese")
     used = {int(n) for n in re.findall(r"\b(\d{4,5})\b", scripts_text)}
+    # His SpEffects, and those of other models that play his behaviour rows (the Sakura Bull plays the Blazing
+    # Bull's, so its spirit hits need its 3138040).
+    variations = {param("NpcParam")[i]["behaviorVariationId"] for i in npcs}
+    sharing = [i for i, r in param("NpcParam").items() if r["behaviorVariationId"] in variations]
+    own = {i for ids in starting_speffects(sharing).values() for i in ids}
+    own |= {e.args["SpEffectID"] for a in anims.values() for e in a.events if e.type in (66, 67)}
     lines = [
         "Times are seconds into the animation. * = the AI scripts mention this animation id.",
         "a100_3007 is animation 3007 of group a100: a SpEffect with animIdOffset 100000000 swaps a whole",
@@ -279,7 +311,7 @@ def write_timeline(anims, rows, npcs, scripts_text, out):
                 by_judge = groups.get(aid // 1000000, groups[None])
                 a, name = by_judge.get(judge, (None, "?"))
                 what = "HIT" if e.type == 1 else "BULLET"
-                extra = "" if a else "  [no AtkParam]"
+                extra = state_note(e.args.get("StateInfo", 0), own) if a else "  [no AtkParam]"
                 lines.append(f"    {span} {what} j{judge} {name}{extra}")
             elif e.type == MESSAGE:
                 lines.append(f"    {span} MSG {e.args['EzStateRequestID']} (event message: see events.txt)")

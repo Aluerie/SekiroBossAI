@@ -20,8 +20,8 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
       0.00- 0.93 SPFX 5900 【Behavior】空中ダメージ/崩れ/死亡アニメを再生する
       0.00- 0.93 SPFX 400240 クリティカル_飛び跳ねているとき軽射/対空が有効
       0.00- 0.93 SPFX 5324 ダメージアニメ変化【お蝶_空中】（瞬間）
-      0.33- 0.43 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い
-      0.33- 0.43 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い
+      0.33- 0.43 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
+      0.33- 0.43 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
       0.93- 1.07 HIT j30 お蝶_コンボA-4　鋼線足掛け突撃斬り
 * a3004  ~10.00s
       0.70- 1.20 SPFX 5322 ダメージアニメ変化【お蝶_攻撃予兆中】（瞬間）
@@ -32,7 +32,7 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
       0.67- 0.77 HIT j60 お蝶_コンボB-3　踵落とし
 * a3007  ~10.00s
       0.00- 1.30 SPFX 5029 ロジック判定用 汎用効果10
-      1.17- 1.27 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い
+      1.17- 1.27 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
       1.60- 1.70 HIT j70 お蝶_コンボB-4　強右袈裟斬り
 * a3008  ~68.00s
       0.30- 0.77 SPFX 5322 ダメージアニメ変化【お蝶_攻撃予兆中】（瞬間）
@@ -50,18 +50,18 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
       0.70- 1.67 SPFX 400240 クリティカル_飛び跳ねているとき軽射/対空が有効
       0.70- 1.67 SPFX 5324 ダメージアニメ変化【お蝶_空中】（瞬間）
       0.83- 0.90 BULLET j100 お蝶_コンボC-3　二連続針投げ鋼線飛び乗り
-      0.90- 1.00 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い
-      0.90- 1.00 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い
+      0.90- 1.00 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
+      0.90- 1.00 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
       1.27- 1.33 BULLET j100 お蝶_コンボC-3　二連続針投げ鋼線飛び乗り
-      1.33- 1.43 BULLET j310 お蝶_お蝶_HU後時間差弾丸_親_寿命短い
-      1.33- 1.43 BULLET j310 お蝶_お蝶_HU後時間差弾丸_親_寿命短い
+      1.33- 1.43 BULLET j310 お蝶_お蝶_HU後時間差弾丸_親_寿命短い  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
+      1.33- 1.43 BULLET j310 お蝶_お蝶_HU後時間差弾丸_親_寿命短い  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
       1.57- 3.40 SPFX 5030 ロジック判定用 汎用効果11
       2.00- 3.37 SPFX 5027 ロジック判定用 汎用効果8
 * a3011  ~10.00s
       0.00- 0.40 SPFX 5322 ダメージアニメ変化【お蝶_攻撃予兆中】（瞬間）
       0.30- 0.37 HIT j110 お蝶_コンボD-1　弱左なぎ払い
 * a3012  ~67.33s
-      0.03- 0.13 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い
+      0.03- 0.13 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
       0.23- 0.33 HIT j120 お蝶_コンボD-2　溜め回転蹴り
 * a3013  ~10.00s
       0.00- 0.10 BULLET j981 お蝶_ダミー弾丸_危険な攻撃予兆_強下段斬り抜け
@@ -81,17 +81,17 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
       1.40- 3.07 SPFX 5030 ロジック判定用 汎用効果11
       1.73- 2.27 SPFX 5027 ロジック判定用 汎用効果8
 * a3016  ~10.00s
-      0.17- 0.27 BULLET j530 お蝶_お蝶_HU後時間差弾丸_親_拡散針投げ用_一段目
-      0.17- 0.27 BULLET j530 お蝶_お蝶_HU後時間差弾丸_親_拡散針投げ用_一段目
-      0.50- 0.60 BULLET j520 お蝶_お蝶_HU後時間差弾丸_親_拡散針投げ用_二段目
-      0.50- 0.60 BULLET j520 お蝶_お蝶_HU後時間差弾丸_親_拡散針投げ用_二段目
+      0.17- 0.27 BULLET j530 お蝶_お蝶_HU後時間差弾丸_親_拡散針投げ用_一段目  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
+      0.17- 0.27 BULLET j530 お蝶_お蝶_HU後時間差弾丸_親_拡散針投げ用_一段目  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
+      0.50- 0.60 BULLET j520 お蝶_お蝶_HU後時間差弾丸_親_拡散針投げ用_二段目  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
+      0.50- 0.60 BULLET j520 お蝶_お蝶_HU後時間差弾丸_親_拡散針投げ用_二段目  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
       1.00- 1.10 BULLET j160 お蝶_拡散針投げ
       1.07- 1.17 BULLET j160 お蝶_拡散針投げ
 * a3017  ~10.00s
       0.00- 0.70 SPFX 5322 ダメージアニメ変化【お蝶_攻撃予兆中】（瞬間）
-      0.27- 0.37 BULLET j310 お蝶_お蝶_HU後時間差弾丸_親_寿命短い
+      0.27- 0.37 BULLET j310 お蝶_お蝶_HU後時間差弾丸_親_寿命短い  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
       0.53- 0.63 BULLET j170 お蝶_バックステップ針投げ
-      0.60- 0.70 BULLET j310 お蝶_お蝶_HU後時間差弾丸_親_寿命短い
+      0.60- 0.70 BULLET j310 お蝶_お蝶_HU後時間差弾丸_親_寿命短い  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
 * a3018  ~10.00s
       0.60- 0.70 BULLET j920 お蝶_幻術発動
       0.60- 0.70 SPFX 3509040 【NTC】お蝶_幻影召喚判定用
@@ -116,11 +116,11 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
       0.93- 1.40 SPFX 200061 行動パターン変化/武器off
       0.93- 1.40 SPFX 5039 ロジック判定用 汎用効果20
 * a3021  ~10.00s
-      0.17- 0.27 BULLET j430 お蝶_お蝶_HU後時間差弾丸_親_針蹴り連撃用_一段目
-      0.17- 0.27 BULLET j430 お蝶_お蝶_HU後時間差弾丸_親_針蹴り連撃用_一段目
+      0.17- 0.27 BULLET j430 お蝶_お蝶_HU後時間差弾丸_親_針蹴り連撃用_一段目  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
+      0.17- 0.27 BULLET j430 お蝶_お蝶_HU後時間差弾丸_親_針蹴り連撃用_一段目  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
       0.83- 0.87 HIT j180 お蝶_針&蹴り連撃_初段
-      1.17- 1.27 BULLET j420 お蝶_お蝶_HU後時間差弾丸_親_針蹴り連撃用_二段目
-      1.17- 1.27 BULLET j420 お蝶_お蝶_HU後時間差弾丸_親_針蹴り連撃用_二段目
+      1.17- 1.27 BULLET j420 お蝶_お蝶_HU後時間差弾丸_親_針蹴り連撃用_二段目  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
+      1.17- 1.27 BULLET j420 お蝶_お蝶_HU後時間差弾丸_親_針蹴り連撃用_二段目  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
       1.30- 3.30 SPFX 3509080 【NTC】お蝶_カメラ切替_ラッシュ中
       1.97- 2.07 HIT j181 お蝶_針&蹴り連撃_二段目
       2.30- 2.37 HIT j182 お蝶_針&蹴り連撃_三段目
@@ -189,8 +189,8 @@ group in (e.g. a boss's later phase), and the scripts then name the same numbers
       1.67- 1.70 BULLET j170 お蝶_バックステップ針投げ
       2.00- 2.03 BULLET j170 お蝶_バックステップ針投げ
       2.07- 2.10 BULLET j170 お蝶_バックステップ針投げ
-      2.67- 2.77 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い
-      2.67- 2.77 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い
+      2.67- 2.77 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
+      2.67- 2.77 BULLET j330 お蝶_お蝶_HU後時間差弾丸_親_寿命長い  (only with SpEffect 3509200 [NTC] Butterfly_HU for bullet activation)
       2.97- 3.07 HIT j240 お蝶_鋼線ジグザグ前跳躍針投げ_三段目
       3.30- 3.43 HIT j241 お蝶_鋼線ジグザグ前跳躍針投げ_四段目
 * a3033  ~10.00s

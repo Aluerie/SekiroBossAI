@@ -33,8 +33,8 @@ The character id is the `cXXXX` of the model (Gyoubu is `c5080`). It writes `bos
 |---|---|
 | `NNNNNN_battle.lua` | Decompiled battle script: picks the moves |
 | `NNNNNN_logic.lua` | Decompiled logic script: target and state handling |
-| `attacks.csv` | Every BehaviorParam row: Japanese name, damage (physical, plus any magic, fire, lightning or dark: `32 + 128 magic`), posture damage, damage type, whether it can be blocked or deflected, what happens on a perfect deflect, grabs |
-| `timeline.txt` | Every animation: hitboxes, bullets, SpEffects and event messages (`MSG`) with their timings. `*` marks the ones the scripts mention. An animation that copies another's events says so, e.g. `a3092 (events imported from a8603)`, and the events are listed under the source |
+| `attacks.csv` | Every BehaviorParam row: Japanese name, damage (physical, plus any magic, fire, lightning or dark: `32 + 128 magic`), posture damage, damage type, whether it can be blocked or deflected, what happens on a perfect deflect, grabs. A bullet that deals nothing itself takes the damage of the bullet it turns into or leaves behind, which the note names |
+| `timeline.txt` | Every animation: hitboxes, bullets, SpEffects and event messages (`MSG`) with their timings. `*` marks the ones the scripts mention. A hit that only counts in a state says which of his SpEffects gives it: `(only with SpEffect 3137040 ...)`, the Blazing Bull's burning hits. An animation that copies another's events says so, e.g. `a3092 (events imported from a8603)`, and the events are listed under the source |
 | `speffects.txt` | Every SpEffect the scripts, the animations or his NpcParam rows mention, with its name |
 | `events.txt` | His HP, posture, posture regeneration (and how it slows at lower HP) and collision radius, the SpEffects he starts with (NpcParam), then every map event that names him, decoded: what the AI script can't see |
 

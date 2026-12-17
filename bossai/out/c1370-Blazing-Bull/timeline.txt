@@ -3,136 +3,136 @@ a100_3007 is animation 3007 of group a100: a SpEffect with animIdOffset 10000000
 group in (e.g. a boss's later phase), and the scripts then name the same numbers.
 
 * a3000  ~10.00s
-      0.00- 1.63 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 1.63 HIT j810 火牛_オブジェ破壊用_インスマウス
-      0.80- 1.40 HIT j100 火牛_走り→突進
-      0.80- 1.40 HIT j200 火牛_走り→突進
+      0.00- 1.63 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 1.63 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      0.80- 1.40 HIT j100 火牛_走り→突進  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.80- 1.40 HIT j200 火牛_走り→突進  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
       1.27- 1.63 SPFX 3137000 【NTC】火牛_走行中判定
 * a3005  ~10.00s
-      0.00- 3.33 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 3.33 HIT j810 火牛_オブジェ破壊用_インスマウス
+      0.00- 3.33 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 3.33 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
       1.17- 2.33 SPFX 3137004 【NTC】火牛_近接判定
       2.20- 3.33 SPFX 3137000 【NTC】火牛_走行中判定
 * a3006  ~10.00s
-      0.00- 3.33 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 3.33 HIT j810 火牛_オブジェ破壊用_インスマウス
+      0.00- 3.33 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 3.33 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
       1.17- 2.33 SPFX 3137004 【NTC】火牛_近接判定
       2.20- 3.37 SPFX 3137000 【NTC】火牛_走行中判定
 * a3007  ~10.00s
-      0.00- 3.57 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 3.60 HIT j810 火牛_オブジェ破壊用_インスマウス
+      0.00- 3.57 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 3.60 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
       1.27- 2.83 SPFX 3137004 【NTC】火牛_近接判定
       2.70- 3.57 SPFX 3137000 【NTC】火牛_走行中判定
 * a3010  ~10.00s
-      0.00- 1.33 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 1.33 HIT j810 火牛_オブジェ破壊用_インスマウス
-      0.47- 0.97 HIT j105 火牛_ロデオ旋回_右振り
-      0.47- 0.97 HIT j205 火牛_ロデオ旋回_右振り
+      0.00- 1.33 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 1.33 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      0.47- 0.97 HIT j105 火牛_ロデオ旋回_右振り  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.47- 0.97 HIT j205 火牛_ロデオ旋回_右振り  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
 * a3011  ~10.00s
-      0.00- 1.33 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 1.33 HIT j810 火牛_オブジェ破壊用_インスマウス
-      0.47- 0.97 HIT j106 火牛_ロデオ旋回_左振り
-      0.47- 0.97 HIT j206 火牛_ロデオ旋回_左振り
+      0.00- 1.33 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 1.33 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      0.47- 0.97 HIT j106 火牛_ロデオ旋回_左振り  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.47- 0.97 HIT j206 火牛_ロデオ旋回_左振り  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
 * a3012  ~33.33s
-      0.00- 1.67 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 1.67 HIT j810 火牛_オブジェ破壊用_インスマウス
-      0.90- 1.23 HIT j112 火牛_首振り_その場突き上げ
-      0.90- 1.23 HIT j212 火牛_首振り_その場突き上げ
+      0.00- 1.67 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 1.67 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      0.90- 1.23 HIT j112 火牛_首振り_その場突き上げ  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.90- 1.23 HIT j212 火牛_首振り_その場突き上げ  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
 * a3013  ~10.00s
-      0.00- 2.60 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 2.60 HIT j810 火牛_オブジェ破壊用_インスマウス
-      0.57- 0.83 HIT j113 火牛_首振り走り出し_１
-      0.57- 0.83 HIT j213 火牛_首振り走り出し_１
-      1.10- 1.40 HIT j114 火牛_首振り走り出し_２
-      1.10- 1.40 HIT j214 火牛_首振り走り出し_２
-      1.83- 2.00 HIT j115 火牛_首振り走り出し_３
-      1.83- 2.00 HIT j215 火牛_首振り走り出し_３
+      0.00- 2.60 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 2.60 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      0.57- 0.83 HIT j113 火牛_首振り走り出し_１  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.57- 0.83 HIT j213 火牛_首振り走り出し_１  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      1.10- 1.40 HIT j114 火牛_首振り走り出し_２  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      1.10- 1.40 HIT j214 火牛_首振り走り出し_２  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      1.83- 2.00 HIT j115 火牛_首振り走り出し_３  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      1.83- 2.00 HIT j215 火牛_首振り走り出し_３  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
       2.13- 2.60 SPFX 3137000 【NTC】火牛_走行中判定
 * a3014  ~10.00s
-      0.17- 1.17 HIT j800 火牛_オブジェ破壊用_火牛
-      0.17- 4.00 HIT j810 火牛_オブジェ破壊用_インスマウス
-      0.80- 0.97 HIT j520 火牛_体のあたり_タックル用
-      0.80- 1.07 HIT j110 火牛_首振り_１
-      0.80- 1.07 HIT j210 火牛_首振り_１
-      1.17- 4.00 HIT j800 火牛_オブジェ破壊用_火牛
-      1.87- 2.17 HIT j520 火牛_体のあたり_タックル用
-      1.93- 2.37 HIT j111 火牛_首振り_２
-      1.93- 2.37 HIT j211 火牛_首振り_２
+      0.17- 1.17 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.17- 4.00 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      0.80- 0.97 HIT j520 火牛_体のあたり_タックル用  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.80- 1.07 HIT j110 火牛_首振り_１  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.80- 1.07 HIT j210 火牛_首振り_１  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      1.17- 4.00 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      1.87- 2.17 HIT j520 火牛_体のあたり_タックル用  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      1.93- 2.37 HIT j111 火牛_首振り_２  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      1.93- 2.37 HIT j211 火牛_首振り_２  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
 * a3015  ~10.00s
-      0.13- 1.03 HIT j800 火牛_オブジェ破壊用_火牛
-      0.13- 1.03 HIT j810 火牛_オブジェ破壊用_インスマウス
+      0.13- 1.03 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.13- 1.03 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
       0.73- 1.03 SPFX 3137000 【NTC】火牛_走行中判定
 * a3016  ~10.00s
-      0.00- 1.33 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 1.33 HIT j810 火牛_オブジェ破壊用_インスマウス
+      0.00- 1.33 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 1.33 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
       1.20- 2.10 SPFX 3137004 【NTC】火牛_近接判定
 * a3017  ~10.00s
       0.00- 0.33 SPFX 3137000 【NTC】火牛_走行中判定
-      0.00- 1.97 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 1.97 HIT j810 火牛_オブジェ破壊用_インスマウス
+      0.00- 1.97 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 1.97 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
       0.33- 0.67 SPFX 3137000 【NTC】火牛_走行中判定
-      1.00- 1.17 HIT j520 火牛_体のあたり_タックル用
+      1.00- 1.17 HIT j520 火牛_体のあたり_タックル用  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
       1.50- 1.97 SPFX 3137000 【NTC】火牛_走行中判定
       1.50- 1.97 SPFX 3137004 【NTC】火牛_近接判定
 * a3018  ~10.00s
       0.00- 0.33 SPFX 3137000 【NTC】火牛_走行中判定
-      0.00- 1.97 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 1.97 HIT j810 火牛_オブジェ破壊用_インスマウス
+      0.00- 1.97 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 1.97 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
       0.33- 0.67 SPFX 3137000 【NTC】火牛_走行中判定
-      1.00- 1.17 HIT j520 火牛_体のあたり_タックル用
+      1.00- 1.17 HIT j520 火牛_体のあたり_タックル用  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
       1.47- 1.97 SPFX 3137000 【NTC】火牛_走行中判定
       1.47- 2.53 SPFX 3137004 【NTC】火牛_近接判定
 * a3020  ~12.43s
       0.00- 0.33 SPFX 3137001 【NTC】火牛_怒り中判定
-      0.00- 3.80 HIT j810 火牛_オブジェ破壊用_インスマウス
-      0.00- 3.80 HIT j800 火牛_オブジェ破壊用_火牛
+      0.00- 3.80 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      0.00- 3.80 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
       1.17- 2.27 BULLET j922 火牛_ダミー弾丸_衝突判定用_大
       2.43- 3.80 SPFX 3137001 【NTC】火牛_怒り中判定
-      2.87- 2.93 HIT j120 火牛_炎怒り→怒り突進１
-      3.13- 3.67 HIT j120 火牛_炎怒り→怒り突進１
-      3.13- 3.67 HIT j220 火牛_炎怒り→怒り突進１
-      3.50- 3.57 HIT j120 火牛_炎怒り→怒り突進１
+      2.87- 2.93 HIT j120 火牛_炎怒り→怒り突進１  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      3.13- 3.67 HIT j120 火牛_炎怒り→怒り突進１  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      3.13- 3.67 HIT j220 火牛_炎怒り→怒り突進１  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      3.50- 3.57 HIT j120 火牛_炎怒り→怒り突進１  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
 * a3023  ~11.20s
       0.00- 1.53 BULLET j922 火牛_ダミー弾丸_衝突判定用_大
-      0.00- 2.30 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 2.30 HIT j810 火牛_オブジェ破壊用_インスマウス
-      0.10- 0.50 HIT j120 火牛_炎怒り→怒り突進１
-      0.10- 0.50 HIT j220 火牛_炎怒り→怒り突進１
-      0.73- 1.17 HIT j121 火牛_炎怒り→怒り突進２
-      0.73- 1.17 HIT j221 火牛_炎怒り→怒り突進２
+      0.00- 2.30 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 2.30 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      0.10- 0.50 HIT j120 火牛_炎怒り→怒り突進１  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.10- 0.50 HIT j220 火牛_炎怒り→怒り突進１  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      0.73- 1.17 HIT j121 火牛_炎怒り→怒り突進２  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.73- 1.17 HIT j221 火牛_炎怒り→怒り突進２  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
       2.63- 2.97 SPFX 5026 ロジック判定用 汎用効果7
 * a3026  ~2.03s
       0.00- 0.33 SPFX 3137001 【NTC】火牛_怒り中判定
       0.00- 2.03 BULLET j922 火牛_ダミー弾丸_衝突判定用_大
-      0.00- 2.03 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 2.03 HIT j810 火牛_オブジェ破壊用_インスマウス
-      0.10- 0.50 HIT j120 火牛_炎怒り→怒り突進１
-      0.10- 0.50 HIT j220 火牛_炎怒り→怒り突進１
+      0.00- 2.03 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 2.03 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      0.10- 0.50 HIT j120 火牛_炎怒り→怒り突進１  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.10- 0.50 HIT j220 火牛_炎怒り→怒り突進１  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
       0.33- 0.67 SPFX 3137001 【NTC】火牛_怒り中判定
       0.67- 1.00 SPFX 3137001 【NTC】火牛_怒り中判定
-      0.73- 1.30 HIT j121 火牛_炎怒り→怒り突進２
-      0.73- 1.30 HIT j221 火牛_炎怒り→怒り突進２
+      0.73- 1.30 HIT j121 火牛_炎怒り→怒り突進２  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.73- 1.30 HIT j221 火牛_炎怒り→怒り突進２  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
       1.00- 1.33 SPFX 3137001 【NTC】火牛_怒り中判定
       1.33- 1.67 SPFX 3137001 【NTC】火牛_怒り中判定
-      1.43- 1.83 HIT j120 火牛_炎怒り→怒り突進１
-      1.43- 1.83 HIT j220 火牛_炎怒り→怒り突進１
+      1.43- 1.83 HIT j120 火牛_炎怒り→怒り突進１  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      1.43- 1.83 HIT j220 火牛_炎怒り→怒り突進１  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
       1.67- 2.03 SPFX 3137001 【NTC】火牛_怒り中判定
   a3027  ~0.00s  (events imported from a3026)
 * a3032  ~10.00s
-      0.00- 3.57 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 3.57 HIT j810 火牛_オブジェ破壊用_インスマウス
+      0.00- 3.57 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 3.57 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
       1.33- 2.40 SPFX 3137004 【NTC】火牛_近接判定
       2.70- 3.57 SPFX 3137000 【NTC】火牛_走行中判定
 * a3033  ~10.00s
-      0.10- 1.03 HIT j800 火牛_オブジェ破壊用_火牛
-      0.10- 1.03 HIT j810 火牛_オブジェ破壊用_インスマウス
-      0.47- 0.80 HIT j116 火牛_ドリフトキャンセル突き上げ
-      0.47- 0.80 HIT j216 火牛_ドリフトキャンセル突き上げ
+      0.10- 1.03 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.10- 1.03 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      0.47- 0.80 HIT j116 火牛_ドリフトキャンセル突き上げ  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.47- 0.80 HIT j216 火牛_ドリフトキャンセル突き上げ  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
   a3034  ~10.00s
-      0.00- 1.33 HIT j800 火牛_オブジェ破壊用_火牛
-      0.00- 1.33 HIT j810 火牛_オブジェ破壊用_インスマウス
-      0.47- 0.80 HIT j116 火牛_ドリフトキャンセル突き上げ
-      0.47- 0.80 HIT j216 火牛_ドリフトキャンセル突き上げ
+      0.00- 1.33 HIT j800 火牛_オブジェ破壊用_火牛  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.00- 1.33 HIT j810 火牛_オブジェ破壊用_インスマウス  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
+      0.47- 0.80 HIT j116 火牛_ドリフトキャンセル突き上げ  (only with SpEffect 3137040 [NTC] Fire cow_for burning attack judgment)
+      0.47- 0.80 HIT j216 火牛_ドリフトキャンセル突き上げ  (only with SpEffect 3138040 [NTC] Innsmouth Fire Cow_For spirit attribute attack judgment)
   a5000  ~0.00s  (events imported from a405000)
   a5010  ~0.00s  (events imported from a405010)
   a5400  ~0.00s  (events imported from a405400)
