@@ -232,14 +232,19 @@ def stats(chr_num):
             "defence": defence,
             "airborne": airborne,
             "parts": body_parts(f"c{chr_num:04d}", r),
-            # A picture of the part groups, from a model viewer: docs/assets/bossai/parts/cXXXX.webp, put there by hand.
-            "partsImage": f"parts/c{chr_num:04d}.webp" if (CHARTS / "parts" / f"c{chr_num:04d}.webp").is_file() else None,
+            "partsImage": parts_image(chr_num),
             "steps": steps,
         }
         # Two rows the same in all that is shown (Lady Butterfly's 50900000 and 50900001) are one fight here.
         if not any(shown(f) == shown(fight) for f in out):
             out.append(fight)
     return out
+
+
+def parts_image(chr_num):
+    """A model viewer's picture of the part groups, "parts/c5080.webp", if one was put in docs/assets/bossai/parts."""
+    name = f"parts/c{chr_num:04d}.webp"
+    return name if (CHARTS / name).is_file() else None
 
 
 def body_parts(chr_name, r):
