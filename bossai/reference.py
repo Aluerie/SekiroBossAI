@@ -256,7 +256,8 @@ class Reference:
             elif text == "end" and stack:
                 kind, entry, done, has_else = stack.pop()
                 if kind == "if":
-                    branches = [*done, cur] + ([] if has_else else [entry])
+                    # The value an if without else may leave untouched comes first: the default, then the swaps.
+                    branches = ([] if has_else else [entry]) + [*done, cur]
                     cur = list(dict.fromkeys(v for b in branches for v in b))
                 elif kind == "loop":  # it may run no times
                     cur = list(dict.fromkeys([*entry, *cur]))
