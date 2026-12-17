@@ -58,7 +58,7 @@ Checked every time his previous action ends, top to bottom. Every attack has a s
 - When you get SpEffect 3113000 ("dash upswing judgment"), he is meant to play a3030. His animations have no a3030, so nothing happens.
 - His rage is also reachable from his Kengeki answer K1 (a3090 or a3094), which is never weighted.
 - `Kengeki_Activate` calls `Common_Kengeki_Activate` without `return`, so `Activate` never sees that he answered and goes on to the normal choice.
-- The rush (a3092, a3093) has SpEffect 5350, which turns off all his hit reactions. The scream before it (a3094) has 5359 instead, which only swaps them, so he can most likely be staggered there. A stagger before 2.10 s would stop the signal that starts the rush: a likely cause of his "cancelled" rages, still to test in game.
+- The rush (a3092, a3093) has SpEffect 5350, which turns off all his hit reactions. The scream before it (a3094) has 5359 instead, which only swaps them, so he can most likely be staggered there. A stagger during the scream, before it sends the signal that starts the rush, would stop the rush: a likely cause of his "cancelled" rages, still to test in game.
 
 Weights and cooldowns are the script's raw numbers. Defined but unreachable acts are left out.
 

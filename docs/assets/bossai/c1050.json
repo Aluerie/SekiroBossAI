@@ -13,13 +13,13 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to about 3.4 m, then four perilous thrusts (0.63 s, 1.17 s, 1.50 s, 2.10 s)."
+   "d": "Runs to about 3.4 m, then four perilous thrusts."
   },
   "A2": {
    "n": "Feint sweep",
    "m": "a3001",
    "cd": "15 s",
-   "d": "Runs to about 3.9 m, then a quick sweep at 0.60 s."
+   "d": "Runs to about 3.9 m, then a quick sweep."
   },
   "A3": {
    "n": "Butt strikes → turning thrust",
@@ -29,7 +29,7 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to about 2.5 m, then an uppercut with the butt (0.63 s) and a jab with it (1.13 s); if you are within 2.5 m in front, a perilous thrust (a3013, 0.60 s)."
+   "d": "Runs to about 2.5 m, then an uppercut with the butt and a jab with it; if you are within 2.5 m in front, a perilous thrust (a3013)."
   },
   "A4": {
    "n": "Charged thrust",
@@ -39,7 +39,7 @@
    "t": [
     "peril"
    ],
-   "d": "Within 5 m, a long leap back first. Then a perilous charging thrust at 1.07 s."
+   "d": "Within 5 m, a long leap back first. Then a perilous charging thrust."
   },
   "A5": {
    "n": "Turning thrust",
@@ -49,7 +49,7 @@
    "t": [
     "peril"
    ],
-   "d": "Turns and thrusts behind him (perilous) at 0.57 s."
+   "d": "Turns and thrusts behind him (perilous)."
   },
   "A6": {
    "n": "Butt sweep → low sweep",
@@ -59,7 +59,7 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to about 5.3 m, then a sweep with the butt (0.80 s); if you are within 4.1 m in front, a perilous low sweep (a3017, 1.17 s)."
+   "d": "Runs to about 5.3 m, then a sweep with the butt; if you are within 4.1 m in front, a perilous low sweep (a3017)."
   },
   "A7": {
    "n": "Flash-step thrust",
@@ -69,7 +69,7 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to about 12.6 m; from 7 m or closer with room behind, two long leaps back. Then a perilous thrust out of a flash step at 2.33 s."
+   "d": "Runs to about 12.6 m; from 7 m or closer with room behind, two long leaps back. Then a perilous thrust out of a flash step."
   },
   "A21": {
    "n": "Turn",
@@ -98,7 +98,7 @@
     "k",
     "peril"
    ],
-   "d": "Four perilous thrusts (0.63 s, 1.17 s, 1.50 s, 2.10 s)."
+   "d": "Four perilous thrusts."
   },
   "K2": {
    "n": "Butt strikes → turning thrust",
@@ -109,7 +109,7 @@
     "k",
     "peril"
    ],
-   "d": "An uppercut and a jab with the butt (0.63 s, 1.20 s), then a perilous thrust (0.60 s)."
+   "d": "An uppercut and a jab with the butt, then a perilous thrust."
   },
   "K3": {
    "n": "Butt jab → turning thrust",
@@ -120,7 +120,7 @@
     "k",
     "peril"
    ],
-   "d": "A jab with the butt (0.53 s), then a perilous thrust (0.60 s)."
+   "d": "A jab with the butt, then a perilous thrust."
   },
   "K5": {
    "n": "Low sweep",
@@ -131,7 +131,7 @@
     "k",
     "peril"
    ],
-   "d": "A perilous low sweep at 1.17 s."
+   "d": "A perilous low sweep."
   },
   "a3012": {
    "n": "Turning thrust",
@@ -140,7 +140,7 @@
    "t": [
     "peril"
    ],
-   "d": "Turns and thrusts behind him (perilous) at 0.57 s."
+   "d": "Turns and thrusts behind him (perilous)."
   },
   "a3024": {
    "n": "Turning thrust",
@@ -149,7 +149,7 @@
    "t": [
     "peril"
    ],
-   "d": "Turns and thrusts behind him (perilous) at 0.87 s."
+   "d": "Turns and thrusts behind him (perilous), a little slower."
   },
   "a3090": {
    "n": "Blow-away → flash-step thrust",
@@ -158,7 +158,7 @@
    "t": [
     "peril"
    ],
-   "d": "Knocks you away (0.83 s), then a perilous thrust out of a flash step (a3021, 2.33 s)."
+   "d": "Knocks you away, then a perilous thrust out of a flash step (a3021)."
   },
   "a3003": {
    "n": "Anti-air thrust",
@@ -167,7 +167,7 @@
    "t": [
     "peril"
    ],
-   "d": "A perilous thrust upward at 0.30 s."
+   "d": "A quick perilous thrust upward."
   },
   "a5211": {
    "n": "Leap back",

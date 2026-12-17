@@ -9,24 +9,24 @@
    "n": "Overhead swing",
    "m": "a3030",
    "cd": "10 s",
-   "d": "Swings down where he stands, at 1.07 s."
+   "d": "Swings down where he stands."
   },
   "A8": {
    "n": "Sweep → sweep",
    "m": "a3031 → a3032",
    "cd": "10 s",
-   "d": "A sweep where he stands (0.83 s); with you within 5.8 m in front, another (0.57 s)."
+   "d": "A sweep where he stands; with you within 5.8 m in front, another."
   },
   "A10": {
    "n": "Mass summon",
    "m": "a3040",
-   "d": "A 13.8 s summon: a burst around himself at 1.13 s (named a terror bullet), then spirits firing rapid shots, homing shots and three large balls until 7.67 s. Starts timer 0 at 30 s."
+   "d": "A long summon: a burst around himself (named a terror bullet), then spirits firing rapid shots, homing shots and three large balls. Starts timer 0 at 30 s."
   },
   "A20": {
    "n": "Torrent",
    "m": "a3041",
    "cd": "15 s after A8",
-   "d": "A torrent at 3.43–4.40 s. Its cooldown is set on a3031, the sweep of A8, not on its own animation. At 1.30 s it sends the map event message 10, which fires homing spirits from fixed points around the arena. Starts timer 0 at 15 s."
+   "d": "A torrent. Its cooldown is set on a3031, the sweep of A8, not on its own animation. Early in it he sends the map event message 10, which fires homing spirits from fixed points around the arena. Starts timer 0 at 15 s."
   },
   "A21": {
    "n": "Turn",
@@ -38,7 +38,7 @@
    "n": "Sidestep shot",
    "m": "a5212 / a5213",
    "mv": 1,
-   "d": "Steps to his left or right, firing two homing shots at 0.47 s and 0.87 s."
+   "d": "Steps to his left or right, firing two homing shots."
   },
   "A25": {
    "n": "Back off",
@@ -55,55 +55,55 @@
   "A32": {
    "n": "Rapid fire → homing → big ball",
    "m": "a3000 → a3010 → a3020",
-   "d": "Five rapid shots (0.97–2.47 s), five homing shots (0.63–1.30 s), a big ball (1.17 s)."
+   "d": "Five rapid shots, five homing shots, a big ball."
   },
   "A33": {
    "n": "Rapid fire ×2",
    "m": "a3003 → a3004",
    "cd": "8 s",
-   "d": "Five rapid shots (1.03–2.53 s), then five more (1.20–2.70 s)."
+   "d": "Five rapid shots, then five more."
   },
   "A34": {
    "n": "Homing ×2",
    "m": "a3013 → a3014",
    "cd": "8 s",
-   "d": "Five homing shots (0.47–1.13 s), then five more (0.63–1.30 s)."
+   "d": "Five homing shots, then five more."
   },
   "A36": {
    "n": "Big ball ×2",
    "m": "a3023 → a3024",
    "cd": "8 s",
-   "d": "A big ball (1.47 s), then another (0.73 s)."
+   "d": "A big ball, then another."
   },
   "A37": {
    "n": "Rapid fire ×2",
    "m": "a3000 → a3000",
    "cd": "8 s",
-   "d": "Five rapid shots (0.97–2.47 s), twice."
+   "d": "Five rapid shots, twice."
   },
   "A38": {
    "n": "Homing ×2",
    "m": "a3010 → a3010",
    "cd": "8 s",
-   "d": "Five homing shots (0.63–1.30 s), twice."
+   "d": "Five homing shots, twice."
   },
   "A39": {
    "n": "Big ball ×2",
    "m": "a3020 → a3020",
    "cd": "8 s",
-   "d": "A big ball (1.17 s), twice."
+   "d": "A big ball, twice."
   },
   "A42": {
    "n": "Rapid fire → rapid fire",
    "m": "a3003 → a3006",
    "cd": "8 s",
-   "d": "Five rapid shots (1.03–2.53 s), then four quicker ones (0.87–1.67 s)."
+   "d": "Five rapid shots, then four quicker ones."
   },
   "A43": {
    "n": "Homing → homing",
    "m": "a3013 → a3017",
    "cd": "8 s",
-   "d": "Five homing shots (0.47–1.13 s), then five more (0.80–1.47 s)."
+   "d": "Five homing shots, then five more."
   }
  },
  "charts": {

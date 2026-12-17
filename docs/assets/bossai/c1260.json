@@ -9,7 +9,7 @@
    "n": "Pounce",
    "m": "a3021",
    "cd": "20 s",
-   "d": "Runs to about 8 m, then leaps at you with a slash at 1.30 s."
+   "d": "Runs to about 8 m, then leaps at you with a slash."
   },
   "A10": {
    "n": "Hop",
@@ -117,7 +117,7 @@
    "n": "Howl (Speaking)",
    "m": "a20015",
    "mv": 1,
-   "d": "Howls (five scream bullets from 0.83 s to 3.57 s) and sends 5027 from 0.80 s to 11.13 s. A map event answers 5027 by giving the Seeing and Hearing monkeys all-round senses for 1 s, so they spot you wherever you are."
+   "d": "Howls (five scream bullets) and sends 5027 for several seconds. A map event answers 5027 by giving the Seeing and Hearing monkeys all-round senses for 1 s, so they spot you wherever you are."
   },
   "a20013": {
    "n": "Rest, ears covered (Hearing)",

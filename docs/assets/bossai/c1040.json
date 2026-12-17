@@ -13,13 +13,13 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to about 4.2 m, then three strikes (a3024: 0.47 s, 0.80 s, 1.13 s), a perilous low cross (a3029, 1.00 s) and a3027: four more strikes (0.10 s, 0.43 s, 0.77 s) and a two-handed finish (1.47 s). Then backs off to 5 m, or circles you with no room behind. Only in phase 1."
+   "d": "Runs to about 4.2 m, then three strikes (a3024), a perilous low cross (a3029) and a3027: four more strikes and a two-handed finish. Then backs off to 5 m, or circles you with no room behind. Only in phase 1."
   },
   "A11": {
    "n": "Flurry",
    "m": "a3030 → a3026 → a3027",
    "cd": "6 s",
-   "d": "Runs to about 4.2 m, then three strikes (a3030: 1.27 s, 1.60 s, 1.97 s), three more (a3026: 0.17 s, 0.77 s, 1.10 s) and a3027: four more strikes (0.10 s, 0.43 s, 0.77 s) and a two-handed finish (1.47 s)."
+   "d": "Runs to about 4.2 m, then three strikes (a3030), three more (a3026) and a3027: four more strikes and a two-handed finish."
   },
   "A21": {
    "n": "Turn",
@@ -60,12 +60,12 @@
   "A45": {
    "n": "Fire bombs",
    "m": "a3016",
-   "d": "Scatters fire bombs at 1.90 s."
+   "d": "Scatters fire bombs."
   },
   "A46": {
    "n": "Fire bombs, twice",
    "m": "a3021",
-   "d": "Scatters fire bombs twice (1.93 s, 2.43 s)."
+   "d": "Scatters fire bombs twice."
   },
   "K3": {
    "n": "Low cross",
@@ -75,7 +75,7 @@
     "k",
     "peril"
    ],
-   "d": "A perilous low cross at 2.30 s."
+   "d": "A perilous low cross."
   },
   "none": {
    "n": "No counter",

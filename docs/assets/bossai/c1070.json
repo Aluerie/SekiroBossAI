@@ -12,13 +12,13 @@
    "t": [
     "rc"
    ],
-   "d": "Runs to about 5.4 m, then a diagonal slash (1.13 s); if you are within 4.6 m in front, a second slash (0.73 s)."
+   "d": "Runs to about 5.4 m, then a diagonal slash; if you are within 4.6 m in front, a second slash."
   },
   "A2": {
    "n": "Palm thrusts",
    "m": "a3002 → a3020 → a3005 → a3020",
    "cd": "5 s",
-   "d": "Runs to about 3.8 m, then a step-in (0.60 s) and a palm thrust (1.60 s), then up to three more palm thrusts while you stay within about 4.5 m in front (a3020 0.57 s, a3005 0.50 s, a3020 0.57 s). Each palm thrust that reaches you opens his palm-thrust follow-up (see the interrupts)."
+   "d": "Runs to about 3.8 m, then a step-in and a palm thrust, then up to three more palm thrusts while you stay within about 4.5 m in front (a3020, a3005, a3020). Each palm thrust that reaches you opens his palm-thrust follow-up (see the interrupts)."
   },
   "A3": {
    "n": "One-handed sweep → reverse sweep",
@@ -27,13 +27,13 @@
    "t": [
     "rc"
    ],
-   "d": "Runs to about 5.5 m, then a one-handed sweep (1.33 s); if you are within 6.4 m in front, a reverse sweep (0.73 s)."
+   "d": "Runs to about 5.5 m, then a one-handed sweep; if you are within 6.4 m in front, a reverse sweep."
   },
   "A4": {
    "n": "Shoulder charge",
    "m": "a3006",
    "cd": "7 s",
-   "d": "Runs to about 7 m, then a body charge at 1.83 s."
+   "d": "Runs to about 7 m, then a body charge."
   },
   "A5": {
    "n": "Feint slap → rising cut",
@@ -42,37 +42,37 @@
    "t": [
     "rc"
    ],
-   "d": "Runs to about 5.8 m, then a feinting slap (1.73 s); if you are within 5.7 m in front, a slap into a rising cut (0.77 s)."
+   "d": "Runs to about 5.8 m, then a feinting slap; if you are within 5.7 m in front, a slap into a rising cut."
   },
   "A6": {
    "n": "Stomp",
    "m": "a3009",
    "cd": "7 s",
-   "d": "Runs to about 3.4 m, then a sumo stomp: a kick up (1.07 s) and a stomp down (2.13 s)."
+   "d": "Runs to about 3.4 m, then a sumo stomp: a kick up and a stomp down."
   },
   "A7": {
    "n": "Charging headbutt",
    "m": "a3010",
    "cd": "5 s",
-   "d": "Runs to about 6.5 m, then a charging headbutt (1.37 s) into a downswing (2.63 s)."
+   "d": "Runs to about 6.5 m, then a charging headbutt into a downswing."
   },
   "A8": {
    "n": "Takes a drink",
    "m": "a3011",
    "cd": "20 s",
-   "d": "Drinks on the spot. At 1.43 s his mouth is full (200051), which opens the spit and the sword coating and shuts off drinking again."
+   "d": "Drinks on the spot. Once he has swallowed, his mouth is full (200051), which opens the spit and the sword coating and shuts off drinking again."
   },
   "A9": {
    "n": "Spits mist twice",
    "m": "a3012 → a3022",
    "cd": "8 s",
-   "d": "Closes to about 9.4 m, then spits a mist (2.47 s) and a second one (a3022, 0.90 s): poison for Juzou and Tokujiro, fire for Shigekichi. His mouth is empty again (200050)."
+   "d": "Closes to about 9.4 m, then spits a mist and a second one (a3022): poison for Juzou and Tokujiro, fire for Shigekichi. His mouth is empty again (200050)."
   },
   "A10": {
    "n": "Coats his sword",
    "m": "a3014",
    "cd": "10 s",
-   "d": "Spits on his sword at 2.37 s: poison or fire on his attacks for 15 s, and his mouth is empty again. While it lasts, A1, A3, A12 and A13 have triple weight."
+   "d": "Spits on his sword: poison or fire on his attacks for 15 s, and his mouth is empty again. While it lasts, A1, A3, A12 and A13 have triple weight."
   },
   "A11": {
    "n": "Stomp grab",
@@ -82,13 +82,13 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to about 5.7 m, then a perilous grab at 1.90 s."
+   "d": "Runs to about 5.7 m, then a perilous grab."
   },
   "A12": {
    "n": "Charged downswing → second downswing",
    "m": "a3016 → a3019",
    "cd": "8 s",
-   "d": "Runs to about 7.6 m, then a charged downswing (1.63 s); if you are within 6.4 m in front, a second downswing (1.17 s)."
+   "d": "Runs to about 7.6 m, then a charged downswing; if you are within 6.4 m in front, a second downswing."
   },
   "A13": {
    "n": "Low sweep",
@@ -98,13 +98,13 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to about 6.2 m, then a perilous one-handed low sweep at 1.10 s."
+   "d": "Runs to about 6.2 m, then a perilous one-handed low sweep."
   },
   "A20": {
    "n": "Spits mist twice, from where he stands",
    "m": "a3012 → a3022",
    "cd": "8 s",
-   "d": "As A9, without closing in: a mist at 2.47 s and a second at 0.90 s."
+   "d": "As A9, without closing in: a mist, then a second."
   },
   "A21": {
    "n": "Turn",
@@ -143,7 +143,7 @@
     "k",
     "rc"
    ],
-   "d": "A slap into a rising cut at 0.93 s."
+   "d": "A slap into a rising cut."
   },
   "K2": {
    "n": "One-handed sweep → reverse sweep",
@@ -153,7 +153,7 @@
     "k",
     "rc"
    ],
-   "d": "A one-handed sweep (1.13 s); if you are within 6.4 m in front, a reverse sweep (0.73 s)."
+   "d": "A one-handed sweep; if you are within 6.4 m in front, a reverse sweep."
   },
   "K3": {
    "n": "Palm thrust → palm thrust",
@@ -162,7 +162,7 @@
    "t": [
     "k"
    ],
-   "d": "A palm thrust (1.37 s); if you are within 4.7 m in front, a second one (0.50 s)."
+   "d": "A palm thrust; if you are within 4.7 m in front, a second one."
   },
   "K4": {
    "n": "Spit → low sweep",
@@ -173,7 +173,7 @@
     "k",
     "peril"
    ],
-   "d": "Spits a mist (0.57 s; his mouth is empty again); if you are within 6.2 m in front, a perilous low sweep (1.10 s)."
+   "d": "Spits a mist (his mouth is empty again); if you are within 6.2 m in front, a perilous low sweep."
   },
   "K5": {
    "n": "Reverse diagonal slash",
@@ -183,7 +183,7 @@
     "k",
     "rc"
    ],
-   "d": "A reverse diagonal slash at 0.53 s."
+   "d": "A reverse diagonal slash."
   },
   "K6": {
    "n": "Diagonal slash",
@@ -193,22 +193,22 @@
     "k",
     "rc"
    ],
-   "d": "A diagonal slash at 0.57 s."
+   "d": "A diagonal slash."
   },
   "a3018": {
    "n": "Takes a drink",
    "m": "a3018",
-   "d": "Drinks; at 1.60 s his mouth is full (200051)."
+   "d": "Drinks; once he has swallowed, his mouth is full (200051)."
   },
   "a3022": {
    "n": "Spits mist",
    "m": "a3022",
-   "d": "Spits a mist at 0.90 s; his mouth is empty again."
+   "d": "Spits a mist; his mouth is empty again."
   },
   "a3003": {
    "n": "Two-handed downswing",
    "m": "a3003",
-   "d": "A two-handed downswing at 1.60 s."
+   "d": "A two-handed downswing."
   },
   "a3103": {
    "n": "Recovery",

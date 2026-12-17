@@ -1,7 +1,9 @@
 {
  "boss": "Armored Warrior",
  "chr": "c1130",
- "scripts": {"": "c1130/113000"},
+ "scripts": {
+  "": "c1130/113000"
+ },
  "acts": {
   "A1": {
    "n": "High swing → swings or Mikiri thrust",
@@ -12,7 +14,7 @@
     "rc",
     "peril"
    ],
-   "d": "Walks to 5.6 m. A high swing from your left (his right; 0.97 s, 96, recoils), then half the time a step-in swing-down (a3001, 0.93 s, 128, recoils) and a second one (a3002, 1.13 s, 160); otherwise a perilous thrust (a3003: warning at once, hit at 1.00 s, 176)."
+   "d": "Walks to 5.6 m. A high swing from your left (his right), then half the time a step-in swing-down (a3001) and a second one (a3002); otherwise a perilous thrust (a3003)."
   },
   "A2": {
    "n": "Hilt hit → swing → Mikiri thrust",
@@ -23,19 +25,19 @@
     "rc",
     "peril"
    ],
-   "d": "Walks to 6.2 m. Shows you the hilt, then turns the sword around into a swing (a3004, 1.07 s, 96, recoils), a swing from your left (a3005, 1.37 s, 80, recoils), then a perilous thrust (a3003: warning at once, hit at 1.00 s, 176)."
+   "d": "Walks to 6.2 m. Shows you the hilt, then turns the sword around into a swing (a3004), a swing from your left (a3005), then a perilous thrust (a3003)."
   },
   "A3": {
    "n": "The \"Throw\"",
    "m": "a3007",
    "cd": "20 s",
-   "d": "Readies the sword behind him and runs up to 7.6 m, then a huge swing as if throwing it, at 1.53 s (176, stagger 10). Only from over 5 m."
+   "d": "Readies the sword behind him and runs up to 7.6 m, then a huge swing as if throwing it. Only from over 5 m."
   },
   "A4": {
    "n": "Overhead slam",
    "m": "a3008",
    "cd": "20 s",
-   "d": "At 1.23 s, 144. No walk-up, only within 5 m. Deflecting it gives no Kengeki."
+   "d": "A heavy overhead slam. No walk-up, only within 5 m. Deflecting it gives no Kengeki."
   },
   "A5": {
    "n": "Running overhead",
@@ -44,7 +46,7 @@
    "t": [
     "rc"
    ],
-   "d": "Readies the sword up behind his back and walks to about 15 m, then a slow, delayed overhead at 4.17 s (144, recoils). Only from over 5 m. If you come within 7 m first, he cuts it short with a swing from your right (a3010, 1.53 s, 144, recoils)."
+   "d": "Readies the sword up behind his back and walks to about 15 m, then a slow, delayed overhead. Only from over 5 m. If you come within 7 m first, he cuts it short with a swing from your right (a3010)."
   },
   "A6": {
    "n": "Shove → overhead",
@@ -53,7 +55,7 @@
    "t": [
     "rc"
    ],
-   "d": "A shove (0.73 s, 32), then the overhead (0.90 s, 144, recoils). No time for an attack between them. Only within 5 m. Not again for 5 s; picking it starts the 5 s even when he never does it (see the Kengeki chart)."
+   "d": "A shove, then the overhead, with no time for an attack between them. Only within 5 m. Not again for 5 s; picking it starts the 5 s even when he never does it (see the Kengeki chart)."
   },
   "A7": {
    "n": "Berserk: rage → four-hit rush",
@@ -61,7 +63,7 @@
    "t": [
     "rc"
    ],
-   "d": "He sits down and screams (a3094); at 2.10 s the rush starts: within 5 m four hits at 0.97, 1.80, 2.40 and 3.77 s (96, 96, 96, 160; the last recoils), from further a slower start (a3093, hits from 1.80 s). The rush can't be staggered; the scream most likely can, which may be why he sometimes cancels it (untested): staggered before 2.10 s (5 hits), the rush never comes and the stagger adds 3 to his count. If you are 4.5 m+ away after the third hit, the last one becomes a lunge (a3095, 1.20 s, 160)."
+   "d": "He sits down and screams (a3094), then the rush starts: within 5 m four hits, the last a heavy one; from further a slower start (a3093). The rush can't be staggered; the scream most likely can, which may be why he sometimes cancels it (untested): staggered before the rush starts (5 hits), it never comes and the stagger adds 3 to his count. If you are 4.5 m+ away after the third hit, the last one becomes a lunge (a3095)."
   },
   "A21": {
    "n": "Turn",
@@ -93,7 +95,7 @@
     "k",
     "peril"
    ],
-   "d": "Like K4 but from the other side: shows the hilt, then turns it into a swing (a3060, 1.13 s, 160), then a perilous thrust (a3003: warning at once, hit at 1.00 s, 176)."
+   "d": "Like K4 but from the other side: shows the hilt, then turns it into a swing (a3060), then a perilous thrust (a3003)."
   },
   "K4": {
    "n": "Hilt hit (right) → swing → Mikiri thrust",
@@ -105,7 +107,7 @@
     "rc",
     "peril"
    ],
-   "d": "As A2: shows the hilt and turns it into a swing (a3065, 1.03 s, 96, recoils), a swing from your left (a3005, 1.37 s, 80, recoils), then a perilous thrust (a3003: warning at once, hit at 1.00 s, 176)."
+   "d": "As A2: shows the hilt and turns it into a swing (a3065), a swing from your left (a3005), then a perilous thrust (a3003)."
   },
   "K5": {
    "n": "Shove → overhead",
@@ -115,7 +117,7 @@
     "k",
     "rc"
    ],
-   "d": "As A6: a shove (0.73 s, 32), then the overhead (0.90 s, 144). Not within 5 s of A6 being picked."
+   "d": "As A6: a shove, then the overhead. Not within 5 s of A6 being picked."
   },
   "none": {
    "n": "No Kengeki",
@@ -125,7 +127,7 @@
   "a20000": {
    "n": "Goes over the edge",
    "m": "a20000",
-   "d": "Fall-prevention off at 0.37 s, map collision off at 2.00 s: he falls, and the map event kills him once he's down."
+   "d": "Fall-prevention and then map collision are turned off: he falls, and the map event kills him once he's down."
   }
  },
  "charts": {
@@ -456,7 +458,7 @@
          "pick": [
           {
            "a": "A5",
-           "d": "Cuts to the left torso cut (a3010, 1.53 s, 144)."
+           "d": "Cuts to the left torso cut (a3010)."
           }
          ]
         }
@@ -475,7 +477,7 @@
          "pick": [
           {
            "a": "A7",
-           "d": "The last hit becomes the lunge a3095 (1.20 s, 160)."
+           "d": "The last hit becomes the lunge a3095."
           }
          ]
         }

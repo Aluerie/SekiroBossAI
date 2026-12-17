@@ -9,18 +9,18 @@
    "n": "Aimed shot",
    "m": "a100_3000",
    "cd": "5 s",
-   "d": "Aims and fires a strong shot at 2.07 s. While he aims, stepping within 4 m in front of him makes him break off (see the interrupts)."
+   "d": "Aims and fires a strong shot. While he aims, stepping within 4 m in front of him makes him break off (see the interrupts)."
   },
   "A2": {
    "n": "Quick shot",
    "m": "a100_3001",
-   "d": "A quick, less accurate shot at 1.07 s."
+   "d": "A quick, less accurate shot."
   },
   "A10": {
    "n": "Bayonet combo",
    "m": "a100_3010 → a100_3011 → a100_3012",
    "cd": "7 s",
-   "d": "Runs to about 3.6 m, then a sweep (0.60 s); if you are within 3.6 m in front, a diagonal cut (0.60 s) and a rising cut (0.90 s)."
+   "d": "Runs to about 3.6 m, then a sweep; if you are within 3.6 m in front, a diagonal cut and a rising cut."
   },
   "A11": {
    "n": "Anchor hook",
@@ -30,19 +30,19 @@
    "t": [
     "peril"
    ],
-   "d": "Runs to about 4.1 m, then a perilous hook at 1.60 s."
+   "d": "Runs to about 4.1 m, then a perilous hook."
   },
   "A12": {
    "n": "Swing up → low shot",
    "m": "a100_3015 → a100_3016",
    "cd": "8 s",
-   "d": "Runs to about 4.1 m, then swings his gun up (0.60 s); if you are within 5.1 m in front, a shot low along the ground (0.97 s). 30% of the time, with room behind him, a100_3009 follows."
+   "d": "Runs to about 4.1 m, then swings his gun up; if you are within 5.1 m in front, a shot low along the ground. 30% of the time, with room behind him, a100_3009 follows."
   },
   "A13": {
    "n": "Swing → kick → shot",
    "m": "a100_3017 → a100_3018 → a100_3019",
    "cd": "10 s",
-   "d": "Runs to about 4.1 m, then a swing (0.93 s); if you are within 4.1 m in front, a100_3018 (a kick, 0.60 s) → a100_3019 (a shot, 0.43 s). 30% of the time, with room behind him, a100_3009 follows."
+   "d": "Runs to about 4.1 m, then a swing; if you are within 4.1 m in front, a kick (a100_3018) and a shot (a100_3019). 30% of the time, with room behind him, a100_3009 follows."
   },
   "A21": {
    "n": "Turn",
@@ -72,7 +72,7 @@
   "A31": {
    "n": "Aimed shot",
    "m": "a100_3000",
-   "d": "Aims and fires a strong shot at 2.07 s."
+   "d": "Aims and fires a strong shot."
   },
   "K1": {
    "n": "Anchor hook",
@@ -83,7 +83,7 @@
     "k",
     "peril"
    ],
-   "d": "A perilous hook at 1.60 s."
+   "d": "A perilous hook."
   },
   "K2": {
    "n": "Diagonal cut",
@@ -93,7 +93,7 @@
     "k",
     "rc"
    ],
-   "d": "A diagonal cut (0.77 s); 40% of the time, with you within 4.1 m in front, a100_3018 (a kick, 0.60 s) → a100_3019 (a shot, 0.43 s)."
+   "d": "A diagonal cut; 40% of the time, with you within 4.1 m in front, a kick (a100_3018) and a shot (a100_3019)."
   },
   "K3": {
    "n": "Sweep",
@@ -103,7 +103,7 @@
     "k",
     "rc"
    ],
-   "d": "A sweep (0.67 s); 40% of the time, with you within 3.6 m in front, a diagonal cut (0.60 s) and a rising cut (0.90 s)."
+   "d": "A sweep; 40% of the time, with you within 3.6 m in front, a diagonal cut and a rising cut."
   },
   "K4": {
    "n": "Diagonal cut",
@@ -113,7 +113,7 @@
     "k",
     "rc"
    ],
-   "d": "A diagonal cut (1.23 s); 40% of the time, with you within 4.1 m in front, a100_3018 (a kick, 0.60 s) → a100_3019 (a shot, 0.43 s)."
+   "d": "A slower diagonal cut; 40% of the time, with you within 4.1 m in front, a kick (a100_3018) and a shot (a100_3019)."
   },
   "K5": {
    "n": "Kick → shot",
@@ -122,7 +122,7 @@
    "t": [
     "k"
    ],
-   "d": "A kick (0.83 s), then a shot (0.43 s)."
+   "d": "A kick, then a shot."
   },
   "K9": {
    "n": "Backstep shot",
@@ -130,17 +130,17 @@
    "t": [
     "k"
    ],
-   "d": "A shot at 0.83 s. Its cooldown is set on a3080, which never plays, so it has none."
+   "d": "A shot. Its cooldown is set on a3080, which never plays, so it has none."
   },
   "a100_3081": {
    "n": "Backstep shot",
    "m": "a100_3081",
-   "d": "A shot at 0.83 s."
+   "d": "A shot."
   },
   "a100_3070": {
    "n": "Kick",
    "m": "a100_3070",
-   "d": "A kick at 0.83 s."
+   "d": "A kick."
   },
   "a100_3013": {
    "n": "Anchor hook",
@@ -149,12 +149,12 @@
    "t": [
     "peril"
    ],
-   "d": "A perilous hook at 1.60 s."
+   "d": "A perilous hook."
   },
   "a100_3017": {
    "n": "Swing",
    "m": "a100_3017",
-   "d": "A swing at 0.93 s."
+   "d": "A swing."
   },
   "deflect": {
    "n": "Deflect or block",
