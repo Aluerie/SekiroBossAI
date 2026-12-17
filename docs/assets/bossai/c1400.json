@@ -9,13 +9,13 @@
    "n": "Step-in pommel strike → iai slash",
    "m": "a100_3021 → a100_3022",
    "cd": "5 s",
-   "d": "A step in with a pommel strike (0.23 s); if you are within 4 m in front, the iai slash: a moving draw cut (0.40 s) and Tsubame-gaeshi (0.57 s)."
+   "d": "A step in with a pommel strike; if you are within 4 m in front, the iai slash: a moving draw cut and Tsubame-gaeshi."
   },
   "A10": {
    "n": "Iai slash",
    "m": "a100_3010",
    "cd": "1 s",
-   "d": "Walks to about 4.2 m, then draws: a moving cut (0.40 s) and Tsubame-gaeshi (0.57 s). Drawing leaves his sword out; see the interrupts for what follows."
+   "d": "Walks to about 4.2 m, then draws: a moving cut and Tsubame-gaeshi. Drawing leaves his sword out; see the interrupts for what follows."
   },
   "A15": {
    "n": "Sheathes his sword",
@@ -85,7 +85,7 @@
     "k",
     "rc"
    ],
-   "d": "A cut across your body at 0.57 s."
+   "d": "A cut across your body."
   },
   "K14": {
    "n": "Recovery, or a low sweep",
@@ -95,7 +95,7 @@
     "k",
     "peril"
    ],
-   "d": "Sheathed: a3066, with no hit. Sword drawn: half the time a3066, half the time a perilous low sweep at 0.73 s (a3083, or a3087 right after he deflected you to the right)."
+   "d": "Sheathed: a3066, with no hit. Sword drawn: half the time a3066, half the time a perilous low sweep (a3083, or a3087 right after he deflected you to the right)."
   },
   "K15": {
    "n": "Sheathes",
@@ -118,7 +118,7 @@
   "a100_3010": {
    "n": "Iai slash",
    "m": "a100_3010",
-   "d": "A moving draw cut (0.40 s) and Tsubame-gaeshi (0.57 s)."
+   "d": "A moving draw cut and Tsubame-gaeshi."
   },
   "a100_5200": {
    "n": "Step in",

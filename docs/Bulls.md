@@ -15,10 +15,10 @@ How the [Blazing Bull](https://aluerie.github.io/SekiroNotes/guides/minibosses/b
 | Blazing Bull | 2232 / 600 | yes: his horns are on fire | none |
 | Sakura Bull of the Palace | 3191 / 990 | no | an area he won't leave (the last chart) |
 
-- **Damage** on the cards is the Blazing Bull's attack table. The Sakura Bull has his own, without fire.
+- **Two attack tables.** The Sakura Bull's attacks are the Blazing Bull's without the fire.
 - **Most of his attacks come from interrupts.** His normal choice mostly decides whether he runs, turns or stops. While he runs, the interrupts pick the hit whenever you come into his front cone, and the same happens as he turns.
 - **He counts his rush passes.** From the 6th, he may pull up (A31), which resets the count, or toss you with a swerve.
-- **Firecrackers stop him.** After 4.23 s he hits back, or with low stamina he flies into a rage (A4).
+- **Firecrackers stop him.** Once the scare wears off he hits back, or with low stamina he flies into a rage (A4).
 
 New to these charts? [[How to Read|📖 How to read them]].
 
@@ -52,7 +52,7 @@ His stagger animation is not picked by the AI script but by a map event (1111520
 
 - Every stagger (and the firecracker reaction, a20110) sends event message 70 at its first frame. The event waits for that message **and** HP at 80% or less to swap 5306 for 5305, then for the message and 50% or less to swap 5305 for 5304.
 - The stagger that sends the message has already started with the old animation. So the first stagger below 80% is still short and the ones after it are long; the first below 50% is long and the ones after it are final.
-- The final stagger sends SpEffect 5027 at 2.47 s, and his AI answers it with the raging rush (A4): the berserk run after a final stagger.
+- The final stagger sends SpEffect 5027 near its end, and his AI answers it with the raging rush (A4): the berserk run after a final stagger.
 - A firecracker counts too: its reaction sends the same message, so scaring him below a threshold moves him on to the next stagger type, just like a stagger would.
 
 ## 🌳 Picking a normal action

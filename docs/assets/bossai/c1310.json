@@ -13,31 +13,31 @@
    "t": [
     "peril"
    ],
-   "d": "Perilous: kicks a lightning ball over her head at 3.30 s (kanji at 1.40 s)."
+   "d": "Perilous: kicks a lightning ball over her head, a long while after the kanji."
   },
   "A5": {
    "n": "Volley → volley",
    "m": "a300_3004 → a300_3005",
    "cd": "10 s",
-   "d": "Two volleyed balls, at 0.83 s and 0.43 s."
+   "d": "Two volleyed balls."
   },
   "A6": {
    "n": "Header → heel → spin kick",
    "m": "a300_3008",
    "cd": "10 s",
-   "d": "Heads the ball, lifts it with her heel and kicks it with a spin, ball at 2.63 s."
+   "d": "Heads the ball, lifts it with her heel and kicks it with a spin."
   },
   "A7": {
    "n": "Kick-ups → leaps",
    "m": "a300_3020 (→ a300_3044 / a300_3045)",
    "cd": "10 s",
-   "d": "Walks to about 2.4 m, kicks up twice (0.60 s, 0.87 s), then, with 3 m of room back-left and back-right, two leaps with no hit (a300_3044, a300_3045, in random order)."
+   "d": "Walks to about 2.4 m, kicks up twice, then, with 3 m of room back-left and back-right, two leaps with no hit (a300_3044, a300_3045, in random order)."
   },
   "A10": {
    "n": "Leaps → volleys",
    "m": "a300_3044 / a300_3045 → a300_3010 → a300_3005",
    "cd": "10 s",
-   "d": "Two leaps with no hit (a300_3044, a300_3045, in random order), then a volley (a300_3010, ball at 1.00 s) and another (a300_3005, 0.43 s)."
+   "d": "Two leaps with no hit (a300_3044, a300_3045, in random order), then a volley (a300_3010) and another (a300_3005)."
   },
   "A11": {
    "n": "Lightning overhead kick, map version",
@@ -46,7 +46,7 @@
    "t": [
     "peril"
    ],
-   "d": "Perilous: a lightning ball over her head at 3.00 s (kanji at 1.40 s), the map-gimmick version of A1."
+   "d": "Perilous: a lightning ball over her head, the map-gimmick version of A1."
   },
   "A21": {
    "n": "Turn",
@@ -69,7 +69,7 @@
   "a300_3045": {
    "n": "Leap → volleys",
    "m": "a300_3045 → a300_3010 → a300_3005",
-   "d": "Drops what she's doing: a leap with no hit, then a volley (a300_3010, ball at 1.00 s) and another (a300_3005, 0.43 s)."
+   "d": "Drops what she's doing: a leap with no hit, then a volley (a300_3010) and another (a300_3005)."
   },
   "a300_3044": {
    "n": "Two leaps",

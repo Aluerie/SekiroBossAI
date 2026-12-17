@@ -1,7 +1,9 @@
 {
  "boss": "Blazing Bull and Sakura Bull",
  "chr": "c1370",
- "scripts": {"": "c1370/137000"},
+ "scripts": {
+  "": "c1370/137000"
+ },
  "acts": {
   "A1": {
    "n": "Charge",
@@ -11,34 +13,34 @@
   "A2": {
    "n": "Wheel round to you",
    "m": "a3005 / a3006 / a3032 / a3033, or a3007",
-   "d": "Starts running if he isn't. Within 8 m he wheels round away from the nearest wall (a3005, a3006, a3032), or tosses his head as he drifts (a3033, 0.47 s, 96) when walls are close on all sides. From further, a wide U-turn (a3007)."
+   "d": "Starts running if he isn't. Within 8 m he wheels round away from the nearest wall (a3005, a3006, a3032), or tosses his head as he drifts (a3033) when walls are close on all sides. From further, a wide U-turn (a3007)."
   },
   "A4": {
    "n": "Raging rush",
    "m": "a3026 → a3023",
-   "d": "Flailing horns: hits at 0.10 s (84), 0.73 s (60) and 1.43 s (84), then two more (0.10 s, 84; 0.73 s, 60)."
+   "d": "Flailing horns: three hits, then two more."
   },
   "A5": {
    "n": "Rodeo swing",
    "m": "a3010 / a3011",
    "cd": "3 s",
-   "d": "Swings his horns towards the side you're on: 0.47 s, 72."
+   "d": "Swings his horns towards the side you're on."
   },
   "A6": {
    "n": "Head toss",
    "m": "a3012",
-   "d": "Runs to 6 m, then tosses his horns up on the spot at 0.90 s, 96."
+   "d": "Runs to 6 m, then tosses his horns up on the spot."
   },
   "A7": {
    "n": "Head swings",
    "m": "a3014",
    "cd": "5 s",
-   "d": "Two horn swings (0.80 s and 1.93 s, 60 each), and his body hits too (80)."
+   "d": "Two horn swings, and his body hits too."
   },
   "A8": {
    "n": "Head-shaking start",
    "m": "a3013",
-   "d": "Three horn shakes as he sets off (0.57 s, 1.10 s, 1.83 s: 24, 24, 36), then he's running."
+   "d": "Three horn shakes as he sets off, then he's running."
   },
   "A21": {
    "n": "Turn",
@@ -73,7 +75,7 @@
   "A31": {
    "n": "Pulls up",
    "m": "a3016",
-   "d": "Stops running, which resets his count of rush passes. If you're within 12 m in front at 1.20–2.10 s, he tosses or rushes (see interrupts)."
+   "d": "Stops running, which resets his count of rush passes. If you're within 12 m in front as he slows, he tosses or rushes (see interrupts)."
   },
   "A32": {
    "n": "Roams",
@@ -92,7 +94,7 @@
    "t": [
     "k"
    ],
-   "d": "Swerves and slams his body into you at 1.00 s, 80."
+   "d": "Swerves and slams his body into you."
   },
   "K2": {
    "n": "Swerving tackle",
@@ -100,7 +102,7 @@
    "t": [
     "k"
    ],
-   "d": "The other way: 1.00 s, 80."
+   "d": "The same, the other way."
   },
   "a3000": {
    "n": "Rush",
@@ -108,32 +110,32 @@
    "t": [
     "rc"
    ],
-   "d": "Lowers his horns into you at 0.80 s, 132. He recoils when it is deflected."
+   "d": "Lowers his horns into you."
   },
   "a3033": {
    "n": "Drift toss",
    "m": "a3033",
-   "d": "Drifts and tosses his horns up at 0.47 s, 96."
+   "d": "Drifts and tosses his horns up."
   },
   "a3017": {
    "n": "Swerving tackle",
    "m": "a3017 / a3018",
-   "d": "Swerves aside and body-slams you at 1.00 s, 80."
+   "d": "Swerves aside and body-slams you."
   },
   "a3012": {
    "n": "Head toss",
    "m": "a3012",
-   "d": "0.90 s, 96."
+   "d": "Tosses his horns up on the spot."
   },
   "a3013": {
    "n": "Head-shaking start",
    "m": "a3013",
-   "d": "0.57, 1.10 and 1.83 s."
+   "d": "Three horn shakes."
   },
   "a3010": {
    "n": "Rodeo swing",
    "m": "a3010 / a3011",
-   "d": "0.47 s, 72, towards the side you're on."
+   "d": "Swings his horns towards the side you're on."
   }
  },
  "charts": {

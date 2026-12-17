@@ -9,30 +9,30 @@
    "n": "Left slam → right slam",
    "m": "a3000 → a3004",
    "cd": "8 s",
-   "d": "Runs to about 7.6 m, slams down to his left (3.80–4.27 s); with you within 7.1 m in front, a3004 (right slam, 1.50–2.20 s)."
+   "d": "Runs to about 7.6 m, slams down to his left; with you within 7.1 m in front, a3004 (right slam)."
   },
   "A2": {
    "n": "Right → left → right slam",
    "m": "a3001 → a3003 → a3004",
    "cd": "10 s",
-   "d": "Runs to about 8.1 m, slams down to his right (4.00–4.47 s); with you within 7.1 m in front, a3003 (left slam, 1.23–2.00 s); again, a3004 (right slam, 1.50–2.20 s)."
+   "d": "Runs to about 8.1 m, slams down to his right; with you within 7.1 m in front, a3003 (left slam); again, a3004 (right slam)."
   },
   "A4": {
    "n": "Four two-handed slams",
    "m": "a3009",
    "cd": "15 s",
-   "d": "Runs to about 5.6 m, then four two-handed slams (2.67, 3.93, 6.47, 9.10 s)."
+   "d": "Runs to about 5.6 m, then four slow two-handed slams."
   },
   "A5": {
    "n": "All-around attack",
    "m": "a3010",
    "cd": "8 s",
-   "d": "Runs to about 6.6 m, then an attack all around him (1.13–3.17 s). Turns invisible at 3.00 s; the map then warps him onto you and he rises into a grab window, or he reappears where he was (see the interrupts)."
+   "d": "Runs to about 6.6 m, then an attack all around him. At its end he turns invisible; the map then warps him onto you and he rises into a grab window, or he reappears where he was (see the interrupts)."
   },
   "A6": {
    "n": "Grab window",
    "m": "a3011",
-   "d": "Opens a grab window from 0.43 s to 4.97 s, where he stands (see the interrupts)."
+   "d": "Opens a long grab window where he stands (see the interrupts)."
   },
   "A7": {
    "n": "Swamp",
@@ -44,37 +44,37 @@
    "n": "Left slam → left slam",
    "m": "a3005 → a3003",
    "cd": "8 s",
-   "d": "Runs to about 7.1 m, slams down to his left (1.57–2.17 s); with you within 7.1 m in front, a3003 (left slam, 1.23–2.00 s)."
+   "d": "Runs to about 7.1 m, slams down to his left; with you within 7.1 m in front, a3003 (left slam)."
   },
   "A10": {
    "n": "Right slam → left slam",
    "m": "a3006 → a3003",
    "cd": "8 s",
-   "d": "Runs to about 7.1 m, slams down to his right (1.77–2.40 s); with you within 7.1 m in front, a3003 (left slam, 1.23–2.00 s)."
+   "d": "Runs to about 7.1 m, slams down to his right; with you within 7.1 m in front, a3003 (left slam)."
   },
   "A12": {
    "n": "Flying press",
    "m": "a3017",
    "cd": "25 s",
-   "d": "Leaps and lands on you at 4.30–4.90 s."
+   "d": "Leaps and lands on you."
   },
   "A13": {
    "n": "All-around attack",
    "m": "a3010",
    "cd": "8 s",
-   "d": "An attack all around him (1.13–3.17 s), where he stands. Starts its 15 s timer. Turns invisible at 3.00 s; the map then warps him onto you and he rises into a grab window, or he reappears where he was (see the interrupts)."
+   "d": "An attack all around him, where he stands. Starts its 15 s timer. At its end he turns invisible; the map then warps him onto you and he rises into a grab window, or he reappears where he was (see the interrupts)."
   },
   "A14": {
    "n": "Left slam → right slam",
    "m": "a3007 → a3004",
    "cd": "8 s",
-   "d": "Runs to about 3.1 m, slams down to his left (1.57–2.17 s); with you within 7.1 m in front, a3004 (right slam, 1.50–2.20 s)."
+   "d": "Runs to about 3.1 m, slams down to his left; with you within 7.1 m in front, a3004 (right slam)."
   },
   "A15": {
    "n": "Right slam → left slam",
    "m": "a3008 → a3003",
    "cd": "8 s",
-   "d": "Runs to about 3.1 m, slams down to his right (1.77–2.40 s); with you within 7.1 m in front, a3003 (left slam, 1.23–2.00 s)."
+   "d": "Runs to about 3.1 m, slams down to his right; with you within 7.1 m in front, a3003 (left slam)."
   },
   "A21": {
    "n": "Turn",
@@ -115,25 +115,25 @@
   "A30": {
    "n": "Rise",
    "m": "a3020",
-   "d": "Rises at 0.40 s into a grab window (a3015)."
+   "d": "Rises into a grab window (a3015)."
   },
   "A40": {
    "n": "Hair shots",
    "m": "a3022",
    "cd": "4 s",
-   "d": "Ten hair shots, 1.03–1.97 s."
+   "d": "Ten hair shots."
   },
   "A45": {
    "n": "Slam → fast sweep → left slam",
    "m": "a3070 → a3071 → a3003",
    "cd": "15 s",
-   "d": "Runs to about 3.6 m, a two-handed slam (0.77 s), a fast sweep (0.87–1.53 s) and a3003 (left slam, 1.23–2.00 s)."
+   "d": "Runs to about 3.6 m, a two-handed slam, a fast sweep and a3003 (left slam)."
   },
   "A46": {
    "n": "Slam → slam down → left slam",
    "m": "a3070 → a3019 → a3003",
    "cd": "15 s, shared with A45",
-   "d": "Runs to about 3.6 m, a two-handed slam (0.77 s), a slam straight down (1.87–2.03 s) and a3003 (left slam, 1.23–2.00 s)."
+   "d": "Runs to about 3.6 m, a two-handed slam, a slam straight down and a3003 (left slam)."
   },
   "K1": {
    "n": "Rising slash",
@@ -141,7 +141,7 @@
    "t": [
     "k"
    ],
-   "d": "A rising slash at 0.57–0.97 s."
+   "d": "A rising slash."
   },
   "K2": {
    "n": "Rising slash",
@@ -149,7 +149,7 @@
    "t": [
     "k"
    ],
-   "d": "A rising slash at 0.57–0.97 s, the other way."
+   "d": "A rising slash, the other way."
   },
   "K3": {
    "n": "Two-handed slam",
@@ -157,7 +157,7 @@
    "t": [
     "k"
    ],
-   "d": "A two-handed slam at 1.03–1.20 s."
+   "d": "A two-handed slam."
   },
   "K4": {
    "n": "Two-handed slam",
@@ -165,7 +165,7 @@
    "t": [
     "k"
    ],
-   "d": "A two-handed slam at 1.03–1.20 s, the other way."
+   "d": "A two-handed slam, the other way."
   },
   "K10": {
    "n": "All-around attack",
@@ -173,7 +173,7 @@
    "t": [
     "k"
    ],
-   "d": "An attack all around him (1.13–3.17 s). Turns invisible at 3.00 s; the map then warps him onto you and he rises into a grab window, or he reappears where he was (see the interrupts). It doesn't restart the 15 s timer."
+   "d": "An attack all around him. At its end he turns invisible; the map then warps him onto you and he rises into a grab window, or he reappears where he was (see the interrupts). It doesn't restart the 15 s timer."
   },
   "none": {
    "n": "No counter",
@@ -184,22 +184,22 @@
   "a3014": {
    "n": "All-around attack",
    "m": "a3014",
-   "d": "An attack all around him (1.27–2.93 s). Starts the 15 s timer. Turns invisible at 3.00 s; the map then warps him onto you and he rises into a grab window, or he reappears where he was (see the interrupts)."
+   "d": "An attack all around him. Starts the 15 s timer. At its end he turns invisible; the map then warps him onto you and he rises into a grab window, or he reappears where he was (see the interrupts)."
   },
   "a3032": {
    "n": "Scuttle",
    "m": "a3032 (→ a3033)",
-   "d": "Starts scuttling; with you within 6.5 m in front during 1.03–3.10 s, the sweep (a3033)."
+   "d": "Starts scuttling; with you within 6.5 m in front while he scuttles, the sweep (a3033)."
   },
   "a3033": {
    "n": "Scuttling sweep",
    "m": "a3033",
-   "d": "A sweep out of the scuttle, 1.27–1.93 s."
+   "d": "A sweep out of the scuttle."
   },
   "a3015": {
    "n": "Grab window",
    "m": "a3015",
-   "d": "Opens a grab window from 0 s to 4.97 s."
+   "d": "Opens a long grab window."
   },
   "a3012": {
    "n": "Grab",
@@ -208,12 +208,12 @@
    "t": [
     "peril"
    ],
-   "d": "Perilous: a grab at 0.53–0.73 s. If it catches you, 72 + 168 magic damage."
+   "d": "Perilous: a grab; if it catches you, magic damage."
   },
   "a3013": {
    "n": "a3013",
    "m": "a3013",
-   "d": "A 7 s animation with no hit."
+   "d": "A long animation with no hit."
   }
  },
  "charts": {

@@ -9,13 +9,13 @@
    "n": "Arm flail",
    "m": "a3004",
    "cd": "15 s",
-   "d": "Walks to about 1.2 m, then swings his arms twice (1.13 s, 2.43 s)."
+   "d": "Walks to about 1.2 m, then swings his arms twice."
   },
   "A4": {
    "n": "Falling flute stab",
    "m": "a3009",
    "cd": "8 s",
-   "d": "Walks to about 3.6 m (for up to 4.5 s), then falls forward and stabs with his flute at 2.90 s."
+   "d": "Walks to about 3.6 m (for up to 4.5 s), then falls forward and stabs with his flute."
   },
   "A5": {
    "n": "a3014 → a3015 ×3",
@@ -37,12 +37,12 @@
   "a3004": {
    "n": "Arm flail",
    "m": "a3004",
-   "d": "Swings his arms twice (1.13 s, 2.43 s)."
+   "d": "Swings his arms twice."
   },
   "a3016": {
    "n": "Crawling bites",
    "m": "a3016",
-   "d": "Crawls at you and bites twice (1.37 s, 3.17 s)."
+   "d": "Crawls at you and bites twice."
   }
  },
  "charts": {

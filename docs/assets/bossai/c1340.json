@@ -13,22 +13,22 @@
    "t": [
     "peril"
    ],
-   "d": "Perilous (kanji at 1.23 s): a grab at 2.80–3.97 s. If it catches you, 82 + 191 magic damage. Resets the all-around counter (slot 5)."
+   "d": "Perilous: a grab; if it catches you, magic damage. Resets the all-around counter (slot 5)."
   },
   "A5": {
    "n": "All-around attack",
    "m": "a100_3016",
-   "d": "An attack all around him (1.13–3.17 s). Adds 7 to slot 5, which unlocks the grab. At 3.63 s, with you 6 m or farther, it can turn into a light wave or hair shots (see the interrupts)."
+   "d": "An attack all around him. Adds 7 to slot 5, which unlocks the grab. Near its end, with you 6 m or farther, it can turn into a light wave or hair shots (see the interrupts)."
   },
   "A6": {
    "n": "Light waves",
    "m": "a100_3020 → a100_3006, or a100_3022",
-   "d": "Half the time: a light wave (1.53–1.97 s), then one the other way (1.63–2.07 s). Otherwise one light wave (1.53–1.97 s). 160 magic damage each."
+   "d": "Half the time: a light wave, then one the other way. Otherwise one light wave. Magic damage."
   },
   "A7": {
    "n": "Hair shots",
    "m": "a100_3021",
-   "d": "Ten hair shots, 1.03–1.97 s."
+   "d": "Ten hair shots."
   },
   "A21": {
    "n": "Turn",
@@ -51,12 +51,12 @@
   "a100_3020": {
    "n": "Light wave",
    "m": "a100_3020",
-   "d": "A light wave at 1.53–1.97 s."
+   "d": "A light wave."
   },
   "a100_3021": {
    "n": "Hair shots",
    "m": "a100_3021",
-   "d": "Ten hair shots, 1.03–1.97 s."
+   "d": "Ten hair shots."
   },
   "a100_3015": {
    "n": "Grab",
@@ -65,7 +65,7 @@
    "t": [
     "peril"
    ],
-   "d": "Perilous (kanji at 1.23 s): a grab at 2.80–3.97 s."
+   "d": "Perilous: a grab."
   }
  },
  "charts": {
