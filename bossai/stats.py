@@ -119,6 +119,7 @@ PARTS = {
     "c5100": {1: "head"},
 }
 PARTS["c1380"] = PARTS["c1370"]
+PARTS_LIKE = {1380: 1370}  # the Sakura Bull is the Blazing Bull with other params: same model physics
 # Captions for a model's part pictures when it has several (docs/assets/bossai/parts/cXXXX-N.webp).
 PART_CAPTIONS = {"c5100-1": "With his head", "c5100-2": "Headless, his head in his hand"}
 
@@ -246,7 +247,9 @@ def stats(chr_num):
 def parts_images(chr_num):
     """A model viewer's pictures of the part groups, put in docs/assets/bossai/parts by hand: [["parts/c5080.webp",
     caption], ...]. A model with several (the Guardian Ape before and after he loses his head) names them
-    cXXXX-1.webp, cXXXX-2.webp, ..., with captions in PART_CAPTIONS."""
+    cXXXX-1.webp, cXXXX-2.webp, ..., with captions in PART_CAPTIONS. A model whose part groups are another's
+    shows that one's pictures (PARTS_LIKE)."""
+    chr_num = PARTS_LIKE.get(chr_num, chr_num)
     found = sorted((CHARTS / "parts").glob(f"c{chr_num:04d}*.webp"))
     return [[f"parts/{p.name}", PART_CAPTIONS.get(p.stem, "")] for p in found]
 
