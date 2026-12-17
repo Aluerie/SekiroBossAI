@@ -17,6 +17,7 @@
  "acts": {
   "A1": {
    "n": "Slash combo",
+   "pk": "sweep",
    "m": "a3000 → a3001 → (a3013 → a3017 | a3023 | a3024)",
    "cd": "5 s",
    "t": [
@@ -26,6 +27,7 @@
   },
   "A3": {
    "n": "Zigzag → low dive → charged downswing",
+   "pk": "sweep",
    "m": "a3023 / a3021 → a3024 → a3027",
    "cd": "10 s; also after A17",
    "t": [
@@ -53,6 +55,7 @@
   },
   "A8": {
    "n": "Rush slash combo",
+   "pk": "sweep",
    "m": "a3011 → a3016 → (a3001 → a3013 → a3017 | a3024)",
    "cd": "10 s",
    "t": [
@@ -86,6 +89,7 @@
   },
   "A15": {
    "n": "Rush slash → low sweep → downswing",
+   "pk": "sweep",
    "m": "a3011 → a3016 → a3004 → a3027",
    "cd": "10 s",
    "t": [
@@ -95,6 +99,7 @@
   },
   "A17": {
    "n": "Firecracker / zigzag → perilous thrust",
+   "pk": "thrust",
    "m": "a3010 / a3020 → a3021 → a3033",
    "cd": "16 s",
    "t": [
@@ -104,6 +109,7 @@
   },
   "A20": {
    "n": "Calls the owl → perilous thrust",
+   "pk": "thrust",
    "m": "(a3010 →) a3043 / a3042 → a3033",
    "t": [
     "peril",
@@ -249,6 +255,7 @@
   },
   "K8": {
    "n": "Turning low sweep",
+   "pk": "sweep",
    "m": "a3090",
    "t": [
     "k",
@@ -283,6 +290,7 @@
   },
   "K13": {
    "n": "Low dive slash",
+   "pk": "sweep",
    "m": "a3024",
    "cd": "5 s",
    "t": [
@@ -391,6 +399,7 @@
   },
   "BA20": {
    "n": "Low rush",
+   "pk": "sweep",
    "m": "a20000 → a3004",
    "t": [
     "peril"
@@ -554,6 +563,7 @@
   },
   "SK9": {
    "n": "Turning low sweep",
+   "pk": "sweep",
    "m": "a3090",
    "t": [
     "k",

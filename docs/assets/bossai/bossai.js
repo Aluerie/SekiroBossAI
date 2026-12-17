@@ -22,6 +22,13 @@
     k: '<span class="ba-tag ba-t-k">Kengeki</span>',
     rc: '<span class="ba-rc" title="Recoils when deflected">↻</span>',
   };
+  // Material Design icons (Pictogrammers, Apache 2.0) for the marks above a hit's bar.
+  const ICON = {
+    n: ["can't be blocked", "M1 4.27 2.28 3 20.5 21.22l-1.27 1.28L17 20.25c-1.43 1.32-3.13 2.29-5 2.75-5.16-1.26-9-6.45-9-12V6.27zM12 1l9 4v6c0 2.28-.65 4.5-1.77 6.41L5.65 3.82z"],
+    g: ["grab", "M13 24c-3.26 0-6.19-2-7.4-5l-3.03-7.63a1 1 0 0 1 1.24-1.32l.79.26c.56.19 1.02.61 1.24 1.16L7.25 15H8V3.25a1.25 1.25 0 0 1 2.5 0V12h1V1.25a1.25 1.25 0 0 1 2.5 0V12h1V2.75a1.25 1.25 0 0 1 2.5 0V12h1V5.75a1.25 1.25 0 0 1 2.5 0V16c0 4.42-3.58 8-8 8"],
+    b: ["projectile fired", "m22 2-2 5-.97-.97L8 17.06V19l-3 3-1-2-2-1 3-3h1.94L17.97 4.97 17 4z"],
+  };
+  const icon = c => `<svg class="ba-ic ba-ic-${c}" viewBox="0 0 24 24"><path d="${ICON[c][1]}"/></svg>`;
   // A37, K36, a3046; a boss whose later phases run another script numbers those SA1, SK1, a100_3012, and a
   // partner fighting alongside him (the Brown ape next to the Headless Ape) BA1, BK1, and a third script LA1, LK1
   // (Shigenori Yamauchi next to the generals and the Seven Spears).
@@ -93,8 +100,8 @@
   }
 
   // Hit strips (cXXXX.hits.json, written by `python -m bossai`): one line per animation of the card that hits, on a
-  // shared scale with a tick every second. A bar is a hitbox while it is out, its start time under it; R/L above it
-  // is the side he recoils to when you deflect it. Marks: r/l recoil, f flinch only, x can't be deflected, n can't
+  // shared scale with a tick every second. A bar is a hitbox while it is out, its start time under it; above it, R/L
+  // is the side he recoils to when you deflect it, and icons mark a hit that can't be blocked, a grab, a projectile. Marks: r/l recoil, f flinch only, x can't be deflected, n can't
   // be blocked, g grab, b a projectile fired, "!" the perilous warning.
   const HIT_WORDS = {
     r: "deflect: he recoils right", l: "deflect: he recoils left", f: "deflect: he only flinches",
@@ -110,7 +117,7 @@
     const span = Math.max(1, Math.ceil(Math.max(...ids.flatMap(id => hits[id].map(h => h[1]))) + 0.15));
     const pct = t => (t / span * 100).toFixed(2);
     const rows = ids.map(id => {
-      let last = -Infinity;
+      let last = -Infinity, lastTop = "", lastAt = -Infinity;
       const labels = [];
       const marks = hits[id].map(([start, end, m]) => {
         if (start / span * 100 - last >= LABEL_GAP) {
@@ -122,27 +129,42 @@
           return `<i class="ba-h ba-h-warn" style="left:${pct(start)}%" title="${esc(`${id} · ${start} s · perilous warning`)}"></i>`;
         }
         const words = [...m].map(c => HIT_WORDS[c]).filter(Boolean);
-        const cls = ["ba-h", m.includes("x") ? "ba-h-x" : /[rl]/.test(m) ? "ba-h-rc" : "",
-          m.includes("n") ? "ba-h-n" : "", m.includes("g") ? "ba-h-g" : "", m.includes("b") ? "ba-h-b" : ""];
+        const cls = m.includes("x") ? "ba-h ba-h-x" : /[rl]/.test(m) ? "ba-h ba-h-rc" : "ba-h";
+        const title = esc([`${id} · ${time}`, ...words].join(" · "));
+        // Above the bar: R/L for his recoil side, then an icon per mark. Repeats of the last marks close by are left out.
         const side = m.includes("r") ? "R" : m.includes("l") ? "L" : "";
-        return `<i class="${cls.filter(Boolean).join(" ")}" style="left:${pct(start)}%;width:${pct(end - start)}%"`
-          + `${side ? ` data-s="${side}"` : ""} title="${esc([`${id} · ${time}`, ...words].join(" · "))}"></i>`;
+        const top = side + [...m].filter(c => ICON[c]).join("");
+        const at = start / span * 100;
+        let above = "";
+        if (top && !(top === lastTop && at - lastAt < LABEL_GAP)) {
+          const marks = (side ? `<b>${side}</b>` : "") + [...m].filter(c => ICON[c]).map(icon).join("");
+          above = `<span class="ba-hm" style="left:${pct(start)}%" title="${title}">${marks}</span>`;
+          lastTop = top;
+          lastAt = at;
+        }
+        return `<i class="${cls}" style="left:${pct(start)}%;width:${pct(end - start)}%" title="${title}"></i>${above}`;
       }).join("");
       return `<div class="ba-hrow"><span class="ba-hid">${id}</span><span class="ba-hl">${marks}${labels.join("")}</span></div>`;
     }).join("");
     return `<div class="ba-hits" style="--ba-sec:${(100 / span).toFixed(3)}%" title="Hits over time, a tick per second">${rows}</div>`;
   }
 
-  // A chart can rename a phase tag for its boss: "tags": {"p2": "Unchained"}.
-  const tag = (data, x) => data.tags && data.tags[x] ? TAG[x].replace(/>[^<]*</, `>${esc(data.tags[x])}<`) : TAG[x];
+  // A chart can rename a phase tag for its boss: "tags": {"p2": "Unchained"}. The perilous tag names the attack's kind
+  // (the act's "pk": thrust, sweep, grab, lightning...).
+  const tag = (data, x, o) => {
+    if (x === "peril" && o && o.pk) return `<span class="ba-tag ba-t-peril">Perilous ${esc(o.pk)}</span>`;
+    return data.tags && data.tags[x] ? TAG[x].replace(/>[^<]*</, `>${esc(data.tags[x])}<`) : TAG[x];
+  };
 
-  function card(data, item, max) {
+  function card(data, item, max, uses) {
     const o = Object.assign({}, data.acts[item.a], item);
     const t = o.t || [];
     const cls = ["ba-card", t.includes("peril") ? "ba-peril" : "", o.mv ? "ba-mv" : "", t.includes("k") ? "ba-kk" : ""].join(" ");
     const id = /^[SBL]?[AK]\d/.test(item.a) ? `<a class="ba-id" href="#${esc(item.a)}" title="Link to this card">${esc(item.a)}</a>` : "";
     // "only if" is a condition for the move to be in the roll; "also" is any other remark (another weight, say).
     const extra = (item.only ? `<span>only if ${esc(item.only)}</span>` : "") + (item.also ? `<span>${esc(item.also)}</span>` : "");
+    const n = uses && uses[item.a];
+    const repeat = n > 1 ? `<span class="ba-rep" title="This move is in ${n} places in this chart: hover the card (or tap this) to light them all up">×${n}</span>` : "";
     let meta = "";
     if (item.w) {
       meta = `<div class="ba-meta"><span class="ba-w"><i style="width:${Math.max(4, item.w / max * 100)}%"></i></span>`
@@ -150,7 +172,7 @@
     } else if (extra) {
       meta = `<div class="ba-meta">${extra}</div>`;
     }
-    return `<div class="${cls}" data-a="${esc(item.a)}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x)).join("")}</div>`
+    return `<div class="${cls}" data-a="${esc(item.a)}"><div class="ba-top">${id}<span class="ba-nm">${esc(o.n)}</span>${t.map(x => tag(data, x, o)).join("")}${repeat}</div>`
       + `<div class="ba-top"><span class="ba-an">${animIds(data, o.m, combosOf(data, item.a))}</span>${o.cd ? cooldown(o.cd) : ""}${clipButton(data, item.a)}</div>`
       + hitStrips(data, item.a, o.m)
       + `<p class="ba-d">${animIds(data, o.d)}</p>${meta}<div class="ba-notes" data-k="${esc(item.a)}"></div></div>`;
@@ -164,11 +186,24 @@
     const cls = ["ba-chip", t.includes("peril") ? "ba-peril" : "", o.mv ? "ba-mv" : "", t.includes("k") ? "ba-kk" : ""].join(" ");
     const phase = ["p2", "p3"].filter(x => t.includes(x)).map(x => tag(data, x)).join("");
     const share = item.w && total > item.w ? `<b>${Math.round(item.w / total * 100) || "<1"}%${item.only ? "*" : ""}</b>` : "";
-    const title = [item.a, item.only ? `only if ${item.only}` : "", item.also || ""].filter(Boolean).join(" · ");
+    const kind = t.includes("peril") ? `perilous ${o.pk || ""}`.trim() : "";
+    const title = [item.a, kind, item.only ? `only if ${item.only}` : "", item.also || ""].filter(Boolean).join(" · ");
     return `<button type="button" class="${cls}" data-a="${esc(item.a)}" title="${esc(title)}">${esc(o.n)}${phase}${share}</button>`;
   }
 
-  function build(data, tldr) {
+  // How many times each card is drawn in a chart: {A30: 7, ...}.
+  function uses(spec) {
+    const count = {};
+    const walk = x => {
+      (x.pick || []).forEach(i => { count[i.a] = (count[i.a] || 0) + 1; });
+      (x.kids || []).forEach(([, kid]) => walk(kid));
+      (x.ladder || []).forEach(walk);
+    };
+    walk(spec);
+    return count;
+  }
+
+  function build(data, tldr, counts) {
     let n = 0;
     const edges = [];
     const uid = () => "ba" + Math.random().toString(36).slice(2, 7) + n++;
@@ -182,7 +217,7 @@
         return {id, html: `<div class="ba-chips" id="${id}">${x.pick.map(i => chip(data, i, total)).join("")}</div>`};
       }
       const max = Math.max(0, ...x.pick.map(i => i.w || 0));
-      const cards = x.pick.map(i => card(data, i, max)).join("");
+      const cards = x.pick.map(i => card(data, i, max, counts)).join("");
       if (x.pick.length === 1) return {id, html: `<div id="${id}">${cards}</div>`};
       return {id, html: `<div class="ba-grp" id="${id}"><div class="ba-gh">One of these, by weight</div><div class="ba-cards">${cards}</div></div>`};
     }
@@ -269,6 +304,12 @@
     });
   }
 
+  // Light up (or not) every copy of a card in its chart.
+  function same(chart, cardEl, on) {
+    if (!cardEl || !cardEl.querySelector(".ba-rep")) return;
+    chart.querySelectorAll(`.ba-card[data-a="${CSS.escape(cardEl.dataset.a)}"]`).forEach(c => c.classList.toggle("ba-same", on));
+  }
+
   // A chip in the at-a-glance chart scrolls to its move's card in the full chart, and flashes it.
   function jump(chart, act) {
     const a = CSS.escape(act);
@@ -327,12 +368,16 @@
       }
       const tldr = el.hasAttribute("data-tldr");
       if (tldr) el.classList.add("ba-tldr");
-      const b = build(data, tldr);
+      const counts = uses(spec);
+      const b = build(data, tldr, counts);
       const html = spec.ladder ? b.ladder(spec.start, spec.ladder) : b.tree(spec).html;
       el._edges = b.edges;
       el._tldr = tldr;
       el._mid = "bam" + el.dataset.chart + (tldr ? "t" : "");
-      el.innerHTML = `<div class="ba-inner"><svg class="ba-edges" aria-hidden="true"><defs><marker id="${el._mid}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z"/></marker></defs><g></g></svg>${html}</div>`;
+      // At a glance: how many different moves the chart holds, however many times each is drawn.
+      const moves = Object.keys(counts).length;
+      const count = tldr ? `<p class="ba-count">${moves} different moves in this chart.</p>` : "";
+      el.innerHTML = `${count}<div class="ba-inner"><svg class="ba-edges" aria-hidden="true"><defs><marker id="${el._mid}" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z"/></marker></defs><g></g></svg>${html}</div>`;
       if (!tldr) fillNotes(el, notes);
       el.addEventListener("click", e => {
         const button = e.target.closest(".ba-play");
@@ -343,6 +388,14 @@
         if (link && link.hash === location.hash) jumpToHash();  // no hashchange when the hash is already this card's
         const chipped = e.target.closest(".ba-chip");
         if (chipped) jump(el.dataset.chart, chipped.dataset.a);
+        const rep = e.target.closest(".ba-rep");
+        if (rep) same(el, rep.closest(".ba-card"), !rep.closest(".ba-card").classList.contains("ba-same"));
+      });
+      // Hovering a card that is drawn more than once lights up its other copies.
+      el.addEventListener("mouseover", e => same(el, e.target.closest(".ba-card"), true));
+      el.addEventListener("mouseout", e => {
+        const from = e.target.closest(".ba-card");
+        if (from && !from.contains(e.relatedTarget)) same(el, from, false);
       });
       new ResizeObserver(() => draw(el)).observe(el.firstElementChild);
       draw(el);

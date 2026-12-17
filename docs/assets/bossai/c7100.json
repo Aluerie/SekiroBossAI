@@ -5,6 +5,7 @@
  "acts": {
   "A1": {
    "n": "Combo → four cuts or a thrust",
+   "pk": "thrust",
    "m": "a3000 → a3001 → a3002 → a3003 / a3010 → a3025",
    "d": "Two slashes (0.67 s, 0.77 s), both recoil. Then 30%: two more slashes (a3002, a3003). 70%: two spinning cuts (a3010, 0.53 s and 0.83 s, the second recoils) and a perilous thrust at 0.73 s (a3025, 128 damage).",
    "cd": "15 s",
@@ -60,6 +61,7 @@
   },
   "A11": {
    "n": "Hasso slash → perilous hilt lift",
+   "pk": "grab",
    "m": "a3037 → a3020",
    "d": "A Hasso slash that steps round you (0.73 s, 80 damage), then a perilous grab at 1.10 s: the hilt lift (48), then a body blow (128). Can't be blocked. Attacking him during either move gets a special deflect (a3102).",
    "cd": "15 s",
@@ -78,6 +80,7 @@
   },
   "A16": {
    "n": "Perilous down-thrust",
+   "pk": "thrust",
    "m": "a3022",
    "d": "Stabs you on the ground: perilous warning, hit at 0.90 s (96 damage).",
    "cd": "none",
@@ -124,6 +127,7 @@
   },
   "A34": {
    "n": "Perilous low sweep → arrow",
+   "pk": "sweep",
    "m": "a3007 → a3011",
    "d": "Steps left: perilous warning at 0.60 s, low sweep at 1.53 s (96 damage). Then an arrow at 1.07 s. Never in the tutorial.",
    "cd": "15 s",
@@ -221,6 +225,7 @@
   },
   "K20": {
    "n": "Side-step → perilous low sweep",
+   "pk": "sweep",
    "m": "a5202 → a3007",
    "d": "Steps back, then a perilous low sweep at 1.53 s (96 damage).",
    "cd": "15 s",
@@ -269,6 +274,7 @@
   },
   "K38": {
    "n": "Leap-down slash → perilous follow-up",
+   "pk": "thrust",
    "m": "a3030 → a3025 / a3067",
    "d": "A leaping overhead at 1.10 s (144 damage), then a perilous thrust (a3025, 0.73 s). On his last bar it is 75% a perilous low sweep instead (a3067, 1.07 s).",
    "cd": "8 s",
@@ -299,6 +305,7 @@
   },
   "K43": {
    "n": "Perilous backstep thrust",
+   "pk": "thrust",
    "m": "a3062",
    "d": "Steps back and thrusts: perilous warning, hit at 1.03 s (128 damage). His next action is A23.",
    "cd": "15 s",
@@ -310,6 +317,7 @@
   },
   "SA1": {
    "n": "Combo → four cuts or a thrust",
+   "pk": "thrust",
    "m": "a3000 → a3001 → a3002 → a3003 / a3010 → a3025",
    "d": "As Genichiro's A1, but the odds are reversed: 70% the four cuts, 30% the spinning cuts into the perilous thrust (a3025, 160 damage).",
    "cd": "15 s",
@@ -347,6 +355,7 @@
   },
   "SA9": {
    "n": "Rush → low sweep or Mortal Blade",
+   "pk": "sweep",
    "m": "a3040 → a3041 → a3067 / a3086",
    "d": "Four cuts (1.97–3.13 s), two more and a finisher (1.27 s, 128 damage). Then on the rooftops a perilous low sweep (a3067, 1.07 s). Before Isshin, a Mortal Blade cut instead (a3086, 1.60 s). At 3.30 s into the rush he may break off: see the interrupts.",
    "cd": "hard 20 s after it, 50 s after SK40 or the a3092 counter-rush, 15 s after any Mortal Blade",
@@ -381,6 +390,7 @@
   },
   "SA17": {
    "n": "Lightning arrow",
+   "pk": "lightning",
    "m": "a3039",
    "d": "Perilous warning at 0.83 s, lightning strikes at 1.87 s. Jump and reverse it. Then circles (SA23).",
    "cd": "15 s; no lightning for 15 s after any lightning move",
@@ -390,6 +400,7 @@
   },
   "SA18": {
    "n": "Forward lightning jump slash",
+   "pk": "lightning",
    "m": "a3043",
    "d": "Leaps forward: perilous warning at 1.17 s, lightning slash at 2.00 s. Jump and reverse it.",
    "cd": "15 s (set on a3042); no lightning for 15 s after any lightning move",
@@ -399,6 +410,7 @@
   },
   "SA19": {
    "n": "Lightning jump slash",
+   "pk": "lightning",
    "m": "a3042",
    "d": "Leaps up: perilous warning at 0.83 s, lightning slash at 1.67 s. Jump and reverse it. Then circles (SA23).",
    "cd": "15 s (set on a3043); no lightning for 15 s after any lightning move",
@@ -408,6 +420,7 @@
   },
   "SA20": {
    "n": "Perilous dash thrust",
+   "pk": "thrust",
    "m": "a3008",
    "d": "Dashes in: perilous warning at 0.00 s, thrust at 1.10 s (128 damage). If it hits you, he follows with the lariat grab (a3009).",
    "cd": "15 s",
@@ -516,6 +529,7 @@
   },
   "SK20": {
    "n": "Side-step → perilous low sweep",
+   "pk": "sweep",
    "m": "a5202 → a3007",
    "d": "Steps back, then a perilous low sweep at 1.53 s (96 damage).",
    "cd": "15 s",
@@ -553,6 +567,7 @@
   },
   "SK32": {
    "n": "Two arrows → forward lightning jump slash",
+   "pk": "lightning",
    "m": "a3018 → a3043",
    "d": "Two arrows (0.87 s, 1.13 s), then the forward lightning jump slash (2.00 s): jump and reverse it. Alternates with SK33.",
    "cd": "15 s",
@@ -583,6 +598,7 @@
   },
   "SK38": {
    "n": "Leap-down slash → follow-up",
+   "pk": "sweep",
    "m": "a3030 → a3067 / a3025 / a3032",
    "d": "A leaping overhead at 1.10 s (144 damage), then a third each: a perilous low sweep (a3067, 1.07 s), a perilous thrust (a3025, 0.73 s, 160 damage), or a plain slash (a3032, 0.93 s, 128 damage, recoils).",
    "cd": "8 s",
@@ -613,6 +629,7 @@
   },
   "SK43": {
    "n": "Perilous backstep thrust",
+   "pk": "thrust",
    "m": "a3062",
    "d": "Steps back and thrusts: perilous warning, hit at 1.03 s (176 damage). His next action is SA23.",
    "cd": "15 s",
@@ -623,6 +640,7 @@
   },
   "SK44": {
    "n": "Perilous low sweep",
+   "pk": "sweep",
    "m": "a3067",
    "d": "A perilous low sweep at 1.07 s (96 damage). His next action is SA23.",
    "cd": "15 s",
@@ -633,6 +651,7 @@
   },
   "SK45": {
    "n": "Lightning jump slash",
+   "pk": "lightning",
    "m": "a3042",
    "d": "The lightning jump slash (1.67 s) from further out. Resets his Kengeki count.",
    "cd": "15 s (set on a3032); hard 10–15 s after any lightning move",
@@ -643,6 +662,7 @@
   },
   "SK46": {
    "n": "Lightning arrow",
+   "pk": "lightning",
    "m": "a3039",
    "d": "The lightning arrow (1.87 s). No lightning Kengeki for 10 s after it.",
    "cd": "15 s; hard 10–15 s after any lightning move",
@@ -703,6 +723,7 @@
   },
   "a3009": {
    "n": "Perilous lariat grab",
+   "pk": "grab",
    "m": "a3009",
    "d": "Perilous warning at 0.00 s, then a grab from 0.83 s: he throws you down and stabs you (144 damage).",
    "t": [
@@ -711,6 +732,7 @@
   },
   "a3080": {
    "n": "Perilous thrust",
+   "pk": "thrust",
    "m": "a3080",
    "d": "Perilous warning at 0.00 s, thrust at 0.97 s (192 damage).",
    "t": [
@@ -729,6 +751,7 @@
   },
   "a3008": {
    "n": "Perilous dash thrust",
+   "pk": "thrust",
    "m": "a3008",
    "d": "Dashes in: thrust at 1.10 s (128 damage).",
    "t": [

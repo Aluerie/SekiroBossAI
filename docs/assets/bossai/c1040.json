@@ -7,6 +7,7 @@
  "acts": {
   "A8": {
    "n": "Flurry → low cross → flurry",
+   "pk": "sweep",
    "m": "a3024 → a3029 → a3027",
    "cd": "6 s",
    "t": [
@@ -68,6 +69,7 @@
   },
   "K3": {
    "n": "Low cross",
+   "pk": "sweep",
    "m": "a3055",
    "t": [
     "k",

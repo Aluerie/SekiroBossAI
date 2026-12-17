@@ -7,6 +7,7 @@
  "acts": {
   "A1": {
    "n": "Needle-and-kick rush",
+   "pk": "sweep",
    "m": "a5201 → a3021",
    "cd": "15 s; boost to 400 for 5 s after a3222",
    "t": [
@@ -73,6 +74,7 @@
   },
   "A9": {
    "n": "Perilous low slash → somersault",
+   "pk": "sweep",
    "m": "a3013 → a3015 → a3200 / a3014",
    "cd": "10 s",
    "t": [
@@ -119,6 +121,7 @@
   },
   "A16": {
    "n": "Wire drop throw",
+   "pk": "grab",
    "m": "a3024 → a3240",
    "cd": "15–20 s (random)",
    "t": [
@@ -273,6 +276,7 @@
   },
   "K4": {
    "n": "Perilous low slash",
+   "pk": "sweep",
    "m": "a3060",
    "cd": "5 s",
    "t": [
@@ -322,6 +326,7 @@
   },
   "a3240": {
    "n": "Wire drop throw",
+   "pk": "grab",
    "m": "a3240",
    "t": [
     "peril"

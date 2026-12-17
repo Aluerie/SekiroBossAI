@@ -52,6 +52,7 @@
   },
   "A10": {
    "n": "Cut-through sweep",
+   "pk": "sweep",
    "m": "a3025",
    "cd": "20 s",
    "t": [
@@ -67,6 +68,7 @@
   },
   "A12": {
    "n": "Fire ring",
+   "pk": "sweep",
    "m": "a3036",
    "cd": "40 s",
    "t": [
@@ -219,6 +221,7 @@
   },
   "a3025": {
    "n": "Cut-through sweep",
+   "pk": "sweep",
    "m": "a3025",
    "t": [
     "peril"
@@ -227,6 +230,7 @@
   },
   "a3026": {
    "n": "Flaming cut-through sweep",
+   "pk": "sweep",
    "m": "a3026",
    "t": [
     "peril"

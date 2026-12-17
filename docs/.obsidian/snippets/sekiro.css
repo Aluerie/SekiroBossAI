@@ -482,7 +482,7 @@ a[href*="fandom.com"] {
 .md-typeset .bossai .ba-d { margin: 3px 0 0; }
 /* Hit strips: a line per animation, a tick per second; bars are hitboxes, R/L the side of his deflect recoil. */
 .bossai .ba-hits { margin-top: 4px; display: grid; gap: 1px; }
-.bossai .ba-hrow { display: flex; align-items: center; gap: 6px; padding: 9px 0 8px; }
+.bossai .ba-hrow { display: flex; align-items: center; gap: 6px; padding: 13px 0 8px; }
 .bossai .ba-hid { flex: 0 0 auto; min-width: 4.6em; font-size: 0.55rem; color: var(--ba-soft); line-height: 1; }
 .bossai .ba-hl {
   position: relative; flex: 1; height: 7px; border-left: 1px solid var(--ba-cardS);
@@ -496,22 +496,20 @@ a[href*="fandom.com"] {
 }
 .bossai .ba-h.ba-h-rc { background: var(--ba-gold); }
 .bossai .ba-h.ba-h-x { background: var(--ba-red); }
-.bossai .ba-h.ba-h-b { background: transparent; border: 1.5px solid currentColor; box-sizing: border-box; }
-/* Can't be blocked but can be deflected: a red ring. A grab: dark stripes over its colour. */
-.bossai .ba-h.ba-h-n:not(.ba-h-x) { box-shadow: 0 0 0 1.5px var(--ba-red); }
-.bossai .ba-h.ba-h-g {
-  background-image: repeating-linear-gradient(135deg, transparent 0 2px, rgba(0, 0, 0, 0.55) 2px 4px);
+/* Above a bar: R/L, his recoil side, then icons for can't be blocked, grab and projectile. */
+.bossai .ba-hm {
+  position: absolute; bottom: calc(100% + 1px); display: flex; align-items: flex-end; gap: 1px;
+  line-height: 1; cursor: help;
 }
+.bossai .ba-hm b { font: 800 0.5rem/1 var(--md-text-font-family); color: var(--ba-gold); }
+.bossai .ba-ic { width: 12px; height: 12px; fill: var(--md-default-fg-color); }
+.bossai .ba-ic-n { fill: var(--ba-red); }
 /* A hit's start time, under its bar; the perilous warning's in red. */
 .bossai .ba-ht {
   position: absolute; top: calc(100% + 1px); transform: translateX(-1px);
   font: 600 0.48rem/1 var(--md-text-font-family); color: var(--ba-soft); white-space: nowrap; pointer-events: none;
 }
 .bossai .ba-ht.ba-ht-warn { color: var(--ba-red); transform: translateX(-50%); }
-.bossai .ba-h[data-s]::after {
-  content: attr(data-s); position: absolute; left: 0; bottom: 100%;
-  font: 800 0.5rem/1 var(--md-text-font-family); color: var(--ba-gold); font-style: normal;
-}
 .bossai .ba-h.ba-h-warn {
   width: 7px; min-width: 0; margin-left: -3.5px; border-radius: 0; transform: rotate(45deg) scale(0.85);
   background: var(--ba-red);
@@ -536,6 +534,13 @@ a[href*="fandom.com"] {
 /* A chip's jump target flashes. */
 @keyframes ba-flash { from { box-shadow: 0 0 0 4px var(--md-accent-fg-color); } to { box-shadow: 0 0 0 4px transparent; } }
 .bossai .ba-card.ba-flash { animation: ba-flash 1.6s ease-out; }
+/* A move drawn in several places: its count by the name, and every copy outlined while one is hovered. */
+.bossai .ba-rep {
+  font-size: 0.6rem; font-weight: 700; color: var(--ba-soft); border: 1px solid var(--ba-cardS);
+  border-radius: 4px; padding: 0 4px; cursor: pointer;
+}
+.bossai .ba-card.ba-same { outline: 2px dashed var(--md-accent-fg-color); outline-offset: 2px; }
+.md-typeset .bossai .ba-count { margin: 0 0 0.4em; font-size: 0.65rem; color: var(--ba-soft); }
 /* At a glance (data-tldr): the same chart, packed to fit a screen, with chips for cards. */
 .bossai.ba-tldr { margin: 0.6em 0 1.4em; }
 .bossai.ba-tldr .ba-br { gap: 26px; }

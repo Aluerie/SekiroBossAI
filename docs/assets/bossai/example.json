@@ -1,0 +1,106 @@
+{
+ "boss": "Example",
+ "chr": "example",
+ "scripts": {
+  "": "example/000000"
+ },
+ "acts": {
+  "A1": {
+   "n": "Sweep → thrust",
+   "pk": "thrust",
+   "m": "a3000 → a3001",
+   "t": [
+    "rc",
+    "peril"
+   ],
+   "cd": "8 s",
+   "d": "Two wide sweeps; if you are still close and in front of him, a lunging thrust."
+  },
+  "A2": {
+   "n": "Leaping grab → knife",
+   "pk": "grab",
+   "m": "a3002 → a3003",
+   "t": [
+    "peril",
+    "p2"
+   ],
+   "cd": "hard 20 s after it; 5 s after A1",
+   "d": "Leaps at you and grabs; if he misses, a slash and a thrown knife."
+  },
+  "A3": {
+   "n": "Circle",
+   "m": "walk",
+   "mv": true,
+   "d": "Walks around you."
+  },
+  "K1": {
+   "n": "Counter sweep",
+   "pk": "sweep",
+   "m": "a3004",
+   "t": [
+    "k",
+    "peril"
+   ],
+   "d": "Answers your deflect with a low sweep."
+  }
+ },
+ "charts": {
+  "example": {
+   "start": "He picks a new action",
+   "ladder": [
+    {
+     "if": "Deflect recoil active?",
+     "ken": true,
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "K1"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "if": "Within 5 m?",
+     "kids": [
+      [
+       "yes",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 100
+         },
+         {
+          "a": "A2",
+          "w": 40,
+          "only": "on his second bar"
+         }
+        ]
+       }
+      ],
+      [
+       "no",
+       {
+        "pick": [
+         {
+          "a": "A1",
+          "w": 30
+         },
+         {
+          "a": "A3",
+          "w": 70
+         }
+        ]
+       }
+      ]
+     ]
+    }
+   ]
+  }
+ }
+}

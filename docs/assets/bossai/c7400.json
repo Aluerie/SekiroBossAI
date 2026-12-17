@@ -13,6 +13,7 @@
   },
   "A4": {
    "n": "Slash → low sweep",
+   "pk": "sweep",
    "m": "a3016 → a3006",
    "cd": "15 s",
    "t": [
@@ -27,6 +28,7 @@
   },
   "A8": {
    "n": "Jumping thrust",
+   "pk": "thrust",
    "m": "a3013",
    "cd": "30 s, hard",
    "t": [
@@ -36,6 +38,7 @@
   },
   "A10": {
    "n": "Draw cut → thrust",
+   "pk": "thrust",
    "m": "a3011 → a3005",
    "cd": "15 s",
    "t": [
@@ -104,6 +107,7 @@
   },
   "K4": {
    "n": "Low sweep",
+   "pk": "sweep",
    "m": "a3066",
    "cd": "15 s",
    "t": [
@@ -142,6 +146,7 @@
   },
   "K21": {
    "n": "Throw",
+   "pk": "grab",
    "m": "a3025 (→ a3026)",
    "cd": "20 s",
    "t": [
@@ -151,6 +156,7 @@
   },
   "K40": {
    "n": "Draw cut → thrust",
+   "pk": "thrust",
    "m": "a3021 → a3005",
    "cd": "15 s",
    "t": [
@@ -177,6 +183,7 @@
   },
   "a3013": {
    "n": "Jumping thrust",
+   "pk": "thrust",
    "m": "a3013",
    "t": [
     "peril"

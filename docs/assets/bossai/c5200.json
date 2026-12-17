@@ -31,6 +31,7 @@
   },
   "A9": {
    "n": "Low sweep → low sweeps",
+   "pk": "sweep",
    "m": "a3036 → a3037",
    "cd": "30 s",
    "t": [
@@ -85,6 +86,7 @@
   },
   "A41": {
    "n": "Low sweep → low sweeps",
+   "pk": "sweep",
    "m": "a3041 → a3042",
    "cd": "10 s",
    "t": [
@@ -106,6 +108,7 @@
   },
   "A47": {
    "n": "Double strike → four strikes → storm",
+   "pk": "sweep",
    "m": "a3046 → a3047 → a3034",
    "t": [
     "peril"

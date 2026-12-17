@@ -3,7 +3,7 @@
 The charts are drawn in the browser by ``assets/bossai/bossai.js``, so the search index never sees their cards. This
 hook writes each full chart's moves into its ``<div class="bossai">`` as a hidden list (``ba-index``): the search
 plugin indexes the text, and the script replaces it with the chart. A chart div naming a missing ``cXXXX.json`` or
-chart is a build warning.
+chart is a build warning, and so is a perilous move that doesn't say its kind (``"pk": "thrust"``).
 """
 
 from __future__ import annotations
@@ -68,6 +68,8 @@ def on_page_content(html: str, page, config, files) -> str:
         items = []
         for item in _moves(spec):
             act = {**data["acts"].get(item["a"], {}), **item}
+            if "peril" in act.get("t", ()) and not act.get("pk"):
+                log.warning("%s: perilous %s in %s.json has no kind (pk)", page.file.src_uri, item["a"], boss)
             text = " — ".join(x for x in (act.get("n"), act.get("d")) if x)
             items.append(f"<li><b>{escape(item['a'])}</b> {escape(text)}</li>")
         return f'{m[1]}<ul class="ba-index">{"".join(items)}</ul>{m[3]}'

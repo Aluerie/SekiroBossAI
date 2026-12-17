@@ -24,6 +24,7 @@
   },
   "A3": {
    "n": "Low sweep",
+   "pk": "sweep",
    "m": "a3004",
    "cd": "5 s",
    "t": [
@@ -60,6 +61,7 @@
   },
   "A7": {
    "n": "Advancing thrust",
+   "pk": "thrust",
    "m": "a3010",
    "cd": "5 s",
    "t": [
@@ -70,6 +72,7 @@
   },
   "A8": {
    "n": "Neck grab",
+   "pk": "grab",
    "m": "a3012",
    "t": [
     "peril"
@@ -180,6 +183,7 @@
   },
   "K7": {
    "n": "Figure-eight → thrust",
+   "pk": "thrust",
    "m": "a3062",
    "cd": "10 s",
    "t": [
@@ -226,6 +230,7 @@
   },
   "K12": {
    "n": "Strong low sweep",
+   "pk": "sweep",
    "m": "a3068",
    "t": [
     "k",
@@ -266,6 +271,7 @@
   },
   "a3010": {
    "n": "Advancing thrust",
+   "pk": "thrust",
    "m": "a3010",
    "t": [
     "peril",
@@ -275,6 +281,7 @@
   },
   "a3012": {
    "n": "Neck grab",
+   "pk": "grab",
    "m": "a3012",
    "t": [
     "peril"
@@ -415,6 +422,7 @@
   },
   "SA1": {
    "n": "Thrust → sweep → slam",
+   "pk": "thrust",
    "m": "a100_3015 → a100_3001 → a100_3002",
    "cd": "10 s",
    "t": [
@@ -425,6 +433,7 @@
   },
   "SA2": {
    "n": "Low sweep → swing → dash thrust",
+   "pk": "sweep",
    "m": "a100_3006 → a100_3066 → a100_3017",
    "cd": "10 s",
    "t": [
@@ -452,6 +461,7 @@
   },
   "SA5": {
    "n": "Dash thrust",
+   "pk": "thrust",
    "m": "a100_3005",
    "cd": "10 s",
    "t": [
@@ -461,6 +471,7 @@
   },
   "SA6": {
    "n": "Overhead swing → dash thrust",
+   "pk": "thrust",
    "m": "a100_3010 → a100_3017",
    "cd": "10 s; hard 12 s after itself, SK5, SK9 or SK10",
    "t": [
@@ -491,6 +502,7 @@
   },
   "SA10": {
    "n": "Three thrusts",
+   "pk": "thrust",
    "m": "a100_3007",
    "cd": "10 s",
    "t": [
@@ -501,6 +513,7 @@
   },
   "SA11": {
    "n": "Rising thrust",
+   "pk": "thrust",
    "m": "a100_3008",
    "cd": "10 s",
    "t": [
@@ -532,6 +545,7 @@
   },
   "SK2": {
    "n": "Reverse sweep → thrust",
+   "pk": "thrust",
    "m": "a100_3055 → a100_3015",
    "cd": "10 s",
    "t": [
@@ -543,6 +557,7 @@
   },
   "SK3": {
    "n": "Low sweep",
+   "pk": "sweep",
    "m": "a100_3006",
    "cd": "10 s",
    "t": [
@@ -553,6 +568,7 @@
   },
   "SK5": {
    "n": "Overhead swing → dash thrust",
+   "pk": "thrust",
    "m": "a100_3010 → a100_3017",
    "cd": "10 s",
    "t": [
@@ -563,6 +579,7 @@
   },
   "SK6": {
    "n": "Three thrusts",
+   "pk": "thrust",
    "m": "a100_3007",
    "cd": "10 s",
    "t": [
@@ -574,6 +591,7 @@
   },
   "SK8": {
    "n": "Rising thrust",
+   "pk": "thrust",
    "m": "a100_3008",
    "cd": "20 s",
    "t": [
@@ -602,6 +620,7 @@
   },
   "SK11": {
    "n": "Low sweep",
+   "pk": "sweep",
    "m": "a100_3057",
    "cd": "10 s",
    "t": [

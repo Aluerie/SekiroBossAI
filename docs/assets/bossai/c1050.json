@@ -7,6 +7,7 @@
  "acts": {
   "A1": {
    "n": "Four thrusts",
+   "pk": "thrust",
    "m": "a3000",
    "cd": "5 s",
    "t": [
@@ -22,6 +23,7 @@
   },
   "A3": {
    "n": "Butt strikes → turning thrust",
+   "pk": "thrust",
    "m": "a3002 → a3013",
    "cd": "8 s",
    "t": [
@@ -31,6 +33,7 @@
   },
   "A4": {
    "n": "Charged thrust",
+   "pk": "thrust",
    "m": "(a5211 →) a3009",
    "cd": "15 s",
    "t": [
@@ -40,6 +43,7 @@
   },
   "A5": {
    "n": "Turning thrust",
+   "pk": "thrust",
    "m": "a3012",
    "cd": "10 s",
    "t": [
@@ -49,6 +53,7 @@
   },
   "A6": {
    "n": "Butt sweep → low sweep",
+   "pk": "sweep",
    "m": "a3015 → a3017",
    "cd": "30 s",
    "t": [
@@ -58,6 +63,7 @@
   },
   "A7": {
    "n": "Flash-step thrust",
+   "pk": "grab",
    "m": "(a5211 → a5211 →) a3020",
    "cd": "40 s",
    "t": [
@@ -85,6 +91,7 @@
   },
   "K1": {
    "n": "Four thrusts",
+   "pk": "thrust",
    "m": "a3070",
    "cd": "5 s",
    "t": [
@@ -95,6 +102,7 @@
   },
   "K2": {
    "n": "Butt strikes → turning thrust",
+   "pk": "thrust",
    "m": "a3071 → a3013",
    "cd": "5 s",
    "t": [
@@ -105,6 +113,7 @@
   },
   "K3": {
    "n": "Butt jab → turning thrust",
+   "pk": "thrust",
    "m": "a3075 → a3013",
    "cd": "5 s",
    "t": [
@@ -115,6 +124,7 @@
   },
   "K5": {
    "n": "Low sweep",
+   "pk": "sweep",
    "m": "a3017",
    "cd": "5 s (shared with A6's)",
    "t": [
@@ -125,6 +135,7 @@
   },
   "a3012": {
    "n": "Turning thrust",
+   "pk": "thrust",
    "m": "a3012",
    "t": [
     "peril"
@@ -133,6 +144,7 @@
   },
   "a3024": {
    "n": "Turning thrust",
+   "pk": "thrust",
    "m": "a3024",
    "t": [
     "peril"
@@ -141,6 +153,7 @@
   },
   "a3090": {
    "n": "Blow-away → flash-step thrust",
+   "pk": "grab",
    "m": "a3090 → a3021",
    "t": [
     "peril"
@@ -149,6 +162,7 @@
   },
   "a3003": {
    "n": "Anti-air thrust",
+   "pk": "thrust",
    "m": "a3003",
    "t": [
     "peril"

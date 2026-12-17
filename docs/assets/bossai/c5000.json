@@ -19,6 +19,7 @@
   },
   "A3": {
    "n": "Three-hit combo",
+   "pk": "sweep",
    "m": "a3003 → a3004 / a3007 → a3005 / a3006 / a3008 / a3040",
    "cd": "10 s",
    "t": [
@@ -38,6 +39,7 @@
   },
   "A5": {
    "n": "Perilous low sweep → rising slash",
+   "pk": "sweep",
    "m": "a3010 → a3011",
    "cd": "8 s",
    "t": [
@@ -57,6 +59,7 @@
   },
   "A7": {
    "n": "Downward slash → perilous sweep",
+   "pk": "sweep",
    "m": "a3013 → a3014",
    "cd": "8 s",
    "t": [
@@ -66,6 +69,7 @@
   },
   "A8": {
    "n": "Perilous thrust",
+   "pk": "thrust",
    "m": "a3015",
    "cd": "8 s",
    "t": [
@@ -136,6 +140,7 @@
   },
   "A24": {
    "n": "Running low sweep",
+   "pk": "sweep",
    "m": "a3039",
    "cd": "8 s",
    "t": [
@@ -146,6 +151,7 @@
   },
   "A26": {
    "n": "Centipede spray",
+   "pk": "centipedes",
    "m": "a3040",
    "cd": "10 s",
    "t": [
@@ -161,6 +167,7 @@
   },
   "A30": {
    "n": "Go around → three-hit combo",
+   "pk": "sweep",
    "m": "walk → a3003 → …",
    "t": [
     "peril",
@@ -170,6 +177,7 @@
   },
   "A31": {
    "n": "Three-hit combo",
+   "pk": "sweep",
    "m": "walk → a3003 → …",
    "t": [
     "peril",
@@ -243,6 +251,7 @@
   },
   "K10": {
    "n": "Perilous thrust",
+   "pk": "thrust",
    "m": "a3061",
    "t": [
     "k",
@@ -297,6 +306,7 @@
   },
   "K16": {
    "n": "Perilous spinning low sweep",
+   "pk": "sweep",
    "m": "a3067",
    "t": [
     "k",
@@ -315,6 +325,7 @@
   },
   "K18": {
    "n": "Rising slash → perilous low → slash",
+   "pk": "sweep",
    "m": "a3069",
    "t": [
     "k",
@@ -363,6 +374,7 @@
   },
   "K30": {
    "n": "Centipede spray",
+   "pk": "centipedes",
    "m": "a3040",
    "t": [
     "k",

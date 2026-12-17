@@ -14,6 +14,7 @@
   },
   "A2": {
    "n": "Rush → slash-through → sweep",
+   "pk": "sweep",
    "m": "a3036 → a3003 → a3033",
    "cd": "8 s",
    "t": [
@@ -179,6 +180,7 @@
   },
   "A42": {
    "n": "Two kicks → thrust kick",
+   "pk": "thrust",
    "m": "a3024 → a3034",
    "t": [
     "peril"
@@ -233,6 +235,7 @@
   },
   "K6": {
    "n": "Kick rush",
+   "pk": "thrust",
    "m": "a3019",
    "cd": "20 s",
    "t": [
@@ -263,6 +266,7 @@
   },
   "K11": {
    "n": "Upward kick → thrust kick",
+   "pk": "thrust",
    "m": "a3062 → a3008",
    "cd": "2 s",
    "t": [
@@ -320,6 +324,7 @@
   },
   "K40": {
    "n": "Heel drop → sweep",
+   "pk": "sweep",
    "m": "a3009 → a3033",
    "t": [
     "k",

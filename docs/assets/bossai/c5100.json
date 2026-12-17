@@ -68,6 +68,7 @@
   },
   "A14": {
    "n": "Grab",
+   "pk": "grab",
    "m": "a3016",
    "cd": "10 s",
    "t": [
@@ -117,6 +118,7 @@
   },
   "a3027": {
    "n": "Passing grab",
+   "pk": "grab",
    "m": "a3027",
    "t": [
     "peril"
@@ -155,6 +157,7 @@
   },
   "SA4": {
    "n": "Leap \u2192 upside-down sweep",
+   "pk": "sweep",
    "m": "a3005",
    "cd": "8 s",
    "t": [
@@ -173,6 +176,7 @@
   },
   "SA6": {
    "n": "Scream",
+   "pk": "scream",
    "m": "a3007",
    "cd": "12 s, hard, shared with SK11",
    "t": [
@@ -182,6 +186,7 @@
   },
   "SA7": {
    "n": "Slide cut",
+   "pk": "sweep",
    "m": "a3009",
    "cd": "8 s",
    "t": [
@@ -265,6 +270,7 @@
   },
   "SA41": {
    "n": "Upside-down sweep \u2192 slam",
+   "pk": "sweep",
    "m": "a3005 \u2192 a3067",
    "cd": "14 s",
    "t": [
@@ -362,6 +368,7 @@
   },
   "SK8": {
    "n": "Slide cut",
+   "pk": "sweep",
    "m": "a3068",
    "cd": "8 s",
    "t": [
@@ -390,6 +397,7 @@
   },
   "SK11": {
    "n": "Short scream",
+   "pk": "scream",
    "m": "a3050",
    "cd": "25 s, hard, shared with SA6",
    "t": [

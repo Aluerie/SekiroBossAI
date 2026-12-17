@@ -34,6 +34,7 @@
   },
   "A6": {
    "n": "Two cuts → low sweep",
+   "pk": "sweep",
    "m": "a3004 → a3005",
    "d": "Two quick cuts (0.83 s, 1.53 s), then a perilous low sweep at 1.13 s into a3005.",
    "cd": "15 s",
@@ -53,6 +54,7 @@
   },
   "A10": {
    "n": "Right sweep → perilous thrust",
+   "pk": "thrust",
    "m": "a3013 → a3003",
    "d": "A right sweep (0.70 s), then A light cut (0.30 s), then a perilous thrust at 1.43 s.",
    "cd": "15 s; also after K9",
@@ -159,6 +161,7 @@
   },
   "A47": {
    "n": "Low fire cut → perilous return slash",
+   "pk": "sweep",
    "m": "a3017",
    "d": "A low cut (0.97 s), warning at 1.70 s, then a return slash at 2.23 s that can’t be blocked or deflected.",
    "cd": "none",
@@ -209,6 +212,7 @@
   },
   "K7": {
    "n": "Step → perilous turning thrust",
+   "pk": "thrust",
    "m": "a3018 → a3026",
    "d": "Steps, then turns right into a perilous thrust at 0.73 s.",
    "cd": "8 s",
@@ -239,6 +243,7 @@
   },
   "K11": {
    "n": "Perilous thrust",
+   "pk": "thrust",
    "m": "a3003",
    "d": "A light cut (0.30 s), then a perilous thrust at 1.43 s.",
    "cd": "15 s",
@@ -298,6 +303,7 @@
   },
   "a3104": {
    "n": "Grab",
+   "pk": "grab",
    "m": "a3104",
    "d": "Warning at 0.33 s, grab at 1.33 s. Can’t be blocked or deflected: jump or dodge.",
    "t": [
@@ -370,6 +376,7 @@
   },
   "a3077": {
    "n": "Rising cut → low sweep",
+   "pk": "sweep",
    "m": "a3077",
    "t": [
     "peril"

@@ -7,6 +7,7 @@
  "acts": {
   "A1": {
    "n": "Lightning overhead kick",
+   "pk": "lightning",
    "m": "a300_3006",
    "cd": "10 s",
    "t": [
@@ -40,6 +41,7 @@
   },
   "A11": {
    "n": "Lightning overhead kick, map version",
+   "pk": "lightning",
    "m": "a300_3007",
    "t": [
     "peril"

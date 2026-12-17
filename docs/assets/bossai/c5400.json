@@ -41,6 +41,7 @@
   },
   "A6": {
    "n": "Two cuts → low sweep",
+   "pk": "sweep",
    "m": "a3004 → a3005",
    "d": "Two quick cuts (0.83 s, 1.53 s), then a perilous low sweep at 1.13 s into a3005.",
    "cd": "none (its cooldown is set on a3019, which this script never plays)",
@@ -51,6 +52,7 @@
   },
   "A10": {
    "n": "Right sweep → perilous thrust",
+   "pk": "thrust",
    "m": "a3013 → a3003",
    "d": "A right sweep (0.70 s), then A light cut (0.30 s), then a perilous thrust at 1.43 s.",
    "cd": "15 s; also after K9",
@@ -134,6 +136,7 @@
   },
   "K7": {
    "n": "Step → perilous turning thrust",
+   "pk": "thrust",
    "m": "a3018 → a3026",
    "d": "Steps, then turns right into a perilous thrust at 0.73 s.",
    "cd": "8 s",
@@ -164,6 +167,7 @@
   },
   "K11": {
    "n": "Perilous thrust",
+   "pk": "thrust",
    "m": "a3003",
    "d": "A light cut (0.30 s), then a perilous thrust at 1.43 s.",
    "cd": "15 s",
@@ -247,6 +251,7 @@
   },
   "A40": {
    "n": "Phase change",
+   "pk": "spirit burst",
    "m": "a3015",
    "d": "A burst of spirit (1.07 s, can’t be blocked or deflected), he takes out his spear and sweeps (3.37 s). At 2.27 s he switches to his spear moves, and the event switches his AI.",
    "t": [
@@ -302,6 +307,7 @@
   },
   "K40": {
    "n": "Phase change",
+   "pk": "spirit burst",
    "m": "a3015",
    "d": "As A40.",
    "t": [
@@ -354,6 +360,7 @@
   },
   "SA6": {
    "n": "Jumping spear strike, lightning on the last bar",
+   "pk": "thrust",
    "m": "a3009, or on his last bar the lightning version a3056 (→ a3026)",
    "d": "Runs to 7.5 m and jumps in (1.20 s). On his last bar it is lightning: perilous warning at 0.60 s, the bolt at 1.60 s; Lightning Reversal it. 70%: a spear sweep into two cuts follows.",
    "cd": "20 s",
@@ -364,6 +371,7 @@
   },
   "SA8": {
    "n": "Five-hit rush",
+   "pk": "thrust",
    "m": "a3020 → a3021 or a3032",
    "d": "Five hits from 0.97 s to 3.27 s. Then either more spear hits and a perilous spear thrust (3.13 s), or a big iai (2.37 s).",
    "cd": "30 s",
@@ -389,6 +397,7 @@
   },
   "SA12": {
    "n": "Turning cuts → perilous spear thrust",
+   "pk": "thrust",
    "m": "a3024 → a3016",
    "d": "Two turning hits (0.80 s, 1.77 s), then a perilous spear thrust at 0.97 s.",
    "cd": "20 s",
@@ -399,6 +408,7 @@
   },
   "SA13": {
    "n": "Backstep sweep → pistol → spear",
+   "pk": "thrust or sweep",
    "m": "a3022 or lightning a3055 → a3018 → a3016 or a3014",
    "d": "A backstepping spear sweep (0.83 s); on his last bar it is lightning (warning 0.63 s, bolt 1.63 s). If the pistol is ready, a four-shot volley follows, then a perilous spear thrust (80%) or a perilous low spear sweep (20%).",
    "cd": "20 s",
@@ -447,6 +457,7 @@
   },
   "SA40": {
    "n": "Perilous spear thrust",
+   "pk": "thrust",
    "m": "a3016",
    "d": "Runs to 8 m; a perilous spear thrust at 0.97 s.",
    "cd": "20 s, set on a3004",
@@ -496,6 +507,7 @@
   },
   "SK4": {
    "n": "Backstep sweep → pistol → spear",
+   "pk": "thrust or sweep",
    "m": "as SA13",
    "d": "SA13, lightning on his last bar.",
    "cd": "15 s",
@@ -515,6 +527,7 @@
   },
   "SK6": {
    "n": "Pistol shot (→ low spear sweep)",
+   "pk": "sweep",
    "m": "a3019 (→ a3006)",
    "d": "One pistol shot at 0.83 s; half the time a perilous low spear sweep follows (1.13 s).",
    "cd": "15 s",
@@ -562,6 +575,7 @@
   },
   "SK31": {
    "n": "Perilous spear thrust, long knockback",
+   "pk": "thrust",
    "m": "a3017",
    "d": "A perilous spear thrust at 0.97 s.",
    "cd": "15 s",
@@ -656,6 +670,7 @@
   },
   "a3077": {
    "n": "Rising cut → low sweep",
+   "pk": "sweep",
    "m": "a3077",
    "t": [
     "peril"

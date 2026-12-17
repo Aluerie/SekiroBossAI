@@ -52,6 +52,7 @@
   },
   "A10": {
    "n": "Perilous thrust",
+   "pk": "thrust",
    "m": "a3009",
    "cd": "60 s",
    "t": [
@@ -250,6 +251,7 @@
   },
   "a3019": {
    "n": "Extended grab → drift",
+   "pk": "grab",
    "m": "a3019 → a3042",
    "t": [
     "peril"
@@ -263,6 +265,7 @@
   },
   "a3018": {
    "n": "Grab",
+   "pk": "grab",
    "m": "a3018",
    "t": [
     "peril"
