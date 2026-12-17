@@ -35,7 +35,7 @@
    "defence": null,
    "airborne": false,
    "parts": [],
-   "partsImage": null,
+   "partsImages": [],
    "steps": [
     {
      "label": "Normal",

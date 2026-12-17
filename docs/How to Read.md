@@ -15,7 +15,7 @@ The page's main charts, packed small enough for one screen. Each move is a chip 
 
 - **Pink hexagons** are checks the AI script makes. Down the left edge, the checks run top to bottom and the first one that matches wins; the arrows to the right are its answers (yes, a distance, a side).
 - **Orange hexagons** are the same, in the *Kengeki* chart.
-- **A dashed box** is a weighted roll: the boss picks one of its cards at random, and a card with a bigger *weight* (the bar and the number by the scales icon under it) comes more often.
+- **A dashed box** is a weighted roll: the boss picks one of its cards at random, and a card with a bigger *weight* (the bar and the number after ⚖️ under it) comes more often.
 - **Cooldowns.** A move used recently drops to weight 1 for its cooldown: it stays in the roll, but next to weights of 100 or more it all but disappears. On a card, ⏳ marks a cooldown; <span class="c-red">🔒</span> marks a *hard* one: the move can't be picked at all until it runs out.
 
 A page usually has three charts: **picking a normal action** (each time his last action ends), **Kengeki** (right after you deflect him), and **interrupts** (branches that cut into the action he is doing).

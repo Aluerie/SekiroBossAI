@@ -108,7 +108,12 @@
      "posture": 0.4
     }
    ],
-   "partsImage": null,
+   "partsImages": [
+    [
+     "parts/c1370.webp",
+     ""
+    ]
+   ],
    "steps": [
     {
      "label": "Morning",

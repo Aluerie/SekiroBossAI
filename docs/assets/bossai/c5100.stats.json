@@ -68,7 +68,16 @@
      "posture": 2.0
     }
    ],
-   "partsImage": null,
+   "partsImages": [
+    [
+     "parts/c5100-1.webp",
+     "With his head"
+    ],
+    [
+     "parts/c5100-2.webp",
+     "Headless, his head in his hand"
+    ]
+   ],
    "steps": [
     {
      "label": "Morning",
@@ -775,7 +784,16 @@
      "posture": 2.0
     }
    ],
-   "partsImage": null,
+   "partsImages": [
+    [
+     "parts/c5100-1.webp",
+     "With his head"
+    ],
+    [
+     "parts/c5100-2.webp",
+     "Headless, his head in his hand"
+    ]
+   ],
    "steps": [
     {
      "label": "Morning",

@@ -119,6 +119,8 @@ PARTS = {
     "c5100": {1: "head"},
 }
 PARTS["c1380"] = PARTS["c1370"]
+# Captions for a model's part pictures when it has several (docs/assets/bossai/parts/cXXXX-N.webp).
+PART_CAPTIONS = {"c5100-1": "With his head", "c5100-2": "Headless, his head in his hand"}
 
 
 def area_and_step(name):
@@ -232,7 +234,7 @@ def stats(chr_num):
             "defence": defence,
             "airborne": airborne,
             "parts": body_parts(f"c{chr_num:04d}", r),
-            "partsImage": parts_image(chr_num),
+            "partsImages": parts_images(chr_num),
             "steps": steps,
         }
         # Two rows the same in all that is shown (Lady Butterfly's 50900000 and 50900001) are one fight here.
@@ -241,10 +243,12 @@ def stats(chr_num):
     return out
 
 
-def parts_image(chr_num):
-    """A model viewer's picture of the part groups, "parts/c5080.webp", if one was put in docs/assets/bossai/parts."""
-    name = f"parts/c{chr_num:04d}.webp"
-    return name if (CHARTS / name).is_file() else None
+def parts_images(chr_num):
+    """A model viewer's pictures of the part groups, put in docs/assets/bossai/parts by hand: [["parts/c5080.webp",
+    caption], ...]. A model with several (the Guardian Ape before and after he loses his head) names them
+    cXXXX-1.webp, cXXXX-2.webp, ..., with captions in PART_CAPTIONS."""
+    found = sorted((CHARTS / "parts").glob(f"c{chr_num:04d}*.webp"))
+    return [[f"parts/{p.name}", PART_CAPTIONS.get(p.stem, "")] for p in found]
 
 
 def body_parts(chr_name, r):

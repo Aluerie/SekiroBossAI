@@ -505,10 +505,13 @@ a[href*="fandom.com"] {
 .bossai .ba-ic { width: 12px; height: 12px; fill: var(--md-default-fg-color); }
 .bossai .ba-ic-n { fill: var(--ba-red); }
 /* A model viewer's picture of a boss's part groups, under "Hits on" in the stats box. */
-.bs-parts { display: block; max-width: min(100%, 560px); margin-top: 6px; border-radius: 6px; }
+.md-typeset .bs-parts { display: inline-block; vertical-align: top; max-width: min(100%, 460px); margin: 6px 8px 0 0; }
+.md-typeset .bs-parts img { display: block; border-radius: 6px; }
+.md-typeset .bs-parts figcaption { margin: 2px 0 0; font-size: 0.6rem; color: var(--ba-soft); }
 /* The weight and "only if" under a card: an icon before the number or the condition. */
 .bossai .ba-wn, .bossai .ba-only { display: inline-flex; align-items: center; gap: 3px; cursor: help; }
 .bossai .ba-meta .ba-ic { width: 16px; height: 16px; fill: var(--ba-soft); }
+.bossai .ba-emo { font-size: 0.85rem; line-height: 1; }
 /* A hit's start time, under its bar; the perilous warning's in red. */
 .bossai .ba-ht {
   position: absolute; top: calc(100% + 1px); transform: translateX(-1px);

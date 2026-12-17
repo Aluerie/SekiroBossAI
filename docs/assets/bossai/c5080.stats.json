@@ -123,7 +123,12 @@
      "posture": 0.7
     }
    ],
-   "partsImage": "parts/c5080.webp",
+   "partsImages": [
+    [
+     "parts/c5080.webp",
+     ""
+    ]
+   ],
    "steps": [
     {
      "label": "Morning",

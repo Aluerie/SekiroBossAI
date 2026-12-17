@@ -50,7 +50,7 @@
    },
    "airborne": false,
    "parts": [],
-   "partsImage": null,
+   "partsImages": [],
    "steps": [
     {
      "label": "Morning",
