@@ -167,8 +167,7 @@
     if (item.p) return `<span class="ba-share" title="${item.p}% chance">⚖️ ${item.p}%${star}</span>`;
     if (!item.w || total <= item.w) return "";
     const pct = Math.round(item.w / total * 100) || "<1";
-    const when = item.only ? `, when it is in the roll (only if ${item.only})` : "";
-    const title = `Weight ${item.w} of ${total} in this roll: he picks it about ${pct}% of the time${when}`;
+    const title = `Weight ${item.w} of ${total}${item.only ? ", when in the roll" : ""}`;
     return `<span class="ba-share" title="${esc(title)}">⚖️ ${pct}%${star}</span>`;
   }
 
