@@ -201,11 +201,11 @@
     return `<button type="button" class="${cls}" data-a="${esc(item.a)}" title="${esc(title)}">${id}${esc(o.n)}${phase}${share}</button>`;
   }
 
-  // Chips at a glance go in act order: the main script's acts (A3 before A11), then its Kengeki acts, then a later
-  // phase's or a partner's (S, B, L), and interrupts (a3046) last.
+  // Chips and cards go in act order: the main script's acts (A3 before A11), then its Kengeki acts, then a later
+  // phase's or a partner's (S, B, L), and interrupts (a3046, a002_3020) last, by their numbers.
   function actOrder(key) {
     const m = /^([SBL]?)([AK])(\d+)$/.exec(key);
-    if (!m) return "9" + key;
+    if (!m) return "9" + key.replace(/\d+/g, d => d.padStart(6, "0"));
     return `${" SBL".indexOf(m[1] || " ")}${m[2]}${m[3].padStart(4, "0")}`;
   }
 
@@ -230,13 +230,10 @@
       if (x.if !== undefined) return {id, html: `<div class="ba-dec${x.ken ? " ba-ken" : ""}" id="${id}">${esc(x.if)}</div>`};
       if (x.start !== undefined) return {id, html: `<div class="ba-start" id="${id}">${esc(x.start)}</div>`};
       if (x.note !== undefined) return {id, html: `<span class="ba-note" id="${id}">${x.note}</span>`};
-      if (tldr) {
-        const total = x.pick.reduce((sum, i) => sum + (i.w || 0), 0);
-        const chips = [...x.pick].sort((p, q) => actOrder(p.a).localeCompare(actOrder(q.a))).map(i => chip(data, i, total));
-        return {id, html: `<div class="ba-chips" id="${id}">${chips.join("")}</div>`};
-      }
       const total = x.pick.reduce((sum, i) => sum + (i.w || 0), 0);
-      const cards = x.pick.map(i => card(data, i, total)).join("");
+      const picks = [...x.pick].sort((p, q) => actOrder(p.a).localeCompare(actOrder(q.a)));
+      if (tldr) return {id, html: `<div class="ba-chips" id="${id}">${picks.map(i => chip(data, i, total)).join("")}</div>`};
+      const cards = picks.map(i => card(data, i, total)).join("");
       if (x.pick.length === 1) return {id, html: `<div id="${id}">${cards}</div>`};
       return {id, html: `<div class="ba-grp" id="${id}"><div class="ba-gh">One of these, ${x.pick.some(i => i.p) ? "by chance" : "by weight"}</div><div class="ba-cards">${cards}</div></div>`};
     }
